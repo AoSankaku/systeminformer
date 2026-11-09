@@ -322,6 +322,7 @@ typedef struct _PH_PROCESS_NODE
     PH_GRAPH_BUFFERS PrivateGraphBuffers;
     PH_GRAPH_BUFFERS IoGraphBuffers;
     BOOLEAN GroupCollapseInitialized;
+    PPH_LIST GroupChildren;
 // begin_phapppub
 } PH_PROCESS_NODE, *PPH_PROCESS_NODE;
 // end_phapppub

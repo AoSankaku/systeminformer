@@ -15,6 +15,25 @@ without requiring the Clang UBSan reporting runtime.
 
 ## Errors, Problems, Gotchas
 
+For a named portable build, set the main project's `TargetName` to
+`sysinf-<branch-abbreviation>-<short-commit>` before linking, keeping the EXE
+filename within 28 characters. Keep its import library named `SystemInformer.lib`
+for the plugin build and rebuild all default plugins against that library. Plugins
+import the main EXE by filename, so renaming an EXE after linking is insufficient.
+
+Run `build/package_portable.ps1 -Configuration Debug` (or `Release`) from a Visual
+Studio developer shell after building. It checks all 12 default plugins and their
+imported EXE filename before copying the completed bundle and licenses into
+`bin/distribution`. The branch abbreviation is the first word after `codex/`.
+The bundle needs a shortcut in a shared executables folder because it includes
+companion DLLs; do not copy its EXE there by itself.
+
+Focused grouping regressions can be run from an x64 developer shell with
+`python tools/tests/process-tree/test_grouping.py`. The `verify_live.c` test in
+that directory additionally checks CPU and memory sorting in a task-owned hidden
+instance, including a same-executable parent/child fixture. Use an isolated
+settings file when running this live test.
+
 This section contains common errors, problems, and gotchas when building System Informer.
 If you're having trouble building then the information here is likely to resolve your problem.
 

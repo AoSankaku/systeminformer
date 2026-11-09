@@ -18,7 +18,7 @@ SOURCE = (ROOT / "SystemInformer/proctree.c").read_text(encoding="utf-8")
 
 def function(name):
     match = re.search(
-        rf"\n(?:static |FORCEINLINE )?(?:VOID|BOOLEAN) {name}\([^;]*?\n    \)\n\{{",
+        rf"\n(?:static |FORCEINLINE )?(?:VOID|BOOLEAN|PPH_LIST|PPH_PROCESS_NODE) {name}\([^;]*?\n    \)\n\{{",
         SOURCE,
     )
     if not match:
@@ -38,6 +38,7 @@ PREAMBLE = r"""
 #include <math.h>
 #include <stddef.h>
 #include <stdint.h>
+#include <limits.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <wchar.h>
@@ -73,6 +74,7 @@ typedef struct _NODE {
     PH_LIST *Children;
     struct _NODE *Parent;
     BOOLEAN GroupCollapseInitialized;
+    PH_LIST *GroupChildren;
 } PH_PROCESS_NODE, *PPH_PROCESS_NODE;
 typedef enum { NoSortOrder, AscendingSortOrder, DescendingSortOrder } PH_SORT_ORDER;
 typedef enum { AggregateTypeFloat, AggregateTypeInt32, AggregateTypeInt64, AggregateTypeIntPtr } PH_AGGREGATE_TYPE;
@@ -85,22 +87,31 @@ typedef struct {
 static ULONG PhCsGroupProcesses, PhCsSortChildProcesses, PhCsSortRootProcesses, PhCsPropagateCpuUsage;
 static PH_SORT_ORDER ProcessTreeListSortOrder;
 static ULONG ProcessTreeListSortColumn;
-static PPH_LIST ProcessNodeList, ProcessNodeRootList;
+static PPH_LIST ProcessNodeList, ProcessNodeRootList, ProcessNodeGroupRootList;
+static BOOLEAN ProcessNodeGroupsDirty;
 static PVOID ProcessTreeListHandle;
 enum { PHPRTLC_PID = 1, TreeNewSelectionChanged };
 static BOOLEAN PhIsNullOrEmptyString(PPH_STRING s) { return !s || !*s; }
 static BOOLEAN PhEqualString(PPH_STRING a, PPH_STRING b, BOOLEAN ignoreCase) { (void)ignoreCase; return _wcsicmp(a, b) == 0; }
 static VOID PhRaiseStatus(int status) { (void)status; abort(); }
 static VOID PhpProcessTreeNewCallback(PVOID a, int b, PVOID c, PVOID d, PVOID e) { (void)a; (void)b; (void)c; (void)d; (void)e; }
+static VOID PhClearList(PPH_LIST list) { list->Count = 0; }
+static VOID PhAddItemList(PPH_LIST list, PVOID item) { assert(list->Count < 8); list->Items[list->Count++] = item; }
+static ULONG PhFindItemList(PPH_LIST list, PVOID item) { for (ULONG i = 0; i < list->Count; ++i) if (list->Items[i] == item) return i; return ULONG_MAX; }
+static VOID PhRemoveItemList(PPH_LIST list, ULONG at) { assert(at < list->Count); for (ULONG i = at + 1; i < list->Count; ++i) list->Items[i - 1] = list->Items[i]; --list->Count; }
 """
 
 
 def harness():
-    helpers = "\n".join(function(name) for name in (
+    bodies = [function(name) for name in (
+        "PhpIsSameProcessGroup", "PhpRebuildProcessNodeGroups", "PhpUpdateProcessNodeGroup",
+        "PhpGetProcessNodeChildren", "PhpGetProcessNodeParent", "PhpGetProcessNodeRootList",
         "PhpInitializeProcessNodeGrouping", "PhpIsProcessTreeHierarchical",
         "PhpShouldAggregateProcessNode", "PhpDeselectHiddenProcessNodes",
         "PhpAccumulateField", "PhpAggregateField", "PhAggregateProcessFieldIfNeeded",
-    ))
+    )]
+    helpers = "\n".join(body[:body.index("{")] + ";" for body in bodies)
+    helpers += "\n" + "\n".join(bodies)
     # Use the production callback's list-selection logic, before column dispatch.
     children = SOURCE.split("case TreeNewGetChildren:", 1)[1]
     children = children.split("            if (sortList)", 1)[0]
@@ -139,46 +150,66 @@ int main(void) {
     PH_PROCESS_ITEM b = {L"C:\\Apps\\APP.exe", L"app.exe", .50f, {1000}};
     PH_PROCESS_ITEM c = {L"C:\\Apps\\app.exe", L"app.exe", .10f, {200}};
     PH_PROCESS_ITEM d = {L"C:\\Other\\app.exe", L"app.exe", .20f, {500}};
+    PH_PROCESS_ITEM e = {L"C:\\Windows\\explorer.exe", L"explorer.exe", .005f, {40}};
     PH_LIST empty = {0, NULL};
-    PH_PROCESS_NODE root = {{TRUE, FALSE, 0, 0}, &a, &empty, NULL, FALSE};
-    PH_PROCESS_NODE child = {{TRUE, TRUE, 1, 1}, &b, &empty, &root, FALSE};
-    PH_PROCESS_NODE grand = {{TRUE, TRUE, 2, 2}, &c, &empty, &child, FALSE};
-    PH_PROCESS_NODE other = {{TRUE, TRUE, 3, 0}, &d, &empty, NULL, FALSE};
-    PVOID rootChildren[] = {&child}, childChildren[] = {&grand};
+    PVOID groupStorage[6][8] = {0}, groupRootItems[8] = {0};
+    PH_LIST groupChildren[6] = {{0, groupStorage[0]}, {0, groupStorage[1]},
+        {0, groupStorage[2]}, {0, groupStorage[3]}, {0, groupStorage[4]}, {0, groupStorage[5]}};
+    PH_LIST groupRoots = {0, groupRootItems};
+    PH_PROCESS_NODE root = {{TRUE, FALSE, 0, 0}, &a, &empty, NULL, FALSE, &groupChildren[0]};
+    PH_PROCESS_NODE child = {{TRUE, TRUE, 1, 1}, &b, &empty, &root, FALSE, &groupChildren[1]};
+    PH_PROCESS_NODE grand = {{TRUE, TRUE, 2, 2}, &c, &empty, &child, FALSE, &groupChildren[2]};
+    PH_PROCESS_NODE other = {{TRUE, TRUE, 3, 0}, &d, &empty, NULL, FALSE, &groupChildren[3]};
+    PH_PROCESS_NODE explorer = {{TRUE, FALSE, 4, 0}, &e, &empty, NULL, FALSE, &groupChildren[4]};
+    PH_PROCESS_NODE extra = {{TRUE, FALSE, 5, 1}, &c, &empty, &root, FALSE, &groupChildren[5]};
+    PVOID rootChildren[8] = {&child}, childChildren[] = {&grand};
     PH_LIST first = {1, rootChildren}, second = {1, childChildren};
-    PVOID allItems[] = {&root, &child, &grand, &other}, roots[] = {&root, &other};
-    PH_LIST all = {4, allItems}, top = {2, roots};
+    PVOID allItems[8] = {&root, &child, &grand, &other, &explorer}, roots[] = {&explorer};
+    PVOID launchedItems[] = {&root, &other};
+    PH_LIST all = {5, allItems}, top = {1, roots}, launched = {2, launchedItems};
     PH_TREENEW_GET_CHILDREN query = {0};
     root.Children = &first; child.Children = &second;
+    explorer.Children = &launched; root.Parent = &explorer; other.Parent = &explorer;
     ProcessNodeList = &all; ProcessNodeRootList = &top;
+    ProcessNodeGroupRootList = &groupRoots; ProcessNodeGroupsDirty = TRUE;
     ProcessTreeListSortOrder = DescendingSortOrder;
     PhCsGroupProcesses = TRUE;
 
+    PhpRebuildProcessNodeGroups();
     PhpInitializeProcessNodeGrouping(&root);
     PhpInitializeProcessNodeGrouping(&child);
     assert(!root.Node.Expanded && !child.Node.Expanded);
+    assert(explorer.Node.Expanded && explorer.GroupChildren->Count == 0);
+    assert(PhpGetProcessNodeParent(&root) == NULL && PhpGetProcessNodeParent(&other) == NULL);
+    assert(root.Parent == &explorer && other.Parent == &explorer); /* Preserve OS parent links. */
     root.Node.Expanded = TRUE;
     PhpInitializeProcessNodeGrouping(&root);
     assert(root.Node.Expanded); /* Respect manual expansion as more children arrive. */
     root.Node.Expanded = FALSE;
     assert(fabsf(cpu(&root) - .61f) < .0001f && memory(&root) == 1300);
+    explorer.Node.Expanded = FALSE;
+    assert(fabsf(cpu(&explorer) - .005f) < .0001f && memory(&explorer) == 40);
+    explorer.Node.Expanded = TRUE;
     assert(cpu(&root) > cpu(&other) && memory(&root) > memory(&other));
     root.Node.Expanded = TRUE;
     assert(fabsf(cpu(&root) - .01f) < .0001f && memory(&root) == 100);
     root.Node.Expanded = FALSE;
-    assert(get_children(&query) == &top && query.NumberOfChildren == 2);
+    assert(get_children(&query) == &groupRoots && query.NumberOfChildren == 3);
+    assert(groupRoots.Items[0] == &root && groupRoots.Items[1] == &other && groupRoots.Items[2] == &explorer);
     query.Node = &root.Node;
-    assert(get_children(&query) == &first && query.NumberOfChildren == 1);
+    assert(get_children(&query) == root.GroupChildren && query.NumberOfChildren == 1);
 
     PhCsGroupProcesses = FALSE; PhCsPropagateCpuUsage = TRUE;
     assert(!PhpIsProcessTreeHierarchical() && memory(&root) == 100);
     PhpDeselectHiddenProcessNodes();
     assert(child.Node.Selected && grand.Node.Selected);
     query.Node = NULL;
-    assert(get_children(&query) == &all && query.NumberOfChildren == 4);
+    assert(get_children(&query) == &all && query.NumberOfChildren == 5);
     PhCsGroupProcesses = TRUE;
+    explorer.Node.Expanded = FALSE; root.Node.Selected = TRUE;
     PhpDeselectHiddenProcessNodes();
     assert(!child.Node.Selected && !grand.Node.Selected && other.Node.Selected);
+    assert(root.Node.Selected); /* Explorer collapse must not hide other applications. */
     /* Repeat a flat -> grouped transition with an already initialized group. */
     PhCsGroupProcesses = FALSE; child.Node.Selected = TRUE;
     PhCsGroupProcesses = TRUE; PhpInitializeProcessNodeGrouping(&root);
@@ -187,17 +218,20 @@ int main(void) {
 
     PhCsGroupProcesses = FALSE; PhCsSortChildProcesses = TRUE;
     assert(PhpIsProcessTreeHierarchical() && get_children(&query) == NULL);
-    assert(query.Children == (PPH_TREENEW_NODE *)top.Items && query.NumberOfChildren == 2);
+    assert(query.Children == (PPH_TREENEW_NODE *)top.Items && query.NumberOfChildren == 1);
+    assert(PhpGetProcessNodeParent(&root) == &explorer && PhpGetProcessNodeChildren(&explorer) == &launched);
     PhCsSortChildProcesses = FALSE; ProcessTreeListSortOrder = NoSortOrder;
     assert(PhpIsProcessTreeHierarchical() && memory(&root) == 1300);
     ProcessTreeListSortOrder = AscendingSortOrder; PhCsGroupProcesses = TRUE;
-    assert(get_children(&query) == &top); /* Root sorting cannot be gated by SortRootProcesses. */
+    assert(get_children(&query) == &groupRoots); /* Root sorting cannot be gated by SortRootProcesses. */
 
     root.GroupCollapseInitialized = FALSE; root.Node.Expanded = TRUE;
     child.ProcessItem = &d;
-    PhpInitializeProcessNodeGrouping(&root);
+    ProcessNodeGroupsDirty = TRUE; PhpRebuildProcessNodeGroups();
     assert(root.Node.Expanded); /* Equal names with different full paths. */
+    assert(root.GroupChildren->Count == 0 && PhpGetProcessNodeParent(&child) == NULL);
     d.FileName = NULL;
+    ProcessNodeGroupsDirty = TRUE; PhpRebuildProcessNodeGroups();
     PhpInitializeProcessNodeGrouping(&root);
     assert(!root.Node.Expanded); /* Access denied: fall back to related process names. */
     PhCsGroupProcesses = FALSE; root.GroupCollapseInitialized = FALSE; root.Node.Expanded = TRUE;
@@ -209,7 +243,28 @@ int main(void) {
     assert(middle_click_end(&root) == 0); /* Hidden stale indices cannot select another app. */
     flat[1] = &child.Node; flat[2] = &grand.Node; flat[3] = &other.Node; flatCount = 4;
     assert(middle_click_end(&root) == 2); /* Include all displayed descendants. */
-    puts("PASS: collapse, manual expansion, CPU/RAM totals, hierarchy, flat fallback, legacy settings, identity, selection, middle-click");
+
+    /* Remove the representative's child; its surviving child becomes an app root. */
+    PhCsGroupProcesses = TRUE; child.ProcessItem = &b; d.FileName = L"C:\\Other\\app.exe";
+    first.Count = 0; grand.Parent = NULL;
+    allItems[1] = &grand; allItems[2] = &other; allItems[3] = &explorer; all.Count = 4;
+    ProcessNodeGroupsDirty = TRUE; PhpRebuildProcessNodeGroups();
+    assert(root.GroupChildren->Count == 0 && PhpGetProcessNodeParent(&grand) == NULL);
+    assert(groupRoots.Count == 4 && memory(&root) == 100);
+    /* A parent arriving after its child must adopt the child without duplicate rows. */
+    allItems[4] = &child; all.Count = 5; first.Count = 1; grand.Parent = &child;
+    PhClearList(child.GroupChildren); PhpUpdateProcessNodeGroup(&child);
+    root.Node.Expanded = FALSE;
+    assert(root.GroupChildren->Count == 1 && child.GroupChildren->Count == 1);
+    assert(groupRoots.Count == 3 && memory(&root) == 1300);
+    /* Adds while grouping is disabled must invalidate the cached application view. */
+    PhCsGroupProcesses = FALSE;
+    allItems[5] = &extra; all.Count = 6; rootChildren[1] = &extra; first.Count = 2;
+    PhpUpdateProcessNodeGroup(&extra);
+    assert(ProcessNodeGroupsDirty);
+    PhCsGroupProcesses = TRUE; PhpRebuildProcessNodeGroups();
+    assert(root.GroupChildren->Count == 2 && memory(&root) == 1500);
+    puts("PASS: Explorer isolation, same-app collapse, CPU/RAM totals, flat fallback, legacy settings, identity, selection, middle-click, removal, late parent, disabled adds");
     return 0;
 }
 """

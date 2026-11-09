@@ -1,0 +1,174 @@
+/* Headless check of a task-owned System Informer instance. Compile with the core
+ * headers, then run: verify_live.exe <SystemInformer PID>. No process actions are
+ * invoked: only the instance's view sorting, expansion, and update pause change.
+ */
+#include <phapp.h>
+#include <proctree.h>
+#include <procprv.h>
+#include "../../../SystemInformer/resource.h"
+#include <stdio.h>
+
+static DWORD TargetPid;
+static HWND MainWindow;
+static HWND ProcessTree;
+static HANDLE Target;
+
+static BOOL CALLBACK FindTree(HWND window, LPARAM parameter)
+{
+    WCHAR name[80];
+    UNREFERENCED_PARAMETER(parameter);
+
+    GetClassNameW(window, name, RTL_NUMBER_OF(name));
+    if (wcscmp(name, PH_TREENEW_CLASSNAME) == 0 &&
+        (GetWindowLongPtrW(window, GWL_STYLE) & WS_VISIBLE))
+    {
+        ProcessTree = window;
+        return FALSE;
+    }
+    return TRUE;
+}
+
+static BOOL CALLBACK FindMain(HWND window, LPARAM parameter)
+{
+    DWORD pid;
+    UNREFERENCED_PARAMETER(parameter);
+
+    GetWindowThreadProcessId(window, &pid);
+    if (pid == TargetPid)
+    {
+        EnumChildWindows(window, FindTree, 0);
+        if (ProcessTree)
+        {
+            MainWindow = window;
+            return FALSE;
+        }
+    }
+    return TRUE;
+}
+
+static BOOL ReadRemote(PVOID address, PVOID buffer, SIZE_T size)
+{
+    SIZE_T length;
+    return ReadProcessMemory(Target, address, buffer, size, &length) && length == size;
+}
+
+static BOOL ReadText(PPH_STRING address, PWSTR buffer, SIZE_T capacity)
+{
+    PH_STRINGREF text;
+    SIZE_T bytes;
+
+    buffer[0] = UNICODE_NULL;
+    if (!address)
+        return TRUE;
+    if (!ReadRemote(address, &text, sizeof(text)))
+        return FALSE;
+    bytes = min(text.Length, (capacity - 1) * sizeof(WCHAR));
+    if (!bytes)
+        return TRUE;
+    if (!ReadRemote(text.Buffer, buffer, bytes))
+        return FALSE;
+    buffer[bytes / sizeof(WCHAR)] = UNICODE_NULL;
+    return TRUE;
+}
+
+static BOOL CheckRows(DWORD childPid, ULONG *rows)
+{
+    WCHAR names[64][260] = {0};
+    WCHAR files[64][1024] = {0};
+    BOOL foundParent = FALSE, foundChild = FALSE;
+
+    *rows = (ULONG)SendMessageW(ProcessTree, TNM_GETFLATNODECOUNT, 0, 0);
+    for (ULONG i = 0; i < *rows; i++)
+    {
+        PH_PROCESS_NODE node;
+        PH_PROCESS_ITEM item;
+        PVOID remote = (PVOID)SendMessageW(ProcessTree, TNM_GETFLATNODE, i, 0);
+        ULONG level;
+
+        if (!ReadRemote(remote, &node, FIELD_OFFSET(PH_PROCESS_NODE, TextCache)) ||
+            !ReadRemote(node.ProcessItem, &item, FIELD_OFFSET(PH_PROCESS_ITEM, CommandLine)))
+            return FALSE;
+        level = node.Node.Level;
+        if (level >= RTL_NUMBER_OF(names) ||
+            !ReadText(item.ProcessName, names[level], RTL_NUMBER_OF(names[level])) ||
+            !ReadText(item.FileName, files[level], RTL_NUMBER_OF(files[level])))
+            return FALSE;
+
+        if (level)
+        {
+            BOOL same = files[level][0] && files[level - 1][0] ?
+                _wcsicmp(files[level], files[level - 1]) == 0 :
+                _wcsicmp(names[level], names[level - 1]) == 0;
+            if (!same)
+            {
+                fwprintf(stderr, L"Unexpected application nesting: %s -> %s\n", names[level - 1], names[level]);
+                return FALSE;
+            }
+        }
+        if (HandleToUlong(node.ProcessId) == GetCurrentProcessId())
+            foundParent = level == 0;
+        if (HandleToUlong(node.ProcessId) == childPid)
+            foundChild = level == 1;
+    }
+    return foundParent && foundChild;
+}
+
+int wmain(int argc, wchar_t **argv)
+{
+    WCHAR executable[MAX_PATH], command[MAX_PATH + 32];
+    STARTUPINFOW startup = {sizeof(startup)};
+    PROCESS_INFORMATION child = {0};
+    ULONG cpuRows = 0, memoryRows = 0;
+    int result = 1;
+
+    if (argc == 2 && wcscmp(argv[1], L"--child") == 0)
+    {
+        Sleep(60000);
+        return 0;
+    }
+    if (argc != 2)
+        return 2;
+    TargetPid = wcstoul(argv[1], NULL, 10);
+    Target = OpenProcess(PROCESS_VM_READ | PROCESS_QUERY_LIMITED_INFORMATION, FALSE, TargetPid);
+    if (!Target)
+        return 3;
+    GetModuleFileNameW(NULL, executable, RTL_NUMBER_OF(executable));
+    swprintf_s(command, RTL_NUMBER_OF(command), L"\"%s\" --child", executable);
+    if (!CreateProcessW(executable, command, NULL, NULL, FALSE, CREATE_NO_WINDOW, NULL, NULL, &startup, &child))
+        goto Cleanup;
+
+    Sleep(4000); /* Let the task-owned instance discover this fixture pair. */
+    EnumWindows(FindMain, 0);
+    if (!ProcessTree)
+    {
+        fputs("Process tree window not found\n", stderr);
+        goto Cleanup;
+    }
+    SendMessageW(MainWindow, WM_COMMAND, ID_VIEW_UPDATEAUTOMATICALLY, 0);
+    SendMessageW(MainWindow, WM_COMMAND, ID_VIEW_EXPANDALL, 0);
+    SendMessageW(ProcessTree, TNM_SETSORT, PHPRTLC_CPU, DescendingSortOrder);
+    if (!CheckRows(child.dwProcessId, &cpuRows))
+    {
+        fputs("CPU grouping check failed\n", stderr);
+        goto Cleanup;
+    }
+    SendMessageW(ProcessTree, TNM_SETSORT, PHPRTLC_PRIVATEBYTES, DescendingSortOrder);
+    if (!CheckRows(child.dwProcessId, &memoryRows))
+    {
+        fputs("Memory grouping check failed\n", stderr);
+        goto Cleanup;
+    }
+    printf("PASS: live CPU/memory tree (%lu/%lu rows); every nested row belongs to the same executable; fixture parent is top-level and child is grouped\n", cpuRows, memoryRows);
+    result = 0;
+
+Cleanup:
+    if (child.hProcess)
+    {
+        TerminateProcess(child.hProcess, 0); /* Only the fixture created above. */
+        WaitForSingleObject(child.hProcess, 5000);
+        CloseHandle(child.hProcess);
+        CloseHandle(child.hThread);
+    }
+    CloseHandle(Target);
+    return result;
+}
