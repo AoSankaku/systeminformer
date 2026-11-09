@@ -1027,6 +1027,7 @@
 #define ID_MENUBAR_PAUSE                10334
 #define ID_MENUBAR_DRIVERSTATUS         10335
 #define ID_MENUBAR_ELEVATE              10336
+#define ID_VIEW_GROUPPROCESSES          10356
 
 #define IDD_THRDSHADOWSTACK             298
 #define IDDYNAMIC                       50000
@@ -1037,7 +1038,7 @@
 #ifdef APSTUDIO_INVOKED
 #ifndef APSTUDIO_READONLY_SYMBOLS
 #define _APS_NEXT_RESOURCE_VALUE        299
-#define _APS_NEXT_COMMAND_VALUE         10355
+#define _APS_NEXT_COMMAND_VALUE         10357
 #define _APS_NEXT_CONTROL_VALUE         1570
 #define _APS_NEXT_SYMED_VALUE           170
 #endif

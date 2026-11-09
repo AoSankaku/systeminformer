@@ -1450,14 +1450,22 @@ VOID PhMwpOnCommand(
             PH_SET_INTEGER_CACHED_SETTING(ScrollToNewProcesses, !PhCsScrollToNewProcesses);
         }
         break;
+    case ID_VIEW_GROUPPROCESSES:
+        {
+            PH_SET_INTEGER_CACHED_SETTING(GroupProcesses, !PhCsGroupProcesses);
+            PhReloadSettingsProcessTreeList();
+        }
+        break;
     case ID_VIEW_SORTCHILDPROCESSES:
         {
             PH_SET_INTEGER_CACHED_SETTING(SortChildProcesses, !PhCsSortChildProcesses);
+            PhReloadSettingsProcessTreeList();
         }
         break;
     case ID_VIEW_SORTROOTPROCESSES:
         {
             PH_SET_INTEGER_CACHED_SETTING(SortRootProcesses, !PhCsSortRootProcesses);
+            PhReloadSettingsProcessTreeList();
         }
         break;
     case ID_VIEW_SHOWCPUBELOW001:

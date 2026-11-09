@@ -2795,6 +2795,21 @@
       "type": "string",
       "description": "Setting: Stores the list of executables for the 'Inspect' program feature."
     },
+    "GroupProcesses": {
+      "description": "Boolean-like flag stored as '0' or '1'.\n\nSetting: Keeps child processes grouped under their parents when sorting, initially collapses children of the same executable, and includes collapsed usage. Enabled by default. Disable to restore the previous sorting behavior.",
+      "anyOf": [
+        {
+          "type": "string",
+          "enum": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "type": "boolean"
+        }
+      ]
+    },
     "PropagateCpuUsage": {
       "description": "Boolean-like flag stored as '0' or '1'.\n\nSetting: Propagates CPU usage of child processes to their parents in the tree view.",
       "anyOf": [

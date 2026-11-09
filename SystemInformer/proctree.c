@@ -61,6 +61,14 @@ BOOLEAN NTAPI PhpProcessTreeNewCallback(
     _In_opt_ PVOID Context
     );
 
+static VOID PhpInitializeProcessNodeGrouping(
+    _In_ PPH_PROCESS_NODE ProcessNode
+    );
+
+static VOID PhpDeselectHiddenProcessNodes(
+    VOID
+    );
+
 BOOLEAN PhpShouldShowImageCoherency(
     _In_ PPH_PROCESS_ITEM ProcessItem,
     _In_ BOOLEAN CheckThreshold
@@ -391,12 +399,21 @@ VOID PhReloadSettingsProcessTreeList(
     VOID
     )
 {
+    ULONG i;
+
     if (PhGetIntegerSetting(SETTING_ENABLE_INSTANT_TOOLTIPS))
         SendMessage(TreeNew_GetTooltips(ProcessTreeListHandle), TTM_SETDELAYTIME, TTDT_INITIAL, 0);
     else
         SendMessage(TreeNew_GetTooltips(ProcessTreeListHandle), TTM_SETDELAYTIME, TTDT_AUTOPOP, MAXSHORT);
 
     PhLoadSettingsProcessTreeUpdateMask();
+
+    for (i = 0; i < ProcessNodeList->Count; i++)
+        PhpInitializeProcessNodeGrouping(ProcessNodeList->Items[i]);
+
+    PhpDeselectHiddenProcessNodes();
+    PhInvalidateAllProcessNodes();
+    TreeNew_NodesStructured(ProcessTreeListHandle);
 }
 
 PPH_TN_FILTER_SUPPORT PhGetFilterSupportProcessTreeList(
@@ -439,6 +456,86 @@ FORCEINLINE BOOLEAN PhpValidateParentProcessNode(
         return PH_IS_FAKE_PROCESS_ID(Child->ProcessId) ||
             Parent->ProcessItem->CreateTime.QuadPart <= Child->ProcessItem->CreateTime.QuadPart;
     }
+}
+
+static VOID PhpInitializeProcessNodeGrouping(
+    _In_ PPH_PROCESS_NODE ProcessNode
+    )
+{
+    ULONG i;
+
+    if (!PhCsGroupProcesses || ProcessNode->GroupCollapseInitialized)
+        return;
+
+    for (i = 0; i < ProcessNode->Children->Count; i++)
+    {
+        PPH_PROCESS_NODE child = ProcessNode->Children->Items[i];
+        PPH_STRING parentName = ProcessNode->ProcessItem->FileName;
+        PPH_STRING childName = child->ProcessItem->FileName;
+
+        // Prefer full paths so different programs with the same name stay distinct.
+        if (PhIsNullOrEmptyString(parentName) || PhIsNullOrEmptyString(childName))
+        {
+            parentName = ProcessNode->ProcessItem->ProcessName;
+            childName = child->ProcessItem->ProcessName;
+        }
+
+        if (!PhIsNullOrEmptyString(parentName) && !PhIsNullOrEmptyString(childName) &&
+            PhEqualString(parentName, childName, TRUE))
+        {
+            ProcessNode->Node.Expanded = FALSE;
+            ProcessNode->GroupCollapseInitialized = TRUE;
+            break;
+        }
+    }
+}
+
+static BOOLEAN PhpIsProcessTreeHierarchical(
+    VOID
+    )
+{
+    return PhCsGroupProcesses || PhCsSortChildProcesses || ProcessTreeListSortOrder == NoSortOrder;
+}
+
+static BOOLEAN PhpShouldAggregateProcessNode(
+    _In_ PPH_PROCESS_NODE ProcessNode
+    )
+{
+    return (PhCsGroupProcesses || PhCsPropagateCpuUsage) &&
+        !ProcessNode->Node.Expanded && PhpIsProcessTreeHierarchical();
+}
+
+static VOID PhpDeselectHiddenProcessNodes(
+    VOID
+    )
+{
+    ULONG i;
+    BOOLEAN changed = FALSE;
+
+    if (!PhpIsProcessTreeHierarchical())
+        return;
+
+    for (i = 0; i < ProcessNodeList->Count; i++)
+    {
+        PPH_PROCESS_NODE node = ProcessNodeList->Items[i];
+        PPH_PROCESS_NODE parent;
+
+        if (!node->Node.Selected)
+            continue;
+
+        for (parent = node->Parent; parent; parent = parent->Parent)
+        {
+            if (!parent->Node.Expanded)
+            {
+                node->Node.Selected = FALSE;
+                changed = TRUE;
+                break;
+            }
+        }
+    }
+
+    if (changed)
+        PhpProcessTreeNewCallback(ProcessTreeListHandle, TreeNewSelectionChanged, NULL, NULL, NULL);
 }
 
 PPH_PROCESS_NODE PhAddProcessNode(
@@ -529,6 +626,11 @@ PPH_PROCESS_NODE PhAddProcessNode(
         processNode->Node.Visible = PhApplyTreeNewFiltersToNode(&FilterSupport, &processNode->Node);
 
     PhEmCallObjectOperation(EmProcessNodeType, processNode, EmObjectCreate);
+
+    if (processNode->Parent)
+        PhpInitializeProcessNodeGrouping(processNode->Parent);
+    PhpInitializeProcessNodeGrouping(processNode);
+    PhpDeselectHiddenProcessNodes();
 
     TreeNew_NodesStructured(ProcessTreeListHandle);
 
@@ -957,7 +1059,7 @@ VOID PhAggregateProcessFieldIfNeeded(
     _Inout_ PVOID AggregatedValue
     )
 {
-    if (!PhCsPropagateCpuUsage || ProcessNode->Node.Expanded || (!PhCsSortChildProcesses && ProcessTreeListSortOrder != NoSortOrder))
+    if (!PhpShouldAggregateProcessNode(ProcessNode))
     {
         PhpAccumulateField(AggregatedValue, PTR_ADD_OFFSET(BaseAddress, FieldOffset), Type);
     }
@@ -3181,13 +3283,13 @@ BOOLEAN NTAPI PhpProcessTreeNewCallback(
             sortColumn = ProcessTreeListSortColumn;
             sortOrder = ProcessTreeListSortOrder;
 
-            if (PhCsSortChildProcesses)
+            if (PhCsGroupProcesses || PhCsSortChildProcesses)
             {
                 if (!node)
                 {
                     getChildren->Children = (PPH_TREENEW_NODE *)ProcessNodeRootList->Items;
                     getChildren->NumberOfChildren = ProcessNodeRootList->Count;
-                    if (PhCsSortRootProcesses)
+                    if (PhCsSortRootProcesses || (PhCsGroupProcesses && sortOrder != NoSortOrder))
                         sortList = ProcessNodeRootList;
                 }
                 else if (sortOrder == NoSortOrder)
@@ -3376,7 +3478,7 @@ BOOLEAN NTAPI PhpProcessTreeNewCallback(
 
             node = (PPH_PROCESS_NODE)isLeaf->Node;
 
-            if (PhCsSortChildProcesses || ProcessTreeListSortOrder == NoSortOrder)
+            if (PhpIsProcessTreeHierarchical())
                 isLeaf->IsLeaf = node->Children->Count == 0;
             else
                 isLeaf->IsLeaf = TRUE;
@@ -5348,6 +5450,8 @@ BOOLEAN NTAPI PhpProcessTreeNewCallback(
             ProcessTreeListSortOrder = sorting->SortOrder;
 
             // Force a rebuild to sort the items.
+            PhpDeselectHiddenProcessNodes();
+            PhInvalidateAllProcessNodes();
             TreeNew_NodesStructured(hwnd);
         }
         return TRUE;
@@ -5425,7 +5529,7 @@ BOOLEAN NTAPI PhpProcessTreeNewCallback(
         {
             node = Parameter1;
 
-            if (PhCsPropagateCpuUsage)
+            if (PhCsGroupProcesses || PhCsPropagateCpuUsage)
                 PhUpdateProcessNode(node);
         }
         return TRUE;
@@ -5847,17 +5951,20 @@ BOOLEAN NTAPI PhpProcessTreeNewCallback(
             if (!node)
                 break;
 
-            if (PhCsSortChildProcesses || ProcessTreeListSortOrder == NoSortOrder)
+            if (PhpIsProcessTreeHierarchical())
             {
-                // in NoSortOrder we select subtree (TheEragon)
-
-                // init last index to self, this way we select only the process if there are no children (TheEragon)
+                ULONG count = TreeNew_GetFlatNodeCount(ProcessTreeListHandle);
                 ULONG lastChildIndex = mouseEvent->Node->Index;
-                if (node->Children->Count)
+
+                // Hidden descendants have stale indices. Only select displayed rows.
+                for (ULONG i = lastChildIndex + 1; i < count; i++)
                 {
-                    // get index of last child
-                    PPH_PROCESS_NODE lastChild = (PPH_PROCESS_NODE)node->Children->Items[node->Children->Count - 1];
-                    lastChildIndex = lastChild->Node.Index;
+                    PPH_TREENEW_NODE child = TreeNew_GetFlatNode(ProcessTreeListHandle, i);
+
+                    if (child->Level <= node->Node.Level)
+                        break;
+
+                    lastChildIndex = i;
                 }
 
                 TreeNew_SelectRange(ProcessTreeListHandle, mouseEvent->Node->Index, lastChildIndex);
@@ -6207,7 +6314,7 @@ VOID PhGetSelectedAndPropagateProcessItems(
 
         if (node->Node.Visible && node->Node.Selected)
         {
-            if (PhCsPropagateCpuUsage && !node->Node.Expanded)
+            if (PhpShouldAggregateProcessNode(node))
             {
                 PhpAddAndPropagateProcessItems(&array, node);
             }
@@ -6248,7 +6355,11 @@ VOID PhExpandAllProcessNodes(
     }
 
     if (needsRestructure)
+    {
+        PhpDeselectHiddenProcessNodes();
+        PhInvalidateAllProcessNodes();
         TreeNew_NodesStructured(ProcessTreeListHandle);
+    }
 }
 
 VOID PhInvalidateAllProcessNodes(

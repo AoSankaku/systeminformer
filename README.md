@@ -68,6 +68,23 @@ reporting problems or suggesting new features.
 
 ## Settings
 
+Child processes stay under their parents when sorting by CPU, memory, or other
+columns. Children running the same executable are initially collapsed; expanding
+a group keeps it expanded as new children arrive. Collapsed rows include their
+descendants' usage, and sorting uses those same totals.
+
+To restore the previous sorting behavior, clear **Group child processes when
+sorting** under **View > Processes**, or in the **Advanced** options checklist.
+The existing **Sort child processes** option can also preserve the tree, so leave
+it off if you want a fully flat sorted list. The advanced setting is
+`GroupProcesses` (default: `1`).
+
+CPU・メモリなどの列で並べ替えても親子関係を維持し、同じ実行ファイルの子プロセスは
+初期状態で折りたたみます。折りたたんだ行には子孫の使用量を合計して表示します。
+個別表示に戻すには、**View > Processes** または **Advanced** の設定一覧で
+**子プロセスをまとめて並べ替える**をオフにしてください。既存の
+**Sort child processes** もオフにすると、並べ替え時に完全な個別表示になります。
+
 If you are running System Informer from a USB drive, you may want to
 save System Informer's settings there as well. To do this, create a
 blank file named "SystemInformer.exe.settings.xml" in the same

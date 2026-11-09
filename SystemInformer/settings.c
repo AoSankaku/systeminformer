@@ -268,6 +268,7 @@ VOID PhAddDefaultSettings(
     PhpAddStringSetting(SETTING_PROC_STAT_PROP_PAGE_GROUP_LIST_VIEW_SORT, L"0,0");
     PhpAddStringSetting(SETTING_PROC_STAT_PROP_PAGE_GROUP_STATES, L"");
     PhpAddStringSetting(SETTING_PROGRAM_INSPECT_EXECUTABLES, L"peview.exe \"%s\"");
+    PhpAddIntegerSetting(SETTING_GROUP_PROCESSES, L"1");
     PhpAddIntegerSetting(SETTING_PROPAGATE_CPU_USAGE, L"0");
     PhpAddIntegerSetting(SETTING_RELEASE_CHANNEL, L"0"); // PhReleaseChannel
     PhpAddStringSetting(SETTING_CLIENT_ID, L"");
@@ -547,6 +548,7 @@ VOID PhUpdateCachedSettings(
 {
     PH_GET_INTEGER_CACHED_SETTING(ForceNoParent);
     PH_GET_INTEGER_CACHED_SETTING(HighlightingDuration);
+    PH_GET_INTEGER_CACHED_SETTING(GroupProcesses);
     PH_GET_INTEGER_CACHED_SETTING(PropagateCpuUsage);
     PH_GET_INTEGER_CACHED_SETTING(ScrollToNewProcesses);
     PH_GET_INTEGER_CACHED_SETTING(ScrollToRemovedProcesses);
