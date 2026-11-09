@@ -1,10 +1,11 @@
 /* Headless check of a task-owned System Informer instance. Compile with the core
- * headers, then run: verify_live.exe <SystemInformer PID>. No process actions are
+ * headers, then run: verify_live.exe <SystemInformer PID> [--tabs]. No process actions are
  * invoked: only the instance's view sorting, expansion, and update pause change.
  */
 #include <phapp.h>
 #include <proctree.h>
 #include <procprv.h>
+#include <mainwnd.h>
 #include "../../../SystemInformer/resource.h"
 #include <stdio.h>
 
@@ -163,6 +164,36 @@ static BOOL CheckExpansionOrder(ULONG column, PH_SORT_ORDER sortOrder)
     return TRUE;
 }
 
+static BOOL CheckCoreTabs(VOID)
+{
+    const ULONG tabs[] = {1, 2, 0, 1, 0}; // Services, Network, Processes, repeat.
+    ULONG serviceRows = 0;
+
+    for (ULONG i = 0; i < RTL_NUMBER_OF(tabs); i++)
+    {
+        DWORD_PTR reply;
+
+        if (!SendMessageTimeoutW(MainWindow, WM_PH_SELECT_NODE, 1, tabs[i],
+            SMTO_ABORTIFHUNG, 5000, &reply))
+        {
+            fprintf(stderr, "Tab %lu did not finish initialization\n", tabs[i]);
+            return FALSE;
+        }
+        ProcessTree = NULL;
+        EnumChildWindows(MainWindow, FindTree, 0);
+        if (!ProcessTree)
+            return FALSE;
+        if (tabs[i] == 1)
+        {
+            serviceRows = (ULONG)SendMessageW(ProcessTree, TNM_GETFLATNODECOUNT, 0, 0);
+            if (!serviceRows)
+                return FALSE;
+        }
+    }
+    printf("PASS: Services initialized with %lu rows; Services/Network/Processes tab switching completed without assertions\n", serviceRows);
+    return TRUE;
+}
+
 int wmain(int argc, wchar_t **argv)
 {
     WCHAR executable[MAX_PATH], command[MAX_PATH + 32];
@@ -188,12 +219,19 @@ int wmain(int argc, wchar_t **argv)
         VirtualFree((PVOID)memory, 0, MEM_RELEASE);
         return 0;
     }
-    if (argc != 2)
+    if (argc != 2 && !(argc == 3 && wcscmp(argv[2], L"--tabs") == 0))
         return 2;
     TargetPid = wcstoul(argv[1], NULL, 10);
     Target = OpenProcess(PROCESS_VM_READ | PROCESS_QUERY_LIMITED_INFORMATION, FALSE, TargetPid);
     if (!Target)
         return 3;
+    if (argc == 3)
+    {
+        EnumWindows(FindMain, 0);
+        result = MainWindow && CheckCoreTabs() ? 0 : 1;
+        CloseHandle(Target);
+        return result;
+    }
     GetModuleFileNameW(NULL, executable, RTL_NUMBER_OF(executable));
     swprintf_s(command, RTL_NUMBER_OF(command), L"\"%s\" --child", executable);
     if (!CreateProcessW(executable, command, NULL, NULL, FALSE, CREATE_NO_WINDOW, NULL, NULL, &startup, &child))
