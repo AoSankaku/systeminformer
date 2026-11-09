@@ -71,8 +71,9 @@ reporting problems or suggesting new features.
 Application grouping keeps children under their parents only when they run the
 same executable. Applications launched by Explorer, such as Code and Zoom, appear
 as separate top-level rows. Same-executable groups are initially collapsed;
-expanding a group keeps it expanded as new children arrive. Collapsed rows include
-only their application group's usage, and CPU/memory sorting uses those totals.
+expanding a group keeps it expanded as new children arrive. Group rows show their
+combined usage whether expanded or collapsed, and CPU/memory sorting uses those
+same totals so expanding a group does not move it to a different position.
 
 To restore the previous sorting behavior, clear **Group processes by application**
 under **View > Processes**, or in the **Advanced** options checklist.
@@ -82,7 +83,8 @@ it off if you want a fully flat sorted list. The advanced setting is
 
 同じ実行ファイルの子プロセスだけをまとめ、初期状態で折りたたみます。
 Explorer が起動した Code や Zoom など、別のアプリはそれぞれ独立した行に表示します。
-折りたたんだ行には、そのアプリのグループ内だけの使用量を合計して表示します。
+グループの親行には、展開・折りたたみに関係なくグループ内の合計使用量を表示します。
+展開操作で並べ替えの値が変わり、別の位置へ飛ぶことはありません。
 個別表示に戻すには、**View > Processes** または **Advanced** の設定一覧で
 **同じアプリのプロセスをまとめる**をオフにしてください。既存の
 **Sort child processes** もオフにすると、並べ替え時に完全な個別表示になります。

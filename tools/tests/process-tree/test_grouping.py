@@ -41,6 +41,7 @@ PREAMBLE = r"""
 #include <limits.h>
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 #include <wchar.h>
 #ifndef _In_
 #define _In_
@@ -62,7 +63,7 @@ typedef size_t SIZE_T;
 typedef float FLOAT, *PFLOAT;
 typedef const wchar_t *PPH_STRING;
 typedef struct { ULONG Count; PVOID *Items; } PH_LIST, *PPH_LIST;
-typedef struct { BOOLEAN Expanded, Selected; ULONG Index, Level; } PH_TREENEW_NODE, *PPH_TREENEW_NODE;
+typedef struct { BOOLEAN Expanded, Selected; ULONG Index, Level; BOOLEAN Visible; } PH_TREENEW_NODE, *PPH_TREENEW_NODE;
 typedef struct {
     PPH_STRING FileName, ProcessName;
     FLOAT CpuUsage;
@@ -99,6 +100,11 @@ static VOID PhClearList(PPH_LIST list) { list->Count = 0; }
 static VOID PhAddItemList(PPH_LIST list, PVOID item) { assert(list->Count < 8); list->Items[list->Count++] = item; }
 static ULONG PhFindItemList(PPH_LIST list, PVOID item) { for (ULONG i = 0; i < list->Count; ++i) if (list->Items[i] == item) return i; return ULONG_MAX; }
 static VOID PhRemoveItemList(PPH_LIST list, ULONG at) { assert(at < list->Count); for (ULONG i = at + 1; i < list->Count; ++i) list->Items[i - 1] = list->Items[i]; --list->Count; }
+typedef struct { PVOID *Items; SIZE_T Count; } PH_ARRAY, *PPH_ARRAY;
+static VOID PhInitializeArray(PPH_ARRAY array, SIZE_T elementSize, SIZE_T capacity) { (void)elementSize; (void)capacity; array->Items = calloc(64, sizeof(PVOID)); assert(array->Items); array->Count = 0; }
+static VOID PhAddItemArray(PPH_ARRAY array, PVOID item) { assert(array->Count < 64); array->Items[array->Count++] = *(PVOID *)item; }
+static SIZE_T PhFinalArrayCount(PPH_ARRAY array) { return array->Count; }
+static PVOID PhFinalArrayItems(PPH_ARRAY array) { return array->Items; }
 """
 
 
@@ -108,6 +114,7 @@ def harness():
         "PhpGetProcessNodeChildren", "PhpGetProcessNodeParent", "PhpGetProcessNodeRootList",
         "PhpInitializeProcessNodeGrouping", "PhpIsProcessTreeHierarchical",
         "PhpShouldAggregateProcessNode", "PhpDeselectHiddenProcessNodes",
+        "PhpIsProcessNodeCoveredBySelection", "PhpAddAndPropagateProcessItems", "PhGetSelectedAndPropagateProcessItems",
         "PhpAccumulateField", "PhpAggregateField", "PhAggregateProcessFieldIfNeeded",
     )]
     helpers = "\n".join(body[:body.index("{")] + ";" for body in bodies)
@@ -171,6 +178,8 @@ int main(void) {
     root.Children = &first; child.Children = &second;
     explorer.Children = &launched; root.Parent = &explorer; other.Parent = &explorer;
     ProcessNodeList = &all; ProcessNodeRootList = &top;
+    for (ULONG i = 0; i < all.Count; ++i)
+        ((PPH_PROCESS_NODE)all.Items[i])->Node.Visible = TRUE;
     ProcessNodeGroupRootList = &groupRoots; ProcessNodeGroupsDirty = TRUE;
     ProcessTreeListSortOrder = DescendingSortOrder;
     PhCsGroupProcesses = TRUE;
@@ -192,7 +201,37 @@ int main(void) {
     explorer.Node.Expanded = TRUE;
     assert(cpu(&root) > cpu(&other) && memory(&root) > memory(&other));
     root.Node.Expanded = TRUE;
-    assert(fabsf(cpu(&root) - .01f) < .0001f && memory(&root) == 100);
+    assert(fabsf(cpu(&root) - .61f) < .0001f && memory(&root) == 1300);
+    assert(cpu(&root) > cpu(&other) && memory(&root) > memory(&other));
+    child.Node.Expanded = TRUE;
+    assert(fabsf(cpu(&root) - .61f) < .0001f && memory(&root) == 1300);
+    assert(fabsf(cpu(&child) - .60f) < .0001f && memory(&child) == 1200);
+    child.Node.Expanded = FALSE;
+    /* Expanded group selection includes its total without counting selected children twice. */
+    {
+        PPH_PROCESS_ITEM *selected;
+        ULONG count;
+
+        root.Node.Selected = TRUE; child.Node.Selected = TRUE; grand.Node.Selected = TRUE;
+        other.Node.Selected = FALSE;
+        PhGetSelectedAndPropagateProcessItems(&selected, &count);
+        assert(count == 3);
+        ULONG_PTR bytes = 0;
+        for (ULONG i = 0; i < count; ++i) bytes += selected[i]->VmCounters.PagefileUsage;
+        assert(bytes == 1300);
+        free(selected);
+        explorer.Node.Selected = TRUE;
+        PhGetSelectedAndPropagateProcessItems(&selected, &count);
+        assert(count == 4); /* Explorer cannot cover a separate application selection. */
+        free(selected);
+        explorer.Node.Selected = FALSE;
+        PhCsGroupProcesses = FALSE; child.Node.Selected = FALSE; grand.Node.Selected = FALSE;
+        PhGetSelectedAndPropagateProcessItems(&selected, &count);
+        assert(count == 1 && selected[0] == &a); /* Flat selection retains per-process meaning. */
+        free(selected);
+        PhCsGroupProcesses = TRUE; root.Node.Selected = FALSE;
+        child.Node.Selected = TRUE; grand.Node.Selected = TRUE; other.Node.Selected = TRUE;
+    }
     root.Node.Expanded = FALSE;
     assert(get_children(&query) == &groupRoots && query.NumberOfChildren == 3);
     assert(groupRoots.Items[0] == &root && groupRoots.Items[1] == &other && groupRoots.Items[2] == &explorer);
@@ -264,7 +303,7 @@ int main(void) {
     assert(ProcessNodeGroupsDirty);
     PhCsGroupProcesses = TRUE; PhpRebuildProcessNodeGroups();
     assert(root.GroupChildren->Count == 2 && memory(&root) == 1500);
-    puts("PASS: Explorer isolation, same-app collapse, CPU/RAM totals, flat fallback, legacy settings, identity, selection, middle-click, removal, late parent, disabled adds");
+    puts("PASS: expansion keeps group totals/order, selected groups counted once, Explorer isolation, flat fallback, legacy settings, identity, selection, middle-click, removal, late parent, disabled adds");
     return 0;
 }
 """

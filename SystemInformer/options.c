@@ -1634,8 +1634,8 @@ static VOID PhpAdvancedPageLoad(
         PhAddListViewItem(listViewHandle, PHP_OPTIONS_INDEX_ICON_TOGGLE_VISIBILITY, L"Icon click toggles visibility", NULL);
         PhAddListViewItem(listViewHandle, PHP_OPTIONS_INDEX_GROUP_PROCESSES,
             PRIMARYLANGID(GetUserDefaultUILanguage()) == LANG_JAPANESE ?
-            L"同じアプリのプロセスをまとめる（折りたたみ時は使用量を合計）" :
-            L"Group processes by application (include collapsed usage)", NULL);
+            L"同じアプリのプロセスをまとめる（グループの使用量を合計）" :
+            L"Group processes by application (show group totals)", NULL);
         PhAddListViewItem(listViewHandle, PHP_OPTIONS_INDEX_PROPAGATE_CPU_USAGE, L"Include usage of collapsed processes", NULL);
         if (WindowsVersion >= WINDOWS_10)
             PhAddListViewItem(listViewHandle, PHP_OPTIONS_INDEX_PROCESS_MONITOR, L"Enable process monitor (experimental)", NULL);

@@ -2796,7 +2796,7 @@
       "description": "Setting: Stores the list of executables for the 'Inspect' program feature."
     },
     "GroupProcesses": {
-      "description": "Boolean-like flag stored as '0' or '1'.\n\nSetting: Groups same-executable child processes, initially collapses groups, and includes their usage in collapsed rows. Different applications, including applications launched by Explorer, are separate top-level rows. Enabled by default. Disable to restore the previous sorting behavior.",
+      "description": "Boolean-like flag stored as '0' or '1'.\n\nSetting: Groups same-executable child processes and initially collapses groups. Group rows keep their combined usage and sorting value when expanded. Different applications, including applications launched by Explorer, are separate top-level rows. Enabled by default. Disable to restore the previous sorting behavior.",
       "anyOf": [
         {
           "type": "string",

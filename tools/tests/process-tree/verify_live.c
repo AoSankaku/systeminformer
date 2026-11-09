@@ -113,6 +113,56 @@ static BOOL CheckRows(DWORD childPid, ULONG *rows)
     return foundParent && foundChild;
 }
 
+static BOOL ReadRootOrder(PULONG_PTR order, ULONG capacity, PULONG count, PVOID *fixture)
+{
+    ULONG rows = (ULONG)SendMessageW(ProcessTree, TNM_GETFLATNODECOUNT, 0, 0);
+
+    *count = 0;
+    *fixture = NULL;
+    for (ULONG i = 0; i < rows; i++)
+    {
+        PH_PROCESS_NODE node;
+        PVOID remote = (PVOID)SendMessageW(ProcessTree, TNM_GETFLATNODE, i, 0);
+
+        if (!ReadRemote(remote, &node, FIELD_OFFSET(PH_PROCESS_NODE, TextCache)))
+            return FALSE;
+        if (node.Node.Level != 0)
+            continue;
+        if (*count >= capacity)
+            return FALSE;
+        order[(*count)++] = (ULONG_PTR)node.ProcessId;
+        if (HandleToUlong(node.ProcessId) == GetCurrentProcessId())
+            *fixture = remote;
+    }
+    return *fixture != NULL;
+}
+
+static BOOL CheckExpansionOrder(ULONG column, PH_SORT_ORDER sortOrder)
+{
+    ULONG_PTR before[4096], after[4096];
+    ULONG beforeCount, afterCount;
+    PVOID fixture, afterFixture;
+
+    SendMessageW(ProcessTree, TNM_SETSORT, column, sortOrder);
+    if (!ReadRootOrder(before, RTL_NUMBER_OF(before), &beforeCount, &fixture))
+        return FALSE;
+    SendMessageW(ProcessTree, TNM_SETNODEEXPANDED, TRUE, (LPARAM)fixture);
+    if (!ReadRootOrder(after, RTL_NUMBER_OF(after), &afterCount, &afterFixture) ||
+        beforeCount != afterCount || memcmp(before, after, beforeCount * sizeof(ULONG_PTR)) != 0)
+    {
+        fprintf(stderr, "Expanding moved application groups (column %lu, order %u)\n", column, sortOrder);
+        return FALSE;
+    }
+    SendMessageW(ProcessTree, TNM_SETNODEEXPANDED, FALSE, (LPARAM)fixture);
+    if (!ReadRootOrder(after, RTL_NUMBER_OF(after), &afterCount, &afterFixture) ||
+        beforeCount != afterCount || memcmp(before, after, beforeCount * sizeof(ULONG_PTR)) != 0)
+    {
+        fprintf(stderr, "Collapsing moved application groups (column %lu, order %u)\n", column, sortOrder);
+        return FALSE;
+    }
+    return TRUE;
+}
+
 int wmain(int argc, wchar_t **argv)
 {
     WCHAR executable[MAX_PATH], command[MAX_PATH + 32];
@@ -123,7 +173,19 @@ int wmain(int argc, wchar_t **argv)
 
     if (argc == 2 && wcscmp(argv[1], L"--child") == 0)
     {
-        Sleep(60000);
+        const SIZE_T bytes = 64 * 1024 * 1024;
+        volatile BYTE *memory = VirtualAlloc(NULL, bytes, MEM_RESERVE | MEM_COMMIT, PAGE_READWRITE);
+        ULONGLONG end = GetTickCount64() + 60000;
+
+        if (!memory)
+            return 4;
+        for (SIZE_T i = 0; i < bytes; i += 4096)
+            memory[i] = 1;
+        // Give this group a measured CPU/memory total larger than its parent alone.
+        // The task-owned parent terminates this fixture in Cleanup after the check.
+        while (GetTickCount64() < end)
+            YieldProcessor();
+        VirtualFree((PVOID)memory, 0, MEM_RELEASE);
         return 0;
     }
     if (argc != 2)
@@ -145,6 +207,14 @@ int wmain(int argc, wchar_t **argv)
         goto Cleanup;
     }
     SendMessageW(MainWindow, WM_COMMAND, ID_VIEW_UPDATEAUTOMATICALLY, 0);
+    Sleep(100); // Drain any update already posted before the pause.
+    SendMessageW(MainWindow, WM_COMMAND, ID_VIEW_COLLAPSEALL, 0);
+    if (!CheckExpansionOrder(PHPRTLC_CPU, DescendingSortOrder) ||
+        !CheckExpansionOrder(PHPRTLC_CPU, AscendingSortOrder) ||
+        !CheckExpansionOrder(PHPRTLC_PRIVATEBYTES, DescendingSortOrder) ||
+        !CheckExpansionOrder(PHPRTLC_PRIVATEBYTES, AscendingSortOrder))
+        goto Cleanup;
+    puts("PASS: expanding/collapsing preserves CPU/memory group order in both directions");
     SendMessageW(MainWindow, WM_COMMAND, ID_VIEW_EXPANDALL, 0);
     SendMessageW(ProcessTree, TNM_SETSORT, PHPRTLC_CPU, DescendingSortOrder);
     if (!CheckRows(child.dwProcessId, &cpuRows))

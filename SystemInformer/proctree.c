@@ -628,8 +628,28 @@ static BOOLEAN PhpShouldAggregateProcessNode(
     _In_ PPH_PROCESS_NODE ProcessNode
     )
 {
-    return (PhCsGroupProcesses || PhCsPropagateCpuUsage) &&
-        !ProcessNode->Node.Expanded && PhpIsProcessTreeHierarchical();
+    // A group represents the same processes before and after expansion. Keep its
+    // displayed value and sort key independent of which child rows are visible.
+    return PhCsGroupProcesses || (PhCsPropagateCpuUsage &&
+        !ProcessNode->Node.Expanded && PhpIsProcessTreeHierarchical());
+}
+
+static BOOLEAN PhpIsProcessNodeCoveredBySelection(
+    _In_ PPH_PROCESS_NODE ProcessNode
+    )
+{
+    PPH_PROCESS_NODE parent;
+
+    if (!PhCsGroupProcesses)
+        return FALSE;
+
+    for (parent = PhpGetProcessNodeParent(ProcessNode); parent; parent = PhpGetProcessNodeParent(parent))
+    {
+        if (parent->Node.Visible && parent->Node.Selected)
+            return TRUE;
+    }
+
+    return FALSE;
 }
 
 static VOID PhpDeselectHiddenProcessNodes(
@@ -6460,7 +6480,7 @@ VOID PhGetSelectedAndPropagateProcessItems(
     {
         PPH_PROCESS_NODE node = ProcessNodeList->Items[i];
 
-        if (node->Node.Visible && node->Node.Selected)
+        if (node->Node.Visible && node->Node.Selected && !PhpIsProcessNodeCoveredBySelection(node))
         {
             if (PhpShouldAggregateProcessNode(node))
             {

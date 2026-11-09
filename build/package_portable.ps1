@@ -64,11 +64,12 @@ Includes all 12 default plugins. The optional kernel driver is not included.
 Corresponding source: repository root, three directories above this bundle.
 
 Only same-executable children are grouped; Code and Zoom launched by Explorer
-remain independent applications. Collapsed rows include only their group's usage.
+remain independent applications. Group rows keep their combined usage and sorting
+value when expanded, so expanding/collapsing a group does not make it jump.
 Disable View > Processes > Group processes by application for the previous view.
 Also disable Sort child processes to use a completely flat sorted list.
 
-同じ実行ファイルの子プロセスだけをまとめ、折りたたみ時に使用量を合計します。
+同じ実行ファイルの子プロセスだけをまとめ、展開・折りたたみ時とも合計使用量を保ちます。
 Explorer が起動した Code や Zoom などの別アプリは、独立した行に表示します。
 View > Processes > 同じアプリのプロセスをまとめる をオフにすると従来の表示に戻せます。
 完全な個別表示にする場合は Sort child processes もオフにしてください。
