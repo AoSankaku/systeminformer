@@ -432,7 +432,7 @@ static BOOL CheckWorkingSetSort(PH_SORT_ORDER order)
 static BOOL CheckCoreTabs(VOID)
 {
     const ULONG tabs[] = {1, 2, 0, 1, 0}; // Services, Network, Processes, repeat.
-    ULONG serviceRows = 0;
+    ULONG serviceRows = 0, networkRows = 0;
 
     for (ULONG i = 0; i < RTL_NUMBER_OF(tabs); i++)
     {
@@ -454,8 +454,23 @@ static BOOL CheckCoreTabs(VOID)
             if (!serviceRows)
                 return FALSE;
         }
+        else if (tabs[i] == 2)
+        {
+            for (ULONG retry = 0; retry < 20; retry++)
+            {
+                networkRows = (ULONG)SendMessageW(ProcessTree, TNM_GETFLATNODECOUNT, 0, 0);
+                if (networkRows)
+                    break;
+                Sleep(100);
+            }
+            if (!networkRows)
+            {
+                fputs("Network provider returned no rows\n", stderr);
+                return FALSE;
+            }
+        }
     }
-    printf("PASS: Services initialized with %lu rows; Services/Network/Processes tab switching completed without assertions\n", serviceRows);
+    printf("PASS: Services/Network initialized with %lu/%lu rows; core tab switching completed without assertions\n", serviceRows, networkRows);
     return TRUE;
 }
 

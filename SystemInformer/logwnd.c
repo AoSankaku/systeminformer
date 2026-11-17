@@ -33,6 +33,7 @@ static PH_LAYOUT_MANAGER WindowLayoutManager;
 static RECT MinimumSize;
 static HWND AutoScrollHandle;
 static HWND ListViewHandle;
+static HFONT WindowFont;
 static PPH_LISTVIEW_CONTEXT ListViewContext;
 static ULONG ListViewCount;
 static PH_CALLBACK_REGISTRATION LoggedRegistration;
