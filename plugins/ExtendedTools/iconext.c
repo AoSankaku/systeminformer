@@ -467,7 +467,7 @@ VOID EtpGpuIconUpdateCallback(
     else
         maxGpuProcessItem = NULL;
 
-    PhInitFormatS(&format[0], L"GPU usage: ");
+    PhInitFormatS(&format[0], PhTranslate(L"GPU usage: "));
     PhInitFormatFD(&format[1], EtGpuNodeUsage * 100, EtMaxPrecisionUnit);
     PhInitFormatC(&format[2], '%');
 
@@ -608,7 +608,7 @@ VOID EtpNpuIconUpdateCallback(
     else
         maxNpuProcessItem = NULL;
 
-    PhInitFormatS(&format[0], L"NPU usage: ");
+    PhInitFormatS(&format[0], PhTranslate(L"NPU usage: "));
     PhInitFormatF(&format[1], EtNpuNodeUsage * 100, EtMaxPrecisionUnit);
     PhInitFormatC(&format[2], '%');
 
@@ -747,7 +747,7 @@ VOID EtpDiskIconUpdateCallback(
     else
         maxDiskProcessItem = NULL;
 
-    PhInitFormatS(&format[0], L"Disk\nR: ");
+    PhInitFormatS(&format[0], PhTranslate(L"Disk\nR: "));
     PhInitFormatSize(&format[1], EtDiskReadDelta.Delta);
     PhInitFormatS(&format[2], L"\nW: ");
     PhInitFormatSize(&format[3], EtDiskWriteDelta.Delta);
@@ -902,7 +902,7 @@ VOID EtpNetworkIconUpdateCallback(
     else
         maxNetworkProcessItem = NULL;
 
-    PhInitFormatS(&format[0], L"Network\nR: ");
+    PhInitFormatS(&format[0], PhTranslate(L"Network\nR: "));
     PhInitFormatSize(&format[1], EtNetworkReceiveDelta.Delta);
     PhInitFormatS(&format[2], L"\nS: ");
     PhInitFormatSize(&format[3], EtNetworkSendDelta.Delta);
@@ -1008,7 +1008,7 @@ VOID EtpGpuTextIconUpdateCallback(
     else
         maxGpuProcessItem = NULL;
 
-    PhInitFormatS(&format[0], L"GPU usage: ");
+    PhInitFormatS(&format[0], PhTranslate(L"GPU usage: "));
     PhInitFormatFD(&format[1], EtGpuNodeUsage * 100, EtMaxPrecisionUnit);
     PhInitFormatC(&format[2], '%');
 
@@ -1094,7 +1094,7 @@ VOID EtpDiskTextIconUpdateCallback(
     else
         maxDiskProcessItem = NULL;
 
-    PhInitFormatS(&format[0], L"Disk\nR: ");
+    PhInitFormatS(&format[0], PhTranslate(L"Disk\nR: "));
     PhInitFormatSize(&format[1], EtDiskReadDelta.Delta);
     PhInitFormatS(&format[2], L"\nW: ");
     PhInitFormatSize(&format[3], EtDiskWriteDelta.Delta);
@@ -1178,7 +1178,7 @@ VOID EtpNetworkTextIconUpdateCallback(
     else
         maxNetworkProcessItem = NULL;
 
-    PhInitFormatS(&format[0], L"Network\nR: ");
+    PhInitFormatS(&format[0], PhTranslate(L"Network\nR: "));
     PhInitFormatSize(&format[1], EtNetworkReceiveDelta.Delta);
     PhInitFormatS(&format[2], L"\nS: ");
     PhInitFormatSize(&format[3], EtNetworkSendDelta.Delta);
@@ -1264,7 +1264,7 @@ VOID EtpGpuMemoryIconUpdateCallback(
 
     // Text
 
-    PhInitFormatS(&format[0], L"GPU memory usage: ");
+    PhInitFormatS(&format[0], PhTranslate(L"GPU memory usage: "));
     PhInitFormatSize(&format[1], EtGpuDedicatedUsage);
 
     *NewText = PhFormat(format, 2, 0);
@@ -1325,7 +1325,7 @@ VOID EtpGpuMemoryTextIconUpdateCallback(
 
     // Text
 
-    PhInitFormatS(&format[0], L"GPU memory usage: ");
+    PhInitFormatS(&format[0], PhTranslate(L"GPU memory usage: "));
     PhInitFormatSize(&format[1], EtGpuDedicatedUsage);
 
     *NewText = PhFormat(format, 2, 0);
@@ -1402,7 +1402,7 @@ VOID EtpGpuTemperatureIconUpdateCallback(
 
     // Text
 
-    PhInitFormatS(&format[0], L"GPU temperature: ");
+    PhInitFormatS(&format[0], PhTranslate(L"GPU temperature: "));
     if (EtGpuFahrenheitEnabled)
     {
         PhInitFormatF(&format[1], (EtGpuTemperature * 1.8f + 32), 1);
@@ -1475,7 +1475,7 @@ VOID EtpGpuTemperatureTextIconUpdateCallback(
 
     // Text
 
-    PhInitFormatS(&format[0], L"GPU temperature: ");
+    PhInitFormatS(&format[0], PhTranslate(L"GPU temperature: "));
     if (EtGpuFahrenheitEnabled)
     {
         PhInitFormatF(&format[1], (EtGpuTemperature * 1.8f + 32), 1);

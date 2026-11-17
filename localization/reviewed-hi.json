@@ -1,0 +1,4496 @@
+{
+  "\n\nRevoke grants on the Agents options page, or disconnecting the agent, undoes it.": {
+    "hi": "\n\nएजेंट विकल्प पृष्ठ पर अनुमतियाँ वापस लेने या एजेंट को डिस्कनेक्ट करने से यह बदलाव वापस हो जाता है।"
+  },
+  "\nClient: ": {
+    "hi": "\nक्लाइंट: "
+  },
+  "\nClient: a console": {
+    "hi": "\nक्लाइंट: कंसोल"
+  },
+  "\nClient: not verified": {
+    "hi": "\nक्लाइंट: असत्यापित"
+  },
+  "\nInstance: ": {
+    "hi": "\nइंस्टेंस: "
+  },
+  "\nSigner: Trusted (": {
+    "hi": "\nहस्ताक्षरकर्ता: विश्वसनीय ("
+  },
+  "\nSigner: not trusted": {
+    "hi": "\nहस्ताक्षरकर्ता: अविश्वसनीय"
+  },
+  "\nSigner: not verified": {
+    "hi": "\nहस्ताक्षरकर्ता: असत्यापित"
+  },
+  "\nStart type: %s": {
+    "hi": "\nस्टार्टअप प्रकार: %s"
+  },
+  "\nState: %s": {
+    "hi": "\nस्थिति: %s"
+  },
+  " (Arg0: 0x": {
+    "hi": " (Arg0: 0x"
+  },
+  " (Authenticode)": {
+    "hi": " (Authenticode)"
+  },
+  " (unverified)": {
+    "hi": " (असत्यापित)"
+  },
+  " (unverified) launched via ": {
+    "hi": " (असत्यापित), लॉन्च माध्यम: "
+  },
+  " D1 latency": {
+    "hi": " D1 विलंबता"
+  },
+  " D2 latency": {
+    "hi": " D2 विलंबता"
+  },
+  " D3 latency": {
+    "hi": " D3 विलंबता"
+  },
+  " Referenced handle": {
+    "hi": " संदर्भित हैंडल"
+  },
+  " String": {
+    "hi": " स्ट्रिंग"
+  },
+  " bytes)": {
+    "hi": " बाइट)"
+  },
+  " mA": {
+    "hi": " mA"
+  },
+  " mV": {
+    "hi": " mV"
+  },
+  " mW*s": {
+    "hi": " mW*s"
+  },
+  " mtCO2e": {
+    "hi": " mtCO2e"
+  },
+  " nJ": {
+    "hi": " nJ"
+  },
+  " strings": {
+    "hi": " स्ट्रिंग"
+  },
+  " uJ": {
+    "hi": " uJ"
+  },
+  "%\nNode ": {
+    "hi": "%\nनोड "
+  },
+  "% (Node ": {
+    "hi": "% (नोड "
+  },
+  "%lu bytes": {
+    "hi": "%lu बाइट"
+  },
+  "%lu frames, symbols loaded": {
+    "hi": "%lu फ़्रेम, प्रतीक लोड किए गए"
+  },
+  "%s\r\n\r\nSelect Close to exit setup.": {
+    "hi": "%s\r\n\r\nसेटअप से बाहर निकलने के लिए «बंद करें» चुनें।"
+  },
+  "%s\r\n\r\nThe folder could not be resolved, or it points to the root of a drive.": {
+    "hi": "%s\r\n\r\nफ़ोल्डर का पथ निर्धारित नहीं हो सका या वह ड्राइव के मूल फ़ोल्डर की ओर संकेत करता है।"
+  },
+  "%s\r\n\r\nUninstalling System Informer will delete this folder and everything in it, including files that were not installed by setup. Continue?": {
+    "hi": "%s\r\n\r\nSystem Informer अनइंस्टॉल करने से यह फ़ोल्डर और इसकी सारी सामग्री मिट जाएगी, जिसमें सेटअप द्वारा स्थापित न की गई फ़ाइलें भी शामिल हैं। जारी रखें?"
+  },
+  "%s\r\n\r\nUninstalling removes the entire install folder. Choose a dedicated folder, for example C:\\Program Files\\SystemInformer.": {
+    "hi": "%s\r\n\r\nअनइंस्टॉल करने पर पूरा स्थापना फ़ोल्डर मिट जाता है। C:\\Program Files\\SystemInformer जैसा अलग फ़ोल्डर चुनें।"
+  },
+  "%s\r\n\r\npoints to\r\n\r\n%s\r\n\r\nSystem Informer will be installed into the target folder, and uninstalling will delete the target folder and everything in it. Continue?": {
+    "hi": "%s\r\n\r\nका लक्ष्य है:\r\n\r\n%s\r\n\r\nSystem Informer लक्ष्य फ़ोल्डर में स्थापित होगा। अनइंस्टॉल करने पर लक्ष्य फ़ोल्डर और इसकी सारी सामग्री मिट जाएगी। जारी रखें?"
+  },
+  "%s (%lu entries)": {
+    "hi": "%s (%lu प्रविष्टियाँ)"
+  },
+  "%s (%s) (deterministic)": {
+    "hi": "%s (%s) (नियतात्मक)"
+  },
+  "%s (0x%lx) (0x%s) (deterministic)": {
+    "hi": "%s (0x%lx) (0x%s) (नियतात्मक)"
+  },
+  "%s (Forwarded)": {
+    "hi": "%s (फ़ॉरवर्ड किया गया)"
+  },
+  "%s (deterministic)": {
+    "hi": "%s (नियतात्मक)"
+  },
+  "%s [Alias: %s]": {
+    "hi": "%s [उपनाम: %s]"
+  },
+  "%s complete.": {
+    "hi": "%s पूरा हुआ।"
+  },
+  "%s referred the request to %s\n": {
+    "hi": "%s ने अनुरोध %s को भेजा\n"
+  },
+  "%s strings found...": {
+    "hi": "%s स्ट्रिंग मिलीं..."
+  },
+  "%u bytes": {
+    "hi": "%u बाइट"
+  },
+  "%u epilogues, %u bytes, %u branches (%u byte elems)": {
+    "hi": "%u एपिलॉग, %u बाइट, %u शाखाएँ (%u बाइट के तत्व)"
+  },
+  "&Above normal": {
+    "hi": "सामान्य से अधिक(&A)"
+  },
+  "&Below normal": {
+    "hi": "सामान्य से कम(&B)"
+  },
+  "&Below normal (2s)": {
+    "hi": "सामान्य से कम (2s)(&B)"
+  },
+  "&Collapse all": {
+    "hi": "सभी संक्षिप्त करें(&C)"
+  },
+  "&Critical": {
+    "hi": "क्रिटिकल(&C)"
+  },
+  "&Decommit": {
+    "hi": "मेमोरी डीकमिट करें(&D)"
+  },
+  "&Detach from debugger": {
+    "hi": "डिबगर से अलग करें(&D)"
+  },
+  "&Disable": {
+    "hi": "अक्षम करें(&D)"
+  },
+  "&Disconnect": {
+    "hi": "डिस्कनेक्ट करें(&D)"
+  },
+  "&Empty": {
+    "hi": "खाली करें(&E)"
+  },
+  "&Empty working set...": {
+    "hi": "वर्किंग सेट खाली करें...(&E)"
+  },
+  "&Enable": {
+    "hi": "सक्षम करें(&E)"
+  },
+  "&Enable all": {
+    "hi": "सभी सक्षम करें(&E)"
+  },
+  "&Expand all": {
+    "hi": "सभी विस्तृत करें(&E)"
+  },
+  "&Fast (0.5s)": {
+    "hi": "तेज़ (0.5s)(&F)"
+  },
+  "&Find handles or DLLs...\bCtrl+F": {
+    "hi": "हैंडल या DLL खोजें...(&F)\bCtrl+F"
+  },
+  "&Free": {
+    "hi": "मुक्त करें(&F)"
+  },
+  "&Freeze": {
+    "hi": "फ़्रीज़ करें(&F)"
+  },
+  "&Go to device driver": {
+    "hi": "डिवाइस ड्राइवर पर जाएँ(&G)"
+  },
+  "&Go to lower device driver": {
+    "hi": "निचले डिवाइस ड्राइवर पर जाएँ(&G)"
+  },
+  "&Go to process": {
+    "hi": "प्रक्रिया पर जाएँ(&G)"
+  },
+  "&Go to process\bCtrl+Enter": {
+    "hi": "प्रक्रिया पर जाएँ(&G)\bCtrl+Enter"
+  },
+  "&Go to process\bEnter": {
+    "hi": "प्रक्रिया पर जाएँ(&G)\bEnter"
+  },
+  "&Go to process...": {
+    "hi": "प्रक्रिया पर जाएँ...(&G)"
+  },
+  "&Go to thread...": {
+    "hi": "थ्रेड पर जाएँ...(&G)"
+  },
+  "&Group processes by application": {
+    "hi": "अनुप्रयोग के अनुसार प्रक्रियाएँ समूहित करें(&G)"
+  },
+  "&Group services by": {
+    "hi": "सेवाएँ समूहित करें, आधार(&G)"
+  },
+  "&Hibernate": {
+    "hi": "हाइबरनेट करें(&H)"
+  },
+  "&Hide driver services": {
+    "hi": "ड्राइवर सेवाएँ छिपाएँ(&H)"
+  },
+  "&Hide processes from other users": {
+    "hi": "अन्य उपयोगकर्ताओं की प्रक्रियाएँ छिपाएँ(&H)"
+  },
+  "&Idle": {
+    "hi": "निष्क्रिय(&I)"
+  },
+  "&Load order group": {
+    "hi": "लोड क्रम समूह(&L)"
+  },
+  "&Lock": {
+    "hi": "लॉक करें(&L)"
+  },
+  "&Logoff": {
+    "hi": "लॉग ऑफ़ करें(&L)"
+  },
+  "&Miscellaneous": {
+    "hi": "विविध(&M)"
+  },
+  "&Normal (1s)": {
+    "hi": "सामान्य (1s)(&N)"
+  },
+  "&One graph per row": {
+    "hi": "प्रति पंक्ति एक ग्राफ़(&O)"
+  },
+  "&Opacity": {
+    "hi": "अपारदर्शिता(&O)"
+  },
+  "&Opaque": {
+    "hi": "अपारदर्शी(&O)"
+  },
+  "&Open file location": {
+    "hi": "फ़ाइल का स्थान खोलें(&O)"
+  },
+  "&Pagefiles": {
+    "hi": "पेजफ़ाइल(&P)"
+  },
+  "&Pause": {
+    "hi": "रोकें(&P)"
+  },
+  ".NET assemblies": {
+    "hi": ".NET असेंबली"
+  },
+  "ACPI Tables": {
+    "hi": "ACPI तालिकाएँ"
+  },
+  "Above normal": {
+    "hi": "सामान्य से अधिक"
+  },
+  "Acquire": {
+    "hi": "प्राप्त करें"
+  },
+  "Activation context data": {
+    "hi": "सक्रियण कॉन्टेक्स्ट डेटा"
+  },
+  "Below normal": {
+    "hi": "सामान्य से कम"
+  },
+  "Collapse all": {
+    "hi": "सभी संक्षिप्त करें"
+  },
+  "Critical": {
+    "hi": "क्रिटिकल"
+  },
+  "Disable": {
+    "hi": "अक्षम करें"
+  },
+  "Disconnect": {
+    "hi": "डिस्कनेक्ट करें"
+  },
+  "Enable": {
+    "hi": "सक्षम करें"
+  },
+  "Enable all": {
+    "hi": "सभी सक्षम करें"
+  },
+  "Expand all": {
+    "hi": "सभी विस्तृत करें"
+  },
+  "Find Handles or DLLs": {
+    "hi": "हैंडल या DLL खोजें"
+  },
+  "Free": {
+    "hi": "खाली"
+  },
+  "Freeze": {
+    "hi": "फ़्रीज़ करें"
+  },
+  "Go to &process...": {
+    "hi": "प्रक्रिया पर जाएँ...(&p)"
+  },
+  "Go to Process...": {
+    "hi": "प्रक्रिया पर जाएँ..."
+  },
+  "Go to Thread...": {
+    "hi": "थ्रेड पर जाएँ..."
+  },
+  "Go to process...": {
+    "hi": "प्रक्रिया पर जाएँ..."
+  },
+  "Go to thread...": {
+    "hi": "थ्रेड पर जाएँ..."
+  },
+  "Idle": {
+    "hi": "निष्क्रिय"
+  },
+  "Opaque": {
+    "hi": "अपारदर्शी"
+  },
+  "Open &file location": {
+    "hi": "फ़ाइल का स्थान खोलें(&f)"
+  },
+  "Open &file location\bCtrl+Enter": {
+    "hi": "फ़ाइल का स्थान खोलें(&f)\bCtrl+Enter"
+  },
+  "Open &file location\bEnter": {
+    "hi": "फ़ाइल का स्थान खोलें(&f)\bEnter"
+  },
+  "Pagefiles": {
+    "hi": "पेजफ़ाइल"
+  },
+  "Pause": {
+    "hi": "रोकें"
+  },
+  "disable": {
+    "hi": "अक्षम करें"
+  },
+  "enable": {
+    "hi": "सक्षम करें"
+  },
+  "freeze": {
+    "hi": "फ़्रीज़ करें"
+  },
+  "logoff": {
+    "hi": "लॉग ऑफ़ करें"
+  },
+  "&Read/Write memory": {
+    "hi": "मेमोरी पढ़ें/लिखें(&R)"
+  },
+  "&Read/Write memory...": {
+    "hi": "मेमोरी पढ़ें/लिखें...(&R)"
+  },
+  "&Registers...": {
+    "hi": "रजिस्टर...(&R)"
+  },
+  "&Reset sort": {
+    "hi": "क्रम रीसेट करें(&R)"
+  },
+  "&Run as...": {
+    "hi": "इस रूप में चलाएँ...(&R)"
+  },
+  "&Search thread stacks": {
+    "hi": "थ्रेड स्टैक खोजें(&S)"
+  },
+  "&Show one graph per CPU": {
+    "hi": "प्रत्येक CPU के लिए ग्राफ़ दिखाएँ(&S)"
+  },
+  "&Show/Hide System Informer": {
+    "hi": "System Informer दिखाएँ/छिपाएँ(&S)"
+  },
+  "&Slow (5s)": {
+    "hi": "धीमा (5s)(&S)"
+  },
+  "&Thaw": {
+    "hi": "अनफ़्रीज़ करें(&T)"
+  },
+  "&Traceroute": {
+    "hi": "ट्रेसरूट(&T)"
+  },
+  "&Tray icons": {
+    "hi": "ट्रे आइकन(&T)"
+  },
+  "&Two graphs per row": {
+    "hi": "प्रति पंक्ति दो ग्राफ़(&T)"
+  },
+  "&Unload\bDel": {
+    "hi": "मॉड्यूल अनलोड करें(&U)\bDel"
+  },
+  "&Very slow (10s)": {
+    "hi": "बहुत धीमा (10s)(&V)"
+  },
+  "&Whois": {
+    "hi": "Whois(&W)"
+  },
+  "Read/Write memory": {
+    "hi": "मेमोरी पढ़ें/लिखें"
+  },
+  "Registe&rs": {
+    "hi": "रजिस्टर(&r)"
+  },
+  "Reset sort": {
+    "hi": "क्रम रीसेट करें"
+  },
+  "Run &as...\bCtrl+Shift+R": {
+    "hi": "इस रूप में चलाएँ...(&a)\bCtrl+Shift+R"
+  },
+  "Run As": {
+    "hi": "इस रूप में चलाएँ"
+  },
+  "Thaw": {
+    "hi": "अनफ़्रीज़ करें"
+  },
+  "Traceroute": {
+    "hi": "ट्रेसरूट"
+  },
+  "Un&load": {
+    "hi": "मॉड्यूल अनलोड करें(&l)"
+  },
+  "Unload": {
+    "hi": "मॉड्यूल अनलोड करें"
+  },
+  "Whois": {
+    "hi": "Whois"
+  },
+  ") (Arg0: 0x": {
+    "hi": ") (Arg0: 0x"
+  },
+  ", ActiveConsoleId: ": {
+    "hi": ", ActiveConsoleId: "
+  },
+  ", HostSilo: Yes": {
+    "hi": ", HostSilo: हाँ"
+  },
+  ", ServerActiveConsoleId: ": {
+    "hi": ", ServerActiveConsoleId: "
+  },
+  ", ServerContainerId: ": {
+    "hi": ", ServerContainerId: "
+  },
+  ", ServerHostSilo: Yes": {
+    "hi": ", ServerHostSilo: हाँ"
+  },
+  ", ServerServiceSessionId: ": {
+    "hi": ", ServerServiceSessionId: "
+  },
+  ", ServerSiloIdentifier: ": {
+    "hi": ", ServerSiloIdentifier: "
+  },
+  ", ServerSiloName: ": {
+    "hi": ", ServerSiloName: "
+  },
+  ", ServiceSessionId: ": {
+    "hi": ", ServiceSessionId: "
+  },
+  ", ShareMode: ": {
+    "hi": ", ShareMode: "
+  },
+  ", SiloIdentifier: ": {
+    "hi": ", SiloIdentifier: "
+  },
+  "%u zombie process(es), %u terminated process(es).": {
+    "hi": "%u ज़ोंबी प्रक्रियाएँ, %u समाप्त प्रक्रियाएँ।"
+  },
+  "(Octet string of ": {
+    "hi": "(ऑक्टेट स्ट्रिंग की लंबाई: "
+  },
+  "(Repurposed)": {
+    "hi": "(पुनः उपयोग)"
+  },
+  ", Dest PID: ": {
+    "hi": ", गंतव्य PID: "
+  },
+  ", Dest: ": {
+    "hi": ", गंतव्य: "
+  },
+  ", Kernel handle: Yes": {
+    "hi": ", कर्नेल हैंडल: हाँ"
+  },
+  ", Node ": {
+    "hi": ", नोड "
+  },
+  ", Socket ": {
+    "hi": ", सॉकेट "
+  },
+  "0x0 (real 0x%I32x)": {
+    "hi": "0x0 (वास्तविक 0x%I32x)"
+  },
+  "; running as %s at %s integrity": {
+    "hi": "; उपयोगकर्ता: %s, अखंडता स्तर: %s"
+  },
+  "A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.": {
+    "hi": "सिस्टम संसाधनों की निगरानी, सॉफ्टवेयर की डिबगिंग और मैलवेयर का पता लगाने के लिए मुफ़्त, शक्तिशाली और बहुउद्देश्यीय उपकरण।"
+  },
+  "A newer build of System Informer is available.": {
+    "hi": "System Informer का नया बिल्ड उपलब्ध है।"
+  },
+  "A reboot is required to complete the uninstall.": {
+    "hi": "अनइंस्टॉल पूरा करने के लिए पुनरारंभ आवश्यक है।"
+  },
+  "Adapter Details": {
+    "hi": "एडाप्टर विवरण"
+  },
+  "Alertable": {
+    "hi": "अलर्ट योग्य"
+  },
+  "Alias": {
+    "hi": "उपनाम"
+  },
+  "Allocation base": {
+    "hi": "आवंटन आधार"
+  },
+  "Allocations (delta)": {
+    "hi": "आवंटन (Δ)"
+  },
+  "Allocations (total)": {
+    "hi": "आवंटन (कुल)"
+  },
+  "Allocs delta": {
+    "hi": "आवंटन Δ"
+  },
+  "Allow only one instance": {
+    "hi": "केवल एक इंस्टेंस की अनुमति दें"
+  },
+  "Attach": {
+    "hi": "अटैच करें"
+  },
+  "Attach to Process": {
+    "hi": "प्रक्रिया से अटैच करें"
+  },
+  "Attached PID": {
+    "hi": "अटैच की गई प्रक्रिया का PID"
+  },
+  "Auth rights": {
+    "hi": "प्राधिकरण अधिकार"
+  },
+  "Authentication package": {
+    "hi": "प्रमाणीकरण पैकेज"
+  },
+  "Base priority (actual)": {
+    "hi": "आधार प्राथमिकता (वास्तविक)"
+  },
+  "Bring to &front": {
+    "hi": "सामने लाएँ(&f)"
+  },
+  "Bring to front": {
+    "hi": "सामने लाएँ"
+  },
+  "Brute force": {
+    "hi": "ब्रूट फ़ोर्स"
+  },
+  "Bytes (delta)": {
+    "hi": "बाइट (Δ)"
+  },
+  "Bytes (total)": {
+    "hi": "बाइट (कुल)"
+  },
+  "Bytes delta": {
+    "hi": "बाइट Δ"
+  },
+  "Bytes per cluster": {
+    "hi": "प्रति क्लस्टर बाइट"
+  },
+  "Bytes per file record segment": {
+    "hi": "प्रति फ़ाइल रिकॉर्ड खंड बाइट"
+  },
+  "Bytes per sector": {
+    "hi": "प्रति सेक्टर बाइट"
+  },
+  "Bytes read": {
+    "hi": "पढ़े गए बाइट"
+  },
+  "Bytes received": {
+    "hi": "प्राप्त बाइट"
+  },
+  "Bytes sent": {
+    "hi": "भेजे गए बाइट"
+  },
+  "Bytes total": {
+    "hi": "कुल बाइट"
+  },
+  "Bytes written": {
+    "hi": "लिखे गए बाइट"
+  },
+  "CF Guard": {
+    "hi": "CF Guard"
+  },
+  "CLR Imports": {
+    "hi": "CLR इंपोर्ट"
+  },
+  "CLR Table": {
+    "hi": "CLR तालिका"
+  },
+  "CLR Tables": {
+    "hi": "CLR तालिकाएँ"
+  },
+  "COM Launch Permissions": {
+    "hi": "COM लॉन्च अनुमतियाँ"
+  },
+  "COM flags": {
+    "hi": "COM फ़्लैग"
+  },
+  "Cache Latency": {
+    "hi": "कैश विलंबता"
+  },
+  "Cache WS": {
+    "hi": "कैश वर्किंग सेट"
+  },
+  "Call VA": {
+    "hi": "कॉल का वर्चुअल पता"
+  },
+  "Changelog": {
+    "hi": "बदलावों का विवरण"
+  },
+  "Checksum": {
+    "hi": "चेकसम"
+  },
+  "Checksum valid": {
+    "hi": "चेकसम मान्य"
+  },
+  "Clear": {
+    "hi": "साफ़ करें"
+  },
+  "Clear &list": {
+    "hi": "सूची साफ़ करें(&l)"
+  },
+  "Client": {
+    "hi": "क्लाइंट"
+  },
+  "Collapse": {
+    "hi": "संक्षिप्त करें"
+  },
+  "Collapse services on start": {
+    "hi": "प्रारंभ पर सेवाएँ संक्षिप्त करें"
+  },
+  "Commandline": {
+    "hi": "कमांड लाइन"
+  },
+  "Comment": {
+    "hi": "टिप्पणी"
+  },
+  "Committed": {
+    "hi": "कमिट किया गया"
+  },
+  "Compartment ID": {
+    "hi": "नेटवर्क कम्पार्टमेंट ID"
+  },
+  "Compress memory pages": {
+    "hi": "मेमोरी पृष्ठ संपीड़ित करें"
+  },
+  "Config": {
+    "hi": "कॉन्फ़िगरेशन"
+  },
+  "Contains (case-insensitive)...": {
+    "hi": "शामिल है (अक्षर केस की अनदेखी)..."
+  },
+  "Contention count": {
+    "hi": "कंटेंशन संख्या"
+  },
+  "Context Switches": {
+    "hi": "कॉन्टेक्स्ट स्विच"
+  },
+  "Context switches": {
+    "hi": "कॉन्टेक्स्ट स्विच"
+  },
+  "Context switches delta": {
+    "hi": "कॉन्टेक्स्ट स्विच Δ"
+  },
+  "Cores": {
+    "hi": "कोर"
+  },
+  "Count": {
+    "hi": "संख्या"
+  },
+  "Count:": {
+    "hi": "संख्या:"
+  },
+  "Create desktop shortcut": {
+    "hi": "डेस्कटॉप शॉर्टकट बनाएँ"
+  },
+  "Create suspended": {
+    "hi": "निलंबित अवस्था में बनाएँ"
+  },
+  "Creating shortcuts...": {
+    "hi": "शॉर्टकट बनाए जा रहे हैं..."
+  },
+  "Creating uninstall files...": {
+    "hi": "अनइंस्टॉल फ़ाइलें बनाई जा रही हैं..."
+  },
+  "Critical section": {
+    "hi": "क्रिटिकल सेक्शन"
+  },
+  "Current (delta)": {
+    "hi": "वर्तमान (Δ)"
+  },
+  "Current (total)": {
+    "hi": "वर्तमान (कुल)"
+  },
+  "Current Power Scheme": {
+    "hi": "वर्तमान पावर योजना"
+  },
+  "Current instances": {
+    "hi": "वर्तमान इंस्टेंस"
+  },
+  "Customize...": {
+    "hi": "अनुकूलित करें..."
+  },
+  "D3DKMT scheduling priority": {
+    "hi": "D3DKMT शेड्यूलिंग प्राथमिकता"
+  },
+  "AddressSection: %lu, Flags: %s%s%s": {
+    "hi": "AddressSection: %lu, Flags: %s%s%s"
+  },
+  "Affinity controls which CPUs threads are allowed to execute on.": {
+    "hi": "एफ़िनिटी तय करती है कि थ्रेड किन CPU पर चल सकते हैं।"
+  },
+  "AgentTools: connection %u (%s, client %s) %s on %s%s%s: %s": {
+    "hi": "AgentTools: कनेक्शन %u (%s, क्लाइंट %s), कार्रवाई %s, लक्ष्य %s%s%s: %s"
+  },
+  "AgentTools: connection %u (%s, client %s) %s: %s": {
+    "hi": "AgentTools: कनेक्शन %u (%s, क्लाइंट %s), कार्रवाई %s: %s"
+  },
+  "Altering the integrity label for a process may produce undesirable results, instability or data corruption.": {
+    "hi": "प्रक्रिया का अखंडता लेबल बदलने से अनचाहा व्यवहार, अस्थिरता या डेटा क्षति हो सकती है।"
+  },
+  "AppUserModelId:": {
+    "hi": "AppUserModelId:"
+  },
+  "Append /fail=%1% to pass the fail count to the program.": {
+    "hi": "प्रोग्राम को विफलताओं की संख्या देने के लिए /fail=%1% जोड़ें।"
+  },
+  "Ask before allowing an agent to connect": {
+    "hi": "एजेंट को कनेक्ट करने देने से पहले पूछें"
+  },
+  "Auto-hide main menu (Alt or F10 key toggle)": {
+    "hi": "मुख्य मेनू स्वतः छिपाएँ (Alt या F10 से टॉगल करें)"
+  },
+  "Automatically denied in %u seconds.": {
+    "hi": "%u सेकंड में स्वतः अस्वीकार होगा।"
+  },
+  "Blob base: 0x%I64x\r\nBlob length: 0x%I64x": {
+    "hi": "डेटा ब्लॉब का आधार पता: 0x%I64x\r\nडेटा ब्लॉब की लंबाई: 0x%I64x"
+  },
+  "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)": {
+    "hi": "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)"
+  },
+  "Capture Hypervisor pages": {
+    "hi": "हाइपरवाइज़र पृष्ठ कैप्चर करें"
+  },
+  "Check for an updated System Informer release?": {
+    "hi": "System Informer का नया संस्करण जाँचें?"
+  },
+  "Checking the canary channel...": {
+    "hi": "Canary चैनल जाँचा जा रहा है..."
+  },
+  "Checking the release channel...": {
+    "hi": "रिलीज़ चैनल जाँचा जा रहा है..."
+  },
+  "Click Finish to exit Setup.": {
+    "hi": "सेटअप से बाहर निकलने के लिए «समाप्त» क्लिक करें।"
+  },
+  "Click Next to continue, or Cancel to exit setup.": {
+    "hi": "जारी रखने के लिए «अगला» क्लिक करें। सेटअप से बाहर निकलने के लिए «रद्द करें» क्लिक करें।"
+  },
+  "Click Retry to try again, or Cancel to exit Setup.": {
+    "hi": "फिर कोशिश करने के लिए «फिर प्रयास करें» क्लिक करें। सेटअप से बाहर निकलने के लिए «रद्द करें» क्लिक करें।"
+  },
+  "Click close to exit setup.": {
+    "hi": "सेटअप से बाहर निकलने के लिए «बंद करें» क्लिक करें।"
+  },
+  "Click retry to try again or close to exit setup.": {
+    "hi": "फिर कोशिश करने के लिए «फिर प्रयास करें» क्लिक करें। सेटअप से बाहर निकलने के लिए «बंद करें» क्लिक करें।"
+  },
+  "Closing handles may cause system instability and data corruption.": {
+    "hi": "हैंडल बंद करने से सिस्टम अस्थिरता और डेटा क्षति हो सकती है।"
+  },
+  "Commit is Private Bytes: privately committed memory. It can include memory that is not currently resident in RAM, so it differs from RAM usage. Group rows show the total for the grouped processes.": {
+    "hi": "कमिट का अर्थ Private Bytes है: प्रक्रिया की निजी कमिट की गई मेमोरी। इसमें वह मेमोरी भी हो सकती है जो अभी RAM में नहीं है, इसलिए यह RAM उपयोग से अलग है। समूह पंक्तियाँ समूह की प्रक्रियाओं का कुल दिखाती हैं।"
+  },
+  "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx": {
+    "hi": "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx"
+  },
+  "ContainerId: ": {
+    "hi": "ContainerId: "
+  },
+  "DanS signature present": {
+    "hi": "DanS सिग्नेचर मौजूद"
+  },
+  "De&bug": {
+    "hi": "डीबग करें(&b)"
+  },
+  "Debu&g console": {
+    "hi": "डिबग कंसोल(&g)"
+  },
+  "Debug": {
+    "hi": "डीबग करें"
+  },
+  "Debug Print": {
+    "hi": "डिबग आउटपुट"
+  },
+  "Debugger": {
+    "hi": "डिबगर"
+  },
+  "Dedicated memory": {
+    "hi": "समर्पित मेमोरी"
+  },
+  "Dedicated memory:": {
+    "hi": "समर्पित मेमोरी:"
+  },
+  "Deferred procedure calls": {
+    "hi": "विलंबित प्रक्रिया कॉल"
+  },
+  "Delegate to client uses the client's prompt. Not required never asks.": {
+    "hi": "क्लाइंट को सौंपने पर क्लाइंट पुष्टि माँगता है। «आवश्यक नहीं» विकल्प कभी पुष्टि नहीं माँगता।"
+  },
+  "Deltas": {
+    "hi": "अंतर"
+  },
+  "Deselect all": {
+    "hi": "सभी का चयन हटाएँ"
+  },
+  "Desktop heap": {
+    "hi": "डेस्कटॉप हीप"
+  },
+  "Detect Unicode": {
+    "hi": "Unicode पहचानें"
+  },
+  "Digest": {
+    "hi": "डाइजेस्ट"
+  },
+  "Digest value": {
+    "hi": "डाइजेस्ट मान"
+  },
+  "Directories": {
+    "hi": "निर्देशिकाएँ"
+  },
+  "Disabled": {
+    "hi": "अक्षम"
+  },
+  "Disabled (modified)": {
+    "hi": "अक्षम (बदला गया)"
+  },
+  "Disabled Plugins": {
+    "hi": "अक्षम प्लगइन"
+  },
+  "Disabled plugins (0)": {
+    "hi": "अक्षम प्लगइन (0)"
+  },
+  "Disconnected": {
+    "hi": "डिस्कनेक्टेड"
+  },
+  "Downloaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s": {
+    "hi": "डाउनलोड: ~ / ~ (0%)\r\nगति: ~ KB/s"
+  },
+  "Downloaded: ~ of ~ (~%%)\r\nSpeed: ~/s": {
+    "hi": "डाउनलोड: ~ / ~ (~%%)\r\nगति: ~/s"
+  },
+  "Driver Date": {
+    "hi": "ड्राइवर तिथि"
+  },
+  "Driver WS": {
+    "hi": "ड्राइवर वर्किंग सेट"
+  },
+  "Dynamic Relocations": {
+    "hi": "डायनैमिक रिलोकेशन"
+  },
+  "Elevated:": {
+    "hi": "उन्नत विशेषाधिकार:"
+  },
+  "Elevation": {
+    "hi": "विशेषाधिकार उन्नयन"
+  },
+  "Empty &compression cache": {
+    "hi": "संपीड़न कैश खाली करें(&c)"
+  },
+  "Empty &modified file cache": {
+    "hi": "संशोधित फ़ाइल कैश खाली करें(&m)"
+  },
+  "Empty &modified page list": {
+    "hi": "संशोधित पृष्ठ सूची खाली करें(&m)"
+  },
+  "Empty &priority 0 standby list": {
+    "hi": "प्राथमिकता 0 स्टैंडबाय सूची खाली करें(&p)"
+  },
+  "Empty &registry cache": {
+    "hi": "रजिस्ट्री कैश खाली करें(&r)"
+  },
+  "Empty &standby list": {
+    "hi": "स्टैंडबाय सूची खाली करें(&s)"
+  },
+  "Empty &working sets": {
+    "hi": "वर्किंग सेट खाली करें(&w)"
+  },
+  "Empty system &file cache": {
+    "hi": "सिस्टम फ़ाइल कैश खाली करें(&f)"
+  },
+  "Emptying compression store...": {
+    "hi": "संपीड़न स्टोर खाली किया जा रहा है..."
+  },
+  "Emptying modified file cache...": {
+    "hi": "संशोधित फ़ाइल कैश खाली किया जा रहा है..."
+  },
+  "Emptying modified page list...": {
+    "hi": "संशोधित पृष्ठ सूची खाली किया जा रहा है..."
+  },
+  "Emptying priority 0 standby list...": {
+    "hi": "प्राथमिकता 0 स्टैंडबाय सूची खाली किया जा रहा है..."
+  },
+  "Emptying registry cache...": {
+    "hi": "रजिस्ट्री कैश खाली किया जा रहा है..."
+  },
+  "Emptying standby list...": {
+    "hi": "स्टैंडबाय सूची खाली किया जा रहा है..."
+  },
+  "Emptying working sets...": {
+    "hi": "वर्किंग सेट खाली किया जा रहा है..."
+  },
+  "Enabled (modified)": {
+    "hi": "सक्षम (बदला गया)"
+  },
+  "Enclave size": {
+    "hi": "एन्क्लेव आकार"
+  },
+  "Enclave type": {
+    "hi": "एन्क्लेव प्रकार"
+  },
+  "Entries": {
+    "hi": "प्रविष्टियाँ"
+  },
+  "Entries: %u, Size: %s": {
+    "hi": "प्रविष्टियाँ: %u, आकार: %s"
+  },
+  "Entry count": {
+    "hi": "प्रविष्टि संख्या"
+  },
+  "Enable AVX extensions (experimental)": {
+    "hi": "AVX एक्सटेंशन सक्षम करें (प्रायोगिक)"
+  },
+  "Enable FPS monitoring": {
+    "hi": "FPS निगरानी सक्षम करें"
+  },
+  "Enable GPU monitoring": {
+    "hi": "GPU निगरानी सक्षम करें"
+  },
+  "Enable NPU monitoring": {
+    "hi": "NPU निगरानी सक्षम करें"
+  },
+  "Enable column header totals (experimental)": {
+    "hi": "स्तंभ शीर्षकों में कुल सक्षम करें (प्रायोगिक)"
+  },
+  "Enable column remaining space resize": {
+    "hi": "बची जगह के अनुसार स्तंभ का आकार बदलना सक्षम करें"
+  },
+  "Enable extended TCP statistics": {
+    "hi": "विस्तृत TCP आँकड़े सक्षम करें"
+  },
+  "Enable initialization delay": {
+    "hi": "आरंभीकरण विलंब सक्षम करें"
+  },
+  "Enable legacy properties window": {
+    "hi": "पुरानी गुण विंडो सक्षम करें"
+  },
+  "Enable low-latency mode (experimental)": {
+    "hi": "कम विलंबता मोड सक्षम करें (प्रायोगिक)"
+  },
+  "Enable monospace fonts": {
+    "hi": "समान चौड़ाई वाले फ़ॉन्ट सक्षम करें"
+  },
+  "Enable new memory strings dialog": {
+    "hi": "नया मेमोरी स्ट्रिंग संवाद सक्षम करें"
+  },
+  "Enable per-process GPU adapter statistics": {
+    "hi": "प्रति-प्रक्रिया GPU एडाप्टर आँकड़े सक्षम करें"
+  },
+  "Enable process monitor (experimental)": {
+    "hi": "प्रक्रिया मॉनिटर सक्षम करें (प्रायोगिक)"
+  },
+  "Enable streamer mode (disable window capture) (experimental)": {
+    "hi": "स्ट्रीमर मोड (विंडो कैप्चर अक्षम करें) (प्रायोगिक)"
+  },
+  "Enable tray information window": {
+    "hi": "ट्रे सूचना विंडो सक्षम करें"
+  },
+  "Enable undecorated symbols": {
+    "hi": "बिना सजावट वाले प्रतीक नाम सक्षम करें"
+  },
+  "Enable view borders": {
+    "hi": "दृश्य सीमाएँ सक्षम करें"
+  },
+  "Event Pair": {
+    "hi": "इवेंट जोड़ी"
+  },
+  "Examples:\nWdi*\nseclogon": {
+    "hi": "उदाहरण:\nWdi*\nseclogon"
+  },
+  "Examples:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*": {
+    "hi": "उदाहरण:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*"
+  },
+  "Exception dispatches": {
+    "hi": "एक्सेप्शन डिस्पैच"
+  },
+  "Exited": {
+    "hi": "समाप्त"
+  },
+  "Expired certificate": {
+    "hi": "समयसीमा समाप्त प्रमाणपत्र"
+  },
+  "Exports": {
+    "hi": "एक्सपोर्ट"
+  },
+  "Face: %s, Height: %d": {
+    "hi": "फ़ॉन्ट: %s, ऊँचाई: %d"
+  },
+  "Fiber": {
+    "hi": "फ़ाइबर"
+  },
+  "File read bytes": {
+    "hi": "फ़ाइल पढ़े गए बाइट"
+  },
+  "File trim bytes": {
+    "hi": "फ़ाइल TRIM बाइट"
+  },
+  "File trim time": {
+    "hi": "फ़ाइल TRIM समय"
+  },
+  "File write bytes": {
+    "hi": "फ़ाइल लिखे गए बाइट"
+  },
+  "Filter non-writable": {
+    "hi": "लिखने योग्य न होने वाले क्षेत्र फ़िल्टर करें"
+  },
+  "Filter write-combined memory": {
+    "hi": "राइट-कंबाइंड मेमोरी फ़िल्टर करें"
+  },
+  "Firewall": {
+    "hi": "फ़ायरवॉल"
+  },
+  "Firmware Table": {
+    "hi": "फ़र्मवेयर तालिका"
+  },
+  "Flags": {
+    "hi": "फ़्लैग"
+  },
+  "Flags:": {
+    "hi": "फ़्लैग:"
+  },
+  "Flags: %s (0x%lx)": {
+    "hi": "फ़्लैग: %s (0x%lx)"
+  },
+  "Form factor": {
+    "hi": "फ़ॉर्म फ़ैक्टर"
+  },
+  "Free clusters": {
+    "hi": "खाली क्लस्टर"
+  },
+  "Free memory: ": {
+    "hi": "खाली मेमोरी: "
+  },
+  "Frees (delta)": {
+    "hi": "मुक्त (Δ)"
+  },
+  "Frees (total)": {
+    "hi": "मुक्त (कुल)"
+  },
+  "Frees delta": {
+    "hi": "मुक्त Δ"
+  },
+  "FsControlCode: 0x": {
+    "hi": "FsControlCode: 0x"
+  },
+  "GDI shared handle table": {
+    "hi": "GDI साझा हैंडल तालिका"
+  },
+  "GPU Adapter Details": {
+    "hi": "GPU एडाप्टर विवरण"
+  },
+  "GPU Nodes": {
+    "hi": "GPU नोड"
+  },
+  "GetProcAddress": {
+    "hi": "GetProcAddress"
+  },
+  "Go to &upper device driver": {
+    "hi": "ऊपरी डिवाइस ड्राइवर पर जाएँ(&u)"
+  },
+  "Granted access (symbolic)": {
+    "hi": "प्रदत्त पहुँच (प्रतीकात्मक)"
+  },
+  "Guid": {
+    "hi": "GUID"
+  },
+  "Guid Name": {
+    "hi": "GUID नाम"
+  },
+  "Guid: ": {
+    "hi": "GUID: "
+  },
+  "Handle Create (Desktop)": {
+    "hi": "हैंडल निर्माण (डेस्कटॉप)"
+  },
+  "Handle Create (Process)": {
+    "hi": "हैंडल निर्माण (प्रक्रिया)"
+  },
+  "Handle Create (Thread)": {
+    "hi": "हैंडल निर्माण (थ्रेड)"
+  },
+  "Handle Duplicate (Desktop)": {
+    "hi": "हैंडल डुप्लिकेट (डेस्कटॉप)"
+  },
+  "Handle Duplicate (Process)": {
+    "hi": "हैंडल डुप्लिकेट (प्रक्रिया)"
+  },
+  "Handle Duplicate (Thread)": {
+    "hi": "हैंडल डुप्लिकेट (थ्रेड)"
+  },
+  "Handle Statistics": {
+    "hi": "हैंडल आँकड़े"
+  },
+  "Handle count": {
+    "hi": "हैंडल संख्या"
+  },
+  "Handle snapshots": {
+    "hi": "हैंडल स्नैपशॉट"
+  },
+  "Handler": {
+    "hi": "हैंडलर"
+  },
+  "Headers": {
+    "hi": "हेडर"
+  },
+  "Heap Counters": {
+    "hi": "हीप काउंटर"
+  },
+  "Heap Size": {
+    "hi": "हीप आकार"
+  },
+  "Hide &system processes": {
+    "hi": "सिस्टम प्रक्रियाएँ छिपाएँ(&s)"
+  },
+  "Hide cmd": {
+    "hi": "CMD छिपाएँ"
+  },
+  "Hide default": {
+    "hi": "डिफ़ॉल्ट आइटम छिपाएँ"
+  },
+  "Hide default namespace": {
+    "hi": "डिफ़ॉल्ट नेमस्पेस छिपाएँ"
+  },
+  "Hide default services": {
+    "hi": "डिफ़ॉल्ट सेवाएँ छिपाएँ"
+  },
+  "Hide dynamic": {
+    "hi": "डायनैमिक आइटम छिपाएँ"
+  },
+  "Hide etw handles": {
+    "hi": "ETW हैंडल छिपाएँ"
+  },
+  "Hide executable": {
+    "hi": "निष्पादन योग्य आइटम छिपाएँ"
+  },
+  "Hide exports with invalid RVA": {
+    "hi": "अमान्य RVA वाले एक्सपोर्ट छिपाएँ"
+  },
+  "Hide free pages": {
+    "hi": "खाली पृष्ठ छिपाएँ"
+  },
+  "Hide guard pages": {
+    "hi": "गार्ड पृष्ठ छिपाएँ"
+  },
+  "Hide gui": {
+    "hi": "GUI छिपाएँ"
+  },
+  "Hide inherit handles": {
+    "hi": "इनहेरिट किए जाने वाले हैंडल छिपाएँ"
+  },
+  "Hide inline frames": {
+    "hi": "इनलाइन फ़्रेम छिपाएँ"
+  },
+  "Hide knowndlls images": {
+    "hi": "KnownDLLs इमेज छिपाएँ"
+  },
+  "Hide low image coherency": {
+    "hi": "कम संगति वाली इमेज छिपाएँ"
+  },
+  "Hide mapped": {
+    "hi": "मैप किए गए आइटम छिपाएँ"
+  },
+  "Hide modified": {
+    "hi": "संशोधित आइटम छिपाएँ"
+  },
+  "Hide native": {
+    "hi": "नेटिव आइटम छिपाएँ"
+  },
+  "Hide process": {
+    "hi": "प्रक्रियाएँ छिपाएँ"
+  },
+  "Hide protected handles": {
+    "hi": "संरक्षित हैंडल छिपाएँ"
+  },
+  "Hide readable": {
+    "hi": "पढ़ने योग्य आइटम छिपाएँ"
+  },
+  "Hide reserved pages": {
+    "hi": "आरक्षित पृष्ठ छिपाएँ"
+  },
+  "Hide si&gned processes": {
+    "hi": "हस्ताक्षरित प्रक्रियाएँ छिपाएँ(&g)"
+  },
+  "Hide static": {
+    "hi": "स्टैटिक आइटम छिपाएँ"
+  },
+  "Hide suspended": {
+    "hi": "निलंबित आइटम छिपाएँ"
+  },
+  "Hide system": {
+    "hi": "सिस्टम आइटम छिपाएँ"
+  },
+  "Hide system frames": {
+    "hi": "सिस्टम फ़्रेम छिपाएँ"
+  },
+  "Hide unnamed handles": {
+    "hi": "बिना नाम के हैंडल छिपाएँ"
+  },
+  "Hide user": {
+    "hi": "उपयोगकर्ता आइटम छिपाएँ"
+  },
+  "Hide user frames": {
+    "hi": "उपयोगकर्ता फ़्रेम छिपाएँ"
+  },
+  "Hide verified": {
+    "hi": "सत्यापित आइटम छिपाएँ"
+  },
+  "Hide writable": {
+    "hi": "लिखने योग्य आइटम छिपाएँ"
+  },
+  "Highlight .NET modules": {
+    "hi": ".NET मॉड्यूल हाइलाइट करें"
+  },
+  "Highlight CFG pages": {
+    "hi": "CFG पृष्ठ हाइलाइट करें"
+  },
+  "Highlight cmd": {
+    "hi": "CMD हाइलाइट करें"
+  },
+  "Highlight code": {
+    "hi": "कोड हाइलाइट करें"
+  },
+  "Highlight default": {
+    "hi": "डिफ़ॉल्ट आइटम हाइलाइट करें"
+  },
+  "Highlight default IME windows": {
+    "hi": "डिफ़ॉल्ट IME विंडो हाइलाइट करें"
+  },
+  "Highlight default namespace": {
+    "hi": "डिफ़ॉल्ट नेमस्पेस हाइलाइट करें"
+  },
+  "Highlight delay execution": {
+    "hi": "विलंबित निष्पादन हाइलाइट करें"
+  },
+  "Highlight dynamic": {
+    "hi": "डायनैमिक आइटम हाइलाइट करें"
+  },
+  "Highlight executable": {
+    "hi": "निष्पादन योग्य आइटम हाइलाइट करें"
+  },
+  "Highlight executable pages": {
+    "hi": "निष्पादन योग्य पृष्ठ हाइलाइट करें"
+  },
+  "Highlight executive": {
+    "hi": "Executive प्रतीक्षा हाइलाइट करें"
+  },
+  "Highlight forwarded exports": {
+    "hi": "फ़ॉरवर्ड किए गए एक्सपोर्ट हाइलाइट करें"
+  },
+  "Highlight gui": {
+    "hi": "GUI हाइलाइट करें"
+  },
+  "Highlight immersive modules": {
+    "hi": "Immersive मॉड्यूल हाइलाइट करें"
+  },
+  "Highlight inherit handles": {
+    "hi": "इनहेरिट किए जाने वाले हैंडल हाइलाइट करें"
+  },
+  "Highlight inline frames": {
+    "hi": "इनलाइन फ़्रेम हाइलाइट करें"
+  },
+  "Highlight knowndlls images": {
+    "hi": "KnownDLLs इमेज हाइलाइट करें"
+  },
+  "Highlight low image coherency": {
+    "hi": "कम संगति वाली इमेज हाइलाइट करें"
+  },
+  "Highlight mapped modules": {
+    "hi": "मैप किए गए मॉड्यूल हाइलाइट करें"
+  },
+  "Highlight message-only windows": {
+    "hi": "केवल-संदेश विंडो हाइलाइट करें"
+  },
+  "Highlight modified": {
+    "hi": "संशोधित आइटम हाइलाइट करें"
+  },
+  "Highlight modified/COW pages": {
+    "hi": "संशोधित/COW पृष्ठ हाइलाइट करें"
+  },
+  "Highlight native": {
+    "hi": "नेटिव आइटम हाइलाइट करें"
+  },
+  "Highlight native modules": {
+    "hi": "नेटिव मॉड्यूल हाइलाइट करें"
+  },
+  "Highlight ordinal exports": {
+    "hi": "क्रमांक वाले एक्सपोर्ट हाइलाइट करें"
+  },
+  "Highlight private pages": {
+    "hi": "निजी पृष्ठ हाइलाइट करें"
+  },
+  "Highlight process": {
+    "hi": "प्रक्रियाएँ हाइलाइट करें"
+  },
+  "Highlight protected handles": {
+    "hi": "संरक्षित हैंडल हाइलाइट करें"
+  },
+  "Highlight queue": {
+    "hi": "कतार प्रतीक्षा हाइलाइट करें"
+  },
+  "Highlight readable": {
+    "hi": "पढ़ने योग्य आइटम हाइलाइट करें"
+  },
+  "Highlight relocated modules": {
+    "hi": "रिलोकेट किए गए मॉड्यूल हाइलाइट करें"
+  },
+  "Highlight suspended": {
+    "hi": "निलंबित आइटम हाइलाइट करें"
+  },
+  "Highlight system": {
+    "hi": "सिस्टम आइटम हाइलाइट करें"
+  },
+  "Highlight system frames": {
+    "hi": "सिस्टम फ़्रेम हाइलाइट करें"
+  },
+  "Highlight system modules": {
+    "hi": "सिस्टम मॉड्यूल हाइलाइट करें"
+  },
+  "Highlight system pages": {
+    "hi": "सिस्टम पृष्ठ हाइलाइट करें"
+  },
+  "Highlight untrusted modules": {
+    "hi": "अविश्वसनीय मॉड्यूल हाइलाइट करें"
+  },
+  "Highlight user": {
+    "hi": "उपयोगकर्ता आइटम हाइलाइट करें"
+  },
+  "Highlight user frames": {
+    "hi": "उपयोगकर्ता फ़्रेम हाइलाइट करें"
+  },
+  "Highlight user request": {
+    "hi": "उपयोगकर्ता अनुरोध हाइलाइट करें"
+  },
+  "Highlight writable": {
+    "hi": "लिखने योग्य आइटम हाइलाइट करें"
+  },
+  "Highlight": {
+    "hi": "हाइलाइट करें"
+  },
+  "Highlighting": {
+    "hi": "हाइलाइटिंग"
+  },
+  "Home directory": {
+    "hi": "होम निर्देशिका"
+  },
+  "Home directory drive": {
+    "hi": "होम निर्देशिका ड्राइव"
+  },
+  "Hostname": {
+    "hi": "होस्टनाम"
+  },
+  "I/O for the selected thread": {
+    "hi": "चयनित थ्रेड का I/O"
+  },
+  "I/O other bytes": {
+    "hi": "अन्य I/O बाइट"
+  },
+  "I/O read bytes": {
+    "hi": "I/O पढ़े गए बाइट"
+  },
+  "I/O read+other rate": {
+    "hi": "I/O पढ़ने+अन्य की दर"
+  },
+  "I/O total bytes": {
+    "hi": "कुल I/O बाइट"
+  },
+  "I/O total rate": {
+    "hi": "कुल I/O दर"
+  },
+  "I/O write bytes": {
+    "hi": "I/O लिखे गए बाइट"
+  },
+  "I/O writes delta": {
+    "hi": "I/O लेखन Δ"
+  },
+  "IAT %05x reg x%u%ls%ls": {
+    "hi": "IAT %05x reg x%u%ls%ls"
+  },
+  "IATEntry": {
+    "hi": "IATEntry"
+  },
+  "Id": {
+    "hi": "Id"
+  },
+  "Id: %lu, ChecksumType: %lu": {
+    "hi": "Id: %lu, ChecksumType: %lu"
+  },
+  "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s": {
+    "hi": "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s"
+  },
+  "Ignore inaccessible memory": {
+    "hi": "अप्राप्य मेमोरी छोड़ें"
+  },
+  "Image Load": {
+    "hi": "इमेज लोड"
+  },
+  "Image Verify": {
+    "hi": "इमेज सत्यापन"
+  },
+  "Impersonation": {
+    "hi": "इम्पर्सोनेशन"
+  },
+  "Implicit MTA": {
+    "hi": "अप्रत्यक्ष MTA"
+  },
+  "Imports": {
+    "hi": "इंपोर्ट"
+  },
+  "Inactive columns...": {
+    "hi": "निष्क्रिय स्तंभ..."
+  },
+  "Inactive columns:": {
+    "hi": "निष्क्रिय स्तंभ:"
+  },
+  "Include usage of collapsed processes": {
+    "hi": "संक्षिप्त प्रक्रियाओं का उपयोग शामिल करें"
+  },
+  "Initialized": {
+    "hi": "आरंभ किया गया"
+  },
+  "Initializing System Informer kernel driver...": {
+    "hi": "System Informer कर्नेल ड्राइवर आरंभ हो रहा है..."
+  },
+  "Initializing kernelbase symbols...": {
+    "hi": "kernelbase प्रतीक आरंभ हो रहे हैं..."
+  },
+  "Initializing...": {
+    "hi": "आरंभ किया जा रहा है..."
+  },
+  "Input Prompt": {
+    "hi": "इनपुट प्रॉम्प्ट"
+  },
+  "Internal state directory:": {
+    "hi": "आंतरिक स्थिति निर्देशिका:"
+  },
+  "Internal state key:": {
+    "hi": "आंतरिक स्थिति कुंजी:"
+  },
+  "Interrupts and DPCs": {
+    "hi": "इंटरप्ट और DPC"
+  },
+  "Interrupts delta": {
+    "hi": "इंटरप्ट Δ"
+  },
+  "Invalid": {
+    "hi": "अमान्य"
+  },
+  "Invalid hash": {
+    "hi": "अमान्य हैश"
+  },
+  "Invalid install location.": {
+    "hi": "अमान्य स्थापना स्थान।"
+  },
+  "IoControlCode: 0x": {
+    "hi": "IoControlCode: 0x"
+  },
+  "Issuer": {
+    "hi": "जारीकर्ता"
+  },
+  "Job Object ID": {
+    "hi": "जॉब ऑब्जेक्ट ID"
+  },
+  "Kernel time (period)": {
+    "hi": "कर्नेल समय (अवधि)"
+  },
+  "Key modified time": {
+    "hi": "कुंजी बदलने का समय"
+  },
+  "Known Bad": {
+    "hi": "ज्ञात खराब"
+  },
+  "Known Bad (Boot Critical)": {
+    "hi": "ज्ञात खराब (बूट के लिए क्रिटिकल)"
+  },
+  "Known Good": {
+    "hi": "ज्ञात सही"
+  },
+  "KsiOsBuild: ": {
+    "hi": "KsiOsBuild: "
+  },
+  "Large Pool Allocations": {
+    "hi": "बड़े पूल आवंटन"
+  },
+  "Last failed logon": {
+    "hi": "अंतिम विफल लॉगऑन"
+  },
+  "Lazy start": {
+    "hi": "विलंबित प्रारंभ"
+  },
+  "Line number": {
+    "hi": "पंक्ति संख्या"
+  },
+  "Link state": {
+    "hi": "लिंक की स्थिति"
+  },
+  "Linklocal": {
+    "hi": "लिंक-लोकल"
+  },
+  "Links": {
+    "hi": "लिंक"
+  },
+  "Live kernel dump": {
+    "hi": "लाइव कर्नेल डंप"
+  },
+  "Load config": {
+    "hi": "लोड कॉन्फ़िगरेशन"
+  },
+  "Load count": {
+    "hi": "लोड संख्या"
+  },
+  "Load module...": {
+    "hi": "मॉड्यूल लोड करें..."
+  },
+  "Load reason": {
+    "hi": "लोड का कारण"
+  },
+  "Loadlibrary": {
+    "hi": "Loadlibrary"
+  },
+  "Local port": {
+    "hi": "स्थानीय पोर्ट"
+  },
+  "Local port service": {
+    "hi": "स्थानीय पोर्ट सेवा"
+  },
+  "Lock the toolbar": {
+    "hi": "टूलबार लॉक करें"
+  },
+  "Locked WS": {
+    "hi": "लॉक किया गया WS"
+  },
+  "Log o&ff": {
+    "hi": "लॉग ऑफ़ करें(&f)"
+  },
+  "Logoff time": {
+    "hi": "लॉगऑफ़ समय"
+  },
+  "Logon type": {
+    "hi": "लॉगऑन प्रकार"
+  },
+  "LongJump": {
+    "hi": "LongJump"
+  },
+  "Longon script": {
+    "hi": "लॉगऑन स्क्रिप्ट"
+  },
+  "Loopback": {
+    "hi": "लूपबैक"
+  },
+  "Make default...": {
+    "hi": "डिफ़ॉल्ट बनाएँ..."
+  },
+  "Mapped": {
+    "hi": "मैप किया गया"
+  },
+  "Mapped IO": {
+    "hi": "मैप किया गया I/O"
+  },
+  "Mapped file": {
+    "hi": "मैप की गई फ़ाइल"
+  },
+  "Mapped reads": {
+    "hi": "मैप किए गए पठन"
+  },
+  "Mapped writes": {
+    "hi": "मैप किए गए लेखन"
+  },
+  "Mapped writes delta": {
+    "hi": "मैप किए गए लेखन Δ"
+  },
+  "Mappings": {
+    "hi": "मैपिंग"
+  },
+  "Max instances": {
+    "hi": "अधिकतम इंस्टेंस"
+  },
+  "Maximum working set": {
+    "hi": "अधिकतम WS"
+  },
+  "Memory Bandwidth": {
+    "hi": "मेमोरी बैंडविड्थ"
+  },
+  "Memory Frequency": {
+    "hi": "मेमोरी आवृत्ति"
+  },
+  "Metadata disk reads": {
+    "hi": "मेटाडेटा डिस्क पठन"
+  },
+  "Metadata disk writes": {
+    "hi": "मेटाडेटा डिस्क लेखन"
+  },
+  "Metadata read bytes": {
+    "hi": "मेटाडेटा पढ़े गए बाइट"
+  },
+  "Metadata reads": {
+    "hi": "मेटाडेटा पठन"
+  },
+  "Metadata write bytes": {
+    "hi": "मेटाडेटा लिखे गए बाइट"
+  },
+  "Metadata writes": {
+    "hi": "मेटाडेटा लेखन"
+  },
+  "Mft read bytes": {
+    "hi": "MFT पढ़े गए बाइट"
+  },
+  "Mft write bytes": {
+    "hi": "MFT लिखे गए बाइट"
+  },
+  "Minimum working set": {
+    "hi": "न्यूनतम WS"
+  },
+  "Modified pagefile": {
+    "hi": "संशोधित पेजफ़ाइल पृष्ठ"
+  },
+  "Monospace...": {
+    "hi": "समान चौड़ाई..."
+  },
+  "Multicast": {
+    "hi": "मल्टीकास्ट"
+  },
+  "Multicast-Linklocal": {
+    "hi": "मल्टीकास्ट लिंक-लोकल"
+  },
+  "Mutant": {
+    "hi": "म्यूटेंट"
+  },
+  "NPU Adapter Details": {
+    "hi": "NPU एडाप्टर विवरण"
+  },
+  "NPU Nodes": {
+    "hi": "NPU नोड"
+  },
+  "NT Heap (Lookaside)": {
+    "hi": "NT हीप (Lookaside)"
+  },
+  "NTFS Reparse Points": {
+    "hi": "NTFS रीपार्स पॉइंट"
+  },
+  "Named Pipes": {
+    "hi": "नेम्ड पाइप"
+  },
+  "Namespace": {
+    "hi": "नेमस्पेस"
+  },
+  "Native image path": {
+    "hi": "नेटिव इमेज पथ"
+  },
+  "Log all events to this file (leave blank to disable this feature):": {
+    "hi": "सभी घटनाएँ इस फ़ाइल में लॉग करें (अक्षम करने के लिए खाली छोड़ें):"
+  },
+  "Memory (Node: ": {
+    "hi": "मेमोरी (नोड: "
+  },
+  "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu": {
+    "hi": "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu"
+  },
+  "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s": {
+    "hi": "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s"
+  },
+  "MinorFunction: 0x": {
+    "hi": "MinorFunction: 0x"
+  },
+  "New credentials": {
+    "hi": "नए क्रेडेंशियल"
+  },
+  "No-Execute-Up": {
+    "hi": "No-Execute-Up"
+  },
+  "No-Read-Up": {
+    "hi": "No-Read-Up"
+  },
+  "No-Write-Up": {
+    "hi": "No-Write-Up"
+  },
+  "Nodes": {
+    "hi": "नोड"
+  },
+  "Non-paged allocations (delta)": {
+    "hi": "नॉन-पेज्ड आवंटन (Δ)"
+  },
+  "Non-paged allocations (total)": {
+    "hi": "नॉन-पेज्ड आवंटन (कुल)"
+  },
+  "Non-paged bytes (delta)": {
+    "hi": "नॉन-पेज्ड बाइट (Δ)"
+  },
+  "Non-paged bytes (total)": {
+    "hi": "नॉन-पेज्ड बाइट (कुल)"
+  },
+  "Non-paged current (delta)": {
+    "hi": "नॉन-पेज्ड वर्तमान (Δ)"
+  },
+  "Non-paged current (total)": {
+    "hi": "नॉन-पेज्ड वर्तमान (कुल)"
+  },
+  "Non-paged frees (delta)": {
+    "hi": "नॉन-पेज्ड मुक्त (Δ)"
+  },
+  "Non-paged frees (total)": {
+    "hi": "नॉन-पेज्ड मुक्त (कुल)"
+  },
+  "Nonpaged size": {
+    "hi": "नॉन-पेज्ड आकार"
+  },
+  "Ntdll handles": {
+    "hi": "Ntdll हैंडल"
+  },
+  "Objects": {
+    "hi": "ऑब्जेक्ट"
+  },
+  "Offset": {
+    "hi": "ऑफ़सेट"
+  },
+  "Offset: ": {
+    "hi": "ऑफ़सेट: "
+  },
+  "Only kernel thread stacks": {
+    "hi": "केवल कर्नेल थ्रेड स्टैक"
+  },
+  "Open &containing folder": {
+    "hi": "संबंधित फ़ोल्डर खोलें(&c)"
+  },
+  "Open &key": {
+    "hi": "कुंजी खोलें(&k)"
+  },
+  "Open &source link": {
+    "hi": "स्रोत लिंक खोलें(&s)"
+  },
+  "Open key": {
+    "hi": "कुंजी खोलें"
+  },
+  "Open native file location": {
+    "hi": "नेटिव फ़ाइल स्थान खोलें"
+  },
+  "OpenResult: ": {
+    "hi": "OpenResult: "
+  },
+  "Ordinal/Hint": {
+    "hi": "क्रमांक/संकेत"
+  },
+  "Other bytes": {
+    "hi": "अन्य बाइट"
+  },
+  "Other bytes delta": {
+    "hi": "अन्य बाइट Δ"
+  },
+  "Other bytes:": {
+    "hi": "अन्य बाइट:"
+  },
+  "Outbound quota": {
+    "hi": "आउटबाउंड कोटा"
+  },
+  "Overwritten": {
+    "hi": "ओवरराइट किया गया"
+  },
+  "PCR state": {
+    "hi": "PCR स्थिति"
+  },
+  "PE Viewer": {
+    "hi": "PE व्यूअर"
+  },
+  "PE viewer:": {
+    "hi": "PE व्यूअर:"
+  },
+  "Page faults delta": {
+    "hi": "पेज फ़ॉल्ट Δ"
+  },
+  "Paged allocations (delta)": {
+    "hi": "पेज्ड आवंटन (Δ)"
+  },
+  "Paged allocations (total)": {
+    "hi": "पेज्ड आवंटन (कुल)"
+  },
+  "Paged bytes (delta)": {
+    "hi": "पेज्ड बाइट (Δ)"
+  },
+  "Paged bytes (total)": {
+    "hi": "पेज्ड बाइट (कुल)"
+  },
+  "Paged current (delta)": {
+    "hi": "पेज्ड वर्तमान (Δ)"
+  },
+  "Paged current (total)": {
+    "hi": "पेज्ड वर्तमान (कुल)"
+  },
+  "Paged frees (delta)": {
+    "hi": "पेज्ड मुक्त (Δ)"
+  },
+  "Paged frees (total)": {
+    "hi": "पेज्ड मुक्त (कुल)"
+  },
+  "Paged size": {
+    "hi": "पेज्ड आकार"
+  },
+  "Parent": {
+    "hi": "पैरेंट ऑब्जेक्ट"
+  },
+  "Parent PID": {
+    "hi": "पैरेंट PID"
+  },
+  "Parent base address": {
+    "hi": "पैरेंट आधार पता"
+  },
+  "Parent console PID": {
+    "hi": "पैरेंट कंसोल PID"
+  },
+  "Parent console:": {
+    "hi": "पैरेंट कंसोल:"
+  },
+  "Parent:": {
+    "hi": "पैरेंट ऑब्जेक्ट:"
+  },
+  "Password last set": {
+    "hi": "अंतिम पासवर्ड परिवर्तन"
+  },
+  "Paste": {
+    "hi": "पेस्ट करें"
+  },
+  "Path": {
+    "hi": "पथ"
+  },
+  "Peak": {
+    "hi": "शिखर"
+  },
+  "Peak non-paged pool": {
+    "hi": "नॉन-पेज्ड पूल शिखर"
+  },
+  "Peak paged pool": {
+    "hi": "पेज्ड पूल शिखर"
+  },
+  "Peak private bytes": {
+    "hi": "निजी बाइट शिखर"
+  },
+  "Peak virtual size": {
+    "hi": "वर्चुअल आकार शिखर"
+  },
+  "Peak working set": {
+    "hi": "WS शिखर"
+  },
+  "Pending IRP": {
+    "hi": "लंबित IRP"
+  },
+  "Pending...": {
+    "hi": "लंबित..."
+  },
+  "Per-monitor V2": {
+    "hi": "प्रति-मॉनिटर V2"
+  },
+  "Per-monitor aware": {
+    "hi": "प्रति-मॉनिटर DPI जागरूक"
+  },
+  "Persist tray icon layout": {
+    "hi": "ट्रे आइकन लेआउट सहेजें"
+  },
+  "Pinging X with X bytes of data:": {
+    "hi": "X को X बाइट डेटा के साथ पिंग:"
+  },
+  "Pings lost: 0 (0%)": {
+    "hi": "खोए गए पिंग: 0 (0%)"
+  },
+  "Policy": {
+    "hi": "नीति"
+  },
+  "Pool Table": {
+    "hi": "पूल तालिका"
+  },
+  "Power Policies": {
+    "hi": "पावर नीतियाँ"
+  },
+  "Power throttling": {
+    "hi": "पावर थ्रॉटलिंग"
+  },
+  "Present duration": {
+    "hi": "Present अवधि"
+  },
+  "Present interval": {
+    "hi": "Present अंतराल"
+  },
+  "Preview": {
+    "hi": "पूर्वावलोकन"
+  },
+  "Principal": {
+    "hi": "सुरक्षा प्रिंसिपल"
+  },
+  "Priority (symbolic)": {
+    "hi": "प्राथमिकता (प्रतीकात्मक)"
+  },
+  "Private bytes delta": {
+    "hi": "निजी बाइट Δ"
+  },
+  "Process Create": {
+    "hi": "प्रक्रिया निर्माण"
+  },
+  "Process Exit": {
+    "hi": "प्रक्रिया समाप्ति"
+  },
+  "Process handles": {
+    "hi": "प्रक्रिया हैंडल"
+  },
+  "Processes in job:": {
+    "hi": "जॉब में प्रक्रियाएँ:"
+  },
+  "ProdID": {
+    "hi": "ProdID"
+  },
+  "Property": {
+    "hi": "प्रॉपर्टी"
+  },
+  "Property Editor": {
+    "hi": "प्रॉपर्टी संपादक"
+  },
+  "Property Storage": {
+    "hi": "प्रॉपर्टी संग्रहण"
+  },
+  "PublicKeyToken:": {
+    "hi": "PublicKeyToken:"
+  },
+  "Queue delta": {
+    "hi": "कतार का अंतर"
+  },
+  "Read bytes": {
+    "hi": "पढ़े गए बाइट"
+  },
+  "Read bytes delta": {
+    "hi": "पढ़े गए बाइट Δ"
+  },
+  "Read bytes:": {
+    "hi": "पढ़े गए बाइट:"
+  },
+  "Read rate average": {
+    "hi": "औसत पढ़ने की दर"
+  },
+  "Reads delta": {
+    "hi": "पठन Δ"
+  },
+  "Receive bytes": {
+    "hi": "प्राप्त बाइट"
+  },
+  "Receive bytes delta": {
+    "hi": "प्राप्त बाइट Δ"
+  },
+  "Receive bytes:": {
+    "hi": "प्राप्त बाइट:"
+  },
+  "Receives delta": {
+    "hi": "प्राप्ति Δ"
+  },
+  "Recursion count": {
+    "hi": "रिकर्शन संख्या"
+  },
+  "Reduce working &set": {
+    "hi": "वर्किंग सेट घटाएँ(&s)"
+  },
+  "Refresh a&utomatically\bF6": {
+    "hi": "स्वतः ताज़ा करें(&u)\bF6"
+  },
+  "Refresh i&nterval": {
+    "hi": "ताज़ा करने का अंतराल(&n)"
+  },
+  "Regex (case-insensitive)...": {
+    "hi": "रेगुलर एक्सप्रेशन (अक्षर केस की अनदेखी)..."
+  },
+  "Regex...": {
+    "hi": "रेगुलर एक्सप्रेशन..."
+  },
+  "Region base": {
+    "hi": "क्षेत्र का आधार पता"
+  },
+  "Registry handles": {
+    "hi": "रजिस्ट्री हैंडल"
+  },
+  "Relocations": {
+    "hi": "रिलोकेशन"
+  },
+  "Remote clients": {
+    "hi": "दूरस्थ क्लाइंट"
+  },
+  "Remote hostname": {
+    "hi": "दूरस्थ होस्टनाम"
+  },
+  "Remote port": {
+    "hi": "दूरस्थ पोर्ट"
+  },
+  "Remote port service": {
+    "hi": "दूरस्थ पोर्ट सेवा"
+  },
+  "No answer in %u seconds keeps asking each time.": {
+    "hi": "%u सेकंड में उत्तर न देने पर हर बार पुष्टि माँगी जाएगी।"
+  },
+  "Private RAM is the private working set: RAM-resident memory that is not shared. It differs from Private Bytes, which measures private committed memory whether or not it is currently in RAM. Group rows show the total for the grouped processes.": {
+    "hi": "Private RAM निजी वर्किंग सेट है: RAM में मौजूद वह मेमोरी जो साझा नहीं है। यह Private Bytes से अलग है, जो RAM में मौजूद होने या न होने से स्वतंत्र निजी कमिट की गई मेमोरी मापता है। समूह पंक्तियाँ समूह की प्रक्रियाओं का कुल दिखाती हैं।"
+  },
+  "RAM (WS) is the working set: memory currently resident in RAM, including private and shared pages. It differs from Private Bytes (private commit). Shared pages can appear in multiple processes, so process and group totals overlap and do not represent unique system RAM use. Group rows show the same total whether expanded or collapsed.": {
+    "hi": "RAM (WS) वर्किंग सेट है: निजी और साझा पृष्ठों सहित अभी RAM में मौजूद मेमोरी। यह Private Bytes (निजी कमिट) से अलग है। साझा पृष्ठ कई प्रक्रियाओं में गिने जा सकते हैं, इसलिए प्रक्रिया और समूह के कुल में दोहरी गणना होती है और वे सिस्टम के अद्वितीय RAM उपयोग को नहीं दर्शाते। समूह विस्तृत या संक्षिप्त होने पर भी उसका कुल समान रहता है।"
+  },
+  "&Reset": {
+    "hi": "रीसेट करें(&R)"
+  },
+  "Re&set": {
+    "hi": "रीसेट करें(&s)"
+  },
+  "Rename": {
+    "hi": "नाम बदलें"
+  },
+  "Reparse tag": {
+    "hi": "रीपार्स टैग"
+  },
+  "Required State Failure": {
+    "hi": "आवश्यक स्थिति असंगति"
+  },
+  "Reserved Memory": {
+    "hi": "आरक्षित मेमोरी"
+  },
+  "Reset": {
+    "hi": "रीसेट करें"
+  },
+  "Reset all to defaults": {
+    "hi": "सब डिफ़ॉल्ट पर रीसेट करें"
+  },
+  "Reset persistent layout": {
+    "hi": "सहेजा लेआउट रीसेट करें"
+  },
+  "Resolve DNS over HTTPS (DoH)": {
+    "hi": "DNS को HTTPS (DoH) से हल करें"
+  },
+  "Resolve ghost windows to hung windows": {
+    "hi": "घोस्ट विंडो से मूल प्रतिक्रिया-रहित विंडो पहचानें"
+  },
+  "Revoke grants": {
+    "hi": "अनुमतियाँ वापस लें"
+  },
+  "Run as &package...\bCtrl+Shift+P": {
+    "hi": "पैकेज के रूप में चलाएँ...(&p)\bCtrl+Shift+P"
+  },
+  "Run program": {
+    "hi": "प्रोग्राम चलाएँ"
+  },
+  "Running": {
+    "hi": "चल रहा है"
+  },
+  "Runtime Debug": {
+    "hi": "रनटाइम डिबग"
+  },
+  "S&hadow stack...": {
+    "hi": "शैडो स्टैक...(&h)"
+  },
+  "SEH Handler": {
+    "hi": "SEH हैंडलर"
+  },
+  "Sa&ve column set...": {
+    "hi": "स्तंभ सेट सहेजें...(&v)"
+  },
+  "Save resource...": {
+    "hi": "संसाधन सहेजें..."
+  },
+  "Scan memory": {
+    "hi": "मेमोरी स्कैन करें"
+  },
+  "Scanning disabled": {
+    "hi": "स्कैनिंग अक्षम"
+  },
+  "Scroll Down": {
+    "hi": "नीचे स्क्रॉल करें"
+  },
+  "Scroll Here": {
+    "hi": "यहाँ स्क्रॉल करें"
+  },
+  "Scroll Right": {
+    "hi": "दाएँ स्क्रॉल करें"
+  },
+  "Scroll Up": {
+    "hi": "ऊपर स्क्रॉल करें"
+  },
+  "Search Assemblies (Ctrl+K)": {
+    "hi": "असेंबली खोजें (Ctrl+K)"
+  },
+  "Search Pool Tags (Ctrl+K)": {
+    "hi": "पूल टैग खोजें (Ctrl+K)"
+  },
+  "Search Processes (Ctrl+K)": {
+    "hi": "प्रक्रियाएँ खोजें (Ctrl+K)"
+  },
+  "Search Windows (Ctrl+K)": {
+    "hi": "विंडो खोजें (Ctrl+K)"
+  },
+  "Search disabled": {
+    "hi": "खोज अक्षम"
+  },
+  "Search driver update": {
+    "hi": "ड्राइवर अपडेट खोजें"
+  },
+  "Searching memory strings...": {
+    "hi": "मेमोरी में स्ट्रिंग खोजी जा रही हैं..."
+  },
+  "Secure Boot Certificates": {
+    "hi": "सुरक्षित बूट प्रमाणपत्र"
+  },
+  "Segment Heap": {
+    "hi": "सेगमेंट हीप"
+  },
+  "Segment Heap (LFH)": {
+    "hi": "सेगमेंट हीप (LFH)"
+  },
+  "Segment Heap (Lookaside)": {
+    "hi": "सेगमेंट हीप (Lookaside)"
+  },
+  "Select Close to exit setup.": {
+    "hi": "सेटअप से बाहर निकलने के लिए «बंद करें» क्लिक करें।"
+  },
+  "Semaphore": {
+    "hi": "सेमाफोर"
+  },
+  "Send bytes": {
+    "hi": "भेजे गए बाइट"
+  },
+  "Send bytes delta": {
+    "hi": "भेजे गए बाइट Δ"
+  },
+  "Send bytes:": {
+    "hi": "भेजे गए बाइट:"
+  },
+  "Sends delta": {
+    "hi": "प्रेषण Δ"
+  },
+  "Session Properties": {
+    "hi": "सत्र गुण"
+  },
+  "Session grants": {
+    "hi": "सत्र अनुमतियाँ"
+  },
+  "Setting Editor": {
+    "hi": "सेटिंग संपादक"
+  },
+  "Shadow Stack": {
+    "hi": "शैडो स्टैक"
+  },
+  "Shadow stack": {
+    "hi": "शैडो स्टैक"
+  },
+  "Shadow stack...": {
+    "hi": "शैडो स्टैक..."
+  },
+  "Severity": {
+    "hi": "गंभीरता"
+  },
+  "Shadow stack (thread %lu)": {
+    "hi": "शैडो स्टैक (थ्रेड %lu)"
+  },
+  "Shareable WS": {
+    "hi": "साझा योग्य WS"
+  },
+  "Shared WS": {
+    "hi": "साझा WS"
+  },
+  "Shared commit": {
+    "hi": "साझा कमिट"
+  },
+  "Shared state directory:": {
+    "hi": "साझा स्थिति निर्देशिका:"
+  },
+  "Shared state key:": {
+    "hi": "साझा स्थिति कुंजी:"
+  },
+  "Show all-valid (no CFG) ranges": {
+    "hi": "सभी-मान्य रेंज दिखाएँ (CFG नहीं)"
+  },
+  "Shu&t down": {
+    "hi": "शट डाउन करें(&t)"
+  },
+  "Shu&t down (Critical)": {
+    "hi": "शट डाउन (क्रिटिकल)(&t)"
+  },
+  "Shu&t down (Native)": {
+    "hi": "शट डाउन (नेटिव)(&t)"
+  },
+  "Silo Terminate": {
+    "hi": "Silo समाप्ति"
+  },
+  "Skip .text section": {
+    "hi": ".text अनुभाग छोड़ें"
+  },
+  "Skip high entropy sections": {
+    "hi": "उच्च एंट्रोपी अनुभाग छोड़ें"
+  },
+  "Skip strings with numbers": {
+    "hi": "अंकों वाली स्ट्रिंग छोड़ें"
+  },
+  "Skip strings with symbols": {
+    "hi": "प्रतीकों वाली स्ट्रिंग छोड़ें"
+  },
+  "Sort &child processes": {
+    "hi": "चाइल्ड प्रक्रियाएँ क्रमबद्ध करें(&c)"
+  },
+  "Sort &root processes": {
+    "hi": "रूट प्रक्रियाएँ क्रमबद्ध करें(&r)"
+  },
+  "Stack address": {
+    "hi": "स्टैक पता"
+  },
+  "Standby": {
+    "hi": "स्टैंडबाय"
+  },
+  "Start program when setup exits": {
+    "hi": "सेटअप से बाहर निकलने पर प्रोग्राम चलाएँ"
+  },
+  "Start t&ype": {
+    "hi": "स्टार्टअप प्रकार(&y)"
+  },
+  "Start type": {
+    "hi": "स्टार्टअप प्रकार"
+  },
+  "Start type:": {
+    "hi": "स्टार्टअप प्रकार:"
+  },
+  "State": {
+    "hi": "स्थिति"
+  },
+  "String Search": {
+    "hi": "स्ट्रिंग खोज"
+  },
+  "String/Ordinal": {
+    "hi": "स्ट्रिंग/क्रमांक"
+  },
+  "Strings": {
+    "hi": "स्ट्रिंग"
+  },
+  "Strings...": {
+    "hi": "स्ट्रिंग..."
+  },
+  "Superseded": {
+    "hi": "प्रतिस्थापित"
+  },
+  "Symbol path:": {
+    "hi": "प्रतीक पथ:"
+  },
+  "System Informer Setup Wizard failed": {
+    "hi": "System Informer सेटअप विज़ार्ड विफल"
+  },
+  "System Informer has been uninstalled.": {
+    "hi": "System Informer अनइंस्टॉल हो गया है।"
+  },
+  "System calls delta": {
+    "hi": "सिस्टम कॉल Δ"
+  },
+  "shut down": {
+    "hi": "शट डाउन करें"
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nFirst target: %s\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "hi": "System Informer: क्या कनेक्टेड एजेंट को इस सत्र के शेष समय में इस कार्रवाई की अनुमति दें: %s?\n\nपहला लक्ष्य: %s\n\nअनुरोधकर्ता: %s\n\nकेवल तभी पुष्टि करें जब यह आपकी इच्छित कार्रवाई हो।"
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "hi": "System Informer: क्या कनेक्टेड एजेंट को इस सत्र के शेष समय में इस कार्रवाई की अनुमति दें: %s?\n\nअनुरोधकर्ता: %s\n\nकेवल तभी पुष्टि करें जब यह आपकी इच्छित कार्रवाई हो।"
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\n%s\n\nRequested by: %s\n\nThis request was made by an AI agent through System Informer. Confirm only if you intended it.": {
+    "hi": "System Informer: क्या कनेक्टेड एजेंट को इस कार्रवाई की अनुमति दें: %s%s%s?\n\n%s\n\nअनुरोधकर्ता: %s\n\nयह अनुरोध एक AI एजेंट ने System Informer के माध्यम से भेजा है। केवल तभी पुष्टि करें जब यह आपकी इच्छित कार्रवाई हो।"
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\nRequested by: %s\n\nThis sends the request off this machine to a service on the internet. Confirm only if you intended it.": {
+    "hi": "System Informer: क्या कनेक्टेड एजेंट को इस कार्रवाई की अनुमति दें: %s%s%s?\n\nअनुरोधकर्ता: %s\n\nयह अनुरोध इस कंप्यूटर से इंटरनेट पर किसी सेवा को भेजा जाएगा। केवल तभी पुष्टि करें जब यह आपकी इच्छित कार्रवाई हो।"
+  },
+  "Total bytes": {
+    "hi": "कुल बाइट"
+  },
+  "Total free": {
+    "hi": "कुल खाली"
+  },
+  "Total rate average": {
+    "hi": "औसत कुल दर"
+  },
+  "Total sectors": {
+    "hi": "कुल सेक्टर"
+  },
+  "UIAccess:": {
+    "hi": "UIAccess:"
+  },
+  "Unable to capture the thread shadow stack.": {
+    "hi": "थ्रेड का शैडो स्टैक कैप्चर करना विफल।"
+  },
+  "Unable to change service trigger information.": {
+    "hi": "सेवा ट्रिगर जानकारी बदलना विफल।"
+  },
+  "Unable to commit detours transaction.": {
+    "hi": "Detours ट्रांज़ैक्शन कमिट करना विफल।"
+  },
+  "Unable to create the search thread": {
+    "hi": "खोज थ्रेड बनाना विफल"
+  },
+  "Unable to disconnect the session": {
+    "hi": "सत्र डिस्कनेक्ट करना विफल"
+  },
+  "Unable to enumerate process handles": {
+    "hi": "प्रक्रिया हैंडल सूचीबद्ध करना विफल"
+  },
+  "Unable to enumerate the CFG bitmap.": {
+    "hi": "CFG बिटमैप सूचीबद्ध करना विफल।"
+  },
+  "Unable to hibernate the computer.": {
+    "hi": "कंप्यूटर हाइबरनेट करना विफल।"
+  },
+  "Unable to load the archive file": {
+    "hi": "आर्काइव फ़ाइल लोड करना विफल"
+  },
+  "Unable to load the pdb file": {
+    "hi": "PDB फ़ाइल लोड करना विफल"
+  },
+  "Unable to load the settings file.": {
+    "hi": "सेटिंग फ़ाइल लोड करना विफल।"
+  },
+  "Unable to load the stack.": {
+    "hi": "स्टैक लोड करना विफल।"
+  },
+  "Unable to locate routines.": {
+    "hi": "रूटीन खोजना विफल।"
+  },
+  "Unable to log off the computer.": {
+    "hi": "कंप्यूटर से लॉगऑफ़ करना विफल।"
+  },
+  "Unable to logoff the session": {
+    "hi": "सत्र लॉगऑफ़ करना विफल"
+  },
+  "Unable to open the semaphore": {
+    "hi": "सेमाफोर खोलना विफल"
+  },
+  "Unable to open the thread": {
+    "hi": "थ्रेड खोलना विफल"
+  },
+  "Unable to open the thread.": {
+    "hi": "थ्रेड खोलना विफल।"
+  },
+  "Unable to open the timer": {
+    "hi": "टाइमर खोलना विफल"
+  },
+  "Unable to query pagefile information.": {
+    "hi": "पेजफ़ाइल जानकारी प्राप्त करना विफल."
+  },
+  "Unable to query process affinity.": {
+    "hi": "प्रक्रिया CPU एफ़िनिटी प्राप्त करना विफल."
+  },
+  "Unable to query the current affinity.": {
+    "hi": "वर्तमान CPU एफ़िनिटी प्राप्त करना विफल."
+  },
+  "Unable to read memory": {
+    "hi": "मेमोरी पढ़ना विफल"
+  },
+  "Unable to read the mapped image.": {
+    "hi": "मैप की गई इमेज पढ़ना विफल।"
+  },
+  "Unable to refresh the stack.": {
+    "hi": "स्टैक ताज़ा करना विफल।"
+  },
+  "Unable to remove the reparse point.": {
+    "hi": "रीपार्स पॉइंट हटाना विफल।"
+  },
+  "Unable to save resource.": {
+    "hi": "संसाधन सहेजना विफल।"
+  },
+  "Unable to save the live kernel dump.": {
+    "hi": "लाइव कर्नेल डंप सहेजना विफल।"
+  },
+  "Unable to shutdown WSL instances.": {
+    "hi": "WSL इंस्टेंस शट डाउन करना विफल।"
+  },
+  "Unable to terminate the job": {
+    "hi": "जॉब ऑब्जेक्ट समाप्त करना विफल"
+  },
+  "Unable to unload the module": {
+    "hi": "मॉड्यूल अनलोड करना विफल"
+  },
+  "Unable to write memory": {
+    "hi": "मेमोरी में लिखना विफल"
+  },
+  "Undo": {
+    "hi": "पूर्ववत करें"
+  },
+  "Unicast": {
+    "hi": "यूनिकास्ट"
+  },
+  "Uninstall complete.": {
+    "hi": "अनइंस्टॉल पूरा हुआ।"
+  },
+  "Uninstall failed with an error.": {
+    "hi": "त्रुटि के कारण अनइंस्टॉल विफल।"
+  },
+  "Uninstall failed.": {
+    "hi": "अनइंस्टॉल विफल।"
+  },
+  "Uninstalling": {
+    "hi": "अनइंस्टॉल हो रहा है"
+  },
+  "Uninstalling System Informer...": {
+    "hi": "System Informer अनइंस्टॉल हो रहा है..."
+  },
+  "Unloaded Modules": {
+    "hi": "अनलोड किए गए मॉड्यूल"
+  },
+  "Unsigned": {
+    "hi": "अहस्ताक्षरित"
+  },
+  "Untrusted": {
+    "hi": "अविश्वसनीय"
+  },
+  "Unwind": {
+    "hi": "स्टैक अनवाइंड"
+  },
+  "Update and shut down": {
+    "hi": "अपडेट करके शट डाउन करें"
+  },
+  "Uptime": {
+    "hi": "अपटाइम"
+  },
+  "Verified signer": {
+    "hi": "सत्यापित हस्ताक्षरकर्ता"
+  },
+  "Thread Context": {
+    "hi": "थ्रेड कॉन्टेक्स्ट"
+  },
+  "Thread Exit": {
+    "hi": "थ्रेड समाप्ति"
+  },
+  "Thread Stack Scan": {
+    "hi": "थ्रेड स्टैक स्कैन"
+  },
+  "Thread local storage": {
+    "hi": "थ्रेड स्थानीय संग्रहण"
+  },
+  "Thumbprint": {
+    "hi": "थंबप्रिंट"
+  },
+  "Time Stamp": {
+    "hi": "टाइमस्टैम्प"
+  },
+  "Time stamp": {
+    "hi": "टाइमस्टैम्प"
+  },
+  "Timeout": {
+    "hi": "टाइमआउट"
+  },
+  "Timeout (s):": {
+    "hi": "टाइमआउट (s):"
+  },
+  "Toggle elevation": {
+    "hi": "विशेषाधिकार उन्नयन टॉगल करें"
+  },
+  "Volume creation time": {
+    "hi": "वॉल्यूम निर्माण समय"
+  },
+  "Volume file system": {
+    "hi": "वॉल्यूम फ़ाइल सिस्टम"
+  },
+  "Volume partition identifier(s)": {
+    "hi": "वॉल्यूम पार्टीशन पहचानकर्ता"
+  },
+  "Volume serial number": {
+    "hi": "वॉल्यूम सीरियल नंबर"
+  },
+  "Volume trim bytes": {
+    "hi": "वॉल्यूम TRIM बाइट"
+  },
+  "Volume trim count": {
+    "hi": "वॉल्यूम TRIM संख्या"
+  },
+  "Volume trim skipped bytes": {
+    "hi": "वॉल्यूम TRIM छोड़े गए बाइट"
+  },
+  "Volume trim skipped count": {
+    "hi": "वॉल्यूम TRIM छोड़ने की संख्या"
+  },
+  "Volume trim time": {
+    "hi": "वॉल्यूम TRIM समय"
+  },
+  "Volume unique identifier": {
+    "hi": "वॉल्यूम अद्वितीय पहचानकर्ता"
+  },
+  "Volume(s)": {
+    "hi": "वॉल्यूम"
+  },
+  "WMI Root Namespace": {
+    "hi": "WMI रूट नेमस्पेस"
+  },
+  "WS Watch": {
+    "hi": "वर्किंग सेट निगरानी"
+  },
+  "WS watch is enabled.": {
+    "hi": "वर्किंग सेट निगरानी सक्षम है।"
+  },
+  "Wait Chain Traversal": {
+    "hi": "प्रतीक्षा शृंखला ट्रैवर्सल"
+  },
+  "Waiting exclusive count": {
+    "hi": "एक्सक्लूसिव प्रतीक्षारत संख्या"
+  },
+  "Waiting shared count": {
+    "hi": "साझा प्रतीक्षारत संख्या"
+  },
+  "Welcome to the System Informer Setup Wizard": {
+    "hi": "System Informer सेटअप विज़ार्ड में आपका स्वागत है"
+  },
+  "Welcome to the System Informer Uninstall Wizard": {
+    "hi": "System Informer अनइंस्टॉल विज़ार्ड में आपका स्वागत है"
+  },
+  "Windows Defender Offline Scan": {
+    "hi": "Windows Defender ऑफ़लाइन स्कैन"
+  },
+  "With AVX state context registers": {
+    "hi": "AVX स्थिति कॉन्टेक्स्ट रजिस्टर शामिल करें"
+  },
+  "With full auxiliary state": {
+    "hi": "पूर्ण सहायक स्थिति शामिल करें"
+  },
+  "With full memory": {
+    "hi": "पूरी मेमोरी शामिल करें"
+  },
+  "With handle data": {
+    "hi": "हैंडल डेटा शामिल करें"
+  },
+  "With indirectly referenced memory": {
+    "hi": "अप्रत्यक्ष संदर्भित मेमोरी शामिल करें"
+  },
+  "With private read-write memory": {
+    "hi": "निजी पढ़ने-लिखने योग्य मेमोरी शामिल करें"
+  },
+  "With private write-copy memory": {
+    "hi": "निजी कॉपी-ऑन-राइट मेमोरी शामिल करें"
+  },
+  "With process and thread data": {
+    "hi": "प्रक्रिया और थ्रेड डेटा शामिल करें"
+  },
+  "With thread info": {
+    "hi": "थ्रेड जानकारी शामिल करें"
+  },
+  "With unloaded modules": {
+    "hi": "अनलोड किए गए मॉड्यूल शामिल करें"
+  },
+  "Without auxiliary state": {
+    "hi": "सहायक स्थिति के बिना"
+  },
+  "Worker Factory": {
+    "hi": "वर्कर थ्रेड फ़ैक्टरी"
+  },
+  "Worker thread context: Unknown": {
+    "hi": "वर्कर थ्रेड कॉन्टेक्स्ट: अज्ञात"
+  },
+  "Worker thread start: Unknown": {
+    "hi": "वर्कर थ्रेड प्रारंभ: अज्ञात"
+  },
+  "Write bytes": {
+    "hi": "लिखे गए बाइट"
+  },
+  "Write bytes delta": {
+    "hi": "लिखे गए बाइट Δ"
+  },
+  "Write bytes:": {
+    "hi": "लिखे गए बाइट:"
+  },
+  "Write rate average": {
+    "hi": "औसत लिखने की दर"
+  },
+  "Writes delta": {
+    "hi": "लेखन Δ"
+  },
+  "critical handle(s)": {
+    "hi": "क्रिटिकल हैंडल"
+  },
+  "critical process handle(s)": {
+    "hi": "क्रिटिकल प्रक्रिया के हैंडल"
+  },
+  "critical status on the thread": {
+    "hi": "थ्रेड की क्रिटिकल स्थिति"
+  },
+  "milliseconds": {
+    "hi": "मिलीसेकंड"
+  },
+  "the job": {
+    "hi": "जॉब ऑब्जेक्ट"
+  },
+  "the repase point": {
+    "hi": "रीपार्स पॉइंट"
+  },
+  "the selected handle": {
+    "hi": "चयनित हैंडल"
+  },
+  "the selected handles": {
+    "hi": "चयनित हैंडल"
+  },
+  "the window property": {
+    "hi": "विंडो प्रॉपर्टी"
+  },
+  ".NET Core %lu.%lu.%lu.%lu": {
+    "hi": ".NET Core %lu.%lu.%lu.%lu"
+  },
+  ".NET Framework %lu.%lu.%lu.%lu": {
+    "hi": ".NET Framework %lu.%lu.%lu.%lu"
+  },
+  "Add privilege": {
+    "hi": "विशेषाधिकार जोड़ें"
+  },
+  "CFG export suppression": {
+    "hi": "CFG एक्सपोर्ट सप्रेशन"
+  },
+  "CPU history": {
+    "hi": "CPU उपयोग इतिहास"
+  },
+  "Characteristics": {
+    "hi": "विशेषताएँ"
+  },
+  "Column Set Name": {
+    "hi": "स्तंभ सेट नाम"
+  },
+  "Connect to session": {
+    "hi": "सत्र से कनेक्ट करें"
+  },
+  "Country": {
+    "hi": "देश"
+  },
+  "Desktop Windows": {
+    "hi": "डेस्कटॉप विंडो"
+  },
+  "Display windows for the following desktop:": {
+    "hi": "इस डेस्कटॉप की विंडो दिखाएँ:"
+  },
+  "Edit entry": {
+    "hi": "प्रविष्टि संपादित करें"
+  },
+  "Edit the value:": {
+    "hi": "मान संपादित करें:"
+  },
+  "Enter a custom integrity level:": {
+    "hi": "कस्टम अखंडता स्तर दर्ज करें:"
+  },
+  "Enter a name for this column set:": {
+    "hi": "इस स्तंभ सेट का नाम दर्ज करें:"
+  },
+  "Enter an address:": {
+    "hi": "पता दर्ज करें:"
+  },
+  "Enter an offset:": {
+    "hi": "ऑफ़सेट दर्ज करें:"
+  },
+  "Enter new Window DPI:": {
+    "hi": "विंडो का नया DPI दर्ज करें:"
+  },
+  "Enter the filter pattern:": {
+    "hi": "फ़िल्टर पैटर्न दर्ज करें:"
+  },
+  "Enter the new value:": {
+    "hi": "नया मान दर्ज करें:"
+  },
+  "Forwarded name": {
+    "hi": "फ़ॉरवर्ड किया गया नाम"
+  },
+  "Go to Offset": {
+    "hi": "ऑफ़सेट पर जाएँ"
+  },
+  "Hint": {
+    "hi": "संकेत"
+  },
+  "I/O history": {
+    "hi": "I/O इतिहास"
+  },
+  "Integrity Level": {
+    "hi": "अखंडता स्तर"
+  },
+  "New entry": {
+    "hi": "नई प्रविष्टि"
+  },
+  "Ordinal": {
+    "hi": "क्रमांक"
+  },
+  "Ordinal name": {
+    "hi": "क्रमांक नाम"
+  },
+  "Ping the Hostname or IP Address": {
+    "hi": "होस्टनाम या IP पते को पिंग करें"
+  },
+  "Private bytes history": {
+    "hi": "निजी बाइट इतिहास"
+  },
+  "RAW (end)": {
+    "hi": "RAW (अंत)"
+  },
+  "RAW (size)": {
+    "hi": "RAW (आकार)"
+  },
+  "RAW (start)": {
+    "hi": "RAW (प्रारंभ)"
+  },
+  "RVA (size)": {
+    "hi": "RVA (आकार)"
+  },
+  "Read/Write Address": {
+    "hi": "पते पर पढ़ें/लिखें"
+  },
+  "Select a privilege to add:": {
+    "hi": "जोड़ने के लिए विशेषाधिकार चुनें:"
+  },
+  "Slack space": {
+    "hi": "अप्रयुक्त स्थान"
+  },
+  "String": {
+    "hi": "स्ट्रिंग"
+  },
+  "Symbol name": {
+    "hi": "प्रतीक नाम"
+  },
+  "System Idle Process": {
+    "hi": "सिस्टम आइडल प्रक्रिया"
+  },
+  "Timeline": {
+    "hi": "समयरेखा"
+  },
+  "Tracert the Hostname or IP Address": {
+    "hi": "होस्टनाम या IP पते का मार्ग ट्रेस करें"
+  },
+  "Undecorated name": {
+    "hi": "बिना सजावट का नाम"
+  },
+  "Whois the Hostname or IP Address": {
+    "hi": "होस्टनाम या IP पते का Whois देखें"
+  },
+  "You can use an IPv4 or IPv6 address as the target or a fully qualified domain name (FQDN) or a website URL as the target.": {
+    "hi": "लक्ष्य के रूप में IPv4 या IPv6 पता, पूर्ण डोमेन नाम (FQDN) या वेबसाइट URL उपयोग कर सकते हैं।"
+  },
+  "Thanks to:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Contributors</a> - thank you for your additions!\n    Donors - thank you for your support!\n\nSystem Informer uses the following components:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> by Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> by Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> by Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> by Michael Clark\n    MD5 code by Jouni Malinen\n    SHA1 code by Filip Navara, based on code by Steve Reid\n": {
+    "hi": "आभार:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">योगदानकर्ता</a> — आपके योगदान के लिए धन्यवाद!\n    दाता — समर्थन के लिए धन्यवाद!\n\nSystem Informer इन घटकों का उपयोग करता है:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> by Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> by Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> by Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> by Michael Clark\n    MD5 code by Jouni Malinen\n    SHA1 code by Filip Navara, based on code by Steve Reid\n"
+  },
+  "Possible values:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nModifiers:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n": {
+    "hi": "संभावित मान:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nसंशोधक:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n"
+  },
+  "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s": {
+    "hi": "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s"
+  },
+  "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu": {
+    "hi": "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu"
+  },
+  "accept: application/json": {
+    "hi": "accept: application/json"
+  },
+  "Winsider Seminars & Solutions Inc.": {
+    "hi": "Winsider Seminars & Solutions Inc."
+  },
+  "Copyright (c) Winsider Seminars && Solutions, Inc.": {
+    "hi": "Copyright (c) Winsider Seminars && Solutions, Inc."
+  },
+  "False": {
+    "hi": "असत्य"
+  },
+  "No.": {
+    "hi": "क्रमांक"
+  },
+  "Release": {
+    "hi": "मुक्त करें"
+  },
+  "Resuming a process tree will cause the process and its descendants to be resumed.": {
+    "hi": "प्रक्रिया ट्री फिर चलाने पर प्रक्रिया और उसकी सभी वंशज प्रक्रियाएँ फिर चलेंगी।"
+  },
+  "Setup has finished installing System Informer on your computer. The application may be launched by selecting the installed shortcuts.": {
+    "hi": "System Informer स्थापित हो गया है। बनाए गए शॉर्टकट से अनुप्रयोग चला सकते हैं।"
+  },
+  "Setup is currently in progress. Cancelling now may leave System Informer partially installed or updated.\r\n\r\nAre you sure you want to cancel?": {
+    "hi": "सेटअप जारी है। अभी रद्द करने से System Informer का स्थापना या अपडेट अधूरा रह सकता है।\r\n\r\nक्या रद्द करें?"
+  },
+  "Terminating a job will terminate all processes assigned to it.": {
+    "hi": "जॉब ऑब्जेक्ट समाप्त करने से उसे आवंटित सभी प्रक्रियाएँ समाप्त हो जाएँगी।"
+  },
+  "The repase point will be permanently deleted.": {
+    "hi": "रीपार्स पॉइंट स्थायी रूप से हटा दिया जाएगा।"
+  },
+  "True": {
+    "hi": "सत्य"
+  },
+  "Working set watch allows you to monitor page faults that occur in a process. You must enable WS watch for the process to start the monitoring. Once WS watch is enabled, it cannot be disabled.": {
+    "hi": "वर्किंग सेट निगरानी से प्रक्रिया में होने वाले पेज फ़ॉल्ट देख सकते हैं। शुरू करने के लिए प्रक्रिया की WS निगरानी सक्षम करें। एक बार सक्षम होने पर इसे अक्षम नहीं किया जा सकता।"
+  },
+  "algorithm %lu, RSA %lu-bit (exponent %lu bytes, modulus %lu bytes)": {
+    "hi": "एल्गोरिथ्म %lu, RSA %lu बिट (घातांक %lu बाइट, मापांक %lu बाइट)"
+  },
+  "false": {
+    "hi": "असत्य"
+  },
+  "true": {
+    "hi": "सत्य"
+  },
+  "•  SHA-256 hashes of scanned images, for reputation lookup": {
+    "hi": "•  प्रतिष्ठा जाँच के लिए स्कैन की गई इमेज के SHA-256 हैश"
+  },
+  "🪟 WinDbg (Preview)\n%s": {
+    "hi": "🪟 WinDbg (Preview)\n%s"
+  },
+  "%u h %u m %u s ago": {
+    "hi": "%u घं %u मि %u से पहले"
+  },
+  "%u h %u m ago": {
+    "hi": "%u घं %u मि पहले"
+  },
+  "%u h %u s ago": {
+    "hi": "%u घं %u से पहले"
+  },
+  "%u h ago": {
+    "hi": "%u घं पहले"
+  },
+  "%u m %u s ago": {
+    "hi": "%u मि %u से पहले"
+  },
+  "%u m ago": {
+    "hi": "%u मि पहले"
+  },
+  "%u s ago": {
+    "hi": "%u से पहले"
+  },
+  "ProdID SHA-256 (PE Viewer)": {
+    "hi": "ProdID SHA-256 (PE Viewer)"
+  },
+  "ProdID count SHA-256 (PE Viewer)": {
+    "hi": "ProdID count SHA-256 (PE Viewer)"
+  },
+  "ProdID version SHA-256 (PE Viewer)": {
+    "hi": "ProdID version SHA-256 (PE Viewer)"
+  },
+  "ProdID version count SHA-256 (PE Viewer)": {
+    "hi": "ProdID version count SHA-256 (PE Viewer)"
+  },
+  "Rich header MD5 (deobfuscated)": {
+    "hi": "Rich हेडर का MD5 (ऑबफ़स्केशन हटाने के बाद)"
+  },
+  "Rich header MD5 (obfuscated)": {
+    "hi": "Rich हेडर का MD5 (ऑबफ़स्केट किया गया)"
+  },
+  "Rich header SHA-1 (deobfuscated)": {
+    "hi": "Rich हेडर का SHA-1 (ऑबफ़स्केशन हटाने के बाद)"
+  },
+  "Rich header SHA-1 (obfuscated)": {
+    "hi": "Rich हेडर का SHA-1 (ऑबफ़स्केट किया गया)"
+  },
+  "Sorted ProdID SHA-256 (PE Viewer)": {
+    "hi": "Sorted ProdID SHA-256 (PE Viewer)"
+  },
+  "Sorted ProdID count SHA-256 (PE Viewer)": {
+    "hi": "Sorted ProdID count SHA-256 (PE Viewer)"
+  },
+  "Sorted ProdID version SHA-256 (PE Viewer)": {
+    "hi": "Sorted ProdID version SHA-256 (PE Viewer)"
+  },
+  "Sorted ProdID version count SHA-256 (PE Viewer)": {
+    "hi": "Sorted ProdID version count SHA-256 (PE Viewer)"
+  },
+  "Enable Services submenu for processes": {
+    "hi": "प्रक्रियाओं के लिए सेवा उपमेनू सक्षम करें"
+  },
+  "Group processes by application (show group totals)": {
+    "hi": "प्रक्रियाएँ अनुप्रयोग के अनुसार समूहित करें (समूह के कुल दिखाएँ)"
+  },
+  "Highlight alert by thread ID": {
+    "hi": "थ्रेड ID के अनुसार अलर्ट हाइलाइट करें"
+  },
+  "Image base: 0x%I64x\r\nImage length: 0x%I64x\r\nLink-time address: 0x%I64x\r\nDevice path length: %I64u bytes": {
+    "hi": "इमेज का आधार पता: 0x%I64x\r\nइमेज की लंबाई: 0x%I64x\r\nलिंक करते समय का पता: 0x%I64x\r\nडिवाइस पथ की लंबाई: %I64u बाइट"
+  },
+  "Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "hi": "नोट: रीयलटाइम प्राथमिकता के लिए उपयोगकर्ता के पास SeIncreaseBasePriorityPrivilege विशेषाधिकार होना या प्रक्रिया का व्यवस्थापक के रूप में चलना आवश्यक है।"
+  },
+  "Processes highlighted red are hidden while those highlighted grey have terminated.": {
+    "hi": "लाल हाइलाइट वाली प्रक्रियाएँ छिपी हैं; धूसर हाइलाइट वाली प्रक्रियाएँ समाप्त हो चुकी हैं।"
+  },
+  "Processing thread ": {
+    "hi": "थ्रेड प्रोसेसिंग "
+  },
+  "Removing privileges may reduce the functionality of the process, and is permanent for the lifetime of the process.": {
+    "hi": "विशेषाधिकार हटाने से प्रक्रिया की कार्यक्षमता घट सकती है। हटाए गए विशेषाधिकार उस प्रक्रिया के जीवनकाल में वापस नहीं मिल सकते।"
+  },
+  "Select the default process page priority.": {
+    "hi": "डिफ़ॉल्ट प्रक्रिया मेमोरी पेज प्राथमिकता चुनें।"
+  },
+  "Select the default process priority.": {
+    "hi": "डिफ़ॉल्ट प्रक्रिया प्राथमिकता चुनें।"
+  },
+  "Select the process activity moderation throttling state.": {
+    "hi": "प्रक्रिया गतिविधि नियंत्रण की थ्रॉटलिंग स्थिति चुनें।"
+  },
+  "Show commit charge instead of physical memory in summary view": {
+    "hi": "सारांश में भौतिक मेमोरी के बजाय कमिट मेमोरी दिखाएँ"
+  },
+  "Suspending a process tree will cause the process and its descendants to be suspended.": {
+    "hi": "प्रक्रिया ट्री निलंबित करने से प्रक्रिया और उसकी सभी वंशज प्रक्रियाएँ निलंबित हो जाएँगी।"
+  },
+  "Terminating a process tree will cause the process and its descendants to be terminated.": {
+    "hi": "प्रक्रिया ट्री समाप्त करने से प्रक्रिया और उसकी सभी वंशज प्रक्रियाएँ समाप्त हो जाएँगी।"
+  },
+  "The IO priority will be applied by Windows even when System Informer isn't currently running. Note: High IO priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "hi": "System Informer के न चलने पर भी Windows यह I/O प्राथमिकता लागू करेगा। नोट: उच्च I/O प्राथमिकता के लिए उपयोगकर्ता के पास SeIncreaseBasePriorityPrivilege विशेषाधिकार होना या प्रक्रिया का व्यवस्थापक के रूप में चलना आवश्यक है।"
+  },
+  "The process is in a job, but opening one has no user-mode route: it comes from the System Informer driver, which is not available to this instance (access level: %s).": {
+    "hi": "प्रक्रिया एक जॉब में है, लेकिन उसे उपयोगकर्ता मोड से खोलने का तरीका नहीं है। इसके लिए System Informer ड्राइवर चाहिए, जो इस इंस्टेंस को उपलब्ध नहीं है (एक्सेस स्तर: %s)।"
+  },
+  "The process priority will be applied by Windows even when System Informer isn't currently running. Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "hi": "System Informer के न चलने पर भी Windows यह प्रक्रिया प्राथमिकता लागू करेगा। नोट: रीयलटाइम प्राथमिकता के लिए उपयोगकर्ता के पास SeIncreaseBasePriorityPrivilege विशेषाधिकार होना या प्रक्रिया का व्यवस्थापक के रूप में चलना आवश्यक है।"
+  },
+  "The process will be restarted with the same command line, working directory and privileges.": {
+    "hi": "प्रक्रिया उसी कमांड लाइन, कार्य निर्देशिका और विशेषाधिकारों के साथ पुनरारंभ होगी।"
+  },
+  "There are no threads to display.": {
+    "hi": "दिखाने के लिए कोई थ्रेड नहीं है।"
+  },
+  "Thread Create": {
+    "hi": "थ्रेड निर्माण"
+  },
+  "Thread Execute": {
+    "hi": "थ्रेड निष्पादन"
+  },
+  "Unable to add the process to the job": {
+    "hi": "प्रक्रिया को जॉब ऑब्जेक्ट में जोड़ना विफल"
+  },
+  "Unable to change the thread critical status.": {
+    "hi": "थ्रेड की क्रिटिकल स्थिति बदलना विफल।"
+  },
+  "Unable to empty the memory list.": {
+    "hi": "मेमोरी सूची खाली करना विफल।"
+  },
+  "Unable to open the process": {
+    "hi": "प्रक्रिया खोलना विफल"
+  },
+  "Unable to open the process.": {
+    "hi": "प्रक्रिया खोलना विफल।"
+  },
+  "Unable to query memory information:\n%s": {
+    "hi": "मेमोरी जानकारी प्राप्त करना विफल:\n%s"
+  },
+  "Unable to query process boost.": {
+    "hi": "प्रक्रिया प्राथमिकता बूस्ट प्राप्त करना विफल."
+  },
+  "Unable to query process efficiency mode.": {
+    "hi": "प्रक्रिया दक्षता मोड प्राप्त करना विफल."
+  },
+  "Unable to query the process.": {
+    "hi": "प्रक्रिया प्राप्त करना विफल."
+  },
+  "Unable to query the thread context.": {
+    "hi": "थ्रेड कॉन्टेक्स्ट प्राप्त करना विफल."
+  },
+  "With full memory info": {
+    "hi": "पूरी मेमोरी जानकारी शामिल करें"
+  },
+  "critical status on the process": {
+    "hi": "प्रक्रिया की क्रिटिकल स्थिति"
+  },
+  "the selected process(es)": {
+    "hi": "चयनित प्रक्रियाएँ"
+  },
+  "A license key and account number are required to download GeoLite database updates and either the key or number are not configured.\n\nGeoLite license keys and accounts are free. If you're unsure how to create keys then please review the documentation here: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nOnce you've created the key you can copy/paste the text into the Options window > NetworkTools settings and System Informer can start downloading GeoLite database updates.\n\nSpecial thanks to MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) for continuing free GeoLite services <3": {
+    "hi": "GeoLite डेटाबेस अपडेट डाउनलोड करने के लिए लाइसेंस कुंजी और खाता नंबर आवश्यक हैं, लेकिन इनमें से कोई मान कॉन्फ़िगर नहीं है।\n\nGeoLite लाइसेंस कुंजियाँ और खाते मुफ़्त हैं। कुंजी बनाने के निर्देश: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nकुंजी बनाने के बाद उसे विकल्प विंडो > NetworkTools सेटिंग में कॉपी और पेस्ट करें। इसके बाद System Informer GeoLite डेटाबेस अपडेट डाउनलोड कर सकेगा।\n\nविशेष धन्यवाद: MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) मुफ़्त GeoLite सेवाएँ जारी रखने के लिए <3"
+  },
+  "Later requests to %s are confirmed by the connected client instead of by System Informer, which cannot check how the client presents them.": {
+    "hi": "आगे %s के अनुरोधों की पुष्टि System Informer के बजाय कनेक्टेड क्लाइंट करेगा। System Informer जाँच नहीं सकता कि क्लाइंट उन्हें कैसे दिखाता है।"
+  },
+  "Unable to query handle information:\n%s": {
+    "hi": "हैंडल जानकारी प्राप्त करना विफल:\n%s"
+  },
+  "The selected installation directory already contains files and data. If you continue this directory and files will be deleted.\r\n\r\nDo you want to change the directory?": {
+    "hi": "चयनित स्थापना निर्देशिका में पहले से फ़ाइलें और डेटा हैं। जारी रखने पर यह निर्देशिका और फ़ाइलें मिट जाएँगी।\r\n\r\nनिर्देशिका बदलें?"
+  },
+  "This will install System Informer on your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "hi": "System Informer आपके कंप्यूटर पर स्थापित होगा। System Informer सिस्टम संसाधनों की निगरानी, सॉफ्टवेयर डिबगिंग और मैलवेयर पहचान में सहायता करता है।"
+  },
+  "This will uninstall System Informer from your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "hi": "System Informer आपके कंप्यूटर से अनइंस्टॉल होगा। System Informer सिस्टम संसाधनों की निगरानी, सॉफ्टवेयर डिबगिंग और मैलवेयर पहचान में सहायता करता है।"
+  },
+  "Unable to retrieve unload event trace information.": {
+    "hi": "मॉड्यूल अनलोड इवेंट ट्रेस जानकारी प्राप्त करना विफल।"
+  },
+  "change the execution required state": {
+    "hi": "निष्पादन आवश्यक स्थिति बदलें"
+  },
+  "•  Files unknown to Hybrid-Analysis are uploaded for full analysis": {
+    "hi": "•  Hybrid-Analysis को अज्ञात फ़ाइलें पूर्ण विश्लेषण के लिए अपलोड की जाती हैं"
+  },
+  "an MCP client that did not identify itself": {
+    "hi": "अपनी पहचान न बताने वाला MCP क्लाइंट"
+  },
+  "an unidentified client": {
+    "hi": "अज्ञात क्लाइंट"
+  },
+  "Activity moderation": {
+    "hi": "गतिविधि नियंत्रण"
+  },
+  "Enable cycle-based CPU usage": {
+    "hi": "साइकल आधारित CPU उपयोग सक्षम करें"
+  },
+  "Enable fixed graph scaling (experimental)": {
+    "hi": "निश्चित ग्राफ़ पैमाना सक्षम करें (प्रायोगिक)"
+  },
+  "Enable persistent layout": {
+    "hi": "लेआउट सहेजना सक्षम करें"
+  },
+  "Enable start as admin (experimental)": {
+    "hi": "व्यवस्थापक के रूप में प्रारंभ सक्षम करें (प्रायोगिक)"
+  },
+  "File reads": {
+    "hi": "फ़ाइल पठन"
+  },
+  "File trim count": {
+    "hi": "फ़ाइल TRIM संख्या"
+  },
+  "File writes": {
+    "hi": "फ़ाइल लेखन"
+  },
+  "I/O writes": {
+    "hi": "I/O लेखन"
+  },
+  "Signature check failed. Click Retry to download the channel again.": {
+    "hi": "हस्ताक्षर जाँच विफल हुई। चैनल फिर डाउनलोड करने के लिए «फिर प्रयास करें» क्लिक करें।"
+  },
+  "Time &critical": {
+    "hi": "समय-क्रिटिकल(&c)"
+  },
+  "Time critical": {
+    "hi": "समय-क्रिटिकल"
+  },
+  "The page priority will be applied by Windows even when System Informer isn't currently running.": {
+    "hi": "System Informer के न चलने पर भी Windows यह पेज प्राथमिकता लागू करेगा।"
+  },
+  "Disposition: ": {
+    "hi": "खोलने का परिणाम: "
+  },
+  "Disposition: Created": {
+    "hi": "खोलने का परिणाम: बनाया गया"
+  },
+  "Disposition: Opened": {
+    "hi": "खोलने का परिणाम: खोला गया"
+  },
+  "Extended character set": {
+    "hi": "विस्तृत वर्ण सेट"
+  },
+  "Failed logon attempts since": {
+    "hi": "इस समय से विफल लॉगऑन प्रयास"
+  },
+  "Flush heaps": {
+    "hi": "हीप फ़्लश करें"
+  },
+  "OpFlags: 0x": {
+    "hi": "OpFlags: 0x"
+  },
+  "Unable to preview CLR table rows because CLR metadata is unavailable.": {
+    "hi": "CLR मेटाडेटा उपलब्ध नहीं होने के कारण तालिका पंक्तियों का पूर्वावलोकन विफल।"
+  },
+  "- Process Hacker was renamed System Informer.\n- Process Hacker does not support Windows 10 or 11.\n- Process Hacker will not be updated.\n- Process Hacker will not be uninstalled.\n\nThis update will now install System Informer.\n\nPlease remember to uninstall Process Hacker. Thanks <3": {
+    "hi": "- Process Hacker का नाम बदलकर System Informer कर दिया गया है।\n- Process Hacker Windows 10 या 11 का समर्थन नहीं करता।\n- Process Hacker अपडेट नहीं किया जाएगा।\n- Process Hacker स्वतः अनइंस्टॉल नहीं होगा।\n\nयह अपडेट System Informer स्थापित करेगा।\n\nProcess Hacker अनइंस्टॉल करना न भूलें। धन्यवाद <3"
+  },
+  "Note: FPS monitoring requires either administrative privileges or the current user a member of the \"Performance Log Users\" group.": {
+    "hi": "नोट: FPS निगरानी के लिए व्यवस्थापक विशेषाधिकार या वर्तमान उपयोगकर्ता का \"Performance Log Users\" समूह का सदस्य होना आवश्यक है।"
+  },
+  "Setting handle attributes requires a connection to the kernel driver.": {
+    "hi": "हैंडल एट्रिब्यूट निर्धारित करने के लिए कर्नेल ड्राइवर से कनेक्शन आवश्यक है।"
+  },
+  "&Disable all": {
+    "hi": "सभी अक्षम करें(&D)"
+  },
+  "&Edit columns…": {
+    "hi": "स्तंभ संपादित करें…(&E)"
+  },
+  "Disable all": {
+    "hi": "सभी अक्षम करें"
+  },
+  "Choose Columns": {
+    "hi": "स्तंभ चुनें"
+  },
+  "Choose columns...": {
+    "hi": "स्तंभ चुनें..."
+  },
+  "Hide column": {
+    "hi": "स्तंभ छिपाएँ"
+  },
+  "Hide parameters": {
+    "hi": "पैरामीटर छिपाएँ"
+  },
+  "Loa&d column set": {
+    "hi": "स्तंभ सेट लोड करें(&d)"
+  },
+  "Allow sandboxed clients (AppContainer or low integrity)": {
+    "hi": "सैंडबॉक्स क्लाइंट की अनुमति दें (AppContainer या निम्न अखंडता)"
+  },
+  "Hide code": {
+    "hi": "कोड छिपाएँ"
+  },
+  "&Connect": {
+    "hi": "कनेक्ट करें(&C)"
+  },
+  "&Inherit": {
+    "hi": "इनहेरिट करें(&I)"
+  },
+  "&Inspect": {
+    "hi": "निरीक्षण करें(&I)"
+  },
+  "&Inspect\bEnter": {
+    "hi": "निरीक्षण करें(&I)\bEnter"
+  },
+  "&Sleep": {
+    "hi": "स्लीप करें(&S)"
+  },
+  "&Window": {
+    "hi": "विंडो(&W)"
+  },
+  "Connected": {
+    "hi": "कनेक्टेड"
+  },
+  "Inherit": {
+    "hi": "इनहेरिट करें"
+  },
+  "Inspect": {
+    "hi": "निरीक्षण करें"
+  },
+  "Window": {
+    "hi": "विंडो"
+  },
+  "\nLauncher: %s (self-reported)": {
+    "hi": "\nलॉन्चर: %s (स्वयं बताया गया)"
+  },
+  "\nObject: ": {
+    "hi": "\nऑब्जेक्ट: "
+  },
+  " (Antimalware)": {
+    "hi": " (मैलवेयर सुरक्षा)"
+  },
+  " bits)": {
+    "hi": " बिट)"
+  },
+  " load": {
+    "hi": " लोड"
+  },
+  "&Hide waiting connections": {
+    "hi": "प्रतीक्षारत कनेक्शन छिपाएँ(&H)"
+  },
+  "&Open link\bEnter": {
+    "hi": "लिंक खोलें(&O)\bEnter"
+  },
+  "&Restore": {
+    "hi": "पुनर्स्थापित करें(&R)"
+  },
+  "&System variables": {
+    "hi": "सिस्टम चर(&S)"
+  },
+  "&User variables": {
+    "hi": "उपयोगकर्ता चर(&U)"
+  },
+  "Restore": {
+    "hi": "पुनर्स्थापित करें"
+  },
+  "(Not responding) ": {
+    "hi": "(प्रतिक्रिया नहीं दे रहा) "
+  },
+  "(Terminated) ": {
+    "hi": "(समाप्त) "
+  },
+  "(unnamed)": {
+    "hi": "(बिना नाम)"
+  },
+  ", Core ": {
+    "hi": ", कोर "
+  },
+  "%s\r\n\r\nThis folder is a link to %s, which is a protected folder.": {
+    "hi": "%s\r\n\r\nयह फ़ोल्डर संरक्षित फ़ोल्डर %s का लिंक है।"
+  },
+  "Are you sure you want to uninstall System Informer?": {
+    "hi": "क्या System Informer अनइंस्टॉल करें?"
+  },
+  "Attributes": {
+    "hi": "एट्रिब्यूट"
+  },
+  "Authorization": {
+    "hi": "प्राधिकरण"
+  },
+  "Binary path": {
+    "hi": "निष्पादन योग्य फ़ाइल का पथ"
+  },
+  "Binary path:": {
+    "hi": "निष्पादन योग्य फ़ाइल का पथ:"
+  },
+  "Binding": {
+    "hi": "बाइंडिंग"
+  },
+  "Bits": {
+    "hi": "बिट"
+  },
+  "AppDomain: ": {
+    "hi": "AppDomain: "
+  },
+  "Anon replies: 0": {
+    "hi": "अनाम उत्तर: 0"
+  },
+  "Attached start key": {
+    "hi": "अटैच की गई प्रक्रिया की स्टार्ट कुंजी"
+  },
+  "&Create service...": {
+    "hi": "सेवा बनाएँ...(&C)"
+  },
+  "C&ontinue": {
+    "hi": "जारी रखें(&o)"
+  },
+  "CPU (kernel)": {
+    "hi": "CPU (कर्नेल)"
+  },
+  "CPU (relative)": {
+    "hi": "CPU (सापेक्ष)"
+  },
+  "Cleared": {
+    "hi": "साफ़ किया गया"
+  },
+  "CodePage data": {
+    "hi": "कोड पेज डेटा"
+  },
+  "Configuration": {
+    "hi": "कॉन्फ़िगरेशन"
+  },
+  "Configure": {
+    "hi": "कॉन्फ़िगर करें"
+  },
+  "Contains...": {
+    "hi": "शामिल है..."
+  },
+  "Continue": {
+    "hi": "जारी रखें"
+  },
+  "Create Service": {
+    "hi": "सेवा बनाएँ"
+  },
+  "Create UIAccess": {
+    "hi": "UIAccess बनाएँ"
+  },
+  "Create dump fi&le": {
+    "hi": "डंप फ़ाइल बनाएँ(&l)"
+  },
+  "Create live kernel dump fi&le": {
+    "hi": "लाइव कर्नेल डंप फ़ाइल बनाएँ(&l)"
+  },
+  "Crypto": {
+    "hi": "क्रिप्टोग्राफ़ी"
+  },
+  "Current Window Desktop": {
+    "hi": "वर्तमान विंडो का डेस्कटॉप"
+  },
+  "Capture user pages": {
+    "hi": "उपयोगकर्ता पृष्ठ कैप्चर करें"
+  },
+  "Change directory": {
+    "hi": "निर्देशिका बदलें"
+  },
+  "Check images for coherency": {
+    "hi": "प्रोग्राम इमेज की संगति जाँचें"
+  },
+  "Check images for digital signatures": {
+    "hi": "प्रोग्राम इमेज के डिजिटल हस्ताक्षर जाँचें"
+  },
+  "Check services for digital signatures": {
+    "hi": "सेवाओं के डिजिटल हस्ताक्षर जाँचें"
+  },
+  "Checking for an updated release...": {
+    "hi": "नया संस्करण जाँचा जा रहा है..."
+  },
+  "Checking for pending platform update...": {
+    "hi": "लंबित प्लेटफ़ॉर्म अपडेट जाँचा जा रहा है..."
+  },
+  "Create this task with Administrative privileges.": {
+    "hi": "इस कार्य को व्यवस्थापक विशेषाधिकारों के साथ बनाएँ।"
+  },
+  "Create this task with TrustedInstaller privileges.": {
+    "hi": "इस कार्य को TrustedInstaller विशेषाधिकारों के साथ बनाएँ।"
+  },
+  "Cut": {
+    "hi": "काटें"
+  },
+  "Destroy": {
+    "hi": "नष्ट करें"
+  },
+  "Display name": {
+    "hi": "प्रदर्शित नाम"
+  },
+  "Display name:": {
+    "hi": "प्रदर्शित नाम:"
+  },
+  "Duration": {
+    "hi": "अवधि"
+  },
+  "Edit Data": {
+    "hi": "डेटा संपादित करें"
+  },
+  "Edit Environment Variable": {
+    "hi": "परिवेश चर संपादित करें"
+  },
+  "Edit Text": {
+    "hi": "पाठ संपादित करें"
+  },
+  "Customize Toolbar": {
+    "hi": "टूलबार अनुकूलित करें"
+  },
+  "Disk monitoring requires System Informer to be restarted with administrative privileges.": {
+    "hi": "डिस्क निगरानी के लिए System Informer को व्यवस्थापक विशेषाधिकारों के साथ पुनरारंभ करना आवश्यक है।"
+  },
+  "Emptying system file cache ...": {
+    "hi": "सिस्टम फ़ाइल कैश खाली किया जा रहा है..."
+  },
+  "Enable Disk and Network graphs": {
+    "hi": "डिस्क और नेटवर्क ग्राफ़ सक्षम करें"
+  },
+  "Enable Disk and Network monitoring": {
+    "hi": "डिस्क और नेटवर्क निगरानी सक्षम करें"
+  },
+  "Enable actions for stops with errors": {
+    "hi": "त्रुटियों के साथ रुकने पर कार्रवाइयाँ सक्षम करें"
+  },
+  "Enable auto focus to search box": {
+    "hi": "खोज बॉक्स पर स्वतः फ़ोकस सक्षम करें"
+  },
+  "Enable icons": {
+    "hi": "आइकन सक्षम करें"
+  },
+  "Enable kernel-mode driver": {
+    "hi": "कर्नेल मोड ड्राइवर सक्षम करें"
+  },
+  "Enable large toolbar icons": {
+    "hi": "बड़े टूलबार आइकन सक्षम करें"
+  },
+  "Enable modern icons": {
+    "hi": "आधुनिक आइकन सक्षम करें"
+  },
+  "Enable plugins": {
+    "hi": "प्लगइन सक्षम करें"
+  },
+  "Enable scanning": {
+    "hi": "स्कैनिंग सक्षम करें"
+  },
+  "Enable single click icons": {
+    "hi": "एक क्लिक से आइकन का उपयोग सक्षम करें"
+  },
+  "Enable smooth graphs": {
+    "hi": "चिकने ग्राफ़ सक्षम करें"
+  },
+  "Enable status bar": {
+    "hi": "स्टेटस बार सक्षम करें"
+  },
+  "Enable theme support": {
+    "hi": "थीम समर्थन सक्षम करें"
+  },
+  "Enable theme support (experimental)": {
+    "hi": "थीम समर्थन सक्षम करें (प्रायोगिक)"
+  },
+  "Enable toolbar": {
+    "hi": "टूलबार सक्षम करें"
+  },
+  "Enable transparent icons": {
+    "hi": "पारदर्शी आइकन सक्षम करें"
+  },
+  "Enable warnings": {
+    "hi": "चेतावनियाँ सक्षम करें"
+  },
+  "Examples:\nUSB*\n*Keyboard*": {
+    "hi": "उदाहरण:\nUSB*\n*Keyboard*"
+  },
+  "I/O other": {
+    "hi": "अन्य I/O"
+  },
+  "I/O other delta": {
+    "hi": "अन्य I/O Δ"
+  },
+  "File propert&ies": {
+    "hi": "फ़ाइल गुण(&i)"
+  },
+  "Filter origin": {
+    "hi": "फ़िल्टर का स्रोत"
+  },
+  "Function": {
+    "hi": "फ़ंक्शन"
+  },
+  "Graph layout": {
+    "hi": "ग्राफ़ लेआउट"
+  },
+  "Graphs": {
+    "hi": "ग्राफ़"
+  },
+  "Hash": {
+    "hi": "हैश"
+  },
+  "Firewall monitoring requires System Informer to be restarted with administrative privileges.": {
+    "hi": "फ़ायरवॉल निगरानी के लिए System Informer को व्यवस्थापक विशेषाधिकारों के साथ पुनरारंभ करना आवश्यक है।"
+  },
+  "Freezing does not persist after exiting System Informer.": {
+    "hi": "System Informer से बाहर निकलने पर फ़्रीज़ हट जाता है।"
+  },
+  "Interrupts": {
+    "hi": "इंटरप्ट"
+  },
+  "Kernel CPU time": {
+    "hi": "कर्नेल CPU समय"
+  },
+  "Kernel WS": {
+    "hi": "कर्नेल WS"
+  },
+  "Kernel stack usage": {
+    "hi": "कर्नेल स्टैक उपयोग"
+  },
+  "Kernel time": {
+    "hi": "कर्नेल समय"
+  },
+  "Kickoff time": {
+    "hi": "अनिवार्य लॉगऑफ़ समय"
+  },
+  "Last successful logon": {
+    "hi": "अंतिम सफल लॉगऑन"
+  },
+  "Last system call": {
+    "hi": "अंतिम सिस्टम कॉल"
+  },
+  "Latency": {
+    "hi": "विलंबता"
+  },
+  "Launcher": {
+    "hi": "लॉन्चर"
+  },
+  "Left Edge": {
+    "hi": "बायाँ किनारा"
+  },
+  "Light": {
+    "hi": "हल्का"
+  },
+  "Linked Token": {
+    "hi": "लिंक किया गया टोकन"
+  },
+  "Linked token": {
+    "hi": "लिंक किया गया टोकन"
+  },
+  "Lock count": {
+    "hi": "लॉक संख्या"
+  },
+  "Logon ID": {
+    "hi": "लॉगऑन ID"
+  },
+  "Logon domain": {
+    "hi": "लॉगऑन डोमेन"
+  },
+  "Logon server": {
+    "hi": "लॉगऑन सर्वर"
+  },
+  "Logon time": {
+    "hi": "लॉगऑन समय"
+  },
+  "M&aximize": {
+    "hi": "अधिकतम करें(&a)"
+  },
+  "M&inimize": {
+    "hi": "न्यूनतम करें(&i)"
+  },
+  "Maximize": {
+    "hi": "अधिकतम करें"
+  },
+  "Minimize": {
+    "hi": "न्यूनतम करें"
+  },
+  "Mft reads": {
+    "hi": "MFT पठन"
+  },
+  "Mft writes": {
+    "hi": "MFT लेखन"
+  },
+  "Mitigation Policies": {
+    "hi": "शोषण रोकथाम नीतियाँ"
+  },
+  "Mitigation policies": {
+    "hi": "शोषण रोकथाम नीतियाँ"
+  },
+  "Mitigation policies:": {
+    "hi": "शोषण रोकथाम नीतियाँ:"
+  },
+  "Move Down": {
+    "hi": "नीचे ले जाएँ"
+  },
+  "Move Up": {
+    "hi": "ऊपर ले जाएँ"
+  },
+  "Move down": {
+    "hi": "नीचे ले जाएँ"
+  },
+  "Move up": {
+    "hi": "ऊपर ले जाएँ"
+  },
+  "NTFS Object Identifiers": {
+    "hi": "NTFS ऑब्जेक्ट पहचानकर्ता"
+  },
+  "NTFS Security Descriptors": {
+    "hi": "NTFS सुरक्षा डिस्क्रिप्टर"
+  },
+  "NTFS SecurityID": {
+    "hi": "NTFS सुरक्षा ID"
+  },
+  "New Environment Variable": {
+    "hi": "नया परिवेश चर"
+  },
+  "New variable...": {
+    "hi": "नया चर..."
+  },
+  "Object": {
+    "hi": "ऑब्जेक्ट"
+  },
+  "Object address": {
+    "hi": "ऑब्जेक्ट पता"
+  },
+  "Object identifier": {
+    "hi": "ऑब्जेक्ट पहचानकर्ता"
+  },
+  "Open File...": {
+    "hi": "फ़ाइल खोलें..."
+  },
+  "Open recent": {
+    "hi": "हाल के आइटम खोलें"
+  },
+  "Open recent file": {
+    "hi": "हाल की फ़ाइल खोलें"
+  },
+  "Open a portable executable, library, driver, or debug symbol file.": {
+    "hi": "PE निष्पादन योग्य फ़ाइल, लाइब्रेरी, ड्राइवर या डिबग प्रतीक फ़ाइल खोलें।"
+  },
+  "PE Viewer has crashed :(\r\n\r\n%s": {
+    "hi": "PE व्यूअर क्रैश हो गया :(\r\n\r\n%s"
+  },
+  "Peak job usage": {
+    "hi": "जॉब उपयोग शिखर"
+  },
+  "Peak process usage": {
+    "hi": "प्रक्रिया उपयोग शिखर"
+  },
+  "Peak usage": {
+    "hi": "उपयोग शिखर"
+  },
+  "Raw data": {
+    "hi": "रॉ डेटा"
+  },
+  "Parked\n": {
+    "hi": "पार्क किया गया\n"
+  },
+  "Password can set": {
+    "hi": "पासवर्ड बदलने की अनुमति का समय"
+  },
+  "Password must set": {
+    "hi": "पासवर्ड बदलने की समयसीमा"
+  },
+  "Pings sent: 0": {
+    "hi": "भेजे गए पिंग: 0"
+  },
+  "RECT { left: %.0f, top: %.0f, right: %.0f, bottom: %.0f }": {
+    "hi": "RECT { left: %.0f, top: %.0f, right: %.0f, bottom: %.0f }"
+  },
+  "Read data available": {
+    "hi": "पढ़ने के लिए उपलब्ध डेटा"
+  },
+  "Read mode": {
+    "hi": "पठन मोड"
+  },
+  "Reference count": {
+    "hi": "संदर्भ संख्या"
+  },
+  "Relative start time": {
+    "hi": "सापेक्ष प्रारंभ समय"
+  },
+  "Remote address": {
+    "hi": "दूरस्थ पता"
+  },
+  "Remote address scope": {
+    "hi": "दूरस्थ पते का स्कोप"
+  },
+  "Removed objects": {
+    "hi": "हटाए गए ऑब्जेक्ट"
+  },
+  "Removed objects:": {
+    "hi": "हटाए गए ऑब्जेक्ट:"
+  },
+  "Required privileges:": {
+    "hi": "आवश्यक विशेषाधिकार:"
+  },
+  "Revert": {
+    "hi": "बदलाव वापस लें"
+  },
+  "Revoked certificate": {
+    "hi": "रद्द प्रमाणपत्र"
+  },
+  "Right Edge": {
+    "hi": "दायाँ किनारा"
+  },
+  "Run &as this user...": {
+    "hi": "इस उपयोगकर्ता के रूप में चलाएँ...(&a)"
+  },
+  "Run Container": {
+    "hi": "कंटेनर चलाएँ"
+  },
+  "Scan exclusions": {
+    "hi": "स्कैन अपवाद"
+  },
+  "Scene Assembly": {
+    "hi": "सीन असेंबली"
+  },
+  "Scroll Left": {
+    "hi": "बाएँ स्क्रॉल करें"
+  },
+  "Search stack frames": {
+    "hi": "स्टैक फ़्रेम खोजें"
+  },
+  "Service SIDs": {
+    "hi": "सेवा SID"
+  },
+  "Show tooltips instantly": {
+    "hi": "टूलटिप तुरंत दिखाएँ"
+  },
+  "Signature owner": {
+    "hi": "हस्ताक्षर स्वामी"
+  },
+  "Select the default process IO priority.": {
+    "hi": "डिफ़ॉल्ट प्रक्रिया I/O प्राथमिकता चुनें।"
+  },
+  "Select the graphics scheduling priority.": {
+    "hi": "ग्राफ़िक्स शेड्यूलिंग प्राथमिकता चुनें।"
+  },
+  "Show update notifications instead of update prompts": {
+    "hi": "अपडेट पुष्टि संवादों के बजाय सूचनाएँ दिखाएँ।"
+  },
+  "Show update prompt before main window": {
+    "hi": "मुख्य विंडो से पहले अपडेट पुष्टि दिखाएँ"
+  },
+  "Search Devices": {
+    "hi": "डिवाइस खोजें"
+  },
+  "Search Disk": {
+    "hi": "डिस्क खोजें"
+  },
+  "Search Network (Ctrl+K)": {
+    "hi": "नेटवर्क खोजें (Ctrl+K)"
+  },
+  "Search Objects (Ctrl+K)": {
+    "hi": "ऑब्जेक्ट खोजें (Ctrl+K)"
+  },
+  "Search Services (Ctrl+K)": {
+    "hi": "सेवाएँ खोजें (Ctrl+K)"
+  },
+  "Start hidden": {
+    "hi": "छिपाकर प्रारंभ करें"
+  },
+  "Store": {
+    "hi": "स्टोर"
+  },
+  "Table": {
+    "hi": "तालिका"
+  },
+  "The window property will be permanently deleted.": {
+    "hi": "विंडो प्रॉपर्टी स्थायी रूप से हटा दी जाएगी।"
+  },
+  "This connection will be able to %s without being asked again.": {
+    "hi": "यह कनेक्शन फिर पुष्टि माँगे बिना यह कार्रवाई कर सकेगा: %s।"
+  },
+  "This connection will be able to %s, against any target, without being asked again.": {
+    "hi": "यह कनेक्शन किसी भी लक्ष्य पर फिर पुष्टि माँगे बिना यह कार्रवाई कर सकेगा: %s।"
+  },
+  "Total physical": {
+    "hi": "कुल भौतिक मेमोरी"
+  },
+  "Total processes": {
+    "hi": "कुल प्रक्रियाएँ"
+  },
+  "Tree": {
+    "hi": "ट्री"
+  },
+  "Unable to access the dump file": {
+    "hi": "डंप फ़ाइल तक पहुँच विफल"
+  },
+  "Unable to cancel synchronous I/O": {
+    "hi": "सिंक्रोनस I/O रद्द करना विफल"
+  },
+  "Unable to close the TCP connection": {
+    "hi": "TCP कनेक्शन बंद करना विफल"
+  },
+  "Unable to configure IFEO priority for this image.": {
+    "hi": "इस इमेज के लिए IFEO प्राथमिकता कॉन्फ़िगर करना विफल।"
+  },
+  "Unable to create the CLR table preview window.": {
+    "hi": "CLR तालिका पूर्वावलोकन विंडो बनाना विफल।"
+  },
+  "Unable to create the window property.": {
+    "hi": "विंडो प्रॉपर्टी बनाना विफल।"
+  },
+  "Unable to determine whether the thread is waiting.": {
+    "hi": "थ्रेड प्रतीक्षा में है या नहीं, यह निर्धारित करना विफल।"
+  },
+  "Unable to display Find dialog.": {
+    "hi": "खोज संवाद दिखाना विफल।"
+  },
+  "Unable to display the whois window.": {
+    "hi": "Whois विंडो दिखाना विफल।"
+  },
+  "Unable to empty the region working set.": {
+    "hi": "क्षेत्र का वर्किंग सेट खाली करना विफल।"
+  },
+  "Unable to enable WS watch.": {
+    "hi": "वर्किंग सेट निगरानी सक्षम करना विफल।"
+  },
+  "Unable to enable environment privilege.": {
+    "hi": "परिवेश विशेषाधिकार सक्षम करना विफल।"
+  },
+  "Unable to execute the setup.": {
+    "hi": "सेटअप प्रोग्राम चलाना विफल।"
+  },
+  "Unable to locate the application directory.": {
+    "hi": "अनुप्रयोग निर्देशिका खोजना विफल।"
+  },
+  "Unable to locate the target.": {
+    "hi": "लक्ष्य खोजना विफल।"
+  },
+  "Unable to lock the computer.": {
+    "hi": "कंप्यूटर लॉक करना विफल।"
+  },
+  "Unable to map a view of the section.": {
+    "hi": "सेक्शन व्यू मैप करना विफल।"
+  },
+  "Unable to monitor the named pipe directory": {
+    "hi": "नेम्ड पाइप निर्देशिका की निगरानी विफल"
+  },
+  "Unable to open LSA policy": {
+    "hi": "LSA नीति खोलना विफल"
+  },
+  "Unable to query IO priority.": {
+    "hi": "I/O प्राथमिकता प्राप्त करना विफल."
+  },
+  "Unable to query directory object.": {
+    "hi": "निर्देशिका ऑब्जेक्ट प्राप्त करना विफल."
+  },
+  "Unable to query graphics scheduling priority": {
+    "hi": "ग्राफ़िक्स शेड्यूलिंग प्राथमिकता प्राप्त करना विफल"
+  },
+  "Unable to query heap information.": {
+    "hi": "हीप जानकारी प्राप्त करना विफल."
+  },
+  "Unable to query lock information.": {
+    "hi": "लॉक जानकारी प्राप्त करना विफल."
+  },
+  "Unable to query module information:\n%s": {
+    "hi": "मॉड्यूल जानकारी प्राप्त करना विफल:\n%s"
+  },
+  "Unable to query module references.": {
+    "hi": "मॉड्यूल संदर्भ प्राप्त करना विफल."
+  },
+  "Unable to query page priority.": {
+    "hi": "पेज प्राथमिकता प्राप्त करना विफल."
+  },
+  "Unable to query priority.": {
+    "hi": "प्राथमिकता प्राप्त करना विफल."
+  },
+  "Unable to query the EFI variable.": {
+    "hi": "EFI चर प्राप्त करना विफल."
+  },
+  "Unable to query the TPM": {
+    "hi": "TPM प्राप्त करना विफल"
+  },
+  "Unable to query the section.": {
+    "hi": "सेक्शन प्राप्त करना विफल."
+  },
+  "Unable to query the service.": {
+    "hi": "सेवा प्राप्त करना विफल."
+  },
+  "Unable to open the event pair": {
+    "hi": "इवेंट जोड़ी खोलना विफल"
+  },
+  "Unable to preview CLR table rows": {
+    "hi": "CLR तालिका पंक्तियों का पूर्वावलोकन विफल"
+  },
+  "Unable to read the log file": {
+    "hi": "लॉग फ़ाइल पढ़ना विफल"
+  },
+  "Unable to read the measured boot log": {
+    "hi": "मेज़र्ड बूट लॉग पढ़ना विफल"
+  },
+  "Unable to remove attribute.": {
+    "hi": "एट्रिब्यूट हटाना विफल।"
+  },
+  "Unable to remove the window property.": {
+    "hi": "विंडो प्रॉपर्टी हटाना विफल।"
+  },
+  "Unable to set the environment variable.": {
+    "hi": "परिवेश चर निर्धारित करना विफल।"
+  },
+  "Unable to set the integrity label": {
+    "hi": "अखंडता लेबल निर्धारित करना विफल"
+  },
+  "Unable to set the integrity level": {
+    "hi": "अखंडता स्तर निर्धारित करना विफल"
+  },
+  "Unable to sleep the computer.": {
+    "hi": "कंप्यूटर को स्लीप में भेजना विफल।"
+  },
+  "Unable to update graphics scheduling priority": {
+    "hi": "ग्राफ़िक्स शेड्यूलिंग प्राथमिकता अपडेट करना विफल"
+  },
+  "Unable to update the window property.": {
+    "hi": "विंडो प्रॉपर्टी अपडेट करना विफल।"
+  },
+  "Unable to write to the TPM": {
+    "hi": "TPM में लिखना विफल"
+  },
+  "Unavailable": {
+    "hi": "अनुपलब्ध"
+  },
+  "Unaware": {
+    "hi": "DPI अनजान"
+  },
+  "Undefined": {
+    "hi": "अपरिभाषित"
+  },
+  "Unset - optional": {
+    "hi": "निर्धारित नहीं — वैकल्पिक"
+  },
+  "Updater Options": {
+    "hi": "अपडेटर विकल्प"
+  },
+  "User principal name": {
+    "hi": "उपयोगकर्ता प्रिंसिपल नाम"
+  },
+  "Variable": {
+    "hi": "चर"
+  },
+  "Volatile Metadata": {
+    "hi": "वॉलेटाइल मेटाडेटा"
+  },
+  "Wait time": {
+    "hi": "प्रतीक्षा समय"
+  },
+  "Waiting": {
+    "hi": "प्रतीक्षारत"
+  },
+  "Unaware (GDI scaled)": {
+    "hi": "DPI अनजान (GDI स्केलिंग)"
+  },
+  "Unnamed file: ": {
+    "hi": "बिना नाम की फ़ाइल: "
+  },
+  "Uploaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s": {
+    "hi": "अपलोड: ~ / ~ (0%)\r\nगति: ~ KB/s"
+  },
+  "Uploading %s...": {
+    "hi": "%s अपलोड हो रहा है..."
+  },
+  "Values (one per line):": {
+    "hi": "मान (प्रति पंक्ति एक):"
+  },
+  "Width: %u, Height: %u, Depth: %u, Size: %s": {
+    "hi": "चौड़ाई: %u, ऊँचाई: %u, गहराई: %u, आकार: %s"
+  },
+  "With Intel processor trace data": {
+    "hi": "Intel प्रोसेसर ट्रेस डेटा शामिल करें"
+  },
+  "With code segments": {
+    "hi": "कोड सेगमेंट शामिल करें"
+  },
+  "With data segments": {
+    "hi": "डेटा सेगमेंट शामिल करें"
+  },
+  "With filter triage data": {
+    "hi": "फ़िल्टर्ड ट्राइएज डेटा शामिल करें"
+  },
+  "With module headers": {
+    "hi": "मॉड्यूल हेडर शामिल करें"
+  },
+  "With token information": {
+    "hi": "टोकन जानकारी शामिल करें"
+  },
+  "the authorization for %u tools": {
+    "hi": "%u उपकरणों के लिए प्राधिकरण"
+  },
+  "the integrity label": {
+    "hi": "अखंडता लेबल"
+  },
+  "the integrity level": {
+    "hi": "अखंडता स्तर"
+  },
+  "the selected environment variable": {
+    "hi": "चयनित परिवेश चर"
+  },
+  "the selected privilege(s)": {
+    "hi": "चयनित विशेषाधिकार"
+  },
+  "&About": {
+    "hi": "परिचय(&A)"
+  },
+  "&Always on top": {
+    "hi": "हमेशा सबसे ऊपर(&A)"
+  },
+  "&Create live dump...": {
+    "hi": "लाइव डंप बनाएँ...(&C)"
+  },
+  "&Real time": {
+    "hi": "रीयलटाइम(&R)"
+  },
+  "About": {
+    "hi": "परिचय"
+  },
+  "Always on top": {
+    "hi": "हमेशा सबसे ऊपर"
+  },
+  "Application font:": {
+    "hi": "अनुप्रयोग फ़ॉन्ट:"
+  },
+  "Auto-scroll": {
+    "hi": "स्वतः स्क्रॉल"
+  },
+  "Automatic submission": {
+    "hi": "स्वतः भेजना"
+  },
+  "Child": {
+    "hi": "चाइल्ड"
+  },
+  "Copy &Full Name\bCtrl+Alt+C": {
+    "hi": "पूरा नाम कॉपी करें(&F)\bCtrl+Alt+C"
+  },
+  "Copy &path": {
+    "hi": "पथ कॉपी करें(&p)"
+  },
+  "Copy Object &Address\bCtrl+Shift+C": {
+    "hi": "ऑब्जेक्ट पता कॉपी करें(&A)\bCtrl+Shift+C"
+  },
+  "Creating": {
+    "hi": "बनाया जा रहा है"
+  },
+  "End": {
+    "hi": "समाप्त करें"
+  },
+  "Entry point": {
+    "hi": "एंट्री पॉइंट"
+  },
+  "Entry point:": {
+    "hi": "एंट्री पॉइंट:"
+  },
+  "Error Reports": {
+    "hi": "त्रुटि रिपोर्ट"
+  },
+  "Error control": {
+    "hi": "त्रुटि नियंत्रण"
+  },
+  "Error control:": {
+    "hi": "त्रुटि नियंत्रण:"
+  },
+  "Event": {
+    "hi": "इवेंट"
+  },
+  "Executive": {
+    "hi": "Executive"
+  },
+  "File modified time": {
+    "hi": "फ़ाइल संशोधन समय"
+  },
+  "File reputation analysis": {
+    "hi": "फ़ाइल प्रतिष्ठा विश्लेषण"
+  },
+  "File share access": {
+    "hi": "फ़ाइल साझा एक्सेस"
+  },
+  "Filter module paths": {
+    "hi": "मॉड्यूल पथ फ़िल्टर करें"
+  },
+  "Frame address": {
+    "hi": "फ़्रेम पता"
+  },
+  "Go to service": {
+    "hi": "सेवा पर जाएँ"
+  },
+  "Go to service...": {
+    "hi": "सेवा पर जाएँ..."
+  },
+  "Image coherency": {
+    "hi": "इमेज संगति"
+  },
+  "Inbox": {
+    "hi": "अंतर्निहित"
+  },
+  "Keep enabled": {
+    "hi": "सक्षम रखें"
+  },
+  "Line of business": {
+    "hi": "व्यावसायिक अनुप्रयोग"
+  },
+  "Minimum length...": {
+    "hi": "न्यूनतम लंबाई..."
+  },
+  "Minimum length:": {
+    "hi": "न्यूनतम लंबाई:"
+  },
+  "Modified no-write": {
+    "hi": "संशोधित, लेखन नहीं"
+  },
+  "New value:": {
+    "hi": "नया मान:"
+  },
+  "PCIE Bandwidth": {
+    "hi": "PCIe बैंडविड्थ"
+  },
+  "Plugin Properties": {
+    "hi": "प्लगइन गुण"
+  },
+  "Policy app ID": {
+    "hi": "नीति अनुप्रयोग ID"
+  },
+  "Pull": {
+    "hi": "पुल करें"
+  },
+  "Pure host": {
+    "hi": "शुद्ध होस्ट"
+  },
+  "Query: ": {
+    "hi": "क्वेरी: "
+  },
+  "Re-read": {
+    "hi": "फिर पढ़ें"
+  },
+  "Repair": {
+    "hi": "सुधारें"
+  },
+  "Resource": {
+    "hi": "संसाधन"
+  },
+  "Resource Viewer": {
+    "hi": "संसाधन व्यूअर"
+  },
+  "Resources": {
+    "hi": "संसाधन"
+  },
+  "Save certificate...": {
+    "hi": "प्रमाणपत्र सहेजें..."
+  },
+  "Show allocations": {
+    "hi": "आवंटन दिखाएँ"
+  },
+  "Start key": {
+    "hi": "स्टार्ट कुंजी"
+  },
+  "Start time": {
+    "hi": "प्रारंभ समय"
+  },
+  "System host": {
+    "hi": "सिस्टम होस्ट"
+  },
+  "Theme mode:": {
+    "hi": "थीम मोड:"
+  },
+  "Themes": {
+    "hi": "थीम"
+  },
+  "UEFI Variable": {
+    "hi": "UEFI चर"
+  },
+  "Unspecified": {
+    "hi": "निर्दिष्ट नहीं"
+  },
+  "Video Decode": {
+    "hi": "वीडियो डिकोड"
+  },
+  "Video Encode": {
+    "hi": "वीडियो एन्कोड"
+  },
+  "Zero pad addresses": {
+    "hi": "पते शून्य से भरें"
+  },
+  "Zeroed": {
+    "hi": "शून्यकृत"
+  },
+  "end": {
+    "hi": "समाप्त करें"
+  },
+  "logon session": {
+    "hi": "लॉगऑन सत्र"
+  },
+  "(keyword any) 0x%I64x": {
+    "hi": "(कोई भी कीवर्ड) 0x%I64x"
+  },
+  "IAT index %05x%ls": {
+    "hi": "IAT सूचकांक %05x%ls"
+  },
+  "LDR flags": {
+    "hi": "LDR फ़्लैग"
+  },
+  "PnP": {
+    "hi": "PnP"
+  },
+  "Update MaxMind License Key": {
+    "hi": "MaxMind लाइसेंस कुंजी अपडेट करें"
+  },
+  "Vendor ID": {
+    "hi": "निर्माता ID"
+  },
+  "XFG Hash": {
+    "hi": "XFG हैश"
+  },
+  "Windows list": {
+    "hi": "विंडो सूची"
+  },
+  "Click Check to continue.": {
+    "hi": "जारी रखने के लिए «जाँचें» क्लिक करें।"
+  },
+  "Click Repair to continue, or click Back if you want to review or change any settings.": {
+    "hi": "जारी रखने के लिए «सुधारें» क्लिक करें। सेटिंग देखने या बदलने के लिए «पीछे» क्लिक करें।"
+  },
+  "Click Uninstall to continue with the uninstallation, or click Back if you want to review or change any settings.": {
+    "hi": "जारी रखने के लिए «अनइंस्टॉल करें» क्लिक करें। सेटिंग देखने या बदलने के लिए «पीछे» क्लिक करें।"
+  },
+  "Click Update to continue with the installation, or click Back if you want to review or change any settings.": {
+    "hi": "जारी रखने के लिए «अपडेट» क्लिक करें। सेटिंग देखने या बदलने के लिए «पीछे» क्लिक करें।"
+  },
+  "Click Next to continue, or Cancel to exit uninstallation.": {
+    "hi": "जारी रखने के लिए «अगला» क्लिक करें। सेटअप से बाहर निकलने के लिए «रद्द करें» क्लिक करें।"
+  },
+  "Click Retry to download the channel again.": {
+    "hi": "चैनल फिर डाउनलोड करने के लिए «फिर प्रयास करें» क्लिक करें।"
+  },
+  "Click Retry to download the update again.": {
+    "hi": "अपडेट फिर डाउनलोड करने के लिए «फिर प्रयास करें» क्लिक करें।"
+  },
+  "The channel has been successfully downloaded and verified.\r\n\r\nClick Install to continue.": {
+    "hi": "चैनल डाउनलोड और सत्यापित हो गया है।\r\n\r\nजारी रखने के लिए «स्थापित करें» क्लिक करें।"
+  },
+  "The update has been successfully downloaded and verified.\r\n\r\nClick Install to continue.": {
+    "hi": "अपडेट डाउनलोड और सत्यापित हो गया है।\r\n\r\nजारी रखने के लिए «स्थापित करें» क्लिक करें।"
+  },
+  "Installation Folder:\r\n\r\n%s": {
+    "hi": "स्थापना फ़ोल्डर:\r\n\r\n%s"
+  },
+  "Installation Folder:\r\n\r\nSelect \"Browse\" to continue.": {
+    "hi": "स्थापना फ़ोल्डर:\r\n\r\nजारी रखने के लिए «ब्राउज़ करें» चुनें।"
+  },
+  "To continue, click Next. If you would like to select a different folder, click Browse.": {
+    "hi": "जारी रखने के लिए «अगला» क्लिक करें। दूसरा फ़ोल्डर चुनने के लिए «ब्राउज़ करें» क्लिक करें।"
+  },
+  "Unable to delete the environment variable.": {
+    "hi": "परिवेश चर हटाना विफल।"
+  },
+  "Unable to disable UIAccess flag.": {
+    "hi": "UIAccess फ़्लैग अक्षम करना विफल।"
+  },
+  "System Information": {
+    "hi": "सिस्टम जानकारी"
+  },
+  "%s\n\nThis sends the request off this machine to a service on the internet.": {
+    "hi": "%s\n\nयह अनुरोध इस कंप्यूटर से इंटरनेट पर किसी सेवा को भेजा जाएगा।"
+  },
+  "%s of %s (%I64u%%)": {
+    "hi": "%s / %s (%I64u%%)"
+  },
+  "(shared node %lu)": {
+    "hi": "(साझा नोड %lu)"
+  },
+  ", Attributes: ": {
+    "hi": ", एट्रिब्यूट: "
+  },
+  "Automatically denied in ": {
+    "hi": "स्वतः अस्वीकृति में शेष: "
+  },
+  "Average: 0.00 ms": {
+    "hi": "औसत: 0.00 ms"
+  },
+  "Clusters per File record segment": {
+    "hi": "प्रति फ़ाइल रिकॉर्ड खंड क्लस्टर"
+  },
+  "Confirm Parent Visibility Change": {
+    "hi": "पैरेंट विंडो दृश्यता परिवर्तन की पुष्टि"
+  },
+  "Creating Windows integration...": {
+    "hi": "Windows एकीकरण बनाया जा रहा है..."
+  },
+  "Default IME highlight color...": {
+    "hi": "डिफ़ॉल्ट IME हाइलाइट रंग..."
+  },
+  "Do not create Start Menu shortcuts": {
+    "hi": "प्रारंभ मेनू शॉर्टकट न बनाएँ"
+  },
+  "Download the latest GeoLite database?": {
+    "hi": "नवीनतम GeoLite डेटाबेस डाउनलोड करें?"
+  },
+  "Downloading release %s...": {
+    "hi": "संस्करण %s डाउनलोड हो रहा है..."
+  },
+  "Extracting updated files...": {
+    "hi": "अपडेट की गई फ़ाइलें निकाली जा रही हैं..."
+  },
+  "Failed to query": {
+    "hi": "क्वेरी विफल"
+  },
+  "Icon click toggles visibility": {
+    "hi": "आइकन क्लिक करने से दृश्यता टॉगल होती है"
+  },
+  "Invalid Start Menu folder": {
+    "hi": "अमान्य प्रारंभ मेनू फ़ोल्डर"
+  },
+  "MFT mirror start": {
+    "hi": "MFT मिरर प्रारंभ"
+  },
+  "MFT start": {
+    "hi": "MFT प्रारंभ"
+  },
+  "Redirection entry %lu": {
+    "hi": "रीडायरेक्शन प्रविष्टि %lu"
+  },
+  "Reset fail count after:": {
+    "hi": "विफलता संख्या रीसेट करने का अंतराल:"
+  },
+  "Serve agent tools (MCP) for this session": {
+    "hi": "इस सत्र में एजेंट उपकरण (MCP) उपलब्ध करें"
+  },
+  "Server running. Pipe: %s%s%u": {
+    "hi": "सर्वर चल रहा है। पाइप: %s%s%u"
+  },
+  "Skip check for updates and search automatically": {
+    "hi": "अपडेट जाँच छोड़ें और स्वतः खोजें"
+  },
+  "Start when I log on": {
+    "hi": "लॉगऑन पर प्रारंभ करें"
+  },
+  "String #": {
+    "hi": "स्ट्रिंग #"
+  },
+  "Task Id": {
+    "hi": "कार्य ID"
+  },
+  "Terminal Server Listener": {
+    "hi": "टर्मिनल सर्वर लिसनर"
+  },
+  "Time until frame rendered": {
+    "hi": "फ़्रेम रेंडर होने तक समय"
+  },
+  "Unsupported ACE type %u": {
+    "hi": "असमर्थित ACE प्रकार %u"
+  },
+  "Valid from": {
+    "hi": "मान्यता प्रारंभ"
+  },
+  "Valid to": {
+    "hi": "मान्यता अंत"
+  },
+  "Window title": {
+    "hi": "विंडो शीर्षक"
+  },
+  "You will need to provide administrator permission. Click Continue to complete this operation.": {
+    "hi": "व्यवस्थापक की अनुमति आवश्यक है। कार्रवाई पूरी करने के लिए «जारी रखें» क्लिक करें।"
+  },
+  "You're running a pre-release build.": {
+    "hi": "आप प्री-रिलीज़ बिल्ड चला रहे हैं।"
+  },
+  "⚙ (System Default)\n%s": {
+    "hi": "⚙ (सिस्टम डिफ़ॉल्ट)\n%s"
+  },
+  "in %u h": {
+    "hi": "%u घं बाद"
+  },
+  "in %u h %u m": {
+    "hi": "%u घं %u मि बाद"
+  },
+  "in %u h %u m %u s": {
+    "hi": "%u घं %u मि %u से बाद"
+  },
+  "in %u h %u s": {
+    "hi": "%u घं %u से बाद"
+  },
+  "in %u m": {
+    "hi": "%u मि बाद"
+  },
+  "in %u m %u s": {
+    "hi": "%u मि %u से बाद"
+  },
+  "in %u s": {
+    "hi": "%u से बाद"
+  },
+  "What is shared with Hybrid-Analysis": {
+    "hi": "Hybrid-Analysis से क्या साझा होता है"
+  },
+  "Where should System Informer be installed?": {
+    "hi": "System Informer कहाँ स्थापित करें?"
+  },
+  "Your kernel version is pending review on the development branch. Your kernel will be supported in the next build!": {
+    "hi": "आपका कर्नेल संस्करण विकास शाखा में समीक्षा की प्रतीक्षा में है। अगले बिल्ड में इसका समर्थन होगा!"
+  },
+  "There are no capabilities to display.": {
+    "hi": "दिखाने के लिए कोई सुरक्षा क्षमता नहीं है।"
+  },
+  "There are no dynamic relocations to display.": {
+    "hi": "दिखाने के लिए कोई डायनैमिक रिलोकेशन नहीं है।"
+  },
+  "There are no exports to display.": {
+    "hi": "दिखाने के लिए कोई एक्सपोर्ट नहीं है।"
+  },
+  "There are no handles to display.": {
+    "hi": "दिखाने के लिए कोई हैंडल नहीं है।"
+  },
+  "There are no imports to display.": {
+    "hi": "दिखाने के लिए कोई इंपोर्ट नहीं है।"
+  },
+  "There are no memory regions to display.": {
+    "hi": "दिखाने के लिए कोई मेमोरी क्षेत्र नहीं है।"
+  },
+  "There are no strings to display.": {
+    "hi": "दिखाने के लिए कोई स्ट्रिंग नहीं है।"
+  },
+  "Organi&ze column sets...": {
+    "hi": "स्तंभ सेट व्यवस्थित करें...(&z)"
+  },
+  "Organize Column Sets": {
+    "hi": "स्तंभ सेट व्यवस्थित करें"
+  },
+  "Reset layout": {
+    "hi": "लेआउट रीसेट करें"
+  },
+  "Restart to advanced options": {
+    "hi": "उन्नत विकल्पों के लिए पुनरारंभ करें"
+  },
+  "Restart to boot &options": {
+    "hi": "बूट विकल्पों के लिए पुनरारंभ करें(&o)"
+  },
+  "Restart to boot options": {
+    "hi": "बूट विकल्पों के लिए पुनरारंभ करें"
+  },
+  "Restart to firmware options": {
+    "hi": "फ़र्मवेयर विकल्पों के लिए पुनरारंभ करें"
+  },
+  "Restart service after:": {
+    "hi": "सेवा पुनरारंभ करने का अंतराल:"
+  },
+  "Restart the computer after:": {
+    "hi": "कंप्यूटर पुनरारंभ करने का अंतराल:"
+  },
+  "Set high": {
+    "hi": "High सेट करें"
+  },
+  "Set low": {
+    "hi": "Low सेट करें"
+  },
+  "Silo Create": {
+    "hi": "Silo निर्माण"
+  },
+  "Stopping the kernel driver...": {
+    "hi": "कर्नेल ड्राइवर रोका जा रहा है..."
+  },
+  "System Informer has crashed :(": {
+    "hi": "System Informer क्रैश हो गया :("
+  },
+  "System Informer has crashed :(\r\n\r\n%s": {
+    "hi": "System Informer क्रैश हो गया :(\r\n\r\n%s"
+  },
+  "This kernel version is not yet supported. For the latest kernel support switch to the Canary update channel (Help > Check for updates > Canary > Check).": {
+    "hi": "यह कर्नेल संस्करण अभी समर्थित नहीं है। नवीनतम कर्नेल समर्थन के लिए Canary चैनल चुनें (सहायता > अपडेट जाँचें > Canary > जाँचें)।"
+  },
+  "Unable to display window properties.": {
+    "hi": "विंडो गुण दिखाना विफल।"
+  },
+  "Unable to download GeoLite database updates.": {
+    "hi": "GeoLite डेटाबेस अपडेट डाउनलोड करना विफल।"
+  },
+  "Unable to enable start as admin.": {
+    "hi": "व्यवस्थापक के रूप में प्रारंभ करने की सुविधा सक्षम करना विफल।"
+  },
+  "Unable to enumerate the image resources.": {
+    "hi": "इमेज संसाधन सूचीबद्ध करना विफल।"
+  },
+  "Unable to restart the application.": {
+    "hi": "अनुप्रयोग पुनरारंभ करना विफल।"
+  },
+  "update and shutdown": {
+    "hi": "अपडेट करके शट डाउन करें"
+  },
+  "A hard restart does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "hi": "हार्ड रीस्टार्ट में Windows को व्यवस्थित ढंग से बंद नहीं किया जाता और इससे फ़ाइलें खराब हो सकती हैं या सिस्टम अस्थिर हो सकता है।"
+  },
+  "A critical restart forces Windows to restart immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "hi": "क्रिटिकल रीस्टार्ट Windows को व्यवस्थित ढंग से बंद किए बिना तुरंत पुनः आरंभ करने के लिए बाध्य करता है और इससे फ़ाइलें खराब हो सकती हैं या सिस्टम अस्थिर हो सकता है।"
+  },
+  "A hard shutdown does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "hi": "हार्ड शटडाउन में Windows को व्यवस्थित ढंग से बंद नहीं किया जाता और इससे फ़ाइलें खराब हो सकती हैं या सिस्टम अस्थिर हो सकता है।"
+  },
+  "A critical shutdown forces Windows to shut down immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "hi": "क्रिटिकल शटडाउन Windows को व्यवस्थित ढंग से बंद किए बिना तुरंत बंद होने के लिए बाध्य करता है और इससे फ़ाइलें खराब हो सकती हैं या सिस्टम अस्थिर हो सकता है।"
+  },
+  "This operation will affect one or more system processes.": {
+    "hi": "यह कार्रवाई एक या अधिक सिस्टम प्रक्रियाओं को प्रभावित करेगी।"
+  },
+  "This operation will affect one or more critical processes.": {
+    "hi": "यह कार्रवाई एक या अधिक महत्वपूर्ण प्रक्रियाओं को प्रभावित करेगी।"
+  },
+  "Terminating one or more critical processes will shut down the operating system immediately.": {
+    "hi": "एक या अधिक महत्वपूर्ण प्रक्रियाओं को समाप्त करने से ऑपरेटिंग सिस्टम तुरंत बंद हो जाएगा।"
+  },
+  "%s (process tree)": {
+    "hi": "%s (प्रक्रिया ट्री)"
+  },
+  "Unable to set the I/O priority of %s": {
+    "hi": "%s की I/O प्राथमिकता सेट नहीं की जा सकी"
+  },
+  "Unable to set the priority class of %s": {
+    "hi": "%s का प्राथमिकता वर्ग सेट नहीं किया जा सका"
+  },
+  "Action in progress": {
+    "hi": "कार्रवाई जारी है"
+  },
+  "Unable to %s %s.": {
+    "hi": "कार्रवाई पूरी नहीं हो सकी: %s। लक्ष्य: %s।"
+  },
+  "the selected service": {
+    "hi": "चयनित सेवा"
+  },
+  "the selected services": {
+    "hi": "चयनित सेवाएँ"
+  },
+  "services": {
+    "hi": "सेवाएँ"
+  },
+  "the selected process": {
+    "hi": "चयनित प्रक्रिया"
+  },
+  "the selected processes": {
+    "hi": "चयनित प्रक्रियाएँ"
+  },
+  "processes": {
+    "hi": "प्रक्रियाएँ"
+  },
+  "Completed": {
+    "hi": "पूर्ण"
+  },
+  "One or more selected items could not be processed.": {
+    "hi": "एक या अधिक चयनित आइटम संसाधित नहीं किए जा सके।"
+  },
+  "Starting a service might prevent the system from functioning properly.": {
+    "hi": "सेवा शुरू करने से सिस्टम के सही ढंग से काम करने में बाधा आ सकती है।"
+  },
+  "Continuing a service might prevent the system from functioning properly.": {
+    "hi": "सेवा फिर से चालू करने से सिस्टम के सही ढंग से काम करने में बाधा आ सकती है।"
+  },
+  "Pausing a service might prevent the system from functioning properly.": {
+    "hi": "सेवा को कुछ समय के लिए रोकने से सिस्टम के सही ढंग से काम करने में बाधा आ सकती है।"
+  },
+  "Stopping a service might prevent the system from functioning properly.": {
+    "hi": "सेवा बंद करने से सिस्टम के सही ढंग से काम करने में बाधा आ सकती है।"
+  },
+  "Restarting a service might prevent the system from functioning properly.": {
+    "hi": "सेवा पुनः आरंभ करने से सिस्टम के सही ढंग से काम करने में बाधा आ सकती है।"
+  },
+  "start": {
+    "hi": "शुरू करें"
+  },
+  "continue": {
+    "hi": "जारी रखें"
+  },
+  "pause": {
+    "hi": "कुछ समय के लिए रोकें"
+  },
+  "stop": {
+    "hi": "बंद करें"
+  },
+  "Terminating a process will cause unsaved data to be lost.": {
+    "hi": "प्रक्रिया समाप्त करने से सहेजा नहीं गया डेटा खो जाएगा।"
+  }
+}

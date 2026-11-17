@@ -56,7 +56,7 @@ PPH_STRING GraphicsDeviceGetAdapterDescription(
         PH_FORMAT format[2];
         WCHAR formatBuffer[512];
 
-        PhInitFormatS(&format[0], npuDevice ? L"NPU " : L"GPU ");
+        PhInitFormatS(&format[0], npuDevice ? PhTranslate(L"NPU ") : PhTranslate(L"GPU "));
         PhInitFormatU(&format[1], deviceIndex);
 
         if (PhFormatToBuffer(format, RTL_NUMBER_OF(format), formatBuffer, sizeof(formatBuffer), &returnLength))
@@ -698,11 +698,11 @@ VOID GraphicsDeviceNotifySharedGraph(
                     commit = PhGetItemCircularBuffer_ULONG64(&Context->DeviceEntry->CommitHistory, getTooltipText->Index);
 
                     // Shared Memory: %s\n%s
-                    PhInitFormatS(&format[0], L"Shared: ");
+                    PhInitFormatS(&format[0], PhTranslate(L"Shared: "));
                     PhInitFormatSize(&format[1], shared);
-                    PhInitFormatS(&format[2], L"\nCommit: ");
+                    PhInitFormatS(&format[2], PhTranslate(L"\nCommit: "));
                     PhInitFormatSize(&format[3], commit);
-                    PhInitFormatS(&format[4], L"\nTotal: ");
+                    PhInitFormatS(&format[4], PhTranslate(L"\nTotal: "));
                     PhInitFormatSize(&format[5], shared + commit);
                     PhInitFormatC(&format[6], L'\n');
                     PhInitFormatSR(&format[7], PH_AUTO_T(PH_STRING, PhGetStatisticsTimeString(NULL, getTooltipText->Index))->sr);
@@ -919,7 +919,7 @@ PPH_STRING GraphicsDeviceFanLabelYFunction(
     PH_FORMAT format[2];
 
     PhInitFormatU(&format[0], (ULONG)(Value * Parameter));
-    PhInitFormatS(&format[1], L" RPM\n");
+    PhInitFormatS(&format[1], PhTranslate(L" RPM\n"));
 
     return PhFormat(format, RTL_NUMBER_OF(format), 0);
 }
@@ -1008,7 +1008,7 @@ VOID GraphicsDeviceNotifyFanRpmGraph(
                     rpm = PhGetItemCircularBuffer_ULONG(&Context->DeviceEntry->FanHistory, getTooltipText->Index);
 
                     PhInitFormatU(&format[0], rpm);
-                    PhInitFormatS(&format[1], L" RPM\n");
+                    PhInitFormatS(&format[1], PhTranslate(L" RPM\n"));
                     PhInitFormatSR(&format[2], PH_AUTO_T(PH_STRING, PhGetStatisticsTimeString(NULL, getTooltipText->Index))->sr);
 
                     PhMoveReference(&Context->FanRpmGraphState.TooltipText, PhFormat(format, RTL_NUMBER_OF(format), 0));
@@ -1430,7 +1430,7 @@ INT_PTR CALLBACK GraphicsDeviceDialogProc(
             if (deviceName = PH_AUTO_T(PH_STRING, GraphicsDeviceGetName(context->DeviceEntry)))
                 PhSetDialogItemText(WindowHandle, IDC_GPUNAME, PhGetString(deviceName));
             else
-                PhSetDialogItemText(WindowHandle, IDC_GPUNAME, L"Unknown");
+                PhSetDialogItemText(WindowHandle, IDC_GPUNAME, PhTranslate(L"Unknown"));
 
             context->GpuPanel = PhCreateDialog(PluginInstance->DllBase, MAKEINTRESOURCE(IDD_GPUDEVICE_PANEL), WindowHandle, GraphicsDevicePanelDialogProc, context);
             ShowWindow(context->GpuPanel, SW_SHOW);

@@ -35,9 +35,9 @@ INT_PTR CALLBACK OptionsDlgProc(
                 Button_SetCheck(GetDlgItem(WindowHandle, IDC_AUTOCHECKBOX), BST_CHECKED);
 
                 comboBoxHandle = GetDlgItem(WindowHandle, IDC_UPDATE_INTERVAL);
-                ComboBox_AddString(comboBoxHandle, L"1 day");
-                ComboBox_AddString(comboBoxHandle, L"1 week");
-                ComboBox_AddString(comboBoxHandle, L"1 month");
+                ComboBox_AddString(comboBoxHandle, PhTranslate(L"1 day"));
+                ComboBox_AddString(comboBoxHandle, PhTranslate(L"1 week"));
+                ComboBox_AddString(comboBoxHandle, PhTranslate(L"1 month"));
 
                 updateInterval = PhGetIntegerSetting(SETTING_NAME_UPDATE_INTERVAL);
                 switch (updateInterval)

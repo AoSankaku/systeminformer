@@ -231,7 +231,7 @@ INT_PTR CALLBACK PhpHandleStatisticsDlgProc(
 
                 if (PhIsNullOrEmptyString(entry->Name))
                 {
-                    unknownType = PhFormatString(L"(unknown: %lu)", (ULONG)i);
+                    unknownType = PhFormatString(PhTranslate(L"(unknown: %lu)"), (ULONG)i);
                     lvItemIndex = PhAddListViewItem(
                         context->ListViewHandle,
                         MAXINT,

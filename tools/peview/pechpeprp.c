@@ -215,7 +215,7 @@ INT_PTR CALLBACK PvpPeCHPEDlgProc(
                                 {
                                     PvpCHPAddValue(
                                         lvHandle,
-                                        PhFormatString(L"Code range %lu Native", i)->Buffer,
+                                        PhFormatString(PhTranslate(L"Code range %lu Native"), i)->Buffer,
                                         PhFormatString(L"[0x%lx, 0x%lx]", start, end),
                                         PhReferenceEmptyString()
                                         );
@@ -224,7 +224,7 @@ INT_PTR CALLBACK PvpPeCHPEDlgProc(
                                 {
                                     PvpCHPAddValue(
                                         lvHandle,
-                                        PhFormatString(L"Code range %lu", i)->Buffer,
+                                        PhFormatString(PhTranslate(L"Code range %lu"), i)->Buffer,
                                         PhFormatString(L"[0x%lx, 0x%lx]", start, end),
                                         PhReferenceEmptyString()
                                         );
@@ -375,16 +375,16 @@ INT_PTR CALLBACK PvpPeCHPEDlgProc(
                                 switch (table[i].Type)
                                 {
                                 case IMAGE_ARM64EC_CODE_MAP_TYPE_ARM64:
-                                    type = PhFormatString(L"Code range %lu ARM64", i);
+                                    type = PhFormatString(PhTranslate(L"Code range %lu ARM64"), i);
                                     break;
                                 case IMAGE_ARM64EC_CODE_MAP_TYPE_ARM64EC:
-                                    type = PhFormatString(L"Code range %lu ARM64EC", i);
+                                    type = PhFormatString(PhTranslate(L"Code range %lu ARM64EC"), i);
                                     break;
                                 case IMAGE_ARM64EC_CODE_MAP_TYPE_AMD64:
-                                    type = PhFormatString(L"Code range %lu AMD64", i);
+                                    type = PhFormatString(PhTranslate(L"Code range %lu AMD64"), i);
                                     break;
                                 default:
-                                    type = PhFormatString(L"Code range %lu UNKNOWN (%lu)", i, table[i].Type);
+                                    type = PhFormatString(PhTranslate(L"Code range %lu UNKNOWN (%lu)"), i, table[i].Type);
                                     break;
                                 }
 
@@ -410,7 +410,7 @@ INT_PTR CALLBACK PvpPeCHPEDlgProc(
 
                                 PvpCHPAddValue(
                                     lvHandle,
-                                    PhFormatString(L"Redirection entry %lu", i)->Buffer,
+                                    PhFormatString(PhTranslate(L"Redirection entry %lu"), i)->Buffer,
                                     PhFormatString(L"0x%lx -> 0x%lx", table[i].Source, table[i].Destination),
                                     PhFormatString(L"%ls -> %ls", source->Buffer, dest->Buffer)
                                     );
@@ -432,7 +432,7 @@ INT_PTR CALLBACK PvpPeCHPEDlgProc(
 
                                 PvpCHPAddValue(
                                     lvHandle,
-                                    PhFormatString(L"Code entry range %lu", i)->Buffer,
+                                    PhFormatString(PhTranslate(L"Code entry range %lu"), i)->Buffer,
                                     PhFormatString(
                                         L"[0x%lx, 0x%lx] 0x%lx",
                                         table[i].StartRva,

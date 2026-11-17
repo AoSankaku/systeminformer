@@ -928,7 +928,7 @@ VOID PhpRefreshPluginDetails(
     if (fileName = PhGetPluginFileName(SelectedPlugin))
         baseName = PH_AUTO(PhGetBaseName(fileName));
 
-    PhSetDialogItemText(hwndDlg, IDC_NAME, SelectedPlugin->Information.DisplayName ? SelectedPlugin->Information.DisplayName : L"(unnamed)");
+    PhSetDialogItemText(hwndDlg, IDC_NAME, SelectedPlugin->Information.DisplayName ? SelectedPlugin->Information.DisplayName : PhTranslate(L"(unnamed)"));
     PhSetDialogItemText(hwndDlg, IDC_INTERNALNAME, SelectedPlugin->Name.Buffer);
     PhSetDialogItemText(hwndDlg, IDC_AUTHOR, SelectedPlugin->Information.Author);
     PhSetDialogItemText(hwndDlg, IDC_FILENAME, PhGetStringOrEmpty(baseName));
@@ -942,7 +942,7 @@ VOID PhpRefreshPluginDetails(
     }
     else
     {
-        PhSetDialogItemText(hwndDlg, IDC_VERSION, L"Unknown");
+        PhSetDialogItemText(hwndDlg, IDC_VERSION, PhTranslate(L"Unknown"));
     }
 
     ShowWindow(GetDlgItem(hwndDlg, IDC_OPENURL), SelectedPlugin->Information.Url ? SW_SHOW : SW_HIDE);

@@ -137,30 +137,30 @@ static VOID PhpUpdateMemoryListInfo(
     }
     else
     {
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTZEROED_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTFREE_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTMODIFIED_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTMODIFIEDNOWRITE_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTMODIFIEDPAGEFILE_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTBAD_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTSTANDBY_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTSTANDBY0_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTSTANDBY1_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTSTANDBY2_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTSTANDBY3_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTSTANDBY4_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTSTANDBY5_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTSTANDBY6_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTSTANDBY7_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTREPURPOSED_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTREPURPOSED0_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTREPURPOSED1_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTREPURPOSED2_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTREPURPOSED3_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTREPURPOSED4_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTREPURPOSED5_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTREPURPOSED6_V, L"Unknown");
-        PhSetDialogItemText(hwndDlg, IDC_ZLISTREPURPOSED7_V, L"Unknown");
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTZEROED_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTFREE_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTMODIFIED_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTMODIFIEDNOWRITE_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTMODIFIEDPAGEFILE_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTBAD_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTSTANDBY_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTSTANDBY0_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTSTANDBY1_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTSTANDBY2_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTSTANDBY3_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTSTANDBY4_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTSTANDBY5_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTSTANDBY6_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTSTANDBY7_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTREPURPOSED_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTREPURPOSED0_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTREPURPOSED1_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTREPURPOSED2_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTREPURPOSED3_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTREPURPOSED4_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTREPURPOSED5_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTREPURPOSED6_V, PhTranslate(L"Unknown"));
+        PhSetDialogItemText(hwndDlg, IDC_ZLISTREPURPOSED7_V, PhTranslate(L"Unknown"));
     }
 }
 
@@ -329,11 +329,11 @@ VOID NTAPI PhpCombineMemoryListsCommand(
         PH_FORMAT format[5];
 
         // Memory pages combined: %s (%llu pages)
-        PhInitFormatS(&format[0], L"Memory pages combined: ");
+        PhInitFormatS(&format[0], PhTranslate(L"Memory pages combined: "));
         PhInitFormatSize(&format[1], combineInfo.PagesCombined * PAGE_SIZE);
         PhInitFormatS(&format[2], L" (");
         PhInitFormatI64U(&format[3], combineInfo.PagesCombined);
-        PhInitFormatS(&format[4], L" pages)");
+        PhInitFormatS(&format[4], PhTranslate(L" pages)"));
 
         *Message = PhFormat(format, RTL_NUMBER_OF(format), 0);
     }
@@ -420,11 +420,11 @@ VOID NTAPI PhpEmptySystemFileCacheCommand(
         PH_FORMAT format[5];
 
         // System file cache emptied: %s (%llu pages)
-        PhInitFormatS(&format[0], L"System file cache emptied: ");
+        PhInitFormatS(&format[0], PhTranslate(L"System file cache emptied: "));
         PhInitFormatSize(&format[1], cacheInfo.CurrentSize);
         PhInitFormatS(&format[2], L" (");
         PhInitFormatI64U(&format[3], cacheInfo.CurrentSize / PAGE_SIZE);
-        PhInitFormatS(&format[4], L" pages)");
+        PhInitFormatS(&format[4], PhTranslate(L" pages)"));
 
         *Message = PhFormat(format, RTL_NUMBER_OF(format), 0);
     }
@@ -499,14 +499,17 @@ NTSTATUS NTAPI PhMemoryListCommandThread(
 
         entry = &context->Commands[i];
 
+        PH_STRINGREF workingMessage;
+        PhInitializeStringRef(&workingMessage, PhTranslate(entry->WorkingMessage.Buffer));
+
         if (context->Cancel)
             break;
 
         PhAcquireQueuedLockExclusive(&context->MessageLock);
         if (context->Message)
-            PhMoveReference(&context->Message, PhConcatStringRef3(&context->Message->sr, &lineBreak, &entry->WorkingMessage));
+            PhMoveReference(&context->Message, PhConcatStringRef3(&context->Message->sr, &lineBreak, &workingMessage));
         else
-            context->Message = PhCreateString2(&entry->WorkingMessage);
+            context->Message = PhCreateString2(&workingMessage);
         PhReleaseQueuedLockExclusive(&context->MessageLock);
 
         entry->Callback(context->WindowHandle, &message);
@@ -639,13 +642,13 @@ VOID PhMemoryListCommandDialog(
     config.lpCallbackData = (LONG_PTR)context;
     config.pszWindowTitle = PhApplicationName;
     if (context->CommandsCount > 1)
-        config.pszMainInstruction = L"Executing memory commands...";
+        config.pszMainInstruction = PhTranslate(L"Executing memory commands...");
     else
-        config.pszMainInstruction = L"Executing memory command...";
+        config.pszMainInstruction = PhTranslate(L"Executing memory command...");
     config.pszContent = L" ";
     config.cxWidth = 200;
 
-    TaskDialogIndirect(&config, NULL, NULL, NULL);
+    PhShowTaskDialog(&config, NULL, NULL, NULL);
 
     if (context->ThreadHandle)
         NtWaitForSingleObject(context->ThreadHandle, FALSE, NULL);

@@ -1071,12 +1071,12 @@ static VOID PhpFormatProcessStatisticsCarbon(
     if (Carbon >= 1.0)
     {
         PhInitFormatFD(&format[0], Carbon, 3);
-        PhInitFormatS(&format[1], L" mtCO2e");
+        PhInitFormatS(&format[1], PhTranslate(L" mtCO2e"));
     }
     else
     {
         PhInitFormatFD(&format[0], Carbon * 1000000.0, 3);
-        PhInitFormatS(&format[1], L" gCO2e");
+        PhInitFormatS(&format[1], PhTranslate(L" gCO2e"));
     }
 
     if (PhFormatToBuffer(format, RTL_NUMBER_OF(format), buffer, sizeof(buffer), NULL))
@@ -1202,7 +1202,7 @@ static VOID PhpFormatProcessStatisticsEnergyMicroJoules(
     if (Value < 1000)
     {
         PhInitFormatI64UGroupDigits(&format[0], Value);
-        PhInitFormatS(&format[1], L" uJ");
+        PhInitFormatS(&format[1], PhTranslate(L" uJ"));
 
         if (PhFormatToBuffer(format, RTL_NUMBER_OF(format), buffer, sizeof(buffer), NULL))
             wcsncpy_s(Entry->item.pszText, Entry->item.cchTextMax, buffer, _TRUNCATE);
@@ -1246,7 +1246,7 @@ static VOID PhpFormatProcessStatisticsEnergyNanoJoules(
         nJ = Value * 1000;
 
     PhInitFormatI64UGroupDigits(&format[0], nJ);
-    PhInitFormatS(&format[1], L" nJ");
+    PhInitFormatS(&format[1], PhTranslate(L" nJ"));
 
     if (PhFormatToBuffer(format, RTL_NUMBER_OF(format), buffer, sizeof(buffer), NULL))
         wcsncpy_s(Entry->item.pszText, Entry->item.cchTextMax, buffer, _TRUNCATE);
@@ -1267,7 +1267,7 @@ static VOID PhpFormatProcessStatisticsEnergyMilliWattSeconds(
     }
 
     PhInitFormatFD(&format[0], (DOUBLE)Value / 1000.0, 3);
-    PhInitFormatS(&format[1], L" mW*s");
+    PhInitFormatS(&format[1], PhTranslate(L" mW*s"));
 
     if (PhFormatToBuffer(format, RTL_NUMBER_OF(format), buffer, sizeof(buffer), NULL))
         wcsncpy_s(Entry->item.pszText, Entry->item.cchTextMax, buffer, _TRUNCATE);
@@ -1309,7 +1309,7 @@ static VOID PhpFormatProcessStatisticsEnergyWattHours(
     }
 
     PhInitFormatFD(&format[0], WattHours, 3);
-    PhInitFormatS(&format[1], L" Wh");
+    PhInitFormatS(&format[1], PhTranslate(L" Wh"));
 
     if (PhFormatToBuffer(format, RTL_NUMBER_OF(format), buffer, sizeof(buffer), NULL))
         wcsncpy_s(Entry->item.pszText, Entry->item.cchTextMax, buffer, _TRUNCATE);

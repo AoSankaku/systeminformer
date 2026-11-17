@@ -13,8 +13,6 @@
 #include <emenu.h>
 #include "colmgr.h"
 
-static PH_STRINGREF EmptySymbolsText = PH_STRINGREF_INIT(L"There are no symbols to display.");
-static PH_STRINGREF LoadingSymbolsText = PH_STRINGREF_INIT(L"Loading symbols...");
 
 BOOLEAN SymbolNodeHashtableCompareFunction(
     _In_ PVOID Entry1,
@@ -945,7 +943,9 @@ INT_PTR CALLBACK PvpSymbolsDlgProc(
             SearchResults = PhCreateList(0x1000);
             context->UdtList = PhCreateList(0x100);
 
-            TreeNew_SetEmptyText(context->TreeNewHandle, &LoadingSymbolsText, 0);
+            PH_STRINGREF loadingText;
+            PhInitializeStringRef(&loadingText, PhTranslate(L"Loading symbols..."));
+            TreeNew_SetEmptyText(context->TreeNewHandle, &loadingText, 0);
 
             PhInitializeLayoutManager(&context->LayoutManager, hwndDlg);
             PhAddLayoutItem(&context->LayoutManager, context->SearchHandle, NULL, PH_ANCHOR_TOP | PH_ANCHOR_RIGHT);
@@ -1124,7 +1124,9 @@ INT_PTR CALLBACK PvpSymbolsDlgProc(
 
             PvAddPendingSymbolNodes(context);
 
-            TreeNew_SetEmptyText(context->TreeNewHandle, &EmptySymbolsText, 0);
+            PH_STRINGREF emptyText;
+            PhInitializeStringRef(&emptyText, PhTranslate(L"There are no symbols to display."));
+            TreeNew_SetEmptyText(context->TreeNewHandle, &emptyText, 0);
 
             TreeNew_NodesStructured(context->TreeNewHandle);
         }

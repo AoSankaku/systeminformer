@@ -674,7 +674,12 @@ BOOLEAN NTAPI PhpNetworkTreeNewCallback(
             {
             case PHNETLC_PROCESS:
                 {
-                    getCellText->Text = PhGetStringRef(node->ProcessNameText);
+                    if (!networkItem->ProcessId)
+                        PhInitializeStringRef(&getCellText->Text, PhTranslate(L"Waiting connections"));
+                    else if (!networkItem->ProcessName)
+                        PhInitializeStringRef(&getCellText->Text, PhTranslate(L"Unknown process"));
+                    else
+                        getCellText->Text = PhGetStringRef(node->ProcessNameText);
                 }
                 break;
             case PHNETLC_PID:

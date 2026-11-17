@@ -1,0 +1,3092 @@
+{
+  "\n\nRevoke grants on the Agents options page, or disconnecting the agent, undoes it.": {
+    "id": "\n\nCabut pemberian izin di halaman opsi Agen, atau putuskan koneksi agen, untuk membatalkan tindakan ini."
+  },
+  "\nBroker: %s (verified)": {
+    "id": "\nBroker: %s (terverifikasi)"
+  },
+  "\nClient: ": {
+    "id": "\nKlien: "
+  },
+  "\nClient: a console": {
+    "id": "\nKlien: konsol"
+  },
+  "\nClient: not verified": {
+    "id": "\nKlien: belum diverifikasi"
+  },
+  "\nInstance: ": {
+    "id": "\nInstans: "
+  },
+  "\nSigner: Trusted (": {
+    "id": "\nPenanda tangan: Tepercaya ("
+  },
+  "\nSigner: not trusted": {
+    "id": "\nPenanda tangan: tidak tepercaya"
+  },
+  "\nSigner: not verified": {
+    "id": "\nPenanda tangan: belum diverifikasi"
+  },
+  "\nState: %s": {
+    "id": "\nStatus: %s"
+  },
+  " (Arg0: 0x": {
+    "id": " (Arg0: 0x"
+  },
+  " (Authenticode)": {
+    "id": " (Authenticode)"
+  },
+  " (unverified)": {
+    "id": " (belum diverifikasi)"
+  },
+  " (unverified) launched via ": {
+    "id": " (belum diverifikasi) diluncurkan melalui "
+  },
+  " D1 latency": {
+    "id": " Latensi D1"
+  },
+  " D2 latency": {
+    "id": " Latensi D2"
+  },
+  " D3 latency": {
+    "id": " Latensi D3"
+  },
+  " Referenced handle": {
+    "id": " Handle yang dirujuk"
+  },
+  " mA": {
+    "id": " mA"
+  },
+  " mV": {
+    "id": " mV"
+  },
+  " mW*s": {
+    "id": " mW*s"
+  },
+  " mtCO2e": {
+    "id": " mtCO2e"
+  },
+  " nJ": {
+    "id": " nJ"
+  },
+  " seconds.": {
+    "id": " detik."
+  },
+  " uJ": {
+    "id": " uJ"
+  },
+  "%lu frames, symbols loaded": {
+    "id": "%lu bingkai, simbol dimuat"
+  },
+  "%s\r\n\r\nSelect Close to exit setup.": {
+    "id": "%s\r\n\r\nPilih Tutup untuk keluar dari penyiapan."
+  },
+  "%s\r\n\r\nThe folder could not be resolved, or it points to the root of a drive.": {
+    "id": "%s\r\n\r\nFolder tidak dapat diresolusikan, atau mengarah ke direktori akar drive."
+  },
+  "%s\r\n\r\nUninstalling System Informer will delete this folder and everything in it, including files that were not installed by setup. Continue?": {
+    "id": "%s\r\n\r\nMenghapus instalasi System Informer akan menghapus folder ini dan seluruh isinya, termasuk file yang tidak dipasang oleh program penyiapan. Lanjutkan?"
+  },
+  "%s\r\n\r\nUninstalling removes the entire install folder. Choose a dedicated folder, for example C:\\Program Files\\SystemInformer.": {
+    "id": "%s\r\n\r\nPenghapusan instalasi menghapus seluruh folder instalasi. Pilih folder khusus, misalnya C:\\Program Files\\SystemInformer."
+  },
+  "%s\r\n\r\npoints to\r\n\r\n%s\r\n\r\nSystem Informer will be installed into the target folder, and uninstalling will delete the target folder and everything in it. Continue?": {
+    "id": "%s\r\n\r\nmengarah ke\r\n\r\n%s\r\n\r\nSystem Informer akan dipasang ke folder tujuan. Penghapusan instalasi akan menghapus folder tujuan dan seluruh isinya. Lanjutkan?"
+  },
+  "%s (%lu entries)": {
+    "id": "%s (%lu entri)"
+  },
+  "%s (%s) (deterministic)": {
+    "id": "%s (%s) (deterministik)"
+  },
+  "%s (0x%lx) (0x%s) (deterministic)": {
+    "id": "%s (0x%lx) (0x%s) (deterministik)"
+  },
+  "%s (Forwarded)": {
+    "id": "%s (Diteruskan)"
+  },
+  "%s (deterministic)": {
+    "id": "%s (deterministik)"
+  },
+  "%s (incorrect, %s) (overlay, %s - %s)": {
+    "id": "%s (salah, %s) (overlay, %s - %s)"
+  },
+  "%s [Alias: %s]": {
+    "id": "%s [Alias: %s]"
+  },
+  "%s referred the request to %s\n": {
+    "id": "%s meneruskan permintaan ke %s\n"
+  },
+  "%u epilogues, %u bytes, %u branches (%u byte elems)": {
+    "id": "%u epilog, %u byte, %u cabang (elemen %u byte)"
+  },
+  "C&lose": {
+    "id": "Tutup(&L)"
+  },
+  "C&lose\bDel": {
+    "id": "Tutup(&L)\bDel"
+  },
+  "P&roperties": {
+    "id": "Properti(&R)"
+  },
+  "P&roperties\bEnter": {
+    "id": "Properti(&R)\bEnter"
+  },
+  "Pa&ge priority": {
+    "id": "Prioritas halaman memori(&G)"
+  },
+  "Per&missions": {
+    "id": "Izin(&M)"
+  },
+  "Prope&rties": {
+    "id": "Properti(&R)"
+  },
+  "Prope&rties\bEnter": {
+    "id": "Properti(&R)\bEnter"
+  },
+  "Prope&rties\bShift+Enter": {
+    "id": "Properti(&R)\bShift+Enter"
+  },
+  "R&estart": {
+    "id": "Mulai ulang(&E)"
+  },
+  "R&estart (Critical)": {
+    "id": "Mulai ulang (proses kritis)(&E)"
+  },
+  "R&estart (Native)": {
+    "id": "Mulai ulang (native)(&E)"
+  },
+  "Res&tart": {
+    "id": "Mulai ulang(&T)"
+  },
+  "Res&ume": {
+    "id": "Lanjutkan(&U)"
+  },
+  "S&tatistics": {
+    "id": "Statistik(&T)"
+  },
+  "S&top": {
+    "id": "Hentikan(&T)"
+  },
+  "T&erminate": {
+    "id": "Akhiri(&E)"
+  },
+  "T&erminate\bDel": {
+    "id": "Akhiri(&E)\bDel"
+  },
+  "&Above normal": {
+    "id": "Di atas normal(&A)"
+  },
+  "&Below normal (2s)": {
+    "id": "Di bawah normal (2s)(&B)"
+  },
+  "&Collapse all": {
+    "id": "Ciutkan semua(&C)"
+  },
+  "&Combine memory pages": {
+    "id": "Gabungkan halaman memori(&C)"
+  },
+  "&Custom...": {
+    "id": "Kustom...(&C)"
+  },
+  "&Decommit": {
+    "id": "Batalkan komit memori(&D)"
+  },
+  "&Detach from debugger": {
+    "id": "Lepaskan dari debugger(&D)"
+  },
+  "&Disable": {
+    "id": "Nonaktifkan(&D)"
+  },
+  "&Disconnect": {
+    "id": "Putuskan koneksi(&D)"
+  },
+  "&Empty": {
+    "id": "Kosongkan(&E)"
+  },
+  "&Empty working set...": {
+    "id": "Kosongkan set kerja...(&E)"
+  },
+  "&Enable": {
+    "id": "Aktifkan(&E)"
+  },
+  "&Enable all": {
+    "id": "Aktifkan semua(&E)"
+  },
+  "&Expand all": {
+    "id": "Perluas semua(&E)"
+  },
+  "&Fast (0.5s)": {
+    "id": "Cepat (0.5s)(&F)"
+  },
+  "&Find handles or DLLs...\bCtrl+F": {
+    "id": "Cari handle atau DLL...(&F)\bCtrl+F"
+  },
+  "&Free": {
+    "id": "Bebaskan(&F)"
+  },
+  "&Freeze": {
+    "id": "Bekukan(&F)"
+  },
+  "&Go to device driver": {
+    "id": "Buka driver perangkat(&G)"
+  },
+  "&Go to lower device driver": {
+    "id": "Buka driver perangkat lapisan bawah(&G)"
+  },
+  "&Go to process": {
+    "id": "Buka proses(&G)"
+  },
+  "&Go to process\bCtrl+Enter": {
+    "id": "Buka proses(&G)\bCtrl+Enter"
+  },
+  "&Go to process\bEnter": {
+    "id": "Buka proses(&G)\bEnter"
+  },
+  "&Go to process...": {
+    "id": "Buka proses...(&G)"
+  },
+  "&Go to processes": {
+    "id": "Buka proses(&G)"
+  },
+  "&Go to thread...": {
+    "id": "Buka thread...(&G)"
+  },
+  "&Group processes by application": {
+    "id": "Kelompokkan proses menurut aplikasi(&G)"
+  },
+  "&Group services by": {
+    "id": "Kelompokkan layanan menurut(&G)"
+  },
+  "&Hide driver services": {
+    "id": "Sembunyikan layanan driver(&H)"
+  },
+  "&Hide processes from other users": {
+    "id": "Sembunyikan proses milik pengguna lain(&H)"
+  },
+  "&Idle": {
+    "id": "Siaga(&I)"
+  },
+  "&Load order group": {
+    "id": "Grup urutan pemuatan(&L)"
+  },
+  "&Lock": {
+    "id": "Kunci(&L)"
+  },
+  "&Logoff": {
+    "id": "Keluar(&L)"
+  },
+  "&Medium": {
+    "id": "Sedang(&M)"
+  },
+  "&Miscellaneous": {
+    "id": "Lain-lain(&M)"
+  },
+  "&Normal (1s)": {
+    "id": "Normal (1s)(&N)"
+  },
+  "&One graph per row": {
+    "id": "Satu grafik per baris(&O)"
+  },
+  "&Opacity": {
+    "id": "Opasitas(&O)"
+  },
+  "&Opaque": {
+    "id": "Tidak transparan(&O)"
+  },
+  "&Open file location": {
+    "id": "Buka lokasi file(&O)"
+  },
+  "&Pagefiles": {
+    "id": "File halaman(&P)"
+  },
+  "&Pause": {
+    "id": "Jeda(&P)"
+  },
+  "&Ping": {
+    "id": "Ping(&P)"
+  },
+  "&Priority class": {
+    "id": "Kelas prioritas(&P)"
+  },
+  "&Process monitor": {
+    "id": "Pemantau proses(&P)"
+  },
+  ".NET assemblies": {
+    "id": "Assembly .NET"
+  },
+  ".NET performance": {
+    "id": "Kinerja .NET"
+  },
+  "ACPI Tables": {
+    "id": "Tabel ACPI"
+  },
+  "API key:": {
+    "id": "Kunci API:"
+  },
+  "Above normal": {
+    "id": "Di atas normal"
+  },
+  "Acquire": {
+    "id": "Peroleh"
+  },
+  "Activation context data": {
+    "id": "Data konteks aktivasi"
+  },
+  "Collapse all": {
+    "id": "Ciutkan semua"
+  },
+  "Custom": {
+    "id": "Kustom"
+  },
+  "Custom...": {
+    "id": "Kustom..."
+  },
+  "Disable": {
+    "id": "Nonaktifkan"
+  },
+  "Disconnect": {
+    "id": "Putuskan koneksi"
+  },
+  "Enable": {
+    "id": "Aktifkan"
+  },
+  "Enable all": {
+    "id": "Aktifkan semua"
+  },
+  "Expand all": {
+    "id": "Perluas semua"
+  },
+  "Find Handles or DLLs": {
+    "id": "Cari handle atau DLL"
+  },
+  "Free": {
+    "id": "Kosong"
+  },
+  "Freeze": {
+    "id": "Bekukan"
+  },
+  "Go to &process...": {
+    "id": "Buka proses...(&P)"
+  },
+  "Go to Process...": {
+    "id": "Buka proses..."
+  },
+  "Go to Thread...": {
+    "id": "Buka thread..."
+  },
+  "Go to process...": {
+    "id": "Buka proses..."
+  },
+  "Go to thread...": {
+    "id": "Buka thread..."
+  },
+  "Idle": {
+    "id": "Siaga"
+  },
+  "Medium": {
+    "id": "Sedang"
+  },
+  "Opaque": {
+    "id": "Tidak transparan"
+  },
+  "Open &file location": {
+    "id": "Buka lokasi file(&F)"
+  },
+  "Open &file location\bCtrl+Enter": {
+    "id": "Buka lokasi file(&F)\bCtrl+Enter"
+  },
+  "Open &file location\bEnter": {
+    "id": "Buka lokasi file(&F)\bEnter"
+  },
+  "Pagefiles": {
+    "id": "File halaman"
+  },
+  "Pause": {
+    "id": "Jeda"
+  },
+  "Ping": {
+    "id": "Ping"
+  },
+  "Priority class": {
+    "id": "Kelas prioritas"
+  },
+  "Process Monitor": {
+    "id": "Pemantau proses"
+  },
+  "disable": {
+    "id": "Nonaktifkan"
+  },
+  "enable": {
+    "id": "Aktifkan"
+  },
+  "freeze": {
+    "id": "Bekukan"
+  },
+  "logoff": {
+    "id": "Keluar"
+  },
+  "&Read/Write memory": {
+    "id": "Baca/tulis memori(&R)"
+  },
+  "&Read/Write memory...": {
+    "id": "Baca/tulis memori...(&R)"
+  },
+  "&Registers...": {
+    "id": "Register...(&R)"
+  },
+  "&Removed devices": {
+    "id": "Perangkat yang dilepas(&R)"
+  },
+  "&Reset sort": {
+    "id": "Reset pengurutan(&R)"
+  },
+  "&Run as...": {
+    "id": "Jalankan sebagai...(&R)"
+  },
+  "&Search thread stacks": {
+    "id": "Cari tumpukan thread(&S)"
+  },
+  "&Show one graph per CPU": {
+    "id": "Tampilkan satu grafik per CPU(&S)"
+  },
+  "&Show/Hide System Informer": {
+    "id": "Tampilkan/sembunyikan System Informer(&S)"
+  },
+  "&Slow (5s)": {
+    "id": "Lambat (5s)(&S)"
+  },
+  "&Svchost group": {
+    "id": "Grup Svchost(&S)"
+  },
+  "&Thaw": {
+    "id": "Cairkan(&T)"
+  },
+  "&Traceroute": {
+    "id": "Traceroute(&T)"
+  },
+  "&Tray icons": {
+    "id": "Ikon baki(&T)"
+  },
+  "&Two graphs per row": {
+    "id": "Dua grafik per baris(&T)"
+  },
+  "&Unload\bDel": {
+    "id": "Bongkar(&U)\bDel"
+  },
+  "&Very slow (10s)": {
+    "id": "Sangat lambat (10s)(&V)"
+  },
+  "&Whois": {
+    "id": "Whois(&W)"
+  },
+  "&Zombie processes": {
+    "id": "Proses zombie(&Z)"
+  },
+  "Read/Write memory": {
+    "id": "Baca/tulis memori"
+  },
+  "Registe&rs": {
+    "id": "Register(&R)"
+  },
+  "Reset sort": {
+    "id": "Reset pengurutan"
+  },
+  "Run &as...\bCtrl+Shift+R": {
+    "id": "Jalankan sebagai...(&A)\bCtrl+Shift+R"
+  },
+  "Run As": {
+    "id": "Jalankan sebagai"
+  },
+  "Thaw": {
+    "id": "Cairkan"
+  },
+  "Traceroute": {
+    "id": "Traceroute"
+  },
+  "Un&load": {
+    "id": "Bongkar(&L)"
+  },
+  "Unload": {
+    "id": "Bongkar"
+  },
+  "Whois": {
+    "id": "Whois"
+  },
+  "Zombie Processes": {
+    "id": "Proses zombie"
+  },
+  ") (Arg0: 0x": {
+    "id": ") (Arg0: 0x"
+  },
+  ", ActiveConsoleId: ": {
+    "id": ", ActiveConsoleId: "
+  },
+  ", HostSilo: Yes": {
+    "id": ", HostSilo: Ya"
+  },
+  ", ServerActiveConsoleId: ": {
+    "id": ", ServerActiveConsoleId: "
+  },
+  ", ServerContainerId: ": {
+    "id": ", ServerContainerId: "
+  },
+  ", ServerHostSilo: Yes": {
+    "id": ", ServerHostSilo: Ya"
+  },
+  ", ServerSiloIdentifier: ": {
+    "id": ", ServerSiloIdentifier: "
+  },
+  ", ServerSiloName: ": {
+    "id": ", ServerSiloName: "
+  },
+  ", ServiceSessionId: ": {
+    "id": ", ServiceSessionId: "
+  },
+  ", SiloIdentifier: ": {
+    "id": ", SiloIdentifier: "
+  },
+  "%u zombie process(es), %u terminated process(es).": {
+    "id": "%u proses zombie, %u proses yang dihentikan."
+  },
+  "(Octet string of ": {
+    "id": "(String oktet sepanjang "
+  },
+  "(Repurposed)": {
+    "id": "(Dialihfungsikan)"
+  },
+  ") exited with 0x": {
+    "id": ") keluar dengan 0x"
+  },
+  ") started by ": {
+    "id": ") dimulai oleh "
+  },
+  ", Base: 0x": {
+    "id": ", Alamat dasar: 0x"
+  },
+  ", Dest PID: ": {
+    "id": ", PID tujuan: "
+  },
+  ", Dest: ": {
+    "id": ", Tujuan: "
+  },
+  ", Kernel handle: Yes": {
+    "id": ", Handle kernel: Ya"
+  },
+  ", memory-mapped": {
+    "id": ", dipetakan ke memori"
+  },
+  "0x0 (real 0x%I32x)": {
+    "id": "0x0 (sebenarnya 0x%I32x)"
+  },
+  ": line ": {
+    "id": ": baris "
+  },
+  "; running as %s at %s integrity": {
+    "id": "; berjalan sebagai %s dengan integritas %s"
+  },
+  "A newer build of System Informer is available.": {
+    "id": "Build System Informer yang lebih baru tersedia."
+  },
+  "Adapter Details": {
+    "id": "Detail adaptor"
+  },
+  "Advanced": {
+    "id": "Lanjutan"
+  },
+  "Alertable": {
+    "id": "Dapat menerima alert"
+  },
+  "Alias": {
+    "id": "Alias"
+  },
+  "Allocation base": {
+    "id": "Alamat dasar alokasi"
+  },
+  "Allocations (delta)": {
+    "id": "Alokasi (delta)"
+  },
+  "Allocations (total)": {
+    "id": "Alokasi (total)"
+  },
+  "Allocs delta": {
+    "id": "Delta alokasi"
+  },
+  "Allow only one instance": {
+    "id": "Izinkan hanya satu instans"
+  },
+  "Attach": {
+    "id": "Lampirkan"
+  },
+  "Attach to Process": {
+    "id": "Lampirkan ke proses"
+  },
+  "Attached PID": {
+    "id": "PID yang dilampirkan"
+  },
+  "Attached process": {
+    "id": "Proses yang dilampirkan"
+  },
+  "Auth rights": {
+    "id": "Hak autentikasi"
+  },
+  "Base priority (actual)": {
+    "id": "Prioritas dasar (aktual)"
+  },
+  "Batch": {
+    "id": "Batch"
+  },
+  "Bitmap": {
+    "id": "Bitmap"
+  },
+  "Boot Configuration Log": {
+    "id": "Log konfigurasi boot"
+  },
+  "Bytes (delta)": {
+    "id": "Byte (delta)"
+  },
+  "Bytes (total)": {
+    "id": "Total byte"
+  },
+  "Bytes delta": {
+    "id": "Delta byte"
+  },
+  "Bytes per cluster": {
+    "id": "Byte per kluster"
+  },
+  "Bytes per file record segment": {
+    "id": "Byte per segmen rekaman file"
+  },
+  "Bytes per sector": {
+    "id": "Byte per sektor"
+  },
+  "Bytes total": {
+    "id": "Total byte"
+  },
+  "CF Guard": {
+    "id": "CF Guard"
+  },
+  "CFG bitmap": {
+    "id": "Bitmap CFG"
+  },
+  "CFG bitmap...": {
+    "id": "Bitmap CFG..."
+  },
+  "CLR Imports": {
+    "id": "Impor CLR"
+  },
+  "CLR Table": {
+    "id": "Tabel CLR"
+  },
+  "CLR Tables": {
+    "id": "Tabel CLR"
+  },
+  "COM Access Permissions": {
+    "id": "Izin akses COM"
+  },
+  "COM Launch Permissions": {
+    "id": "Izin peluncuran COM"
+  },
+  "COM apartment": {
+    "id": "Apartment COM"
+  },
+  "COM flags": {
+    "id": "Flag COM"
+  },
+  "CPU cores": {
+    "id": "Inti CPU"
+  },
+  "Cache Latency": {
+    "id": "Latensi cache"
+  },
+  "Cache WS": {
+    "id": "Set kerja cache"
+  },
+  "Call VA": {
+    "id": "VA panggilan"
+  },
+  "Calls": {
+    "id": "Panggilan"
+  },
+  "Cancel Setup?": {
+    "id": "Batalkan penyiapan?"
+  },
+  "Changelog": {
+    "id": "Catatan perubahan"
+  },
+  "Checksum": {
+    "id": "Checksum"
+  },
+  "Clear": {
+    "id": "Hapus"
+  },
+  "Clear &list": {
+    "id": "Kosongkan daftar(&l)"
+  },
+  "Client": {
+    "id": "Klien"
+  },
+  "Collapse": {
+    "id": "Ciutkan"
+  },
+  "Collapse services on start": {
+    "id": "Ciutkan layanan saat mulai"
+  },
+  "Commandline": {
+    "id": "Baris perintah"
+  },
+  "Comment": {
+    "id": "Komentar"
+  },
+  "Committed": {
+    "id": "Terkomit"
+  },
+  "Compartment ID": {
+    "id": "ID kompartemen"
+  },
+  "Completing the System Informer Setup Wizard": {
+    "id": "Menyelesaikan wisaya penyiapan System Informer"
+  },
+  "Compress memory pages": {
+    "id": "Kompres halaman memori"
+  },
+  "Contains (case-insensitive)...": {
+    "id": "Mengandung (tidak peka huruf besar/kecil)..."
+  },
+  "Contention count": {
+    "id": "Jumlah kontensi"
+  },
+  "Context Switches": {
+    "id": "Pergantian konteks"
+  },
+  "Context switches": {
+    "id": "Pergantian konteks"
+  },
+  "Context switches delta": {
+    "id": "Delta pergantian konteks"
+  },
+  "Cores": {
+    "id": "Inti"
+  },
+  "Count": {
+    "id": "Jumlah"
+  },
+  "Count:": {
+    "id": "Jumlah:"
+  },
+  "Counter": {
+    "id": "Penghitung"
+  },
+  "Create suspended": {
+    "id": "Buat dalam keadaan ditangguhkan"
+  },
+  "Creating shortcuts...": {
+    "id": "Membuat pintasan..."
+  },
+  "Creating uninstall files...": {
+    "id": "Membuat file penghapusan instalasi..."
+  },
+  "Credits.": {
+    "id": "Ucapan terima kasih."
+  },
+  "Critical section": {
+    "id": "Bagian kritis"
+  },
+  "Current (total)": {
+    "id": "Total saat ini"
+  },
+  "Current Power Scheme": {
+    "id": "Skema daya saat ini"
+  },
+  "Current instances": {
+    "id": "Instans saat ini"
+  },
+  "Customize...": {
+    "id": "Sesuaikan..."
+  },
+  "Cycles delta": {
+    "id": "Delta siklus"
+  },
+  "D3DKMT scheduling priority": {
+    "id": "Prioritas penjadwalan D3DKMT"
+  },
+  "AddressSection: %lu, Flags: %s%s%s": {
+    "id": "Bagian alamat: %lu, flag: %s%s%s"
+  },
+  "Affinity controls which CPUs threads are allowed to execute on.": {
+    "id": "Afinitas mengontrol CPU mana yang boleh menjalankan thread."
+  },
+  "AgentTools: connection %u (%s, client %s) %s on %s%s%s: %s": {
+    "id": "AgentTools: koneksi %u (%s, klien %s) %s pada %s%s%s: %s"
+  },
+  "AgentTools: connection %u (%s, client %s) %s: %s": {
+    "id": "AgentTools: koneksi %u (%s, klien %s) %s: %s"
+  },
+  "AppUserModelId:": {
+    "id": "AppUserModelId:"
+  },
+  "Append /fail=%1% to pass the fail count to the program.": {
+    "id": "Tambahkan /fail=%1% untuk meneruskan jumlah kegagalan ke program."
+  },
+  "Auto-hide main menu (Alt or F10 key toggle)": {
+    "id": "Sembunyikan menu utama secara otomatis (alih dengan tombol Alt atau F10)"
+  },
+  "Automatically denied in %u seconds.": {
+    "id": "Ditolak secara otomatis dalam %u detik."
+  },
+  "Base: 0x": {
+    "id": "Alamat dasar: 0x"
+  },
+  "Blob base: 0x%I64x\r\nBlob length: 0x%I64x": {
+    "id": "Alamat dasar blob: 0x%I64x\r\nPanjang blob: 0x%I64x"
+  },
+  "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)": {
+    "id": "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)"
+  },
+  "Check for an updated System Informer release?": {
+    "id": "Periksa rilis System Informer yang lebih baru?"
+  },
+  "Choose a Start Menu folder for System Informer shortcuts.": {
+    "id": "Pilih folder Menu Mulai untuk pintasan System Informer."
+  },
+  "Click close to exit setup.": {
+    "id": "Klik Tutup untuk keluar dari penyiapan."
+  },
+  "Click retry to try again or close to exit setup.": {
+    "id": "Klik Coba Lagi untuk mencoba lagi, atau Tutup untuk keluar dari penyiapan."
+  },
+  "Closing handles may cause system instability and data corruption.": {
+    "id": "Menutup handle dapat menyebabkan ketidakstabilan sistem dan kerusakan data."
+  },
+  "Code range %lu Native": {
+    "id": "Rentang kode %lu Native"
+  },
+  "Commit is Private Bytes: privately committed memory. It can include memory that is not currently resident in RAM, so it differs from RAM usage. Group rows show the total for the grouped processes.": {
+    "id": "Komit adalah Private Bytes, yaitu memori yang dikomit secara privat. Ini dapat mencakup memori yang saat ini tidak berada di RAM, sehingga berbeda dari penggunaan RAM. Baris grup menampilkan total untuk proses dalam grup."
+  },
+  "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx": {
+    "id": "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx"
+  },
+  "ContainerId: ": {
+    "id": "ContainerId: "
+  },
+  "DPCs delta": {
+    "id": "Delta DPC"
+  },
+  "DanS signature present": {
+    "id": "Tanda tangan DanS ada"
+  },
+  "De&bug": {
+    "id": "Debug(&b)"
+  },
+  "Debu&g console": {
+    "id": "Konsol debug(&g)"
+  },
+  "Debug": {
+    "id": "Debug"
+  },
+  "Debug Print": {
+    "id": "Output debug"
+  },
+  "Debugger": {
+    "id": "Debugger"
+  },
+  "Deferred procedure calls": {
+    "id": "Panggilan prosedur tertunda"
+  },
+  "Delegate to client uses the client's prompt. Not required never asks.": {
+    "id": "Delegasikan ke klien menggunakan konfirmasi klien. Tidak diperlukan tidak pernah meminta konfirmasi."
+  },
+  "Deltas": {
+    "id": "Delta"
+  },
+  "Deselect all": {
+    "id": "Batalkan semua pilihan"
+  },
+  "Desktop heap": {
+    "id": "Heap desktop"
+  },
+  "Digest": {
+    "id": "Digest"
+  },
+  "Digest value": {
+    "id": "Nilai digest"
+  },
+  "Directories": {
+    "id": "Direktori"
+  },
+  "Disabled": {
+    "id": "Dinonaktifkan"
+  },
+  "Disabled (modified)": {
+    "id": "Dinonaktifkan (diubah)"
+  },
+  "Disabled / Hyper-V": {
+    "id": "Dinonaktifkan / Hyper-V"
+  },
+  "Disabled Plugins": {
+    "id": "Plugin yang dinonaktifkan"
+  },
+  "Disabled plugins (0)": {
+    "id": "Plugin yang dinonaktifkan (0)"
+  },
+  "Disconnected": {
+    "id": "Terputus"
+  },
+  "Downloaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s": {
+    "id": "Diunduh: ~ dari ~ (0%)\r\nKecepatan: ~ KB/s"
+  },
+  "Downloaded: ~ of ~ (~%%)\r\nSpeed: ~/s": {
+    "id": "Diunduh: ~ dari ~ (~%%)\r\nKecepatan: ~/s"
+  },
+  "Driver": {
+    "id": "Driver"
+  },
+  "Driver Date": {
+    "id": "Tanggal driver"
+  },
+  "Driver Version": {
+    "id": "Versi driver"
+  },
+  "Driver WS": {
+    "id": "Set kerja driver"
+  },
+  "Dynamic Relocations": {
+    "id": "Relokasi dinamis"
+  },
+  "ELAM Driver": {
+    "id": "Driver ELAM"
+  },
+  "Elevated:": {
+    "id": "Hak akses ditingkatkan:"
+  },
+  "Elevation": {
+    "id": "Elevasi hak akses"
+  },
+  "Empty &all": {
+    "id": "Kosongkan semua(&a)"
+  },
+  "Empty &compression cache": {
+    "id": "Kosongkan cache kompresi(&c)"
+  },
+  "Empty &modified file cache": {
+    "id": "Kosongkan cache file yang dimodifikasi(&m)"
+  },
+  "Empty &modified page list": {
+    "id": "Kosongkan daftar halaman yang dimodifikasi(&m)"
+  },
+  "Empty &priority 0 standby list": {
+    "id": "Kosongkan daftar siaga prioritas 0(&p)"
+  },
+  "Empty &registry cache": {
+    "id": "Kosongkan cache registri(&r)"
+  },
+  "Empty &standby list": {
+    "id": "Kosongkan daftar siaga(&s)"
+  },
+  "Empty &working sets": {
+    "id": "Kosongkan set kerja(&w)"
+  },
+  "Empty system &file cache": {
+    "id": "Kosongkan cache file sistem(&f)"
+  },
+  "Emptying compression store...": {
+    "id": "Mengosongkan penyimpanan kompresi..."
+  },
+  "Emptying modified file cache...": {
+    "id": "Mengosongkan cache file yang dimodifikasi..."
+  },
+  "Emptying modified page list...": {
+    "id": "Mengosongkan daftar halaman yang dimodifikasi..."
+  },
+  "Emptying priority 0 standby list...": {
+    "id": "Mengosongkan daftar siaga prioritas 0..."
+  },
+  "Emptying registry cache...": {
+    "id": "Mengosongkan cache registri..."
+  },
+  "Emptying standby list...": {
+    "id": "Mengosongkan daftar siaga..."
+  },
+  "Emptying working sets...": {
+    "id": "Mengosongkan set kerja..."
+  },
+  "Enabled": {
+    "id": "Diaktifkan"
+  },
+  "Enabled (modified)": {
+    "id": "Diaktifkan (diubah)"
+  },
+  "Enclave base address": {
+    "id": "Alamat dasar enclave"
+  },
+  "Entries": {
+    "id": "Entri"
+  },
+  "Entries: %u, Size: %s": {
+    "id": "Entri: %u, Ukuran: %s"
+  },
+  "Entropy": {
+    "id": "Entropi"
+  },
+  "Enable AVX extensions (experimental)": {
+    "id": "Aktifkan ekstensi AVX (eksperimental)"
+  },
+  "Enable FPS monitoring": {
+    "id": "Aktifkan pemantauan FPS"
+  },
+  "Enable GPU monitoring": {
+    "id": "Aktifkan pemantauan GPU"
+  },
+  "Enable NPU monitoring": {
+    "id": "Aktifkan pemantauan NPU"
+  },
+  "Enable column header totals (experimental)": {
+    "id": "Aktifkan total judul kolom (eksperimental)"
+  },
+  "Enable column remaining space resize": {
+    "id": "Aktifkan penyesuaian lebar kolom ke ruang tersisa"
+  },
+  "Enable extended TCP statistics": {
+    "id": "Aktifkan statistik TCP lanjutan"
+  },
+  "Enable initialization delay": {
+    "id": "Aktifkan penundaan inisialisasi"
+  },
+  "Enable legacy properties window": {
+    "id": "Aktifkan jendela properti lama"
+  },
+  "Enable low-latency mode (experimental)": {
+    "id": "Aktifkan mode latensi rendah (eksperimental)"
+  },
+  "Enable monospace fonts": {
+    "id": "Aktifkan font monospace"
+  },
+  "Enable new memory strings dialog": {
+    "id": "Aktifkan dialog string memori baru"
+  },
+  "Enable per-process GPU adapter statistics": {
+    "id": "Aktifkan statistik adaptor GPU per proses"
+  },
+  "Enable process monitor (experimental)": {
+    "id": "Aktifkan pemantau proses (eksperimental)"
+  },
+  "Enable streamer mode (disable window capture) (experimental)": {
+    "id": "Aktifkan mode streamer (nonaktifkan penangkapan jendela) (eksperimental)"
+  },
+  "Enable tray information window": {
+    "id": "Aktifkan jendela informasi baki"
+  },
+  "Enable undecorated symbols": {
+    "id": "Aktifkan simbol tanpa dekorasi"
+  },
+  "Enable view borders": {
+    "id": "Aktifkan batas tampilan"
+  },
+  "Event Pair": {
+    "id": "Pasangan peristiwa"
+  },
+  "Examples:\nWdi*\nseclogon": {
+    "id": "Contoh:\nWdi*\nseclogon"
+  },
+  "Examples:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*": {
+    "id": "Contoh:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*"
+  },
+  "Exception dispatches": {
+    "id": "Pengiriman pengecualian"
+  },
+  "Exit: 0x": {
+    "id": "Kode keluar: 0x"
+  },
+  "Exited": {
+    "id": "Telah keluar"
+  },
+  "Expired certificate": {
+    "id": "Sertifikat kedaluwarsa"
+  },
+  "Face: %s, Height: %d": {
+    "id": "Font: %s, tinggi: %d"
+  },
+  "Failed to uninstall the device.": {
+    "id": "Gagal menghapus instalasi perangkat."
+  },
+  "Fiber": {
+    "id": "Fiber"
+  },
+  "Filename": {
+    "id": "Nama file"
+  },
+  "Filter write-combined memory": {
+    "id": "Filter memori write-combined"
+  },
+  "Firmware Table": {
+    "id": "Tabel firmware"
+  },
+  "Free clusters": {
+    "id": "Kluster kosong"
+  },
+  "Frees (delta)": {
+    "id": "Pembebasan (delta)"
+  },
+  "Frees (total)": {
+    "id": "Total pembebasan"
+  },
+  "Frees delta": {
+    "id": "Delta pembebasan"
+  },
+  "FsControlCode: 0x": {
+    "id": "FsControlCode: 0x"
+  },
+  "GDI shared handle table": {
+    "id": "Tabel handle bersama GDI"
+  },
+  "GPU Adapter Details": {
+    "id": "Detail adaptor GPU"
+  },
+  "GPU Nodes": {
+    "id": "Node GPU"
+  },
+  "GetProcAddress": {
+    "id": "GetProcAddress"
+  },
+  "Go to &upper device driver": {
+    "id": "Buka driver perangkat lapisan atas(&u)"
+  },
+  "Granted access (symbolic)": {
+    "id": "Akses yang diberikan (simbolis)"
+  },
+  "Guid": {
+    "id": "GUID"
+  },
+  "Guid Name": {
+    "id": "Nama GUID"
+  },
+  "Guid: ": {
+    "id": "GUID: "
+  },
+  "Handle Create (Desktop)": {
+    "id": "Pembuatan handle (desktop)"
+  },
+  "Handle Create (Process)": {
+    "id": "Pembuatan handle (proses)"
+  },
+  "Handle Create (Thread)": {
+    "id": "Pembuatan handle (thread)"
+  },
+  "Handle Duplicate (Desktop)": {
+    "id": "Duplikasi handle (desktop)"
+  },
+  "Handle Duplicate (Process)": {
+    "id": "Duplikasi handle (proses)"
+  },
+  "Handle Duplicate (Thread)": {
+    "id": "Duplikasi handle (thread)"
+  },
+  "Handle Statistics": {
+    "id": "Statistik handle"
+  },
+  "Handle count": {
+    "id": "Jumlah handle"
+  },
+  "Handle snapshots": {
+    "id": "Snapshot handle"
+  },
+  "Handler": {
+    "id": "Penangan"
+  },
+  "Hashes": {
+    "id": "Hash"
+  },
+  "Headers": {
+    "id": "Header"
+  },
+  "Heap Counters": {
+    "id": "Penghitung heap"
+  },
+  "Hide &system processes": {
+    "id": "Sembunyikan proses sistem(&s)"
+  },
+  "Hide cmd": {
+    "id": "Sembunyikan cmd"
+  },
+  "Hide default": {
+    "id": "Sembunyikan item bawaan"
+  },
+  "Hide default namespace": {
+    "id": "Sembunyikan namespace bawaan"
+  },
+  "Hide default services": {
+    "id": "Sembunyikan layanan bawaan"
+  },
+  "Hide dynamic": {
+    "id": "Sembunyikan item dinamis"
+  },
+  "Hide etw handles": {
+    "id": "Sembunyikan handle ETW"
+  },
+  "Hide executable": {
+    "id": "Sembunyikan item yang dapat dieksekusi"
+  },
+  "Hide exports with invalid RVA": {
+    "id": "Sembunyikan ekspor dengan RVA tidak valid"
+  },
+  "Hide free pages": {
+    "id": "Sembunyikan halaman kosong"
+  },
+  "Hide guard pages": {
+    "id": "Sembunyikan halaman guard"
+  },
+  "Hide gui": {
+    "id": "Sembunyikan GUI"
+  },
+  "Hide inherit handles": {
+    "id": "Sembunyikan handle yang dapat diwariskan"
+  },
+  "Hide inline frames": {
+    "id": "Sembunyikan bingkai inline"
+  },
+  "Hide knowndlls images": {
+    "id": "Sembunyikan citra KnownDlls"
+  },
+  "Hide low image coherency": {
+    "id": "Sembunyikan item dengan koherensi citra rendah"
+  },
+  "Hide mapped": {
+    "id": "Sembunyikan item yang dipetakan"
+  },
+  "Hide modified": {
+    "id": "Sembunyikan item yang dimodifikasi"
+  },
+  "Hide native": {
+    "id": "Sembunyikan item native"
+  },
+  "Hide process": {
+    "id": "Sembunyikan proses"
+  },
+  "Hide protected handles": {
+    "id": "Sembunyikan handle yang dilindungi"
+  },
+  "Hide readable": {
+    "id": "Sembunyikan item yang dapat dibaca"
+  },
+  "Hide reserved pages": {
+    "id": "Sembunyikan halaman yang direservasi"
+  },
+  "Hide si&gned processes": {
+    "id": "Sembunyikan proses yang ditandatangani(&g)"
+  },
+  "Hide static": {
+    "id": "Sembunyikan item statis"
+  },
+  "Hide suspended": {
+    "id": "Sembunyikan item yang ditangguhkan"
+  },
+  "Hide system": {
+    "id": "Sembunyikan item sistem"
+  },
+  "Hide system frames": {
+    "id": "Sembunyikan bingkai sistem"
+  },
+  "Hide unnamed handles": {
+    "id": "Sembunyikan handle tanpa nama"
+  },
+  "Hide user": {
+    "id": "Sembunyikan item pengguna"
+  },
+  "Hide user frames": {
+    "id": "Sembunyikan bingkai pengguna"
+  },
+  "Hide verified": {
+    "id": "Sembunyikan item terverifikasi"
+  },
+  "Hide writable": {
+    "id": "Sembunyikan item yang dapat ditulis"
+  },
+  "Highlight .NET modules": {
+    "id": "Sorot modul .NET"
+  },
+  "Highlight CFG pages": {
+    "id": "Sorot halaman CFG"
+  },
+  "Highlight cmd": {
+    "id": "Sorot cmd"
+  },
+  "Highlight code": {
+    "id": "Sorot kode"
+  },
+  "Highlight default": {
+    "id": "Sorot item bawaan"
+  },
+  "Highlight default IME windows": {
+    "id": "Sorot jendela IME bawaan"
+  },
+  "Highlight default namespace": {
+    "id": "Sorot namespace bawaan"
+  },
+  "Highlight delay execution": {
+    "id": "Sorot item eksekusi tertunda"
+  },
+  "Highlight dynamic": {
+    "id": "Sorot item dinamis"
+  },
+  "Highlight executable": {
+    "id": "Sorot item yang dapat dieksekusi"
+  },
+  "Highlight executable pages": {
+    "id": "Sorot halaman yang dapat dieksekusi"
+  },
+  "Highlight executive": {
+    "id": "Sorot item Executive"
+  },
+  "Highlight forwarded exports": {
+    "id": "Sorot ekspor yang diteruskan"
+  },
+  "Highlight gui": {
+    "id": "Sorot GUI"
+  },
+  "Highlight immersive modules": {
+    "id": "Sorot modul immersive"
+  },
+  "Highlight inherit handles": {
+    "id": "Sorot handle yang dapat diwariskan"
+  },
+  "Highlight inline frames": {
+    "id": "Sorot bingkai inline"
+  },
+  "Highlight knowndlls images": {
+    "id": "Sorot citra KnownDlls"
+  },
+  "Highlight low image coherency": {
+    "id": "Sorot item dengan koherensi citra rendah"
+  },
+  "Highlight mapped modules": {
+    "id": "Sorot modul yang dipetakan"
+  },
+  "Highlight message-only windows": {
+    "id": "Sorot jendela khusus pesan"
+  },
+  "Highlight modified": {
+    "id": "Sorot item yang dimodifikasi"
+  },
+  "Highlight modified/COW pages": {
+    "id": "Sorot halaman dimodifikasi/COW"
+  },
+  "Highlight native": {
+    "id": "Sorot item native"
+  },
+  "Highlight native modules": {
+    "id": "Sorot modul native"
+  },
+  "Highlight ordinal exports": {
+    "id": "Sorot ekspor ordinal"
+  },
+  "Highlight private pages": {
+    "id": "Sorot halaman privat"
+  },
+  "Highlight process": {
+    "id": "Sorot proses"
+  },
+  "Highlight protected handles": {
+    "id": "Sorot handle yang dilindungi"
+  },
+  "Highlight queue": {
+    "id": "Sorot item antrean"
+  },
+  "Highlight readable": {
+    "id": "Sorot item yang dapat dibaca"
+  },
+  "Highlight relocated modules": {
+    "id": "Sorot modul yang direlokasi"
+  },
+  "Highlight suspended": {
+    "id": "Sorot item yang ditangguhkan"
+  },
+  "Highlight system": {
+    "id": "Sorot item sistem"
+  },
+  "Highlight system frames": {
+    "id": "Sorot bingkai sistem"
+  },
+  "Highlight system modules": {
+    "id": "Sorot modul sistem"
+  },
+  "Highlight system pages": {
+    "id": "Sorot halaman sistem"
+  },
+  "Highlight untrusted modules": {
+    "id": "Sorot modul yang tidak tepercaya"
+  },
+  "Highlight user": {
+    "id": "Sorot item pengguna"
+  },
+  "Highlight user frames": {
+    "id": "Sorot bingkai pengguna"
+  },
+  "Highlight user request": {
+    "id": "Sorot item permintaan pengguna"
+  },
+  "Highlight writable": {
+    "id": "Sorot item yang dapat ditulis"
+  },
+  "Highlight": {
+    "id": "Sorot"
+  },
+  "Highlighting": {
+    "id": "Penyorotan"
+  },
+  "Highlighting duration:": {
+    "id": "Durasi penyorotan:"
+  },
+  "Home directory": {
+    "id": "Direktori asal"
+  },
+  "Home directory drive": {
+    "id": "Drive direktori asal"
+  },
+  "I/O deltas": {
+    "id": "Delta I/O"
+  },
+  "I/O read+other rate": {
+    "id": "Laju baca+lainnya I/O"
+  },
+  "I/O writes delta": {
+    "id": "Delta penulisan I/O"
+  },
+  "IAT %05x reg x%u%ls%ls": {
+    "id": "IAT %05x reg x%u%ls%ls"
+  },
+  "IAT Slot": {
+    "id": "Slot IAT"
+  },
+  "Id": {
+    "id": "ID"
+  },
+  "Id: %lu, ChecksumType: %lu": {
+    "id": "Id: %lu, ChecksumType: %lu"
+  },
+  "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s": {
+    "id": "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s"
+  },
+  "Image Load": {
+    "id": "Pemuatan citra"
+  },
+  "Impersonation": {
+    "id": "Impersonasi"
+  },
+  "Implicit MTA": {
+    "id": "MTA implisit"
+  },
+  "Include usage of collapsed processes": {
+    "id": "Sertakan penggunaan proses yang diciutkan"
+  },
+  "Initialized": {
+    "id": "Diinisialisasi"
+  },
+  "Initializing System Informer kernel driver...": {
+    "id": "Menginisialisasi driver kernel System Informer..."
+  },
+  "Initializing...": {
+    "id": "Menginisialisasi..."
+  },
+  "Input": {
+    "id": "Input"
+  },
+  "Input Prompt": {
+    "id": "Prompt input"
+  },
+  "Internal state directory:": {
+    "id": "Direktori status internal:"
+  },
+  "Internal state key:": {
+    "id": "Kunci status internal:"
+  },
+  "Interrupts and DPCs": {
+    "id": "Interupsi dan DPC"
+  },
+  "Interrupts delta": {
+    "id": "Delta interupsi"
+  },
+  "Invalid hash": {
+    "id": "Hash tidak valid"
+  },
+  "Invalid install location.": {
+    "id": "Lokasi instalasi tidak valid."
+  },
+  "IoControlCode: 0x": {
+    "id": "IoControlCode: 0x"
+  },
+  "Issuer": {
+    "id": "Penerbit"
+  },
+  "Job Object ID": {
+    "id": "ID objek job"
+  },
+  "Kernel time (period)": {
+    "id": "Waktu kernel (periode)"
+  },
+  "Key modified time": {
+    "id": "Waktu modifikasi kunci"
+  },
+  "Known Bad": {
+    "id": "Diketahui berbahaya"
+  },
+  "Known Bad (Boot Critical)": {
+    "id": "Diketahui berbahaya (penting untuk boot)"
+  },
+  "Known Good": {
+    "id": "Diketahui aman"
+  },
+  "KsiOsBuild: ": {
+    "id": "KsiOsBuild: "
+  },
+  "Large Pool Allocations": {
+    "id": "Alokasi pool besar"
+  },
+  "Last failed logon": {
+    "id": "Logon gagal terakhir"
+  },
+  "Lazy start": {
+    "id": "Mulai tertunda"
+  },
+  "Line number": {
+    "id": "Nomor baris"
+  },
+  "Link state": {
+    "id": "Status link"
+  },
+  "Links": {
+    "id": "Tautan"
+  },
+  "Live kernel dump": {
+    "id": "Dump kernel langsung"
+  },
+  "Load config": {
+    "id": "Konfigurasi pemuatan"
+  },
+  "Load count": {
+    "id": "Jumlah pemuatan"
+  },
+  "Load module...": {
+    "id": "Muat modul..."
+  },
+  "Load reason": {
+    "id": "Alasan pemuatan"
+  },
+  "Load time": {
+    "id": "Waktu pemuatan"
+  },
+  "Loading strings...": {
+    "id": "Memuat string..."
+  },
+  "Loading symbols...": {
+    "id": "Memuat simbol..."
+  },
+  "Loading...": {
+    "id": "Memuat..."
+  },
+  "Loadlibrary": {
+    "id": "Loadlibrary"
+  },
+  "Local address scope": {
+    "id": "Cakupan alamat lokal"
+  },
+  "Local port": {
+    "id": "Port lokal"
+  },
+  "Local port service": {
+    "id": "Layanan port lokal"
+  },
+  "Lock the toolbar": {
+    "id": "Kunci bilah alat"
+  },
+  "Locked WS": {
+    "id": "Set kerja terkunci"
+  },
+  "Locks...": {
+    "id": "Kunci..."
+  },
+  "Log o&ff": {
+    "id": "Keluar(&f)"
+  },
+  "Logging": {
+    "id": "Pencatatan log"
+  },
+  "Logoff time": {
+    "id": "Waktu keluar"
+  },
+  "Longon script": {
+    "id": "Skrip logon"
+  },
+  "Loopback": {
+    "id": "Loopback"
+  },
+  "Mapped": {
+    "id": "Dipetakan"
+  },
+  "Mapped IO": {
+    "id": "I/O dipetakan"
+  },
+  "Mapped file": {
+    "id": "File yang dipetakan"
+  },
+  "Mapped reads": {
+    "id": "Pembacaan dipetakan"
+  },
+  "Mapped writes": {
+    "id": "Penulisan dipetakan"
+  },
+  "Mapped writes delta": {
+    "id": "Delta penulisan dipetakan"
+  },
+  "Mappings": {
+    "id": "Pemetaan"
+  },
+  "Max Tracert Hops:": {
+    "id": "Hop Tracert maksimum:"
+  },
+  "Max instances": {
+    "id": "Instans maksimum"
+  },
+  "Monospace...": {
+    "id": "Monospace..."
+  },
+  "Multicast": {
+    "id": "Multicast"
+  },
+  "Mutant": {
+    "id": "Mutant"
+  },
+  "NPU Adapter Details": {
+    "id": "Detail adaptor NPU"
+  },
+  "NPU Nodes": {
+    "id": "Nod NPU"
+  },
+  "NT Heap (Lookaside)": {
+    "id": "Heap NT (Lookaside)"
+  },
+  "NTFS Reparse Points": {
+    "id": "Titik reparse NTFS"
+  },
+  "Named Pipes": {
+    "id": "Pipa bernama"
+  },
+  "Namespace": {
+    "id": "Namespace"
+  },
+  "Native image path": {
+    "id": "Jalur citra native"
+  },
+  "Loading directories from image...": {
+    "id": "Memuat direktori dari citra..."
+  },
+  "Loading dynamic relocations from image...": {
+    "id": "Memuat relokasi dinamis dari citra..."
+  },
+  "Loading exports from image...": {
+    "id": "Memuat ekspor dari citra..."
+  },
+  "Loading imports from image...": {
+    "id": "Memuat impor dari citra..."
+  },
+  "Loading resources from image...": {
+    "id": "Memuat sumber daya dari citra..."
+  },
+  "Loading sections from image...": {
+    "id": "Memuat bagian dari citra..."
+  },
+  "Loading strings from image...": {
+    "id": "Memuat string dari citra..."
+  },
+  "Log all events to this file (leave blank to disable this feature):": {
+    "id": "Catat semua peristiwa ke file ini (biarkan kosong untuk menonaktifkan fitur ini):"
+  },
+  "Memory (Node: ": {
+    "id": "Memori (node: "
+  },
+  "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu": {
+    "id": "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu"
+  },
+  "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s": {
+    "id": "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s"
+  },
+  "MinorFunction: 0x": {
+    "id": "MinorFunction: 0x"
+  },
+  "New credentials": {
+    "id": "Kredensial baru"
+  },
+  "No-Execute-Up": {
+    "id": "Larang eksekusi ke tingkat lebih tinggi"
+  },
+  "No-Read-Up": {
+    "id": "Larang baca ke tingkat lebih tinggi"
+  },
+  "No-Write-Up": {
+    "id": "Larang tulis ke tingkat lebih tinggi"
+  },
+  "Nodes": {
+    "id": "Node"
+  },
+  "Non-paged allocations (delta)": {
+    "id": "alokasi pool non-paged (delta)"
+  },
+  "Non-paged allocations (total)": {
+    "id": "alokasi pool non-paged (total)"
+  },
+  "Non-paged bytes (delta)": {
+    "id": "byte pool non-paged (delta)"
+  },
+  "Non-paged bytes (total)": {
+    "id": "byte pool non-paged (total)"
+  },
+  "Non-paged current (delta)": {
+    "id": "saat ini pool non-paged (delta)"
+  },
+  "Non-paged current (total)": {
+    "id": "saat ini pool non-paged (total)"
+  },
+  "Non-paged frees (delta)": {
+    "id": "pembebasan pool non-paged (delta)"
+  },
+  "Non-paged frees (total)": {
+    "id": "pembebasan pool non-paged (total)"
+  },
+  "Nonpaged size": {
+    "id": "Ukuran non-paged"
+  },
+  "Ntdll handles": {
+    "id": "Handle Ntdll"
+  },
+  "Offset": {
+    "id": "Offset"
+  },
+  "Offset: ": {
+    "id": "Offset: "
+  },
+  "Open &key": {
+    "id": "Buka kunci registri(&k)"
+  },
+  "Open &source link": {
+    "id": "Buka tautan sumber(&s)"
+  },
+  "Open key": {
+    "id": "Buka kunci registri"
+  },
+  "Open native file location": {
+    "id": "Buka lokasi file native"
+  },
+  "OpenResult: ": {
+    "id": "OpenResult: "
+  },
+  "Ordinal/Hint": {
+    "id": "Ordinal/Hint"
+  },
+  "Other bytes delta": {
+    "id": "Delta byte lainnya"
+  },
+  "Overwritten": {
+    "id": "Ditimpa"
+  },
+  "PCR bank:": {
+    "id": "Bank PCR:"
+  },
+  "PCR state": {
+    "id": "Status PCR"
+  },
+  "PE Viewer": {
+    "id": "Penampil PE"
+  },
+  "PE viewer:": {
+    "id": "Penampil PE:"
+  },
+  "Page faults delta": {
+    "id": "Delta kesalahan halaman"
+  },
+  "Page reads delta": {
+    "id": "Delta pembacaan halaman"
+  },
+  "Paged allocations (delta)": {
+    "id": "alokasi pool paged (delta)"
+  },
+  "Paged allocations (total)": {
+    "id": "alokasi pool paged (total)"
+  },
+  "Paged bytes (delta)": {
+    "id": "byte pool paged (delta)"
+  },
+  "Paged bytes (total)": {
+    "id": "byte pool paged (total)"
+  },
+  "Paged current (delta)": {
+    "id": "saat ini pool paged (delta)"
+  },
+  "Paged current (total)": {
+    "id": "saat ini pool paged (total)"
+  },
+  "Paged frees (delta)": {
+    "id": "pembebasan pool paged (delta)"
+  },
+  "Paged frees (total)": {
+    "id": "pembebasan pool paged (total)"
+  },
+  "Pagefile writes delta": {
+    "id": "Delta penulisan file halaman"
+  },
+  "Paging": {
+    "id": "Paging"
+  },
+  "Parent": {
+    "id": "Induk"
+  },
+  "Parent PID": {
+    "id": "PID induk"
+  },
+  "Parent base address": {
+    "id": "Alamat dasar induk"
+  },
+  "Parent console PID": {
+    "id": "PID konsol induk"
+  },
+  "Parent console:": {
+    "id": "Konsol induk:"
+  },
+  "Parent:": {
+    "id": "Induk:"
+  },
+  "Password last set": {
+    "id": "Waktu pengaturan kata sandi terakhir"
+  },
+  "Paste": {
+    "id": "Tempel"
+  },
+  "Path": {
+    "id": "Jalur"
+  },
+  "Peak non-paged pool": {
+    "id": "Puncak pool non-paged"
+  },
+  "Peak paged pool": {
+    "id": "Puncak pool paged"
+  },
+  "Peak private bytes": {
+    "id": "Puncak byte privat"
+  },
+  "Peak virtual size": {
+    "id": "Ukuran virtual puncak"
+  },
+  "Pending IRP": {
+    "id": "IRP tertunda"
+  },
+  "Pending...": {
+    "id": "Tertunda..."
+  },
+  "Per-monitor V2": {
+    "id": "Per-monitor V2"
+  },
+  "Per-monitor aware": {
+    "id": "Sadar DPI per monitor"
+  },
+  "Performance": {
+    "id": "Kinerja"
+  },
+  "Persist tray icon layout": {
+    "id": "Pertahankan tata letak ikon baki"
+  },
+  "Pids": {
+    "id": "PID"
+  },
+  "Pool Table": {
+    "id": "Tabel pool"
+  },
+  "Power Policies": {
+    "id": "Kebijakan daya"
+  },
+  "Power throttling": {
+    "id": "Pembatasan daya"
+  },
+  "Present duration": {
+    "id": "Durasi presentasi"
+  },
+  "Present interval": {
+    "id": "Interval presentasi"
+  },
+  "Preshutdown timeout:": {
+    "id": "Batas waktu prapenonaktifan:"
+  },
+  "Preview": {
+    "id": "Pratinjau"
+  },
+  "Principal": {
+    "id": "Prinsipal"
+  },
+  "Private": {
+    "id": "Privat"
+  },
+  "Private WS": {
+    "id": "Set kerja privat"
+  },
+  "Private bytes delta": {
+    "id": "Delta byte privat"
+  },
+  "Process Record": {
+    "id": "Rekaman proses"
+  },
+  "Process handles": {
+    "id": "Handle proses"
+  },
+  "Processes in job:": {
+    "id": "Proses dalam job:"
+  },
+  "Processing kernel minidump": {
+    "id": "Memproses minidump kernel"
+  },
+  "Processing live kernel dump...": {
+    "id": "Memproses dump kernel langsung..."
+  },
+  "Processing stack frames...": {
+    "id": "Memproses bingkai tumpukan..."
+  },
+  "ProdID": {
+    "id": "ProdID"
+  },
+  "Program:": {
+    "id": "Program:"
+  },
+  "Property Editor": {
+    "id": "Editor properti"
+  },
+  "Queue delta": {
+    "id": "Delta antrean"
+  },
+  "Read bytes delta": {
+    "id": "Delta byte dibaca"
+  },
+  "Read rate": {
+    "id": "Laju baca"
+  },
+  "Read rate average": {
+    "id": "Laju baca rata-rata"
+  },
+  "Reads delta": {
+    "id": "Delta pembacaan"
+  },
+  "Receive bytes delta": {
+    "id": "Delta byte diterima"
+  },
+  "Receives delta": {
+    "id": "Delta penerimaan"
+  },
+  "Recursion count": {
+    "id": "Jumlah rekursi"
+  },
+  "Refresh a&utomatically\bF6": {
+    "id": "Segarkan otomatis(&u)\bF6"
+  },
+  "Refresh i&nterval": {
+    "id": "Interval penyegaran(&n)"
+  },
+  "Regex (case-insensitive)...": {
+    "id": "Regex (tidak peka huruf besar/kecil)..."
+  },
+  "Regex...": {
+    "id": "Regex..."
+  },
+  "Region base": {
+    "id": "Alamat dasar wilayah"
+  },
+  "Register": {
+    "id": "Register"
+  },
+  "Register %u": {
+    "id": "Register %u"
+  },
+  "Registry": {
+    "id": "Registri"
+  },
+  "Registry handles": {
+    "id": "Handle registri"
+  },
+  "Relocations": {
+    "id": "Relokasi"
+  },
+  "Remote clients": {
+    "id": "Klien jarak jauh"
+  },
+  "Remote hostname": {
+    "id": "Nama host jarak jauh"
+  },
+  "Remote port": {
+    "id": "Port jarak jauh"
+  },
+  "Remote port service": {
+    "id": "Layanan port jarak jauh"
+  },
+  "No answer in %u seconds keeps asking each time.": {
+    "id": "Jika tidak dijawab dalam %u detik, konfirmasi tetap diminta setiap kali."
+  },
+  "Private RAM is the private working set: RAM-resident memory that is not shared. It differs from Private Bytes, which measures private committed memory whether or not it is currently in RAM. Group rows show the total for the grouped processes.": {
+    "id": "RAM privat adalah set kerja privat: memori yang berada di RAM dan tidak dibagikan. Ini berbeda dari Private Bytes, yang mengukur memori terkomit privat baik yang berada di RAM maupun yang tidak. Baris grup menampilkan total proses dalam grup."
+  },
+  "RAM (WS) is the working set: memory currently resident in RAM, including private and shared pages. It differs from Private Bytes (private commit). Shared pages can appear in multiple processes, so process and group totals overlap and do not represent unique system RAM use. Group rows show the same total whether expanded or collapsed.": {
+    "id": "RAM (WS) adalah set kerja: memori yang saat ini berada di RAM, termasuk halaman privat dan bersama. Ini berbeda dari Private Bytes (komit privat). Halaman bersama dapat muncul dalam beberapa proses, sehingga total proses dan grup saling tumpang tindih dan tidak mewakili penggunaan RAM sistem yang unik. Baris grup menunjukkan total yang sama baik diperluas maupun diciutkan."
+  },
+  "Removing previous shortcuts...": {
+    "id": "Menghapus pintasan lama..."
+  },
+  "Rename": {
+    "id": "Ganti nama"
+  },
+  "Reparse tag": {
+    "id": "Tag reparse"
+  },
+  "Required State Failure": {
+    "id": "Kegagalan status yang diperlukan"
+  },
+  "Resolve DNS over HTTPS (DoH)": {
+    "id": "Resolusikan DNS melalui HTTPS (DoH)"
+  },
+  "Resolve ghost windows to hung windows": {
+    "id": "Temukan jendela tidak merespons dari jendela ghost"
+  },
+  "Resolving symbols...": {
+    "id": "Meresolusikan simbol..."
+  },
+  "Revoke grants": {
+    "id": "Cabut izin"
+  },
+  "Run as &package...\bCtrl+Shift+P": {
+    "id": "Jalankan sebagai paket...(&p)\bCtrl+Shift+P"
+  },
+  "Run program": {
+    "id": "Jalankan program"
+  },
+  "Running": {
+    "id": "Berjalan"
+  },
+  "Runtime Debug": {
+    "id": "Debug runtime"
+  },
+  "S&hadow stack...": {
+    "id": "Tumpukan bayangan...(&h)"
+  },
+  "SEH Handler": {
+    "id": "Penangan SEH"
+  },
+  "Scanning disabled": {
+    "id": "Pemindaian dinonaktifkan"
+  },
+  "Scroll Down": {
+    "id": "Gulir ke bawah"
+  },
+  "Scroll Right": {
+    "id": "Gulir ke kanan"
+  },
+  "Search Assemblies (Ctrl+K)": {
+    "id": "Cari assembly (Ctrl+K)"
+  },
+  "Search Windows (Ctrl+K)": {
+    "id": "Cari jendela (Ctrl+K)"
+  },
+  "Search disabled": {
+    "id": "Pencarian dinonaktifkan"
+  },
+  "Secure Boot Certificates": {
+    "id": "Sertifikat boot aman"
+  },
+  "Segment Heap (Lookaside)": {
+    "id": "Heap segmen (Lookaside)"
+  },
+  "Select Close to exit setup.": {
+    "id": "Pilih Tutup untuk keluar dari penyiapan."
+  },
+  "Select Close to exit.": {
+    "id": "Pilih Tutup untuk keluar."
+  },
+  "Semaphore": {
+    "id": "Semaphore"
+  },
+  "Send bytes delta": {
+    "id": "Delta byte dikirim"
+  },
+  "Sends delta": {
+    "id": "Delta pengiriman"
+  },
+  "Session grants": {
+    "id": "Izin sesi"
+  },
+  "Setting Editor": {
+    "id": "Editor pengaturan"
+  },
+  "Shadow Stack": {
+    "id": "Tumpukan bayangan"
+  },
+  "Shadow stack": {
+    "id": "Tumpukan bayangan"
+  },
+  "Shadow stack...": {
+    "id": "Tumpukan bayangan..."
+  },
+  "Severity": {
+    "id": "Tingkat keparahan"
+  },
+  "Shadow stack (thread %lu)": {
+    "id": "Tumpukan bayangan (thread %lu)"
+  },
+  "Shareable WS": {
+    "id": "Set kerja yang dapat dibagikan"
+  },
+  "Shared WS": {
+    "id": "Set kerja bersama"
+  },
+  "Shared commit": {
+    "id": "Komit bersama"
+  },
+  "Shared state directory:": {
+    "id": "Direktori status bersama:"
+  },
+  "Shared state key:": {
+    "id": "Kunci status bersama:"
+  },
+  "Shortcut Options": {
+    "id": "Opsi pintasan"
+  },
+  "Show all-valid (no CFG) ranges": {
+    "id": "Tampilkan rentang sepenuhnya valid (tanpa CFG)"
+  },
+  "Shu&t down": {
+    "id": "Matikan(&t)"
+  },
+  "Shu&t down (Critical)": {
+    "id": "Matikan (kritis)(&t)"
+  },
+  "Shu&t down (Native)": {
+    "id": "Matikan (native)(&t)"
+  },
+  "Silo": {
+    "id": "Silo"
+  },
+  "Size all columns to fit": {
+    "id": "Sesuaikan lebar semua kolom"
+  },
+  "Size column to fit": {
+    "id": "Sesuaikan lebar kolom"
+  },
+  "Skip .text section": {
+    "id": "Lewati bagian .text"
+  },
+  "Skip high entropy sections": {
+    "id": "Lewati bagian berentropi tinggi"
+  },
+  "Skip strings with numbers": {
+    "id": "Lewati string dengan angka"
+  },
+  "Skip strings with symbols": {
+    "id": "Lewati string dengan simbol"
+  },
+  "Socket": {
+    "id": "Socket"
+  },
+  "Sort &child processes": {
+    "id": "Urutkan proses anak(&c)"
+  },
+  "Sort &root processes": {
+    "id": "Urutkan proses root(&r)"
+  },
+  "Standby": {
+    "id": "Siaga"
+  },
+  "Start address (Native)": {
+    "id": "Alamat awal (native)"
+  },
+  "Start program when setup exits": {
+    "id": "Jalankan program saat penyiapan selesai"
+  },
+  "Startup delay (seconds):": {
+    "id": "Penundaan mulai (detik):"
+  },
+  "State": {
+    "id": "Status"
+  },
+  "String/Ordinal": {
+    "id": "String/Ordinal"
+  },
+  "Strings": {
+    "id": "String"
+  },
+  "Strings...": {
+    "id": "String..."
+  },
+  "Subprocesses": {
+    "id": "Subproses"
+  },
+  "Superseded": {
+    "id": "Digantikan"
+  },
+  "Symbol path:": {
+    "id": "Jalur simbol:"
+  },
+  "System Informer Setup": {
+    "id": "Penyiapan System Informer"
+  },
+  "System Informer Setup Wizard failed": {
+    "id": "Wisaya penyiapan System Informer gagal"
+  },
+  "System calls delta": {
+    "id": "Delta panggilan sistem"
+  },
+  "System file cache emptied: ": {
+    "id": "Cache file sistem dikosongkan: "
+  },
+  "shut down": {
+    "id": "Matikan"
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nFirst target: %s\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "id": "System Informer: izinkan agen yang terhubung untuk %s selama sisa sesi ini?\n\nTarget pertama: %s\n\nDiminta oleh: %s\n\nKonfirmasikan hanya jika Anda memang menginginkannya."
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "id": "System Informer: izinkan agen yang terhubung untuk %s selama sisa sesi ini?\n\nDiminta oleh: %s\n\nKonfirmasikan hanya jika Anda memang menginginkannya."
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\n%s\n\nRequested by: %s\n\nThis request was made by an AI agent through System Informer. Confirm only if you intended it.": {
+    "id": "System Informer: izinkan agen yang terhubung untuk %s%s%s?\n\n%s\n\nDiminta oleh: %s\n\nPermintaan ini dibuat oleh agen AI melalui System Informer. Konfirmasikan hanya jika Anda memang menginginkannya."
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\nRequested by: %s\n\nThis sends the request off this machine to a service on the internet. Confirm only if you intended it.": {
+    "id": "System Informer: izinkan agen yang terhubung untuk %s%s%s?\n\nDiminta oleh: %s\n\nIni mengirimkan permintaan dari komputer ini ke layanan di internet. Konfirmasikan hanya jika Anda memang menginginkannya."
+  },
+  "Total clusters": {
+    "id": "Total kluster"
+  },
+  "Total free": {
+    "id": "Total kosong"
+  },
+  "Total handles found:": {
+    "id": "Total handle ditemukan:"
+  },
+  "Total rate average": {
+    "id": "Laju total rata-rata"
+  },
+  "Transparent tray icons": {
+    "id": "Ikon baki transparan"
+  },
+  "UIAccess:": {
+    "id": "UIAccess:"
+  },
+  "Unable to commit detours transaction.": {
+    "id": "Tidak dapat melakukan komit transaksi Detours."
+  },
+  "Unable to disconnect the session": {
+    "id": "Tidak dapat memutuskan sesi"
+  },
+  "Unable to enumerate process handles": {
+    "id": "Tidak dapat mengenumerasi handle proses"
+  },
+  "Unable to enumerate the CFG bitmap.": {
+    "id": "Tidak dapat mengenumerasi bitmap CFG."
+  },
+  "Unable to load the stack.": {
+    "id": "Tidak dapat memuat tumpukan."
+  },
+  "Unable to log off the computer.": {
+    "id": "Tidak dapat keluar dari komputer."
+  },
+  "Unable to logoff the session": {
+    "id": "Tidak dapat keluar dari sesi"
+  },
+  "Unable to query pagefile information.": {
+    "id": "Tidak dapat meminta informasi file halaman."
+  },
+  "Unable to query the current affinity.": {
+    "id": "Tidak dapat meminta afinitas CPU saat ini."
+  },
+  "Unable to read the mapped image.": {
+    "id": "Tidak dapat membaca citra yang dipetakan."
+  },
+  "Unable to refresh the stack.": {
+    "id": "Tidak dapat menyegarkan tumpukan."
+  },
+  "Unable to remove the reparse point.": {
+    "id": "Tidak dapat menghapus titik reparse."
+  },
+  "Unable to save resource.": {
+    "id": "Tidak dapat menyimpan sumber daya."
+  },
+  "Unable to save the live kernel dump.": {
+    "id": "Tidak dapat menyimpan dump kernel langsung."
+  },
+  "Unable to shutdown WSL instances.": {
+    "id": "Tidak dapat mematikan instans WSL."
+  },
+  "Unable to terminate the job": {
+    "id": "Tidak dapat mengakhiri job"
+  },
+  "Unable to terminate the task.": {
+    "id": "Tidak dapat mengakhiri tugas."
+  },
+  "Unable to unload the module": {
+    "id": "Tidak dapat membongkar modul"
+  },
+  "Undo": {
+    "id": "Urungkan"
+  },
+  "Unicast": {
+    "id": "Unicast"
+  },
+  "Uninstall complete.": {
+    "id": "Penghapusan instalasi selesai."
+  },
+  "Uninstalling": {
+    "id": "Menghapus instalasi"
+  },
+  "Uninstalling System Informer...": {
+    "id": "Menghapus instalasi System Informer..."
+  },
+  "Unloaded Modules": {
+    "id": "Modul yang dibongkar"
+  },
+  "Unsigned": {
+    "id": "Tidak ditandatangani"
+  },
+  "Untrusted": {
+    "id": "Tidak tepercaya"
+  },
+  "Unwind": {
+    "id": "Unwind"
+  },
+  "Update and shut down": {
+    "id": "Perbarui dan matikan"
+  },
+  "Uptime": {
+    "id": "Waktu aktif"
+  },
+  "Verified signer": {
+    "id": "Penanda tangan terverifikasi"
+  },
+  "Thread Stack": {
+    "id": "Tumpukan thread"
+  },
+  "Thread Stack Scan": {
+    "id": "Pemindaian tumpukan thread"
+  },
+  "Thumbprint": {
+    "id": "Sidik jari"
+  },
+  "Thumbprint (SHA1)": {
+    "id": "Sidik jari (SHA1)"
+  },
+  "Time Stamp": {
+    "id": "Stempel waktu"
+  },
+  "Time stamp": {
+    "id": "Stempel waktu"
+  },
+  "Timeout": {
+    "id": "Batas waktu"
+  },
+  "Timeout (s):": {
+    "id": "Batas waktu (s):"
+  },
+  "Timer": {
+    "id": "Timer"
+  },
+  "Timestamp": {
+    "id": "Stempel waktu"
+  },
+  "Toggle elevation": {
+    "id": "Alihkan elevasi hak akses"
+  },
+  "Volume": {
+    "id": "Volume"
+  },
+  "Volume partition identifier(s)": {
+    "id": "Pengidentifikasi partisi volume"
+  },
+  "Volume trim bytes": {
+    "id": "Byte TRIM volume"
+  },
+  "Volume trim count": {
+    "id": "Jumlah TRIM volume"
+  },
+  "Volume trim skipped bytes": {
+    "id": "Byte yang dilewati TRIM volume"
+  },
+  "Volume trim skipped count": {
+    "id": "Jumlah TRIM volume yang dilewati"
+  },
+  "Volume trim time": {
+    "id": "Waktu TRIM volume"
+  },
+  "Volume(s)": {
+    "id": "Volume"
+  },
+  "WMI Root Namespace": {
+    "id": "Namespace akar WMI"
+  },
+  "WS Watch": {
+    "id": "Pemantauan set kerja"
+  },
+  "WS watch is enabled.": {
+    "id": "Pemantauan set kerja diaktifkan."
+  },
+  "Wait Chain Traversal": {
+    "id": "Penelusuran rantai tunggu"
+  },
+  "Waiting exclusive count": {
+    "id": "Jumlah penunggu eksklusif"
+  },
+  "Waiting shared count": {
+    "id": "Jumlah penunggu bersama"
+  },
+  "Welcome to the System Informer Setup Wizard": {
+    "id": "Selamat datang di wisaya penyiapan System Informer"
+  },
+  "Welcome to the System Informer Uninstall Wizard": {
+    "id": "Selamat datang di wisaya penghapusan instalasi System Informer"
+  },
+  "Windows Defender Offline Scan": {
+    "id": "Pemindaian offline Windows Defender"
+  },
+  "With AVX state context registers": {
+    "id": "Sertakan register konteks status AVX"
+  },
+  "With full auxiliary state": {
+    "id": "Sertakan status tambahan lengkap"
+  },
+  "With handle data": {
+    "id": "Sertakan data handle"
+  },
+  "With private read-write memory": {
+    "id": "Sertakan memori baca-tulis privat"
+  },
+  "With private write-copy memory": {
+    "id": "Sertakan memori salin-saat-tulis privat"
+  },
+  "With unloaded modules": {
+    "id": "Sertakan modul yang dibongkar"
+  },
+  "Without auxiliary state": {
+    "id": "Tanpa status tambahan"
+  },
+  "Worker Factory": {
+    "id": "Worker Factory"
+  },
+  "Worker thread start: Unknown": {
+    "id": "Awal thread pekerja: Tidak diketahui"
+  },
+  "Write rate": {
+    "id": "Laju tulis"
+  },
+  "Write rate average": {
+    "id": "Laju tulis rata-rata"
+  },
+  "Writes": {
+    "id": "Penulisan"
+  },
+  "critical handle(s)": {
+    "id": "Handle kritis"
+  },
+  "critical process handle(s)": {
+    "id": "Handle proses kritis"
+  },
+  "milliseconds": {
+    "id": "Milidetik"
+  },
+  "the job": {
+    "id": "Objek job"
+  },
+  "the repase point": {
+    "id": "Titik reparse"
+  },
+  "the selected handle": {
+    "id": "Handle yang dipilih"
+  },
+  "the selected handles": {
+    "id": "Handle yang dipilih"
+  },
+  ".NET Core %lu.%lu.%lu.%lu": {
+    "id": ".NET Core %lu.%lu.%lu.%lu"
+  },
+  ".NET Framework %lu.%lu.%lu.%lu": {
+    "id": ".NET Framework %lu.%lu.%lu.%lu"
+  },
+  "Add privilege": {
+    "id": "Tambahkan hak istimewa"
+  },
+  "CFG export suppression": {
+    "id": "Penekanan ekspor CFG"
+  },
+  "CPU history": {
+    "id": "Riwayat CPU"
+  },
+  "Characteristics": {
+    "id": "Karakteristik"
+  },
+  "Column Set Name": {
+    "id": "Nama set kolom"
+  },
+  "Connect to session": {
+    "id": "Hubungkan ke sesi"
+  },
+  "Country": {
+    "id": "Negara"
+  },
+  "Desktop Windows": {
+    "id": "Jendela desktop"
+  },
+  "Display windows for the following desktop:": {
+    "id": "Tampilkan jendela untuk desktop berikut:"
+  },
+  "Edit entry": {
+    "id": "Edit entri"
+  },
+  "Edit the value:": {
+    "id": "Edit nilainya:"
+  },
+  "Enter a custom integrity level:": {
+    "id": "Masukkan tingkat integritas kustom:"
+  },
+  "Enter a name for this column set:": {
+    "id": "Masukkan nama set kolom ini:"
+  },
+  "Enter an address:": {
+    "id": "Masukkan alamat:"
+  },
+  "Enter an offset:": {
+    "id": "Masukkan offset:"
+  },
+  "Enter new Window DPI:": {
+    "id": "Masukkan DPI jendela baru:"
+  },
+  "Enter the filter pattern:": {
+    "id": "Masukkan pola filter:"
+  },
+  "Enter the new value:": {
+    "id": "Masukkan nilai baru:"
+  },
+  "Forwarded name": {
+    "id": "Nama yang diteruskan"
+  },
+  "Go to Offset": {
+    "id": "Buka offset"
+  },
+  "Hint": {
+    "id": "Hint"
+  },
+  "I/O history": {
+    "id": "Riwayat I/O"
+  },
+  "Integrity Level": {
+    "id": "Tingkat integritas"
+  },
+  "New entry": {
+    "id": "Entri baru"
+  },
+  "Ordinal": {
+    "id": "Ordinal"
+  },
+  "Ordinal name": {
+    "id": "Nama ordinal"
+  },
+  "Ping the Hostname or IP Address": {
+    "id": "Ping nama host atau alamat IP"
+  },
+  "Private bytes history": {
+    "id": "Riwayat byte privat"
+  },
+  "RAW (end)": {
+    "id": "RAW (akhir)"
+  },
+  "RAW (size)": {
+    "id": "RAW (ukuran)"
+  },
+  "RAW (start)": {
+    "id": "RAW (awal)"
+  },
+  "RVA (size)": {
+    "id": "RVA (ukuran)"
+  },
+  "Read/Write Address": {
+    "id": "Baca/tulis alamat"
+  },
+  "Select a privilege to add:": {
+    "id": "Pilih hak istimewa yang akan ditambahkan:"
+  },
+  "Slack space": {
+    "id": "Ruang sisa"
+  },
+  "String": {
+    "id": "String"
+  },
+  "Symbol name": {
+    "id": "Nama simbol"
+  },
+  "System Idle Process": {
+    "id": "Proses siaga sistem"
+  },
+  "Timeline": {
+    "id": "Linimasa"
+  },
+  "Tracert the Hostname or IP Address": {
+    "id": "Tracert nama host atau alamat IP"
+  },
+  "Undecorated name": {
+    "id": "Nama tanpa dekorasi"
+  },
+  "Whois the Hostname or IP Address": {
+    "id": "Whois nama host atau alamat IP"
+  },
+  "You can use an IPv4 or IPv6 address as the target or a fully qualified domain name (FQDN) or a website URL as the target.": {
+    "id": "Target dapat berupa alamat IPv4 atau IPv6, nama domain lengkap (FQDN), atau URL situs web."
+  },
+  "Thanks to:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Contributors</a> - thank you for your additions!\n    Donors - thank you for your support!\n\nSystem Informer uses the following components:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> by Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> by Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> by Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> by Michael Clark\n    MD5 code by Jouni Malinen\n    SHA1 code by Filip Navara, based on code by Steve Reid\n": {
+    "id": "Terima kasih kepada:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Kontributor</a> - terima kasih atas kontribusi Anda!\n    Donatur - terima kasih atas dukungan Anda!\n\nSystem Informer menggunakan komponen berikut:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> oleh Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> oleh Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> oleh Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> oleh Michael Clark\n    MD5 oleh Jouni Malinen\n    Kode SHA1 oleh Filip Navara, berdasarkan kode Steve Reid\n"
+  },
+  "Possible values:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nModifiers:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n": {
+    "id": "Nilai yang mungkin:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nPengubah:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n"
+  },
+  "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s": {
+    "id": "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s"
+  },
+  "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu": {
+    "id": "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu"
+  },
+  "accept: application/json": {
+    "id": "accept: application/json"
+  },
+  "Winsider Seminars & Solutions Inc.": {
+    "id": "Winsider Seminars & Solutions Inc."
+  },
+  "Copyright (c) Winsider Seminars && Solutions, Inc.": {
+    "id": "Hak cipta (c) Winsider Seminars && Solutions, Inc."
+  },
+  "Enter a full path, for example C:\\Program Files\\SystemInformer.": {
+    "id": "Masukkan jalur lengkap, misalnya C:\\Program Files\\SystemInformer."
+  },
+  "False": {
+    "id": "Salah"
+  },
+  "Hide when minimized": {
+    "id": "Sembunyikan saat diminimalkan"
+  },
+  "No.": {
+    "id": "No."
+  },
+  "Release": {
+    "id": "Rilis"
+  },
+  "Resuming a process tree will cause the process and its descendants to be resumed.": {
+    "id": "Melanjutkan pohon proses akan melanjutkan proses dan semua proses turunannya."
+  },
+  "Setup has finished installing System Informer on your computer. The application may be launched by selecting the installed shortcuts.": {
+    "id": "Penyiapan selesai memasang System Informer di komputer Anda. Aplikasi dapat dijalankan melalui pintasan yang dipasang."
+  },
+  "Setup is currently in progress. Cancelling now may leave System Informer partially installed or updated.\r\n\r\nAre you sure you want to cancel?": {
+    "id": "Penyiapan sedang berlangsung. Membatalkan sekarang dapat membuat System Informer hanya terpasang atau diperbarui sebagian.\r\n\r\nYakin ingin membatalkan?"
+  },
+  "Terminated due to job limits": {
+    "id": "Dihentikan karena batas job"
+  },
+  "Terminating a job will terminate all processes assigned to it.": {
+    "id": "Mengakhiri job akan mengakhiri semua proses yang ditetapkan ke job tersebut."
+  },
+  "The repase point will be permanently deleted.": {
+    "id": "Titik reparse akan dihapus secara permanen."
+  },
+  "True": {
+    "id": "Benar"
+  },
+  "Working set watch allows you to monitor page faults that occur in a process. You must enable WS watch for the process to start the monitoring. Once WS watch is enabled, it cannot be disabled.": {
+    "id": "Pemantauan set kerja memungkinkan Anda memantau kesalahan halaman dalam proses. Aktifkan pemantauan set kerja untuk proses tersebut agar pemantauan dimulai. Setelah diaktifkan, pemantauan set kerja tidak dapat dinonaktifkan."
+  },
+  "algorithm %lu, %lu byte signature": {
+    "id": "Algoritma %lu, tanda tangan %lu byte"
+  },
+  "algorithm %lu, RSA %lu-bit (exponent %lu bytes, modulus %lu bytes)": {
+    "id": "Algoritma %lu, RSA %lu-bit (eksponen %lu byte, modulus %lu byte)"
+  },
+  "false": {
+    "id": "Salah"
+  },
+  "true": {
+    "id": "Benar"
+  },
+  "🪟 WinDbg (Preview)\n%s": {
+    "id": "🪟 WinDbg (Pratinjau)\n%s"
+  },
+  "%u h %u m %u s ago": {
+    "id": "%u h %u m %u s yang lalu"
+  },
+  "%u h %u s ago": {
+    "id": "%u h %u s yang lalu"
+  },
+  "%u h ago": {
+    "id": "%u h yang lalu"
+  },
+  "%u m %u s ago": {
+    "id": "%u m %u s yang lalu"
+  },
+  "%u s ago": {
+    "id": "%u s yang lalu"
+  },
+  "ProdID SHA-256 (PE Viewer)": {
+    "id": "ProdID SHA-256 (Penampil PE)"
+  },
+  "ProdID count SHA-256 (PE Viewer)": {
+    "id": "ProdID jumlah SHA-256 (Penampil PE)"
+  },
+  "ProdID version SHA-256 (PE Viewer)": {
+    "id": "ProdID versi SHA-256 (Penampil PE)"
+  },
+  "ProdID version count SHA-256 (PE Viewer)": {
+    "id": "ProdID versi jumlah SHA-256 (Penampil PE)"
+  },
+  "Rich header MD5 (deobfuscated)": {
+    "id": "Header Rich MD5 (diurai dari obfuscation)"
+  },
+  "Rich header MD5 (obfuscated)": {
+    "id": "Header Rich MD5 (diobfuscate)"
+  },
+  "Rich header SHA-1 (deobfuscated)": {
+    "id": "Header Rich SHA-1 (diurai dari obfuscation)"
+  },
+  "Rich header SHA-1 (obfuscated)": {
+    "id": "Header Rich SHA-1 (diobfuscate)"
+  },
+  "Sorted ProdID SHA-256 (PE Viewer)": {
+    "id": "Terurut ProdID SHA-256 (Penampil PE)"
+  },
+  "Sorted ProdID count SHA-256 (PE Viewer)": {
+    "id": "Terurut ProdID jumlah SHA-256 (Penampil PE)"
+  },
+  "Sorted ProdID version SHA-256 (PE Viewer)": {
+    "id": "Terurut ProdID versi SHA-256 (Penampil PE)"
+  },
+  "Sorted ProdID version count SHA-256 (PE Viewer)": {
+    "id": "Terurut ProdID versi jumlah SHA-256 (Penampil PE)"
+  },
+  "Highlight alert by thread ID": {
+    "id": "Sorot peringatan berdasarkan ID thread"
+  },
+  "Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "id": "Catatan: untuk prioritas waktu nyata, pengguna harus memiliki SeIncreaseBasePriorityPrivilege atau proses harus berjalan sebagai Administrator."
+  },
+  "Select the process activity moderation throttling state.": {
+    "id": "Pilih status pembatasan moderasi aktivitas proses."
+  },
+  "Show commit charge instead of physical memory in summary view": {
+    "id": "Tampilkan memori terkomit alih-alih memori fisik dalam tampilan ringkasan"
+  },
+  "The IO priority will be applied by Windows even when System Informer isn't currently running. Note: High IO priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "id": "Prioritas I/O akan diterapkan oleh Windows meskipun System Informer tidak sedang berjalan. Catatan: untuk prioritas I/O tinggi, pengguna harus memiliki SeIncreaseBasePriorityPrivilege atau proses harus berjalan sebagai Administrator."
+  },
+  "The process is in a job, but opening one has no user-mode route: it comes from the System Informer driver, which is not available to this instance (access level: %s).": {
+    "id": "Proses ini berada dalam job, tetapi tidak ada cara mode pengguna untuk membuka job tersebut. Ini memerlukan driver System Informer, yang tidak tersedia bagi instans ini (tingkat akses: %s)."
+  },
+  "The process priority will be applied by Windows even when System Informer isn't currently running. Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "id": "Prioritas proses akan diterapkan oleh Windows meskipun System Informer tidak sedang berjalan. Catatan: untuk prioritas waktu nyata, pengguna harus memiliki SeIncreaseBasePriorityPrivilege atau proses harus berjalan sebagai Administrator."
+  },
+  "A license key and account number are required to download GeoLite database updates and either the key or number are not configured.\n\nGeoLite license keys and accounts are free. If you're unsure how to create keys then please review the documentation here: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nOnce you've created the key you can copy/paste the text into the Options window > NetworkTools settings and System Informer can start downloading GeoLite database updates.\n\nSpecial thanks to MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) for continuing free GeoLite services <3": {
+    "id": "Kunci lisensi dan nomor akun diperlukan untuk mengunduh pembaruan database GeoLite, dan salah satunya belum dikonfigurasi.\n\nKunci lisensi dan akun GeoLite gratis. Jika Anda belum tahu cara membuat kunci, lihat dokumentasi: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nSetelah membuat kunci, salin dan tempel teksnya ke jendela Opsi > pengaturan NetworkTools agar System Informer dapat mengunduh pembaruan database GeoLite.\n\nTerima kasih khusus kepada MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) atas kelanjutan layanan GeoLite gratis <3"
+  },
+  "Later requests to %s are confirmed by the connected client instead of by System Informer, which cannot check how the client presents them.": {
+    "id": "Permintaan %s berikutnya dikonfirmasi oleh klien yang terhubung, bukan oleh System Informer, yang tidak dapat memeriksa cara klien menyajikan permintaan tersebut."
+  },
+  "Unable to query handle information:\n%s": {
+    "id": "Tidak dapat meminta informasi handle:\n%s"
+  },
+  "This will install System Informer on your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "id": "Ini akan memasang System Informer di komputer Anda. System Informer membantu Anda memantau sumber daya sistem, melakukan debug perangkat lunak, dan mendeteksi malware."
+  },
+  "This will uninstall System Informer from your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "id": "Ini akan menghapus instalasi System Informer dari komputer Anda. System Informer membantu Anda memantau sumber daya sistem, melakukan debug perangkat lunak, dan mendeteksi malware."
+  },
+  "•  Files unknown to Hybrid-Analysis are uploaded for full analysis": {
+    "id": "•  File yang belum dikenal Hybrid-Analysis diunggah untuk analisis lengkap"
+  },
+  "an MCP client that did not identify itself": {
+    "id": "klien MCP yang tidak mengidentifikasi dirinya"
+  },
+  "an unidentified client": {
+    "id": "klien yang tidak teridentifikasi"
+  },
+  "Activity moderation": {
+    "id": "Moderasi aktivitas"
+  },
+  "Hash check failed. Click Retry to download the channel again.": {
+    "id": "Pemeriksaan hash gagal. Klik Coba lagi untuk mengunduh ulang saluran."
+  },
+  "Signature check failed. Click Retry to download the channel again.": {
+    "id": "Pemeriksaan tanda tangan gagal. Klik Coba lagi untuk mengunduh ulang saluran."
+  },
+  "The page priority will be applied by Windows even when System Informer isn't currently running.": {
+    "id": "Prioritas halaman akan diterapkan oleh Windows meskipun System Informer tidak sedang berjalan."
+  },
+  "Disk    R: ": {
+    "id": "Disk    R: "
+  },
+  "Disposition: Created": {
+    "id": "Disposisi: Dibuat"
+  },
+  "Disposition: Opened": {
+    "id": "Disposisi: Dibuka"
+  },
+  "Flush heaps": {
+    "id": "Flush heap"
+  },
+  "OpFlags: 0x": {
+    "id": "OpFlags: 0x"
+  },
+  "Ready to switch to the canary channel?": {
+    "id": "Siap beralih ke saluran Canary?"
+  },
+  "Stack parameter #1": {
+    "id": "Parameter tumpukan #1"
+  },
+  "Stack parameter #2": {
+    "id": "Parameter tumpukan #2"
+  },
+  "Stack parameter #3": {
+    "id": "Parameter tumpukan #3"
+  },
+  "Stack parameter #4": {
+    "id": "Parameter tumpukan #4"
+  },
+  "Unable to preview CLR table rows because CLR metadata is unavailable.": {
+    "id": "Tidak dapat mempratinjau baris tabel CLR karena metadata CLR tidak tersedia."
+  },
+  "- Process Hacker was renamed System Informer.\n- Process Hacker does not support Windows 10 or 11.\n- Process Hacker will not be updated.\n- Process Hacker will not be uninstalled.\n\nThis update will now install System Informer.\n\nPlease remember to uninstall Process Hacker. Thanks <3": {
+    "id": "- Process Hacker berganti nama menjadi System Informer.\n- Process Hacker tidak mendukung Windows 10 atau 11.\n- Process Hacker tidak akan diperbarui.\n- Process Hacker tidak akan dihapus instalasinya.\n\nPembaruan ini akan memasang System Informer.\n\nHarap hapus instalasi Process Hacker. Terima kasih <3"
+  },
+  "Line %lu": {
+    "id": "Baris %lu"
+  },
+  "Note: FPS monitoring requires either administrative privileges or the current user a member of the \"Performance Log Users\" group.": {
+    "id": "Catatan: pemantauan FPS memerlukan hak administrator atau pengguna saat ini menjadi anggota grup \"Performance Log Users\"."
+  },
+  "Setting handle attributes requires a connection to the kernel driver.": {
+    "id": "Menetapkan atribut handle memerlukan koneksi ke driver kernel."
+  },
+  "&Disable all": {
+    "id": "Nonaktifkan semua(&D)"
+  },
+  "Disable all": {
+    "id": "Nonaktifkan semua"
+  },
+  "Hide column": {
+    "id": "Sembunyikan kolom"
+  },
+  "Hide parameters": {
+    "id": "Sembunyikan parameter"
+  },
+  "Loa&d column set": {
+    "id": "Muat set kolom(&d)"
+  },
+  "Hide code": {
+    "id": "Sembunyikan kode"
+  },
+  "&Inherit": {
+    "id": "Wariskan(&I)"
+  },
+  "Inherit": {
+    "id": "Wariskan"
+  },
+  "\nLauncher: %s (self-reported)": {
+    "id": "\nPeluncur: %s (dilaporkan sendiri)"
+  },
+  " bits)": {
+    "id": " bit)"
+  },
+  "Authorization": {
+    "id": "Otorisasi"
+  },
+  "Contains...": {
+    "id": "Mengandung..."
+  },
+  "Display name": {
+    "id": "Nama tampilan"
+  },
+  "Display name:": {
+    "id": "Nama tampilan:"
+  },
+  "Interrupts": {
+    "id": "Interupsi"
+  },
+  "Latency": {
+    "id": "Latensi"
+  },
+  "Launcher": {
+    "id": "Peluncur"
+  },
+  "Logon ID": {
+    "id": "ID logon"
+  },
+  "Logon domain": {
+    "id": "Domain logon"
+  },
+  "NTFS SecurityID": {
+    "id": "NTFS SecurityID"
+  },
+  "New Environment Variable": {
+    "id": "Variabel lingkungan baru"
+  },
+  "Right Edge": {
+    "id": "Tepi kanan"
+  },
+  "Run Container": {
+    "id": "Jalankan kontainer"
+  },
+  "Signature owner": {
+    "id": "Pemilik tanda tangan"
+  },
+  "Variable": {
+    "id": "Variabel"
+  },
+  "Width: %u, Height: %u, Depth: %u, Size: %s": {
+    "id": "Lebar: %u, Tinggi: %u, Kedalaman: %u, Ukuran: %s"
+  },
+  "UEFI Variable": {
+    "id": "Variabel UEFI"
+  },
+  "Windows list": {
+    "id": "Daftar jendela"
+  },
+  " (MFT record: ": {
+    "id": " (Rekaman MFT: "
+  },
+  "Deviation: 0.00 ms": {
+    "id": "Deviasi: 0.00 ms"
+  },
+  "Style: %u, Width: %u, Color: 0x%08x": {
+    "id": "Gaya: %u, Lebar: %u, Warna: 0x%08x"
+  },
+  "Style: 0x%x, Width: %u, Color: 0x%08x": {
+    "id": "Gaya: 0x%x, Lebar: %u, Warna: 0x%08x"
+  },
+  "Thread Stacks": {
+    "id": "Tumpukan thread"
+  },
+  "Capabilities": {
+    "id": "Kapabilitas"
+  },
+  "DISK": {
+    "id": "Disk"
+  },
+  " (Sequence number: ": {
+    "id": " (Nomor urut: "
+  },
+  "Desktop": {
+    "id": "Desktop"
+  },
+  "Desktop:": {
+    "id": "Desktop:"
+  },
+  "Desktops": {
+    "id": "Desktop"
+  },
+  "Hardware": {
+    "id": "Perangkat keras"
+  },
+  "%s [sequence %I64u, %s]": {
+    "id": "%s [urutan %I64u, %s]"
+  },
+  "Allowed, restricted": {
+    "id": "Diizinkan, dibatasi"
+  },
+  "Direction": {
+    "id": "Arah"
+  },
+  "Disk": {
+    "id": "Disk"
+  },
+  "Disk ": {
+    "id": "Disk "
+  },
+  "A hard restart does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "id": "Mulai ulang paksa tidak mematikan Windows secara teratur dan dapat menyebabkan kerusakan berkas atau ketidakstabilan sistem."
+  },
+  "A critical restart forces Windows to restart immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "id": "Mulai ulang kritis memaksa Windows segera dimulai ulang tanpa proses pematian yang teratur dan dapat menyebabkan kerusakan berkas atau ketidakstabilan sistem."
+  },
+  "A hard shutdown does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "id": "Pematian paksa tidak mematikan Windows secara teratur dan dapat menyebabkan kerusakan berkas atau ketidakstabilan sistem."
+  },
+  "A critical shutdown forces Windows to shut down immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "id": "Pematian kritis memaksa Windows segera mati tanpa proses pematian yang teratur dan dapat menyebabkan kerusakan berkas atau ketidakstabilan sistem."
+  },
+  "This operation will affect one or more system processes.": {
+    "id": "Operasi ini akan memengaruhi satu atau beberapa proses sistem."
+  },
+  "This operation will affect one or more critical processes.": {
+    "id": "Operasi ini akan memengaruhi satu atau beberapa proses kritis."
+  },
+  "Terminating one or more critical processes will shut down the operating system immediately.": {
+    "id": "Mengakhiri satu atau beberapa proses kritis akan langsung mematikan sistem operasi."
+  },
+  "%s (process tree)": {
+    "id": "%s (pohon proses)"
+  },
+  "Unable to set the I/O priority of %s": {
+    "id": "Tidak dapat mengatur prioritas I/O untuk %s"
+  },
+  "Unable to set the priority class of %s": {
+    "id": "Tidak dapat mengatur kelas prioritas untuk %s"
+  },
+  "Action in progress": {
+    "id": "Operasi sedang berlangsung"
+  },
+  "Unable to %s %s.": {
+    "id": "Tidak dapat %s %s."
+  },
+  "the selected service": {
+    "id": "layanan yang dipilih"
+  },
+  "the selected services": {
+    "id": "layanan yang dipilih"
+  },
+  "services": {
+    "id": "layanan"
+  },
+  "the selected process": {
+    "id": "proses yang dipilih"
+  },
+  "the selected processes": {
+    "id": "proses yang dipilih"
+  },
+  "processes": {
+    "id": "proses"
+  },
+  "Completed": {
+    "id": "Selesai"
+  },
+  "One or more selected items could not be processed.": {
+    "id": "Satu atau beberapa item yang dipilih tidak dapat diproses."
+  },
+  "Starting a service might prevent the system from functioning properly.": {
+    "id": "Memulai layanan dapat membuat sistem tidak berfungsi dengan benar."
+  },
+  "Continuing a service might prevent the system from functioning properly.": {
+    "id": "Melanjutkan layanan dapat membuat sistem tidak berfungsi dengan benar."
+  },
+  "Pausing a service might prevent the system from functioning properly.": {
+    "id": "Menjeda layanan dapat membuat sistem tidak berfungsi dengan benar."
+  },
+  "Stopping a service might prevent the system from functioning properly.": {
+    "id": "Menghentikan layanan dapat membuat sistem tidak berfungsi dengan benar."
+  },
+  "Restarting a service might prevent the system from functioning properly.": {
+    "id": "Memulai ulang layanan dapat membuat sistem tidak berfungsi dengan benar."
+  },
+  "start": {
+    "id": "mulai"
+  },
+  "continue": {
+    "id": "lanjutkan"
+  },
+  "pause": {
+    "id": "jeda"
+  },
+  "stop": {
+    "id": "hentikan"
+  },
+  "Terminating a process will cause unsaved data to be lost.": {
+    "id": "Mengakhiri proses akan menyebabkan data yang belum disimpan hilang."
+  }
+}

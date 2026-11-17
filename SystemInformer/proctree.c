@@ -146,16 +146,14 @@ static PCWSTR PhpGetProcessTreeMemoryColumnName(
     _In_ ULONG ColumnId
     )
 {
-    BOOLEAN japanese = PRIMARYLANGID(GetUserDefaultUILanguage()) == LANG_JAPANESE;
-
     switch (ColumnId)
     {
     case PHPRTLC_WORKINGSET:
-        return japanese ? L"RAM使用量（ワーキングセット）" : L"RAM usage (working set)";
+        return L"RAM (WS)";
     case PHPRTLC_PRIVATEBYTES:
-        return japanese ? L"コミット量（Private Bytes）" : L"Private commit (Private Bytes)";
+        return L"Commit";
     case PHPRTLC_PRIVATEWS:
-        return japanese ? L"専用RAM使用量（プライベートWS）" : L"Private RAM (private WS)";
+        return L"Private RAM";
     default:
         return NULL;
     }
@@ -165,33 +163,18 @@ static PCWSTR PhpGetProcessTreeMemoryColumnTooltip(
     _In_ ULONG ColumnId
     )
 {
-    BOOLEAN japanese = PRIMARYLANGID(GetUserDefaultUILanguage()) == LANG_JAPANESE;
-
     switch (ColumnId)
     {
     case PHPRTLC_WORKINGSET:
-        return japanese ?
-            L"ワーキングセット（WS）は、現在RAM上に常駐しているプライベートページと共有ページの合計です。"
-            L"Private Bytesのコミット量とは異なります。"
-            L"共有ページは複数プロセスに重複して計上されるため、プロセスやグループの合計は、"
-            L"システムで実際に使われているRAMの固有量とは一致しません。"
-            L"グループ行は展開中も折りたたみ中も同じ合計を表示します。" :
-            L"The working set (WS) is memory currently resident in RAM, including private and shared pages. "
+        return L"RAM (WS) is the working set: memory currently resident in RAM, including private and shared pages. "
             L"It differs from Private Bytes (private commit). "
             L"Shared pages can appear in multiple processes, so process and group totals overlap and do not "
             L"represent unique system RAM use. Group rows show the same total whether expanded or collapsed.";
     case PHPRTLC_PRIVATEBYTES:
-        return japanese ?
-            L"Private Bytesはプライベートなコミット量です。RAMに常駐していない領域も含むため、"
-            L"現在のRAM使用量とは異なります。グループ行は子プロセスを含む合計を表示します。" :
-            L"Private Bytes is privately committed memory. It can include memory that is not currently "
+        return L"Commit is Private Bytes: privately committed memory. It can include memory that is not currently "
             L"resident in RAM, so it differs from RAM usage. Group rows show the total for the grouped processes.";
     case PHPRTLC_PRIVATEWS:
-        return japanese ?
-            L"プライベートワーキングセットは、共有ページを除いたRAM上の常駐量です。"
-            L"Private Bytesのようなプライベートなコミット量とは異なります。"
-            L"グループ行は子プロセスを含む合計を表示します。" :
-            L"The private working set is RAM-resident memory that is not shared. It differs from Private Bytes, "
+        return L"Private RAM is the private working set: RAM-resident memory that is not shared. It differs from Private Bytes, "
             L"which measures private committed memory whether or not it is currently in RAM. "
             L"Group rows show the total for the grouped processes.";
     default:
@@ -217,8 +200,8 @@ VOID PhInitializeProcessTreeList(
     PhAddTreeNewColumn(hwnd, PHPRTLC_PID, TRUE, L"PID", 50, PH_ALIGN_RIGHT, 0, DT_RIGHT);
     PhAddTreeNewColumnEx(hwnd, PHPRTLC_CPU, TRUE, L"CPU", 45, PH_ALIGN_RIGHT, 1, DT_RIGHT, TRUE);
     PhAddTreeNewColumnEx(hwnd, PHPRTLC_IOTOTALRATE, TRUE, L"I/O total rate", 70, PH_ALIGN_RIGHT, 2, DT_RIGHT, TRUE);
-    PhAddTreeNewColumnEx(hwnd, PHPRTLC_WORKINGSET, TRUE, PhpGetProcessTreeMemoryColumnName(PHPRTLC_WORKINGSET), 210, PH_ALIGN_RIGHT, 3, DT_RIGHT, TRUE);
-    PhAddTreeNewColumnEx(hwnd, PHPRTLC_PRIVATEBYTES, TRUE, PhpGetProcessTreeMemoryColumnName(PHPRTLC_PRIVATEBYTES), 210, PH_ALIGN_RIGHT, 4, DT_RIGHT, TRUE);
+    PhAddTreeNewColumnEx(hwnd, PHPRTLC_WORKINGSET, TRUE, PhpGetProcessTreeMemoryColumnName(PHPRTLC_WORKINGSET), 100, PH_ALIGN_RIGHT, 3, DT_RIGHT, TRUE);
+    PhAddTreeNewColumnEx(hwnd, PHPRTLC_PRIVATEBYTES, TRUE, PhpGetProcessTreeMemoryColumnName(PHPRTLC_PRIVATEBYTES), 100, PH_ALIGN_RIGHT, 4, DT_RIGHT, TRUE);
     PhAddTreeNewColumn(hwnd, PHPRTLC_USERNAME, TRUE, L"User name", 140, PH_ALIGN_LEFT, 5, DT_PATH_ELLIPSIS);
     PhAddTreeNewColumn(hwnd, PHPRTLC_DESCRIPTION, TRUE, L"Description", 180, PH_ALIGN_LEFT, 6, 0);
 
@@ -230,7 +213,7 @@ VOID PhInitializeProcessTreeList(
     PhAddTreeNewColumnEx(hwnd, PHPRTLC_PEAKPRIVATEBYTES, FALSE, L"Peak private bytes", 70, PH_ALIGN_RIGHT, ULONG_MAX, DT_RIGHT, TRUE);
     // Working set is a default column for new layouts; keep the same ID for existing saved layouts.
     PhAddTreeNewColumnEx(hwnd, PHPRTLC_PEAKWORKINGSET, FALSE, L"Peak working set", 70, PH_ALIGN_RIGHT, ULONG_MAX, DT_RIGHT, TRUE);
-    PhAddTreeNewColumnEx(hwnd, PHPRTLC_PRIVATEWS, FALSE, PhpGetProcessTreeMemoryColumnName(PHPRTLC_PRIVATEWS), 210, PH_ALIGN_RIGHT, ULONG_MAX, DT_RIGHT, TRUE);
+    PhAddTreeNewColumnEx(hwnd, PHPRTLC_PRIVATEWS, FALSE, PhpGetProcessTreeMemoryColumnName(PHPRTLC_PRIVATEWS), 100, PH_ALIGN_RIGHT, ULONG_MAX, DT_RIGHT, TRUE);
     PhAddTreeNewColumnEx(hwnd, PHPRTLC_SHAREDWS, FALSE, L"Shared WS", 70, PH_ALIGN_RIGHT, ULONG_MAX, DT_RIGHT, TRUE);
     PhAddTreeNewColumnEx(hwnd, PHPRTLC_SHAREABLEWS, FALSE, L"Shareable WS", 70, PH_ALIGN_RIGHT, ULONG_MAX, DT_RIGHT, TRUE);
     PhAddTreeNewColumnEx(hwnd, PHPRTLC_VIRTUALSIZE, FALSE, L"Virtual size", 70, PH_ALIGN_RIGHT, ULONG_MAX, DT_RIGHT, TRUE);
@@ -5604,7 +5587,7 @@ BOOLEAN NTAPI PhpProcessTreeNewCallback(
             {
                 PCWSTR tooltipText;
 
-                tooltipText = PhpGetProcessTreeMemoryColumnTooltip(getCellTooltip->Column->Id);
+                tooltipText = PhTranslate(PhpGetProcessTreeMemoryColumnTooltip(getCellTooltip->Column->Id));
 
                 if (!tooltipText)
                     return FALSE;
@@ -5983,10 +5966,7 @@ BOOLEAN NTAPI PhpProcessTreeNewCallback(
 
             if (chooseColumnsMenuItem)
             {
-                PCWSTR menuText;
-
-                menuText = PRIMARYLANGID(GetUserDefaultUILanguage()) == LANG_JAPANESE ?
-                    L"列の編集(&E)…" : L"&Edit columns…";
+                PCWSTR menuText = PhTranslate(L"&Edit columns…");
                 PhModifyEMenuItem(
                     chooseColumnsMenuItem,
                     PH_EMENU_MODIFY_TEXT,

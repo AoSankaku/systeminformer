@@ -73,6 +73,33 @@ static BOOL ReadColumn(ULONG id, PPH_TREENEW_COLUMN column)
     return result;
 }
 
+static BOOL ReadHeader(ULONG id, PWSTR text, SIZE_T capacity)
+{
+    PH_TREENEW_COLUMN column;
+    HDITEMW item = {0};
+    HWND header = (HWND)SendMessageW(ProcessTree, TNM_GETHEADER, 0, 0);
+    SIZE_T bytes = sizeof(item) + capacity * sizeof(WCHAR), written;
+    PVOID remote;
+    BOOL result;
+
+    if (!header || !ReadColumn(id, &column))
+        return FALSE;
+    remote = VirtualAllocEx(Target, NULL, bytes, MEM_RESERVE | MEM_COMMIT, PAGE_READWRITE);
+    if (!remote)
+        return FALSE;
+    item.mask = HDI_TEXT;
+    item.pszText = (PWSTR)((PBYTE)remote + sizeof(item));
+    item.cchTextMax = (INT)capacity;
+    result = WriteProcessMemory(Target, remote, &item, sizeof(item), &written) &&
+        written == sizeof(item) &&
+        SendMessageW(header, HDM_GETITEMW, column.s.ViewIndex, (LPARAM)remote) &&
+        ReadRemote(item.pszText, text, capacity * sizeof(WCHAR));
+    VirtualFreeEx(Target, remote, 0, MEM_RELEASE);
+    if (result)
+        text[capacity - 1] = UNICODE_NULL;
+    return result;
+}
+
 static BOOL SetColumnVisible(ULONG id, BOOLEAN visible)
 {
     PH_TREENEW_COLUMN column = {0};
@@ -246,19 +273,42 @@ static BOOL CheckColumns(BOOL apply)
     }
     if (!ReadColumn(PHPRTLC_USERNAME, &column) || column.Visible)
         return FALSE;
-    if (!ReadColumn(PHPRTLC_WORKINGSET, &column))
-        return FALSE;
-    WCHAR title[128] = {0};
-    for (SIZE_T i = 0; i < RTL_NUMBER_OF(title) - 1; i++)
+    const struct { ULONG Id; PCWSTR Title; } memoryColumns[] = {
+        { PHPRTLC_WORKINGSET, L"RAM (WS)" },
+        { PHPRTLC_PRIVATEBYTES, L"Commit" },
+        { PHPRTLC_PRIVATEWS, L"Private RAM" }
+    };
+    for (ULONG c = 0; c < RTL_NUMBER_OF(memoryColumns); c++)
     {
-        if (!ReadRemote((PVOID)(column.Text + i), &title[i], sizeof(WCHAR)))
+        WCHAR title[128] = {0};
+        LONG width;
+
+        if (!ReadColumn(memoryColumns[c].Id, &column))
             return FALSE;
-        if (!title[i])
-            break;
+        width = column.Width;
+        for (SIZE_T i = 0; i < RTL_NUMBER_OF(title) - 1; i++)
+        {
+            if (!ReadRemote((PVOID)(column.Text + i), &title[i], sizeof(WCHAR)))
+                return FALSE;
+            if (!title[i])
+                break;
+        }
+        if (wcscmp(title, memoryColumns[c].Title) != 0)
+        {
+            fwprintf(stderr, L"Unexpected memory column title: %s\n", title);
+            return FALSE;
+        }
+        // Use the control's own font/margins to check the headers fit, then restore the fixture width.
+        SendMessageW(ProcessTree, TNM_AUTOSIZECOLUMN, memoryColumns[c].Id, TN_AUTOSIZE_SAMPLED_ROWS);
+        if (!ReadColumn(memoryColumns[c].Id, &column) || !SetColumnWidth(memoryColumns[c].Id, width))
+            return FALSE;
+        if (column.Width > width)
+        {
+            fwprintf(stderr, L"Memory column %s requires %ld pixels; only %ld available\n", title, column.Width, width);
+            return FALSE;
+        }
     }
-    if (!wcsstr(title, L"RAM") ||
-        (!wcsstr(title, L"ワーキングセット") && !wcsstr(title, L"working set")))
-        return FALSE;
+    puts("PASS: short English memory headers fit their columns using the control's own text measurements");
     puts(apply ? "PASS: RAM/private-RAM columns shown, reordered and saved" :
         "PASS: column visibility/order and RAM label survived application restart");
     return TRUE;
@@ -507,6 +557,114 @@ static BOOL CheckDefaultPlugins(HANDLE process)
     return TRUE;
 }
 
+static HWND LanguageCombo;
+static HWND OptionsWindow;
+
+static BOOL CALLBACK FindLanguageCombo(HWND window, LPARAM parameter)
+{
+    UNREFERENCED_PARAMETER(parameter);
+    if (GetDlgCtrlID(window) == IDC_UI_LANGUAGE)
+    {
+        LanguageCombo = window;
+        return FALSE;
+    }
+    return TRUE;
+}
+
+static BOOL CALLBACK FindOptions(HWND window, LPARAM parameter)
+{
+    DWORD pid;
+    UNREFERENCED_PARAMETER(parameter);
+    GetWindowThreadProcessId(window, &pid);
+    if (pid == TargetPid && GetDlgItem(window, IDC_SECTIONTREE) && GetDlgItem(window, IDD_CONTAINER))
+    {
+        OptionsWindow = window;
+        EnumChildWindows(window, FindLanguageCombo, 0);
+        return FALSE;
+    }
+    return TRUE;
+}
+
+static BOOL CheckLanguage(PCWSTR specification)
+{
+    // Expected captions come from the independently validated locale JSON.
+    // Format: locale|RAM|Commit|Private RAM|Options|selection index.
+    WCHAR data[1024], text[256];
+    PWSTR fields[6], next;
+    ULONG ids[] = {PHPRTLC_WORKINGSET, PHPRTLC_PRIVATEBYTES, PHPRTLC_PRIVATEWS};
+    if (wcscpy_s(data, RTL_NUMBER_OF(data), specification) != 0)
+        return FALSE;
+    next = data;
+    for (ULONG i = 0; i < RTL_NUMBER_OF(fields); i++)
+    {
+        fields[i] = next;
+        PWSTR delimiter = wcschr(next, L'|');
+        if (i + 1 < RTL_NUMBER_OF(fields))
+        {
+            if (!delimiter)
+                return FALSE;
+            *delimiter = UNICODE_NULL;
+            next = delimiter + 1;
+        }
+    }
+    if (!!(GetWindowLongPtrW(MainWindow, GWL_EXSTYLE) & WS_EX_LAYOUTRTL) != (wcscmp(fields[0], L"ar") == 0) ||
+        (GetWindowLongPtrW(ProcessTree, GWL_EXSTYLE) & WS_EX_LAYOUTRTL))
+        return FALSE;
+    if (!SetColumnVisible(PHPRTLC_PRIVATEWS, TRUE))
+        return FALSE;
+    for (ULONG i = 0; i < RTL_NUMBER_OF(ids); i++)
+    {
+        PH_TREENEW_COLUMN column;
+        LONG width;
+        if (!ReadHeader(ids[i], text, RTL_NUMBER_OF(text)) || wcscmp(text, fields[i + 1]) != 0)
+        {
+            fwprintf(stderr, L"Locale %s header mismatch: %s / %s\n", fields[0], text, fields[i + 1]);
+            return FALSE;
+        }
+        if (!ReadColumn(ids[i], &column))
+            return FALSE;
+        width = column.Width;
+        SendMessageW(ProcessTree, TNM_AUTOSIZECOLUMN, ids[i], TN_AUTOSIZE_SAMPLED_ROWS);
+        if (!ReadColumn(ids[i], &column) || !SetColumnWidth(ids[i], width) || column.Width > width)
+        {
+            fwprintf(stderr, L"Locale %s header does not fit: %s\n", fields[0], fields[i + 1]);
+            return FALSE;
+        }
+    }
+    SendMessageW(MainWindow, WM_COMMAND, ID_HACKER_OPTIONS, 0);
+    OptionsWindow = LanguageCombo = NULL;
+    EnumWindows(FindOptions, 0);
+    if (!OptionsWindow || !LanguageCombo ||
+        SendMessageW(LanguageCombo, CB_GETCOUNT, 0, 0) != 23 ||
+        SendMessageW(LanguageCombo, CB_GETCURSEL, 0, 0) != _wtoi(fields[5]) ||
+        !GetWindowTextW(OptionsWindow, text, RTL_NUMBER_OF(text)) || wcscmp(text, fields[4]) != 0)
+        return FALSE;
+    wprintf(L"PASS: %s rendered headers fit; options caption, 22-language selector, and RTL/data layout match\n", fields[0]);
+    return TRUE;
+}
+
+static BOOL SetLanguage(PCWSTR selectionText)
+{
+    ULONG selection = wcstoul(selectionText, NULL, 10);
+    DWORD_PTR reply;
+
+    if (selection > 22)
+        return FALSE;
+    SendMessageW(MainWindow, WM_COMMAND, ID_HACKER_OPTIONS, 0);
+    OptionsWindow = LanguageCombo = NULL;
+    EnumWindows(FindOptions, 0);
+    if (!OptionsWindow || !LanguageCombo ||
+        SendMessageW(LanguageCombo, CB_SETCURSEL, selection, 0) == CB_ERR)
+        return FALSE;
+    SendMessageW(GetParent(LanguageCombo), WM_COMMAND,
+        MAKEWPARAM(IDC_UI_LANGUAGE, CBN_SELCHANGE), (LPARAM)LanguageCombo);
+    if (!SendMessageTimeoutW(MainWindow, WM_PH_SAVE_ALL_SETTINGS, 0, 0,
+        SMTO_ABORTIFHUNG, 10000, &reply))
+        return FALSE;
+    puts("PASS: changed language through the options selector and saved fixture settings");
+    return TRUE;
+}
+
 int wmain(int argc, wchar_t **argv);
 
 static int LaunchOnPrivateDesktop(PWSTR executable, PWSTR settings, PWSTR mode)
@@ -598,11 +756,15 @@ int wmain(int argc, wchar_t **argv)
     }
     if (argc != 2 && !(argc == 3 && (wcscmp(argv[2], L"--tabs") == 0 ||
         wcscmp(argv[2], L"--columns-set") == 0 || wcscmp(argv[2], L"--columns-check") == 0 ||
-        wcscmp(argv[2], L"--memory") == 0 || wcsncmp(argv[2], L"--migrate-", 10) == 0)))
+        wcscmp(argv[2], L"--memory") == 0 || wcsncmp(argv[2], L"--migrate-", 10) == 0 ||
+        wcsncmp(argv[2], L"--language:", 11) == 0 ||
+        wcsncmp(argv[2], L"--language-set:", 15) == 0)))
         return 2;
     TargetPid = wcstoul(argv[1], NULL, 10);
     ULONG access = PROCESS_VM_READ | PROCESS_QUERY_INFORMATION;
-    if (argc == 3 && (wcsncmp(argv[2], L"--columns-", 10) == 0 || wcsncmp(argv[2], L"--migrate-", 10) == 0))
+    if (argc == 3 && (wcsncmp(argv[2], L"--columns-", 10) == 0 || wcsncmp(argv[2], L"--migrate-", 10) == 0 ||
+        wcsncmp(argv[2], L"--language:", 11) == 0 ||
+        wcsncmp(argv[2], L"--language-set:", 15) == 0))
         access |= PROCESS_VM_WRITE | PROCESS_VM_OPERATION;
     Target = OpenProcess(access, FALSE, TargetPid);
     if (!Target)
@@ -611,6 +773,8 @@ int wmain(int argc, wchar_t **argv)
     {
         EnumWindows(FindMain, 0);
         result = MainWindow && (wcscmp(argv[2], L"--tabs") == 0 ? CheckCoreTabs() :
+            wcsncmp(argv[2], L"--language:", 11) == 0 ? CheckLanguage(argv[2] + 11) :
+            wcsncmp(argv[2], L"--language-set:", 15) == 0 ? SetLanguage(argv[2] + 15) :
             wcsncmp(argv[2], L"--migrate-", 10) == 0 ? CheckMigration(argv[2]) :
             CheckColumns(wcscmp(argv[2], L"--columns-set") == 0)) ? 0 : 1;
         CloseHandle(Target);

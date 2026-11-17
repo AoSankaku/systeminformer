@@ -890,9 +890,9 @@ BOOLEAN NTAPI ThreadStackTreeNewCallback(
                     PhMoveReference(&fileName, PhGetFileName(fileName));
 
                     // File: %s: line %lu\n
-                    PhInitFormatS(&format[0], L"File: ");
+                    PhInitFormatS(&format[0], PhTranslate(L"File: "));
                     PhInitFormatSR(&format[1], fileName->sr);
-                    PhInitFormatS(&format[2], L": line ");
+                    PhInitFormatS(&format[2], PhTranslate(L": line "));
                     PhInitFormatU(&format[3], lineInfo.LineNumber);
                     PhInitFormatS(&format[4], L"\n");
 
@@ -1462,7 +1462,7 @@ INT_PTR CALLBACK PhpThreadStackDlgProc(
             PhCreateSearchControl(
                 hwndDlg,
                 context->SearchboxHandle,
-                L"Search stack frames",
+                PhTranslate(L"Search stack frames"),
                 PhpThreadStackSearchControlCallback,
                 context
                 );
@@ -1968,7 +1968,7 @@ INT_PTR CALLBACK PhpThreadStackDlgProc(
             if ((ULONG)wParam == context->WorkerGeneration && !context->RefreshPending)
             {
                 PhpSetThreadStackStatus(context, PhFormatString(
-                    L"%lu frames, symbols loaded",
+                    PhTranslate(L"%lu frames, symbols loaded"),
                     context->List->Count
                     ));
             }
@@ -2563,7 +2563,7 @@ BOOLEAN NTAPI PhpWalkThreadStackCallback(
         {
             PH_FORMAT format[3];
 
-            PhInitFormatS(&format[0], L"Processing stack frame #");
+            PhInitFormatS(&format[0], PhTranslate(L"Processing stack frame #"));
             PhInitFormatU(&format[1], threadStackContext->NewList->Count);
             PhInitFormatS(&format[2], L"...");
 
@@ -3073,7 +3073,7 @@ BOOLEAN PhpShowThreadStackWindow(
     config.lpCallbackData = (LONG_PTR)Context;
     config.hwndParent = Context->WindowHandle;
     config.pszWindowTitle = PhApplicationName;
-    config.pszMainInstruction = L"Processing stack frames...";
+    config.pszMainInstruction = PhTranslate(L"Processing stack frames...");
     config.pszContent = PhGetStringOrDefault(Context->StatusContent, L"Loading symbols for image...");
     config.cxWidth = 200;
 

@@ -216,7 +216,7 @@ VOID EtAddSummaryWindowText(
 
     if (!Summary || Summary->TotalBlocks == 0)
     {
-        SetWindowText(SummaryHandle, L"No forecast data available.");
+        SetWindowText(SummaryHandle, PhTranslate(L"No forecast data available."));
         return;
     }
 
@@ -287,24 +287,24 @@ PPH_STRING EtpFormatRelativeTimeString(
     if (hours > 0)
     {
         if (minutes > 0 && seconds > 0)
-            return PhFormatString(future ? L"in %u h %u m %u s" : L"%u h %u m %u s ago", hours, minutes, seconds);
+            return PhFormatString(future ? PhTranslate(L"in %u h %u m %u s") : PhTranslate(L"%u h %u m %u s ago"), hours, minutes, seconds);
         if (minutes > 0)
-            return PhFormatString(future ? L"in %u h %u m" : L"%u h %u m ago", hours, minutes);
+            return PhFormatString(future ? PhTranslate(L"in %u h %u m") : PhTranslate(L"%u h %u m ago"), hours, minutes);
         if (seconds > 0)
-            return PhFormatString(future ? L"in %u h %u s" : L"%u h %u s ago", hours, seconds);
+            return PhFormatString(future ? PhTranslate(L"in %u h %u s") : PhTranslate(L"%u h %u s ago"), hours, seconds);
 
-        return PhFormatString(future ? L"in %u h" : L"%u h ago", hours);
+        return PhFormatString(future ? PhTranslate(L"in %u h") : PhTranslate(L"%u h ago"), hours);
     }
 
     if (minutes > 0)
     {
         if (seconds > 0)
-            return PhFormatString(future ? L"in %u m %u s" : L"%u m %u s ago", minutes, seconds);
+            return PhFormatString(future ? PhTranslate(L"in %u m %u s") : PhTranslate(L"%u m %u s ago"), minutes, seconds);
 
-        return PhFormatString(future ? L"in %u m" : L"%u m ago", minutes);
+        return PhFormatString(future ? PhTranslate(L"in %u m") : PhTranslate(L"%u m ago"), minutes);
     }
 
-    return PhFormatString(future ? L"in %u s" : L"%u s ago", seconds);
+    return PhFormatString(future ? PhTranslate(L"in %u s") : PhTranslate(L"%u s ago"), seconds);
 }
 
 /**
@@ -729,7 +729,7 @@ INT_PTR CALLBACK EtPowerGridDlgProc(
 
                             if (param->ActiveFlag)
                             {
-                                PhSetListViewSubItem(context->ListViewHandle, index, 4, L"Active");
+                                PhSetListViewSubItem(context->ListViewHandle, index, 4, PhTranslate(L"Active"));
                             }
                             else
                             {

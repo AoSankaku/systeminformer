@@ -449,7 +449,7 @@ EXTERN_C PPH_STRING PvGetClrImageTargetFramework(
                 framework = PhEqualString2(properties.Name, L"mscorlib", TRUE);
                 if (runtime || framework)
                 {
-                    version = PhFormatString(runtime ? L".NET Core %lu.%lu.%lu.%lu" : L".NET Framework %lu.%lu.%lu.%lu",
+                    version = PhFormatString(runtime ? PhTranslate(L".NET Core %lu.%lu.%lu.%lu") : PhTranslate(L".NET Framework %lu.%lu.%lu.%lu"),
                         properties.MajorVersion, properties.MinorVersion,
                         properties.BuildNumber, properties.RevisionNumber);
                 }
@@ -529,12 +529,12 @@ EXTERN_C PPH_STRING PvGetClrImageTargetFramework(
 
                 if (runtime)
                 {
-                    version = PhFormatString(L".NET Core %lu.%lu.%lu.%lu", majorVersion, minorVersion, buildVersion, revisionVersion);
+                    version = PhFormatString(PhTranslate(L".NET Core %lu.%lu.%lu.%lu"), majorVersion, minorVersion, buildVersion, revisionVersion);
                     break;
                 }
                 else if (framework)
                 {
-                    version = PhFormatString(L".NET Framework %lu.%lu.%lu.%lu", majorVersion, minorVersion, buildVersion, revisionVersion);
+                    version = PhFormatString(PhTranslate(L".NET Framework %lu.%lu.%lu.%lu"), majorVersion, minorVersion, buildVersion, revisionVersion);
                     break;
                 }
             }

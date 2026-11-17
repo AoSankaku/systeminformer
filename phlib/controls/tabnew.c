@@ -1267,7 +1267,7 @@ LONG PhTabNewInsertItem(
     item->Param = InsertItem->Param;
 
     if (InsertItem->Text)
-        item->Text = PhCreateString(InsertItem->Text);
+        item->Text = PhCreateString(PhTranslate(InsertItem->Text));
 
     if (Index < 0 || Index > count)
         Index = count;

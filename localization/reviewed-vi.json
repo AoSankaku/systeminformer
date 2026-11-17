@@ -1,0 +1,3479 @@
+{
+  "\n\nRevoke grants on the Agents options page, or disconnecting the agent, undoes it.": {
+    "vi": "\n\nThu hồi quyền đã cấp trên trang tùy chọn Tác nhân hoặc ngắt kết nối tác nhân để hoàn tác thao tác này."
+  },
+  "\nBroker: %s (verified)": {
+    "vi": "\nTrình môi giới: %s (đã xác minh)"
+  },
+  "\nClass: ": {
+    "vi": "\nLớp: "
+  },
+  "\nClient: ": {
+    "vi": "\nMáy khách: "
+  },
+  "\nClient: a console": {
+    "vi": "\nMáy khách: bảng điều khiển"
+  },
+  "\nClient: not verified": {
+    "vi": "\nMáy khách: chưa xác minh"
+  },
+  "\nInstance: ": {
+    "vi": "\nPhiên bản thực thể: "
+  },
+  "\nSigner: Trusted (": {
+    "vi": "\nNgười ký: Đáng tin cậy ("
+  },
+  "\nSigner: not trusted": {
+    "vi": "\nNgười ký: không đáng tin cậy"
+  },
+  "\nSigner: not verified": {
+    "vi": "\nNgười ký: chưa xác minh"
+  },
+  "\nStart type: %s": {
+    "vi": "\nKiểu khởi động: %s"
+  },
+  "\nState: %s": {
+    "vi": "\nTrạng thái: %s"
+  },
+  " (Arg0: 0x": {
+    "vi": " (Arg0: 0x"
+  },
+  " (Authenticode)": {
+    "vi": " (Authenticode)"
+  },
+  " (unverified)": {
+    "vi": " (chưa xác minh)"
+  },
+  " (unverified) launched via ": {
+    "vi": " (chưa xác minh) được khởi chạy qua "
+  },
+  " D1 latency": {
+    "vi": " Độ trễ D1"
+  },
+  " D2 latency": {
+    "vi": " Độ trễ D2"
+  },
+  " D3 latency": {
+    "vi": " Độ trễ D3"
+  },
+  " Referenced handle": {
+    "vi": " Handle được tham chiếu"
+  },
+  " String": {
+    "vi": " Chuỗi"
+  },
+  " mA": {
+    "vi": " mA"
+  },
+  " mV": {
+    "vi": " mV"
+  },
+  " mW*s": {
+    "vi": " mW*s"
+  },
+  " mtCO2e": {
+    "vi": " mtCO2e"
+  },
+  " nJ": {
+    "vi": " nJ"
+  },
+  " seconds.": {
+    "vi": " giây."
+  },
+  " strings": {
+    "vi": " Chuỗi"
+  },
+  " uJ": {
+    "vi": " uJ"
+  },
+  "%lu frames, symbols loaded": {
+    "vi": "%lu khung ngăn xếp, đã nạp ký hiệu"
+  },
+  "%s\r\n\r\nSelect Close to exit setup.": {
+    "vi": "%s\r\n\r\nChọn Đóng để thoát trình cài đặt."
+  },
+  "%s\r\n\r\nThe folder could not be resolved, or it points to the root of a drive.": {
+    "vi": "%s\r\n\r\nKhông thể phân giải thư mục hoặc thư mục trỏ đến thư mục gốc của ổ đĩa."
+  },
+  "%s\r\n\r\nUninstalling System Informer will delete this folder and everything in it, including files that were not installed by setup. Continue?": {
+    "vi": "%s\r\n\r\nGỡ cài đặt System Informer sẽ xóa thư mục này và toàn bộ nội dung, kể cả các tệp không do trình cài đặt tạo ra. Tiếp tục?"
+  },
+  "%s\r\n\r\nUninstalling removes the entire install folder. Choose a dedicated folder, for example C:\\Program Files\\SystemInformer.": {
+    "vi": "%s\r\n\r\nGỡ cài đặt sẽ xóa toàn bộ thư mục cài đặt. Hãy chọn thư mục riêng, ví dụ C:\\Program Files\\SystemInformer."
+  },
+  "%s\r\n\r\npoints to\r\n\r\n%s\r\n\r\nSystem Informer will be installed into the target folder, and uninstalling will delete the target folder and everything in it. Continue?": {
+    "vi": "%s\r\n\r\ntrỏ đến\r\n\r\n%s\r\n\r\nSystem Informer sẽ được cài vào thư mục đích. Gỡ cài đặt sẽ xóa thư mục đích và toàn bộ nội dung. Tiếp tục?"
+  },
+  "%s (%lu entries)": {
+    "vi": "%s (%lu mục)"
+  },
+  "%s (%s) (deterministic)": {
+    "vi": "%s (%s) (tất định)"
+  },
+  "%s (0x%lx) (0x%s) (deterministic)": {
+    "vi": "%s (0x%lx) (0x%s) (tất định)"
+  },
+  "%s (Forwarded)": {
+    "vi": "%s (Được chuyển tiếp)"
+  },
+  "%s (deterministic)": {
+    "vi": "%s (tất định)"
+  },
+  "%s (incorrect, %s) (overlay, %s - %s)": {
+    "vi": "%s (sai, %s) (dữ liệu overlay, %s - %s)"
+  },
+  "%s [Alias: %s]": {
+    "vi": "%s [Bí danh: %s]"
+  },
+  "%s referred the request to %s\n": {
+    "vi": "%s đã chuyển yêu cầu đến %s\n"
+  },
+  "%u epilogues, %u bytes, %u branches (%u byte elems)": {
+    "vi": "%u đoạn kết, %u byte, %u nhánh (phần tử %u byte)"
+  },
+  "C&lose": {
+    "vi": "Đóng(&L)"
+  },
+  "C&lose\bDel": {
+    "vi": "Đóng(&L)\bDel"
+  },
+  "P&roperties": {
+    "vi": "Thuộc tính(&R)"
+  },
+  "P&roperties\bEnter": {
+    "vi": "Thuộc tính(&R)\bEnter"
+  },
+  "Pa&ge priority": {
+    "vi": "Ưu tiên trang bộ nhớ(&G)"
+  },
+  "Per&missions": {
+    "vi": "Quyền(&M)"
+  },
+  "Prope&rties": {
+    "vi": "Thuộc tính(&R)"
+  },
+  "Prope&rties\bEnter": {
+    "vi": "Thuộc tính(&R)\bEnter"
+  },
+  "Prope&rties\bShift+Enter": {
+    "vi": "Thuộc tính(&R)\bShift+Enter"
+  },
+  "R&estart": {
+    "vi": "Khởi động lại(&E)"
+  },
+  "R&estart (Critical)": {
+    "vi": "Khởi động lại (tiến trình quan trọng)(&E)"
+  },
+  "R&estart (Native)": {
+    "vi": "Khởi động lại (native)(&E)"
+  },
+  "Res&tart": {
+    "vi": "Khởi động lại(&T)"
+  },
+  "Res&ume": {
+    "vi": "Tiếp tục(&U)"
+  },
+  "S&tatistics": {
+    "vi": "Thống kê(&T)"
+  },
+  "S&top": {
+    "vi": "Dừng(&T)"
+  },
+  "T&erminate": {
+    "vi": "Kết thúc(&E)"
+  },
+  "T&erminate\bDel": {
+    "vi": "Kết thúc(&E)\bDel"
+  },
+  "&Above normal": {
+    "vi": "Trên bình thường(&A)"
+  },
+  "&Below normal (2s)": {
+    "vi": "Dưới bình thường (2s)(&B)"
+  },
+  "&Collapse all": {
+    "vi": "Thu gọn tất cả(&C)"
+  },
+  "&Combine memory pages": {
+    "vi": "Hợp nhất các trang bộ nhớ(&C)"
+  },
+  "&Critical": {
+    "vi": "Quan trọng(&C)"
+  },
+  "&Custom...": {
+    "vi": "Tùy chỉnh...(&C)"
+  },
+  "&Decommit": {
+    "vi": "Hủy cam kết bộ nhớ(&D)"
+  },
+  "&Detach from debugger": {
+    "vi": "Tách khỏi trình gỡ lỗi(&D)"
+  },
+  "&Disable": {
+    "vi": "Vô hiệu hóa(&D)"
+  },
+  "&Disconnect": {
+    "vi": "Ngắt kết nối(&D)"
+  },
+  "&Empty": {
+    "vi": "Làm trống(&E)"
+  },
+  "&Empty working set...": {
+    "vi": "Làm trống tập làm việc...(&E)"
+  },
+  "&Enable": {
+    "vi": "Bật(&E)"
+  },
+  "&Enable all": {
+    "vi": "Bật tất cả(&E)"
+  },
+  "&Expand all": {
+    "vi": "Mở rộng tất cả(&E)"
+  },
+  "&Fast (0.5s)": {
+    "vi": "Nhanh (0.5s)(&F)"
+  },
+  "&Find handles or DLLs...\bCtrl+F": {
+    "vi": "Tìm handle hoặc DLL...(&F)\bCtrl+F"
+  },
+  "&Free": {
+    "vi": "Giải phóng(&F)"
+  },
+  "&Freeze": {
+    "vi": "Đóng băng(&F)"
+  },
+  "&Go to device driver": {
+    "vi": "Đi đến trình điều khiển thiết bị(&G)"
+  },
+  "&Go to lower device driver": {
+    "vi": "Đi đến trình điều khiển thiết bị tầng dưới(&G)"
+  },
+  "&Go to process": {
+    "vi": "Đi đến tiến trình(&G)"
+  },
+  "&Go to process\bCtrl+Enter": {
+    "vi": "Đi đến tiến trình(&G)\bCtrl+Enter"
+  },
+  "&Go to process\bEnter": {
+    "vi": "Đi đến tiến trình(&G)\bEnter"
+  },
+  "&Go to process...": {
+    "vi": "Đi đến tiến trình...(&G)"
+  },
+  "&Go to processes": {
+    "vi": "Đi đến các tiến trình(&G)"
+  },
+  "&Go to thread...": {
+    "vi": "Đi đến luồng...(&G)"
+  },
+  "&Group processes by application": {
+    "vi": "Nhóm các tiến trình theo ứng dụng(&G)"
+  },
+  "&Group services by": {
+    "vi": "Nhóm dịch vụ theo(&G)"
+  },
+  "&Hibernate": {
+    "vi": "Ngủ đông(&H)"
+  },
+  "&Hide driver services": {
+    "vi": "Ẩn dịch vụ trình điều khiển(&H)"
+  },
+  "&Hide processes from other users": {
+    "vi": "Ẩn tiến trình của người dùng khác(&H)"
+  },
+  "&Idle": {
+    "vi": "Nhàn rỗi(&I)"
+  },
+  "&Load order group": {
+    "vi": "Nhóm thứ tự nạp(&L)"
+  },
+  "&Logoff": {
+    "vi": "Đăng xuất(&L)"
+  },
+  "&Miscellaneous": {
+    "vi": "Khác(&M)"
+  },
+  "&Normal (1s)": {
+    "vi": "Bình thường (1s)(&N)"
+  },
+  "&One graph per row": {
+    "vi": "Mỗi hàng một biểu đồ(&O)"
+  },
+  "&Opacity": {
+    "vi": "Độ mờ(&O)"
+  },
+  "&Opaque": {
+    "vi": "Không trong suốt(&O)"
+  },
+  "&Open file location": {
+    "vi": "Mở vị trí tệp(&O)"
+  },
+  "&Pagefiles": {
+    "vi": "Tệp hoán trang(&P)"
+  },
+  "&Pause": {
+    "vi": "Tạm dừng(&P)"
+  },
+  "&Ping": {
+    "vi": "Ping(&P)"
+  },
+  "&Process monitor": {
+    "vi": "Giám sát tiến trình(&P)"
+  },
+  ".NET assemblies": {
+    "vi": "Assembly .NET"
+  },
+  ".NET performance": {
+    "vi": "Hiệu suất .NET"
+  },
+  "ACPI Tables": {
+    "vi": "Bảng ACPI"
+  },
+  "API key:": {
+    "vi": "Khóa API:"
+  },
+  "Above normal": {
+    "vi": "Trên bình thường"
+  },
+  "Acquire": {
+    "vi": "Thu nhận"
+  },
+  "Activation context data": {
+    "vi": "Dữ liệu ngữ cảnh kích hoạt"
+  },
+  "Active columns...": {
+    "vi": "Cột đang dùng..."
+  },
+  "Active columns:": {
+    "vi": "Cột đang dùng:"
+  },
+  "Active processes": {
+    "vi": "Tiến trình đang hoạt động"
+  },
+  "Collapse all": {
+    "vi": "Thu gọn tất cả"
+  },
+  "Critical": {
+    "vi": "Quan trọng"
+  },
+  "Custom": {
+    "vi": "Tùy chỉnh"
+  },
+  "Custom...": {
+    "vi": "Tùy chỉnh..."
+  },
+  "Disable": {
+    "vi": "Vô hiệu hóa"
+  },
+  "Disconnect": {
+    "vi": "Ngắt kết nối"
+  },
+  "Enable": {
+    "vi": "Bật"
+  },
+  "Enable all": {
+    "vi": "Bật tất cả"
+  },
+  "Expand all": {
+    "vi": "Mở rộng tất cả"
+  },
+  "Find Handles or DLLs": {
+    "vi": "Tìm handle hoặc DLL"
+  },
+  "Free": {
+    "vi": "Trống"
+  },
+  "Freeze": {
+    "vi": "Đóng băng"
+  },
+  "Go to &process...": {
+    "vi": "Đi đến tiến trình...(&P)"
+  },
+  "Go to Process...": {
+    "vi": "Đi đến tiến trình..."
+  },
+  "Go to Thread...": {
+    "vi": "Đi đến luồng..."
+  },
+  "Go to process...": {
+    "vi": "Đi đến tiến trình..."
+  },
+  "Go to thread...": {
+    "vi": "Đi đến luồng..."
+  },
+  "Idle": {
+    "vi": "Nhàn rỗi"
+  },
+  "Opaque": {
+    "vi": "Không trong suốt"
+  },
+  "Open &file location": {
+    "vi": "Mở vị trí tệp(&F)"
+  },
+  "Open &file location\bCtrl+Enter": {
+    "vi": "Mở vị trí tệp(&F)\bCtrl+Enter"
+  },
+  "Open &file location\bEnter": {
+    "vi": "Mở vị trí tệp(&F)\bEnter"
+  },
+  "Pagefiles": {
+    "vi": "Tệp hoán trang"
+  },
+  "Pause": {
+    "vi": "Tạm dừng"
+  },
+  "Ping": {
+    "vi": "Ping"
+  },
+  "Process Monitor": {
+    "vi": "Giám sát tiến trình"
+  },
+  "disable": {
+    "vi": "Vô hiệu hóa"
+  },
+  "enable": {
+    "vi": "Bật"
+  },
+  "freeze": {
+    "vi": "Đóng băng"
+  },
+  "logoff": {
+    "vi": "Đăng xuất"
+  },
+  "&Read/Write memory": {
+    "vi": "Đọc/ghi bộ nhớ(&R)"
+  },
+  "&Read/Write memory...": {
+    "vi": "Đọc/ghi bộ nhớ...(&R)"
+  },
+  "&Registers...": {
+    "vi": "Thanh ghi...(&R)"
+  },
+  "&Removed devices": {
+    "vi": "Thiết bị đã gỡ(&R)"
+  },
+  "&Reset sort": {
+    "vi": "Đặt lại sắp xếp(&R)"
+  },
+  "&Run as...": {
+    "vi": "Chạy với tư cách...(&R)"
+  },
+  "&Search thread stacks": {
+    "vi": "Tìm trong ngăn xếp luồng(&S)"
+  },
+  "&Show one graph per CPU": {
+    "vi": "Hiện một biểu đồ cho mỗi CPU(&S)"
+  },
+  "&Show/Hide System Informer": {
+    "vi": "Hiện/ẩn System Informer(&S)"
+  },
+  "&Slow (5s)": {
+    "vi": "Chậm (5s)(&S)"
+  },
+  "&Thaw": {
+    "vi": "Rã băng(&T)"
+  },
+  "&Traceroute": {
+    "vi": "Truy vết tuyến(&T)"
+  },
+  "&Tray icons": {
+    "vi": "Biểu tượng khay(&T)"
+  },
+  "&Two graphs per row": {
+    "vi": "Mỗi hàng hai biểu đồ(&T)"
+  },
+  "&Unload\bDel": {
+    "vi": "Dỡ nạp(&U)\bDel"
+  },
+  "&Very slow (10s)": {
+    "vi": "Rất chậm (10s)(&V)"
+  },
+  "&Whois": {
+    "vi": "Whois(&W)"
+  },
+  "&Zombie processes": {
+    "vi": "Tiến trình zombie(&Z)"
+  },
+  "Read/Write memory": {
+    "vi": "Đọc/ghi bộ nhớ"
+  },
+  "Registe&rs": {
+    "vi": "Thanh ghi(&R)"
+  },
+  "Reset sort": {
+    "vi": "Đặt lại sắp xếp"
+  },
+  "Run &as...\bCtrl+Shift+R": {
+    "vi": "Chạy với tư cách...(&A)\bCtrl+Shift+R"
+  },
+  "Run As": {
+    "vi": "Chạy với tư cách"
+  },
+  "Thaw": {
+    "vi": "Rã băng"
+  },
+  "Traceroute": {
+    "vi": "Truy vết tuyến"
+  },
+  "Un&load": {
+    "vi": "Dỡ nạp(&L)"
+  },
+  "Unload": {
+    "vi": "Dỡ nạp"
+  },
+  "Whois": {
+    "vi": "Whois"
+  },
+  "Zombie Processes": {
+    "vi": "Tiến trình zombie"
+  },
+  ") (Arg0: 0x": {
+    "vi": ") (Arg0: 0x"
+  },
+  ", ActiveConsoleId: ": {
+    "vi": ", ActiveConsoleId: "
+  },
+  ", HostSilo: Yes": {
+    "vi": ", HostSilo: Có"
+  },
+  ", ServerActiveConsoleId: ": {
+    "vi": ", ServerActiveConsoleId: "
+  },
+  ", ServerContainerId: ": {
+    "vi": ", ServerContainerId: "
+  },
+  ", ServerHostSilo: Yes": {
+    "vi": ", ServerHostSilo: Có"
+  },
+  ", ServerServiceSessionId: ": {
+    "vi": ", ServerServiceSessionId: "
+  },
+  ", ServerSiloIdentifier: ": {
+    "vi": ", ServerSiloIdentifier: "
+  },
+  ", ServerSiloName: ": {
+    "vi": ", ServerSiloName: "
+  },
+  ", ServiceSessionId: ": {
+    "vi": ", ServiceSessionId: "
+  },
+  "%u zombie process(es), %u terminated process(es).": {
+    "vi": "%u tiến trình zombie, %u tiến trình đã kết thúc."
+  },
+  "(Octet string of ": {
+    "vi": "(Chuỗi octet gồm "
+  },
+  "(Repurposed)": {
+    "vi": "(Đã đổi mục đích sử dụng)"
+  },
+  ") exited with ": {
+    "vi": ") đã thoát với trạng thái "
+  },
+  ") exited with 0x": {
+    "vi": ") đã thoát với 0x"
+  },
+  "); exit status ": {
+    "vi": "); trạng thái thoát "
+  },
+  ", Base: 0x": {
+    "vi": ", Địa chỉ cơ sở: 0x"
+  },
+  ", Dest PID: ": {
+    "vi": ", PID đích: "
+  },
+  ", Dest: ": {
+    "vi": ", Đích: "
+  },
+  ", Kernel handle: Yes": {
+    "vi": ", Handle nhân: Có"
+  },
+  "0x0 (real 0x%I32x)": {
+    "vi": "0x0 (thực tế 0x%I32x)"
+  },
+  "; running as %s at %s integrity": {
+    "vi": "; chạy với tư cách %s ở mức toàn vẹn %s"
+  },
+  "A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.": {
+    "vi": "Công cụ đa năng, miễn phí và mạnh mẽ giúp bạn giám sát tài nguyên hệ thống, gỡ lỗi phần mềm và phát hiện phần mềm độc hại."
+  },
+  "A newer build of System Informer is available.": {
+    "vi": "Đã có bản dựng System Informer mới hơn."
+  },
+  "A reboot is required to complete the uninstall.": {
+    "vi": "Cần khởi động lại để hoàn tất gỡ cài đặt."
+  },
+  "Adapter Details": {
+    "vi": "Chi tiết bộ điều hợp"
+  },
+  "Advanced": {
+    "vi": "Nâng cao"
+  },
+  "Alertable": {
+    "vi": "Có thể nhận cảnh báo"
+  },
+  "Alias": {
+    "vi": "Bí danh"
+  },
+  "Allocation base": {
+    "vi": "Địa chỉ cơ sở phân bổ"
+  },
+  "Allocations (delta)": {
+    "vi": "Lần cấp phát (độ chênh)"
+  },
+  "Allocations (total)": {
+    "vi": "Tổng số lần cấp phát"
+  },
+  "Allocs delta": {
+    "vi": "Độ chênh số lần cấp phát"
+  },
+  "Allow only one instance": {
+    "vi": "Chỉ cho phép một phiên bản thực thể"
+  },
+  "Attach": {
+    "vi": "Đính kèm"
+  },
+  "Attach to Process": {
+    "vi": "Đính kèm vào tiến trình"
+  },
+  "Attached PID": {
+    "vi": "PID đã đính kèm"
+  },
+  "Attached process": {
+    "vi": "Tiến trình đã đính kèm"
+  },
+  "Auth rights": {
+    "vi": "Quyền xác thực"
+  },
+  "Base priority (actual)": {
+    "vi": "Mức ưu tiên cơ sở (thực tế)"
+  },
+  "Batch": {
+    "vi": "Lô"
+  },
+  "Bitmap": {
+    "vi": "Bitmap"
+  },
+  "Boot Configuration Log": {
+    "vi": "Nhật ký cấu hình khởi động"
+  },
+  "Bring to &front": {
+    "vi": "Đưa lên trước(&f)"
+  },
+  "Bring to front": {
+    "vi": "Đưa lên trước"
+  },
+  "Brute force": {
+    "vi": "Vét cạn"
+  },
+  "Bytes (delta)": {
+    "vi": "Byte (độ chênh)"
+  },
+  "Bytes (total)": {
+    "vi": "Tổng số byte"
+  },
+  "Bytes delta": {
+    "vi": "Độ chênh số byte"
+  },
+  "Bytes per cluster": {
+    "vi": "Byte trên mỗi cụm"
+  },
+  "Bytes per file record segment": {
+    "vi": "Byte trên mỗi đoạn bản ghi tệp"
+  },
+  "Bytes per sector": {
+    "vi": "Byte trên mỗi cung"
+  },
+  "CF Guard": {
+    "vi": "CF Guard"
+  },
+  "CFG bitmap": {
+    "vi": "Bitmap CFG"
+  },
+  "CFG bitmap...": {
+    "vi": "Bitmap CFG..."
+  },
+  "CLR Imports": {
+    "vi": "Mục nhập CLR"
+  },
+  "CLR Table": {
+    "vi": "Bảng CLR"
+  },
+  "COM Access Permissions": {
+    "vi": "Quyền truy cập COM"
+  },
+  "COM Launch Permissions": {
+    "vi": "Quyền khởi chạy COM"
+  },
+  "COM apartment": {
+    "vi": "Apartment COM"
+  },
+  "COM flags": {
+    "vi": "Cờ COM"
+  },
+  "CPU cores": {
+    "vi": "Lõi CPU"
+  },
+  "Cache Latency": {
+    "vi": "Độ trễ bộ đệm"
+  },
+  "Cache WS": {
+    "vi": "Tập làm việc bộ đệm"
+  },
+  "Call VA": {
+    "vi": "Địa chỉ ảo lệnh gọi"
+  },
+  "Calls": {
+    "vi": "Lần gọi"
+  },
+  "Changelog": {
+    "vi": "Nhật ký thay đổi"
+  },
+  "Checksum": {
+    "vi": "Tổng kiểm tra"
+  },
+  "Class": {
+    "vi": "Lớp"
+  },
+  "Class: ": {
+    "vi": "Lớp: "
+  },
+  "Clear": {
+    "vi": "Xóa"
+  },
+  "Clear &list": {
+    "vi": "Xóa danh sách(&l)"
+  },
+  "Client": {
+    "vi": "Máy khách"
+  },
+  "Client configuration": {
+    "vi": "Cấu hình máy khách"
+  },
+  "Code page": {
+    "vi": "Trang mã"
+  },
+  "Collapse": {
+    "vi": "Thu gọn"
+  },
+  "Collapse services on start": {
+    "vi": "Thu gọn dịch vụ khi khởi động"
+  },
+  "Commandline": {
+    "vi": "Dòng lệnh"
+  },
+  "Comment": {
+    "vi": "Ghi chú"
+  },
+  "Committed": {
+    "vi": "Đã cam kết"
+  },
+  "Compartment ID": {
+    "vi": "ID ngăn mạng"
+  },
+  "Completing the System Informer Setup Wizard": {
+    "vi": "Hoàn tất trình hướng dẫn cài đặt System Informer"
+  },
+  "Compress memory pages": {
+    "vi": "Nén các trang bộ nhớ"
+  },
+  "Config": {
+    "vi": "Cấu hình"
+  },
+  "Contains (case-insensitive)...": {
+    "vi": "Chứa (không phân biệt chữ hoa/thường)..."
+  },
+  "Contention count": {
+    "vi": "Số lần tranh chấp"
+  },
+  "Context Switches": {
+    "vi": "Chuyển ngữ cảnh"
+  },
+  "Context switches": {
+    "vi": "Chuyển ngữ cảnh"
+  },
+  "Context switches delta": {
+    "vi": "Độ chênh chuyển ngữ cảnh"
+  },
+  "Cores": {
+    "vi": "Lõi"
+  },
+  "Count": {
+    "vi": "Số lượng"
+  },
+  "Count:": {
+    "vi": "Số lượng:"
+  },
+  "Counter": {
+    "vi": "Bộ đếm"
+  },
+  "Create suspended": {
+    "vi": "Tạo ở trạng thái tạm dừng"
+  },
+  "Credits.": {
+    "vi": "Ghi công."
+  },
+  "Critical section": {
+    "vi": "Vùng tới hạn"
+  },
+  "Current (delta)": {
+    "vi": "Hiện tại (độ chênh)"
+  },
+  "Current (total)": {
+    "vi": "Hiện tại (tổng)"
+  },
+  "Current Power Scheme": {
+    "vi": "Sơ đồ nguồn hiện tại"
+  },
+  "Current instances": {
+    "vi": "Phiên bản thực thể hiện tại"
+  },
+  "Customize...": {
+    "vi": "Tùy chỉnh..."
+  },
+  "Cycles delta": {
+    "vi": "Độ chênh chu kỳ"
+  },
+  "D3DKMT scheduling priority": {
+    "vi": "Mức ưu tiên lập lịch D3DKMT"
+  },
+  "AddressSection: %lu, Flags: %s%s%s": {
+    "vi": "Phần địa chỉ: %lu, cờ: %s%s%s"
+  },
+  "Affinity controls which CPUs threads are allowed to execute on.": {
+    "vi": "Ái lực CPU quy định những CPU mà luồng được phép chạy trên đó."
+  },
+  "AgentTools: connection %u (%s, client %s) %s on %s%s%s: %s": {
+    "vi": "AgentTools: kết nối %u (%s, máy khách %s) %s trên %s%s%s: %s"
+  },
+  "AgentTools: connection %u (%s, client %s) %s: %s": {
+    "vi": "AgentTools: kết nối %u (%s, máy khách %s) %s: %s"
+  },
+  "Altering the integrity label for a process may produce undesirable results, instability or data corruption.": {
+    "vi": "Thay đổi nhãn toàn vẹn của tiến trình có thể gây ra kết quả không mong muốn, mất ổn định hoặc hỏng dữ liệu."
+  },
+  "AppUserModelId:": {
+    "vi": "AppUserModelId:"
+  },
+  "Append /fail=%1% to pass the fail count to the program.": {
+    "vi": "Thêm /fail=%1% để truyền số lần thất bại cho chương trình."
+  },
+  "Ask before allowing an agent to connect": {
+    "vi": "Hỏi trước khi cho phép một tác nhân kết nối"
+  },
+  "Auto-hide main menu (Alt or F10 key toggle)": {
+    "vi": "Tự động ẩn trình đơn chính (chuyển bằng phím Alt hoặc F10)"
+  },
+  "Automatically denied in %u seconds.": {
+    "vi": "Tự động từ chối sau %u giây."
+  },
+  "Average display latency": {
+    "vi": "Độ trễ hiển thị trung bình"
+  },
+  "Blob base: 0x%I64x\r\nBlob length: 0x%I64x": {
+    "vi": "Địa chỉ cơ sở blob: 0x%I64x\r\nĐộ dài blob: 0x%I64x"
+  },
+  "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)": {
+    "vi": "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)"
+  },
+  "Check for an updated System Informer release?": {
+    "vi": "Kiểm tra bản phát hành System Informer mới hơn?"
+  },
+  "Choose a Start Menu folder for System Informer shortcuts.": {
+    "vi": "Chọn thư mục trình đơn Bắt đầu cho lối tắt System Informer."
+  },
+  "Click Finish to exit Setup.": {
+    "vi": "Nhấp Hoàn tất để thoát trình cài đặt."
+  },
+  "Click Next to continue, or Cancel to exit setup.": {
+    "vi": "Nhấp Tiếp để tiếp tục hoặc Hủy để thoát trình cài đặt."
+  },
+  "Click Retry to try again, or Cancel to exit Setup.": {
+    "vi": "Nhấp Thử lại để thử lại hoặc Hủy để thoát trình cài đặt."
+  },
+  "Click close to exit setup.": {
+    "vi": "Nhấp Đóng để thoát trình cài đặt."
+  },
+  "Click retry to try again or close to exit setup.": {
+    "vi": "Nhấp Thử lại để thử lại hoặc Đóng để thoát trình cài đặt."
+  },
+  "Closing handles may cause system instability and data corruption.": {
+    "vi": "Đóng handle có thể gây mất ổn định hệ thống và hỏng dữ liệu."
+  },
+  "Code range %lu Native": {
+    "vi": "Vùng mã %lu gốc"
+  },
+  "Commit is Private Bytes: privately committed memory. It can include memory that is not currently resident in RAM, so it differs from RAM usage. Group rows show the total for the grouped processes.": {
+    "vi": "Cam kết là Private Bytes: bộ nhớ được cam kết riêng. Giá trị này có thể gồm bộ nhớ hiện không nằm trong RAM, nên khác với mức sử dụng RAM. Hàng nhóm hiển thị tổng của các tiến trình trong nhóm."
+  },
+  "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx": {
+    "vi": "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx"
+  },
+  "ContainerId: ": {
+    "vi": "ContainerId: "
+  },
+  "DPCs delta": {
+    "vi": "Độ chênh DPC"
+  },
+  "DanS signature present": {
+    "vi": "Có chữ ký DanS"
+  },
+  "De&bug": {
+    "vi": "Gỡ lỗi(&b)"
+  },
+  "Debu&g console": {
+    "vi": "Bảng điều khiển gỡ lỗi(&g)"
+  },
+  "Debug": {
+    "vi": "Gỡ lỗi"
+  },
+  "Debug Print": {
+    "vi": "Xuất thông tin gỡ lỗi"
+  },
+  "Debugger": {
+    "vi": "Trình gỡ lỗi"
+  },
+  "Default token": {
+    "vi": "Token mặc định"
+  },
+  "Deferred procedure calls": {
+    "vi": "Lời gọi thủ tục trì hoãn"
+  },
+  "Delegate to client uses the client's prompt. Not required never asks.": {
+    "vi": "Ủy quyền cho máy khách sử dụng lời nhắc của máy khách. Không yêu cầu sẽ không bao giờ hỏi."
+  },
+  "Deltas": {
+    "vi": "Độ chênh"
+  },
+  "Deselect all": {
+    "vi": "Bỏ chọn tất cả"
+  },
+  "Desktop heap": {
+    "vi": "Heap màn hình nền"
+  },
+  "Digest": {
+    "vi": "Giá trị băm"
+  },
+  "Digest value": {
+    "vi": "Giá trị băm"
+  },
+  "Directories": {
+    "vi": "Thư mục"
+  },
+  "Disabled": {
+    "vi": "Đã tắt"
+  },
+  "Disabled (modified)": {
+    "vi": "Đã tắt (đã sửa đổi)"
+  },
+  "Disabled / Hyper-V": {
+    "vi": "Đã tắt / Hyper-V"
+  },
+  "Disabled Plugins": {
+    "vi": "Phần bổ trợ đã tắt"
+  },
+  "Disabled plugins (0)": {
+    "vi": "Phần bổ trợ đã tắt (0)"
+  },
+  "Downloaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s": {
+    "vi": "Đã tải: ~ trên ~ (0%)\r\nTốc độ: ~ KB/s"
+  },
+  "Downloaded: ~ of ~ (~%%)\r\nSpeed: ~/s": {
+    "vi": "Đã tải: ~ trên ~ (~%%)\r\nTốc độ: ~/s"
+  },
+  "Driver": {
+    "vi": "Trình điều khiển"
+  },
+  "Driver Date": {
+    "vi": "Ngày trình điều khiển"
+  },
+  "Driver WS": {
+    "vi": "Tập làm việc trình điều khiển"
+  },
+  "Dynamic Relocations": {
+    "vi": "Tái định vị động"
+  },
+  "ELAM Driver": {
+    "vi": "Trình điều khiển ELAM"
+  },
+  "Elevated:": {
+    "vi": "Đã nâng quyền:"
+  },
+  "Elevation": {
+    "vi": "Nâng quyền"
+  },
+  "Empty &all": {
+    "vi": "Làm trống tất cả(&a)"
+  },
+  "Empty &compression cache": {
+    "vi": "Làm trống bộ đệm nén(&c)"
+  },
+  "Empty &modified file cache": {
+    "vi": "Làm trống bộ đệm tệp đã sửa đổi(&m)"
+  },
+  "Empty &modified page list": {
+    "vi": "Làm trống danh sách trang đã sửa đổi(&m)"
+  },
+  "Empty &priority 0 standby list": {
+    "vi": "Làm trống danh sách chờ ưu tiên 0(&p)"
+  },
+  "Empty &registry cache": {
+    "vi": "Làm trống bộ đệm sổ đăng ký(&r)"
+  },
+  "Empty &standby list": {
+    "vi": "Làm trống danh sách chờ(&s)"
+  },
+  "Empty &working sets": {
+    "vi": "Làm trống các tập làm việc(&w)"
+  },
+  "Empty system &file cache": {
+    "vi": "Làm trống bộ đệm tệp hệ thống(&f)"
+  },
+  "Emptying compression store...": {
+    "vi": "Đang làm trống kho nén..."
+  },
+  "Emptying modified file cache...": {
+    "vi": "Đang làm trống bộ đệm tệp đã sửa đổi..."
+  },
+  "Emptying modified page list...": {
+    "vi": "Đang làm trống danh sách trang đã sửa đổi..."
+  },
+  "Emptying priority 0 standby list...": {
+    "vi": "Đang làm trống danh sách chờ ưu tiên 0..."
+  },
+  "Emptying registry cache...": {
+    "vi": "Đang làm trống bộ đệm sổ đăng ký..."
+  },
+  "Emptying standby list...": {
+    "vi": "Đang làm trống danh sách chờ..."
+  },
+  "Emptying working sets...": {
+    "vi": "Đang làm trống các tập làm việc..."
+  },
+  "Enabled": {
+    "vi": "Đã bật"
+  },
+  "Enabled (modified)": {
+    "vi": "Đã bật (đã sửa đổi)"
+  },
+  "Entries": {
+    "vi": "Mục"
+  },
+  "Entries: %u, Size: %s": {
+    "vi": "Mục: %u, Kích thước: %s"
+  },
+  "Entropy": {
+    "vi": "Entropy"
+  },
+  "Entry count": {
+    "vi": "Số mục"
+  },
+  "Enable AVX extensions (experimental)": {
+    "vi": "Bật phần mở rộng AVX (thử nghiệm)"
+  },
+  "Enable FPS monitoring": {
+    "vi": "Bật giám sát FPS"
+  },
+  "Enable GPU monitoring": {
+    "vi": "Bật giám sát GPU"
+  },
+  "Enable NPU monitoring": {
+    "vi": "Bật giám sát NPU"
+  },
+  "Enable column header totals (experimental)": {
+    "vi": "Bật tổng ở tiêu đề cột (thử nghiệm)"
+  },
+  "Enable column remaining space resize": {
+    "vi": "Bật điều chỉnh cột theo khoảng trống còn lại"
+  },
+  "Enable extended TCP statistics": {
+    "vi": "Bật thống kê TCP mở rộng"
+  },
+  "Enable initialization delay": {
+    "vi": "Bật độ trễ khởi tạo"
+  },
+  "Enable legacy properties window": {
+    "vi": "Bật cửa sổ thuộc tính kiểu cũ"
+  },
+  "Enable low-latency mode (experimental)": {
+    "vi": "Bật chế độ độ trễ thấp (thử nghiệm)"
+  },
+  "Enable monospace fonts": {
+    "vi": "Bật phông chữ đơn cách"
+  },
+  "Enable new memory strings dialog": {
+    "vi": "Bật hộp thoại chuỗi bộ nhớ mới"
+  },
+  "Enable per-process GPU adapter statistics": {
+    "vi": "Bật thống kê bộ điều hợp GPU theo tiến trình"
+  },
+  "Enable process monitor (experimental)": {
+    "vi": "Bật giám sát tiến trình (thử nghiệm)"
+  },
+  "Enable streamer mode (disable window capture) (experimental)": {
+    "vi": "Bật chế độ phát trực tiếp (chặn chụp cửa sổ) (thử nghiệm)"
+  },
+  "Enable tray information window": {
+    "vi": "Bật cửa sổ thông tin khay"
+  },
+  "Enable undecorated symbols": {
+    "vi": "Bật ký hiệu đã bỏ trang trí tên"
+  },
+  "Enable view borders": {
+    "vi": "Bật viền khung nhìn"
+  },
+  "Event Pair": {
+    "vi": "Cặp sự kiện"
+  },
+  "Examples:\nWdi*\nseclogon": {
+    "vi": "Ví dụ:\nWdi*\nseclogon"
+  },
+  "Examples:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*": {
+    "vi": "Ví dụ:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*"
+  },
+  "Exception dispatches": {
+    "vi": "Lần phân phối ngoại lệ"
+  },
+  "Exit code": {
+    "vi": "Mã thoát"
+  },
+  "Exit: 0x": {
+    "vi": "Trạng thái thoát: 0x"
+  },
+  "Exited": {
+    "vi": "Đã thoát"
+  },
+  "Exports": {
+    "vi": "Mục xuất"
+  },
+  "Face: %s, Height: %d": {
+    "vi": "Phông chữ: %s, chiều cao: %d"
+  },
+  "Failed to uninstall the device.": {
+    "vi": "Không thể gỡ cài đặt thiết bị."
+  },
+  "Fiber": {
+    "vi": "Fiber"
+  },
+  "File trim bytes": {
+    "vi": "Số byte tệp được trim"
+  },
+  "Filename": {
+    "vi": "Tên tệp"
+  },
+  "Filter write-combined memory": {
+    "vi": "Lọc bộ nhớ kết hợp ghi"
+  },
+  "Flags": {
+    "vi": "Cờ"
+  },
+  "Flags:": {
+    "vi": "Cờ:"
+  },
+  "Flags: %s (0x%lx)": {
+    "vi": "Cờ: %s (0x%lx)"
+  },
+  "Form factor": {
+    "vi": "Kiểu dáng"
+  },
+  "Free clusters": {
+    "vi": "Cụm trống"
+  },
+  "Free memory: ": {
+    "vi": "Bộ nhớ trống: "
+  },
+  "Frees (delta)": {
+    "vi": "Lần giải phóng (độ chênh)"
+  },
+  "Frees (total)": {
+    "vi": "Tổng số lần giải phóng"
+  },
+  "Frees delta": {
+    "vi": "Độ chênh số lần giải phóng"
+  },
+  "GDI shared handle table": {
+    "vi": "Bảng handle dùng chung GDI"
+  },
+  "GPU Adapter Details": {
+    "vi": "Chi tiết bộ điều hợp GPU"
+  },
+  "GPU Nodes": {
+    "vi": "Nút GPU"
+  },
+  "GetProcAddress": {
+    "vi": "GetProcAddress"
+  },
+  "Go to &upper device driver": {
+    "vi": "Đi đến trình điều khiển thiết bị tầng trên(&u)"
+  },
+  "Granted access (symbolic)": {
+    "vi": "Quyền truy cập được cấp (dạng ký hiệu)"
+  },
+  "Guid": {
+    "vi": "GUID"
+  },
+  "Guid Name": {
+    "vi": "Tên GUID"
+  },
+  "Guid: ": {
+    "vi": "GUID: "
+  },
+  "Handle Create (Desktop)": {
+    "vi": "Tạo handle (màn hình nền)"
+  },
+  "Handle Create (Process)": {
+    "vi": "Tạo handle (tiến trình)"
+  },
+  "Handle Create (Thread)": {
+    "vi": "Tạo handle (luồng)"
+  },
+  "Handle Duplicate (Desktop)": {
+    "vi": "Sao chép handle (màn hình nền)"
+  },
+  "Handle Duplicate (Process)": {
+    "vi": "Sao chép handle (tiến trình)"
+  },
+  "Handle Duplicate (Thread)": {
+    "vi": "Sao chép handle (luồng)"
+  },
+  "Handle Statistics": {
+    "vi": "Thống kê handle"
+  },
+  "Handle count": {
+    "vi": "Số handle"
+  },
+  "Handle snapshots": {
+    "vi": "Ảnh chụp handle"
+  },
+  "Handler": {
+    "vi": "Trình xử lý"
+  },
+  "Hashes": {
+    "vi": "Mã băm"
+  },
+  "Headers": {
+    "vi": "Tiêu đề"
+  },
+  "Heap Counters": {
+    "vi": "Bộ đếm heap"
+  },
+  "Hide &system processes": {
+    "vi": "Ẩn tiến trình hệ thống(&s)"
+  },
+  "Hide default": {
+    "vi": "Ẩn mục mặc định"
+  },
+  "Hide default namespace": {
+    "vi": "Ẩn không gian tên mặc định"
+  },
+  "Hide default services": {
+    "vi": "Ẩn dịch vụ mặc định"
+  },
+  "Hide dynamic": {
+    "vi": "Ẩn mục động"
+  },
+  "Hide etw handles": {
+    "vi": "Ẩn handle ETW"
+  },
+  "Hide executable": {
+    "vi": "Ẩn mục thực thi được"
+  },
+  "Hide exports with invalid RVA": {
+    "vi": "Ẩn mục xuất có RVA không hợp lệ"
+  },
+  "Hide free pages": {
+    "vi": "Ẩn trang trống"
+  },
+  "Hide gui": {
+    "vi": "Ẩn GUI"
+  },
+  "Hide inherit handles": {
+    "vi": "Ẩn handle có thể kế thừa"
+  },
+  "Hide inline frames": {
+    "vi": "Ẩn khung nội tuyến"
+  },
+  "Hide knowndlls images": {
+    "vi": "Ẩn image KnownDlls"
+  },
+  "Hide low image coherency": {
+    "vi": "Ẩn mục có độ nhất quán image thấp"
+  },
+  "Hide mapped": {
+    "vi": "Ẩn mục đã ánh xạ"
+  },
+  "Hide modified": {
+    "vi": "Ẩn mục đã sửa đổi"
+  },
+  "Hide native": {
+    "vi": "Ẩn mục gốc"
+  },
+  "Hide process": {
+    "vi": "Ẩn tiến trình"
+  },
+  "Hide protected handles": {
+    "vi": "Ẩn handle được bảo vệ"
+  },
+  "Hide readable": {
+    "vi": "Ẩn mục đọc được"
+  },
+  "Hide reserved pages": {
+    "vi": "Ẩn trang được dành riêng"
+  },
+  "Hide si&gned processes": {
+    "vi": "Ẩn tiến trình đã ký(&g)"
+  },
+  "Hide static": {
+    "vi": "Ẩn mục tĩnh"
+  },
+  "Hide suspended": {
+    "vi": "Ẩn mục đã tạm dừng"
+  },
+  "Hide system": {
+    "vi": "Ẩn mục hệ thống"
+  },
+  "Hide system frames": {
+    "vi": "Ẩn khung hệ thống"
+  },
+  "Hide unnamed handles": {
+    "vi": "Ẩn handle không tên"
+  },
+  "Hide user": {
+    "vi": "Ẩn mục người dùng"
+  },
+  "Hide user frames": {
+    "vi": "Ẩn khung người dùng"
+  },
+  "Hide verified": {
+    "vi": "Ẩn mục đã xác minh"
+  },
+  "Hide writable": {
+    "vi": "Ẩn mục ghi được"
+  },
+  "Highlight .NET modules": {
+    "vi": "Tô sáng mô-đun .NET"
+  },
+  "Highlight CFG pages": {
+    "vi": "Tô sáng trang CFG"
+  },
+  "Highlight cmd": {
+    "vi": "Tô sáng cmd"
+  },
+  "Highlight code": {
+    "vi": "Tô sáng mã"
+  },
+  "Highlight default": {
+    "vi": "Tô sáng mục mặc định"
+  },
+  "Highlight default IME windows": {
+    "vi": "Tô sáng cửa sổ IME mặc định"
+  },
+  "Highlight default namespace": {
+    "vi": "Tô sáng không gian tên mặc định"
+  },
+  "Highlight delay execution": {
+    "vi": "Tô sáng mục trì hoãn thực thi"
+  },
+  "Highlight dynamic": {
+    "vi": "Tô sáng mục động"
+  },
+  "Highlight executable": {
+    "vi": "Tô sáng mục thực thi được"
+  },
+  "Highlight executable pages": {
+    "vi": "Tô sáng trang thực thi được"
+  },
+  "Highlight executive": {
+    "vi": "Tô sáng mục Executive"
+  },
+  "Highlight forwarded exports": {
+    "vi": "Tô sáng mục xuất chuyển tiếp"
+  },
+  "Highlight gui": {
+    "vi": "Tô sáng GUI"
+  },
+  "Highlight immersive modules": {
+    "vi": "Tô sáng mô-đun immersive"
+  },
+  "Highlight inherit handles": {
+    "vi": "Tô sáng handle có thể kế thừa"
+  },
+  "Highlight inline frames": {
+    "vi": "Tô sáng khung nội tuyến"
+  },
+  "Highlight knowndlls images": {
+    "vi": "Tô sáng image KnownDlls"
+  },
+  "Highlight low image coherency": {
+    "vi": "Tô sáng mục có độ nhất quán image thấp"
+  },
+  "Highlight mapped modules": {
+    "vi": "Tô sáng mô-đun được ánh xạ"
+  },
+  "Highlight message-only windows": {
+    "vi": "Tô sáng cửa sổ chỉ nhận thông điệp"
+  },
+  "Highlight modified": {
+    "vi": "Tô sáng mục đã sửa đổi"
+  },
+  "Highlight modified/COW pages": {
+    "vi": "Tô sáng trang đã sửa đổi/COW"
+  },
+  "Highlight native": {
+    "vi": "Tô sáng mục gốc"
+  },
+  "Highlight native modules": {
+    "vi": "Tô sáng mô-đun gốc"
+  },
+  "Highlight ordinal exports": {
+    "vi": "Tô sáng mục xuất theo số thứ tự"
+  },
+  "Highlight private pages": {
+    "vi": "Tô sáng trang riêng"
+  },
+  "Highlight process": {
+    "vi": "Tô sáng tiến trình"
+  },
+  "Highlight protected handles": {
+    "vi": "Tô sáng handle được bảo vệ"
+  },
+  "Highlight queue": {
+    "vi": "Tô sáng mục hàng đợi"
+  },
+  "Highlight readable": {
+    "vi": "Tô sáng mục đọc được"
+  },
+  "Highlight relocated modules": {
+    "vi": "Tô sáng mô-đun đã tái định vị"
+  },
+  "Highlight suspended": {
+    "vi": "Tô sáng mục đã tạm dừng"
+  },
+  "Highlight system": {
+    "vi": "Tô sáng mục hệ thống"
+  },
+  "Highlight system frames": {
+    "vi": "Tô sáng khung hệ thống"
+  },
+  "Highlight system modules": {
+    "vi": "Tô sáng mô-đun hệ thống"
+  },
+  "Highlight system pages": {
+    "vi": "Tô sáng trang hệ thống"
+  },
+  "Highlight untrusted modules": {
+    "vi": "Tô sáng mô-đun không đáng tin cậy"
+  },
+  "Highlight user": {
+    "vi": "Tô sáng mục người dùng"
+  },
+  "Highlight user frames": {
+    "vi": "Tô sáng khung người dùng"
+  },
+  "Highlight user request": {
+    "vi": "Tô sáng mục yêu cầu người dùng"
+  },
+  "Highlight writable": {
+    "vi": "Tô sáng mục ghi được"
+  },
+  "Highlight": {
+    "vi": "Tô sáng"
+  },
+  "Highlighting": {
+    "vi": "Tô sáng"
+  },
+  "Highlighting duration:": {
+    "vi": "Thời lượng tô sáng:"
+  },
+  "Home directory": {
+    "vi": "Thư mục chính"
+  },
+  "Home directory drive": {
+    "vi": "Ổ đĩa thư mục chính"
+  },
+  "Hostname": {
+    "vi": "Tên máy chủ"
+  },
+  "I/O read+other rate": {
+    "vi": "Tốc độ I/O đọc+khác"
+  },
+  "I/O total rate": {
+    "vi": "Tổng tốc độ I/O"
+  },
+  "I/O write rate": {
+    "vi": "Tốc độ ghi I/O"
+  },
+  "I/O writes delta": {
+    "vi": "Độ chênh số lần ghi I/O"
+  },
+  "IAT %05x reg x%u%ls%ls": {
+    "vi": "IAT %05x reg x%u%ls%ls"
+  },
+  "IAT Slot": {
+    "vi": "Ô IAT"
+  },
+  "IATEntry": {
+    "vi": "Mục IAT"
+  },
+  "Id": {
+    "vi": "ID"
+  },
+  "Id: %lu, ChecksumType: %lu": {
+    "vi": "Id: %lu, ChecksumType: %lu"
+  },
+  "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s": {
+    "vi": "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s"
+  },
+  "Ignore inaccessible memory": {
+    "vi": "Bỏ qua bộ nhớ không thể truy cập"
+  },
+  "Image Load": {
+    "vi": "Nạp image"
+  },
+  "Impersonation": {
+    "vi": "Mạo danh"
+  },
+  "Implicit MTA": {
+    "vi": "MTA ngầm định"
+  },
+  "Imports": {
+    "vi": "Mục nhập"
+  },
+  "Include usage of collapsed processes": {
+    "vi": "Bao gồm mức sử dụng của tiến trình đã thu gọn"
+  },
+  "Initialized": {
+    "vi": "Đã khởi tạo"
+  },
+  "Initializing System Informer kernel driver...": {
+    "vi": "Đang khởi tạo trình điều khiển nhân System Informer..."
+  },
+  "Initializing kernelbase symbols...": {
+    "vi": "Đang khởi tạo ký hiệu kernelbase..."
+  },
+  "Initializing...": {
+    "vi": "Đang khởi tạo..."
+  },
+  "Input": {
+    "vi": "Đầu vào"
+  },
+  "Input Prompt": {
+    "vi": "Lời nhắc nhập"
+  },
+  "Internal state directory:": {
+    "vi": "Thư mục trạng thái nội bộ:"
+  },
+  "Internal state key:": {
+    "vi": "Khóa trạng thái nội bộ:"
+  },
+  "Interrupts and DPCs": {
+    "vi": "Ngắt và DPC"
+  },
+  "Interrupts delta": {
+    "vi": "Độ chênh số lần ngắt"
+  },
+  "Invalid": {
+    "vi": "Không hợp lệ"
+  },
+  "Invalid hash": {
+    "vi": "Mã băm không hợp lệ"
+  },
+  "Invalid install location.": {
+    "vi": "Vị trí cài đặt không hợp lệ."
+  },
+  "IoControlCode: 0x": {
+    "vi": "IoControlCode: 0x"
+  },
+  "Issuer": {
+    "vi": "Bên phát hành"
+  },
+  "Job Object ID": {
+    "vi": "ID đối tượng job"
+  },
+  "Kernel time (period)": {
+    "vi": "Thời gian nhân (chu kỳ)"
+  },
+  "Key modified time": {
+    "vi": "Thời gian sửa đổi khóa"
+  },
+  "Known Bad": {
+    "vi": "Đã biết là nguy hiểm"
+  },
+  "Known Bad (Boot Critical)": {
+    "vi": "Đã biết là nguy hiểm (quan trọng khi khởi động)"
+  },
+  "Known Good": {
+    "vi": "Đã biết là an toàn"
+  },
+  "KsiOsBuild: ": {
+    "vi": "KsiOsBuild: "
+  },
+  "Large Pool Allocations": {
+    "vi": "Cấp phát pool lớn"
+  },
+  "Lazy start": {
+    "vi": "Khởi động trì hoãn"
+  },
+  "Link state": {
+    "vi": "Trạng thái liên kết"
+  },
+  "Linklocal": {
+    "vi": "Liên kết cục bộ"
+  },
+  "Links": {
+    "vi": "Liên kết"
+  },
+  "Live kernel dump": {
+    "vi": "Kết xuất nhân trực tiếp"
+  },
+  "Load count": {
+    "vi": "Số lần nạp"
+  },
+  "Load reason": {
+    "vi": "Lý do nạp"
+  },
+  "Load time": {
+    "vi": "Thời gian nạp"
+  },
+  "Loading strings...": {
+    "vi": "Đang nạp chuỗi..."
+  },
+  "Loading symbols...": {
+    "vi": "Đang nạp ký hiệu..."
+  },
+  "Loading...": {
+    "vi": "Đang nạp..."
+  },
+  "Loadlibrary": {
+    "vi": "Loadlibrary"
+  },
+  "Local address": {
+    "vi": "Địa chỉ cục bộ"
+  },
+  "Local address class": {
+    "vi": "Lớp địa chỉ cục bộ"
+  },
+  "Local address scope": {
+    "vi": "Phạm vi địa chỉ cục bộ"
+  },
+  "Local port": {
+    "vi": "Cổng cục bộ"
+  },
+  "Local port service": {
+    "vi": "Dịch vụ cổng cục bộ"
+  },
+  "Locked WS": {
+    "vi": "Tập làm việc bị khóa"
+  },
+  "Log o&ff": {
+    "vi": "Đăng xuất(&f)"
+  },
+  "Logging": {
+    "vi": "Ghi nhật ký"
+  },
+  "Logoff time": {
+    "vi": "Thời gian đăng xuất"
+  },
+  "Longon script": {
+    "vi": "Tập lệnh đăng nhập"
+  },
+  "Loopback": {
+    "vi": "Loopback"
+  },
+  "Mapped": {
+    "vi": "Đã ánh xạ"
+  },
+  "Mapped IO": {
+    "vi": "I/O ánh xạ"
+  },
+  "Mapped file": {
+    "vi": "Tệp được ánh xạ"
+  },
+  "Mapped reads": {
+    "vi": "Lần đọc được ánh xạ"
+  },
+  "Mapped writes": {
+    "vi": "Lần ghi được ánh xạ"
+  },
+  "Mapped writes delta": {
+    "vi": "Độ chênh ghi được ánh xạ"
+  },
+  "Mappings": {
+    "vi": "Ánh xạ"
+  },
+  "Max Tracert Hops:": {
+    "vi": "Số bước Tracert tối đa:"
+  },
+  "Max instances": {
+    "vi": "Số phiên bản thực thể tối đa"
+  },
+  "Maximum working set": {
+    "vi": "Tập làm việc tối đa"
+  },
+  "Minimum working set": {
+    "vi": "Tập làm việc tối thiểu"
+  },
+  "Monospace...": {
+    "vi": "Đơn cách..."
+  },
+  "Multicast": {
+    "vi": "Đa hướng"
+  },
+  "Multicast-Linklocal": {
+    "vi": "Đa hướng liên kết cục bộ"
+  },
+  "Mutant": {
+    "vi": "Mutant"
+  },
+  "NPU Adapter Details": {
+    "vi": "Chi tiết bộ điều hợp NPU"
+  },
+  "NPU Nodes": {
+    "vi": "Nút NPU"
+  },
+  "NT Heap (Lookaside)": {
+    "vi": "Heap NT (Lookaside)"
+  },
+  "NTFS Reparse Points": {
+    "vi": "Điểm phân tích lại NTFS"
+  },
+  "Named Pipes": {
+    "vi": "Ống dẫn có tên"
+  },
+  "Namespace": {
+    "vi": "Không gian tên"
+  },
+  "Native image path": {
+    "vi": "Đường dẫn image gốc"
+  },
+  "Loading directories from image...": {
+    "vi": "Đang nạp thư mục từ image..."
+  },
+  "Loading dynamic relocations from image...": {
+    "vi": "Đang nạp tái định vị động từ image..."
+  },
+  "Loading exports from image...": {
+    "vi": "Đang nạp mục xuất từ image..."
+  },
+  "Loading imports from image...": {
+    "vi": "Đang nạp mục nhập từ image..."
+  },
+  "Loading resources from image...": {
+    "vi": "Đang nạp tài nguyên từ image..."
+  },
+  "Loading sections from image...": {
+    "vi": "Đang nạp phần từ image..."
+  },
+  "Loading strings from image...": {
+    "vi": "Đang nạp chuỗi từ image..."
+  },
+  "Log all events to this file (leave blank to disable this feature):": {
+    "vi": "Ghi tất cả sự kiện vào tệp này (để trống để tắt tính năng):"
+  },
+  "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu": {
+    "vi": "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu"
+  },
+  "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s": {
+    "vi": "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s"
+  },
+  "MinorFunction: 0x": {
+    "vi": "MinorFunction: 0x"
+  },
+  "No-Execute-Up": {
+    "vi": "Không thực thi lên mức cao hơn"
+  },
+  "No-Read-Up": {
+    "vi": "Không đọc lên mức cao hơn"
+  },
+  "No-Write-Up": {
+    "vi": "Không ghi lên mức cao hơn"
+  },
+  "Nodes": {
+    "vi": "Nút"
+  },
+  "Non-paged allocations (delta)": {
+    "vi": "lần cấp phát vùng nhớ không phân trang (độ chênh)"
+  },
+  "Non-paged allocations (total)": {
+    "vi": "lần cấp phát vùng nhớ không phân trang (tổng)"
+  },
+  "Non-paged bytes (delta)": {
+    "vi": "byte vùng nhớ không phân trang (độ chênh)"
+  },
+  "Non-paged bytes (total)": {
+    "vi": "byte vùng nhớ không phân trang (tổng)"
+  },
+  "Non-paged current (delta)": {
+    "vi": "hiện tại vùng nhớ không phân trang (độ chênh)"
+  },
+  "Non-paged current (total)": {
+    "vi": "hiện tại vùng nhớ không phân trang (tổng)"
+  },
+  "Non-paged frees (delta)": {
+    "vi": "lần giải phóng vùng nhớ không phân trang (độ chênh)"
+  },
+  "Non-paged frees (total)": {
+    "vi": "lần giải phóng vùng nhớ không phân trang (tổng)"
+  },
+  "Nonpaged size": {
+    "vi": "Kích thước không phân trang"
+  },
+  "Ntdll handles": {
+    "vi": "Handle Ntdll"
+  },
+  "Offset": {
+    "vi": "Độ lệch"
+  },
+  "Offset: ": {
+    "vi": "Độ lệch: "
+  },
+  "Open &key": {
+    "vi": "Mở khóa sổ đăng ký(&k)"
+  },
+  "Open &source link": {
+    "vi": "Mở liên kết nguồn(&s)"
+  },
+  "Open key": {
+    "vi": "Mở khóa sổ đăng ký"
+  },
+  "Open native file location": {
+    "vi": "Mở vị trí tệp gốc"
+  },
+  "OpenResult: ": {
+    "vi": "OpenResult: "
+  },
+  "Ordinal/Hint": {
+    "vi": "Số thứ tự/Gợi ý"
+  },
+  "Outbound quota": {
+    "vi": "Hạn ngạch đầu ra"
+  },
+  "Overwritten": {
+    "vi": "Đã ghi đè"
+  },
+  "PCR bank:": {
+    "vi": "Nhóm thanh ghi PCR:"
+  },
+  "PCR state": {
+    "vi": "Trạng thái PCR"
+  },
+  "PE Viewer": {
+    "vi": "Trình xem PE"
+  },
+  "PE viewer:": {
+    "vi": "Trình xem PE:"
+  },
+  "Paged allocations (delta)": {
+    "vi": "lần cấp phát vùng nhớ phân trang (độ chênh)"
+  },
+  "Paged allocations (total)": {
+    "vi": "lần cấp phát vùng nhớ phân trang (tổng)"
+  },
+  "Paged bytes (delta)": {
+    "vi": "byte vùng nhớ phân trang (độ chênh)"
+  },
+  "Paged bytes (total)": {
+    "vi": "byte vùng nhớ phân trang (tổng)"
+  },
+  "Paged current (delta)": {
+    "vi": "hiện tại vùng nhớ phân trang (độ chênh)"
+  },
+  "Paged current (total)": {
+    "vi": "hiện tại vùng nhớ phân trang (tổng)"
+  },
+  "Paged frees (delta)": {
+    "vi": "lần giải phóng vùng nhớ phân trang (độ chênh)"
+  },
+  "Paged frees (total)": {
+    "vi": "lần giải phóng vùng nhớ phân trang (tổng)"
+  },
+  "Paging": {
+    "vi": "Phân trang"
+  },
+  "Parent": {
+    "vi": "Cha"
+  },
+  "Parent PID": {
+    "vi": "PID cha"
+  },
+  "Parent base address": {
+    "vi": "Địa chỉ cơ sở cha"
+  },
+  "Parent console PID": {
+    "vi": "PID bảng điều khiển cha"
+  },
+  "Parent console:": {
+    "vi": "Bảng điều khiển cha:"
+  },
+  "Parent:": {
+    "vi": "Cha:"
+  },
+  "Password last set": {
+    "vi": "Lần đặt mật khẩu cuối"
+  },
+  "Paste": {
+    "vi": "Dán"
+  },
+  "Path": {
+    "vi": "Đường dẫn"
+  },
+  "Peak non-paged pool": {
+    "vi": "Đỉnh vùng nhớ không phân trang"
+  },
+  "Peak paged pool": {
+    "vi": "Đỉnh vùng nhớ phân trang"
+  },
+  "Peak private bytes": {
+    "vi": "Đỉnh byte riêng"
+  },
+  "Peak virtual size": {
+    "vi": "Kích thước ảo đỉnh"
+  },
+  "Peak working set": {
+    "vi": "Tập làm việc đỉnh"
+  },
+  "Per-monitor V2": {
+    "vi": "Theo từng màn hình V2"
+  },
+  "Per-monitor aware": {
+    "vi": "Nhận biết DPI theo từng màn hình"
+  },
+  "Persist tray icon layout": {
+    "vi": "Lưu bố cục biểu tượng khay"
+  },
+  "Pids": {
+    "vi": "PID"
+  },
+  "Pings lost: 0 (0%)": {
+    "vi": "Ping bị mất: 0 (0%)"
+  },
+  "Policy": {
+    "vi": "Chính sách"
+  },
+  "Pool Table": {
+    "vi": "Bảng pool"
+  },
+  "Power Policies": {
+    "vi": "Chính sách nguồn"
+  },
+  "Power throttling": {
+    "vi": "Điều tiết nguồn"
+  },
+  "Present duration": {
+    "vi": "Thời lượng trình bày khung hình"
+  },
+  "Present interval": {
+    "vi": "Khoảng trình bày khung hình"
+  },
+  "Preshutdown timeout:": {
+    "vi": "Thời gian chờ trước khi tắt máy:"
+  },
+  "Preview": {
+    "vi": "Xem trước"
+  },
+  "Principal": {
+    "vi": "Chủ thể bảo mật"
+  },
+  "Priority (symbolic)": {
+    "vi": "Mức ưu tiên (ký hiệu)"
+  },
+  "Private": {
+    "vi": "Riêng"
+  },
+  "Private WS": {
+    "vi": "Tập làm việc riêng"
+  },
+  "Process Create": {
+    "vi": "Tạo tiến trình"
+  },
+  "Process Exit": {
+    "vi": "Thoát tiến trình"
+  },
+  "Process Record": {
+    "vi": "Bản ghi tiến trình"
+  },
+  "Process activation context data": {
+    "vi": "Dữ liệu ngữ cảnh kích hoạt tiến trình"
+  },
+  "Process handles": {
+    "vi": "Handle tiến trình"
+  },
+  "Processes in job:": {
+    "vi": "Tiến trình trong job:"
+  },
+  "Processing kernel minidump": {
+    "vi": "Đang xử lý minidump nhân"
+  },
+  "Processing live kernel dump...": {
+    "vi": "Đang xử lý kết xuất nhân trực tiếp..."
+  },
+  "Processing stack frames...": {
+    "vi": "Đang xử lý khung ngăn xếp..."
+  },
+  "ProdID": {
+    "vi": "ProdID"
+  },
+  "Property": {
+    "vi": "Thuộc tính"
+  },
+  "Property Editor": {
+    "vi": "Trình sửa thuộc tính"
+  },
+  "Property Storage": {
+    "vi": "Kho thuộc tính"
+  },
+  "PublicKeyToken:": {
+    "vi": "PublicKeyToken:"
+  },
+  "Queue delta": {
+    "vi": "Độ chênh hàng đợi"
+  },
+  "Read rate": {
+    "vi": "Tốc độ đọc"
+  },
+  "Read rate average": {
+    "vi": "Tốc độ đọc trung bình"
+  },
+  "Reads delta": {
+    "vi": "Độ chênh số lần đọc"
+  },
+  "Receive bytes delta": {
+    "vi": "Độ chênh byte nhận"
+  },
+  "Receives delta": {
+    "vi": "Độ chênh số lần nhận"
+  },
+  "Recursion count": {
+    "vi": "Số lần đệ quy"
+  },
+  "Reduce working &set": {
+    "vi": "Giảm tập làm việc(&s)"
+  },
+  "Refresh a&utomatically\bF6": {
+    "vi": "Tự động làm mới(&u)\bF6"
+  },
+  "Refresh i&nterval": {
+    "vi": "Khoảng làm mới(&n)"
+  },
+  "Regex (case-insensitive)...": {
+    "vi": "Regex (không phân biệt chữ hoa/thường)..."
+  },
+  "Regex...": {
+    "vi": "Regex..."
+  },
+  "Region base": {
+    "vi": "Địa chỉ cơ sở vùng"
+  },
+  "Register": {
+    "vi": "Thanh ghi"
+  },
+  "Register %u": {
+    "vi": "Thanh ghi %u"
+  },
+  "Registry": {
+    "vi": "Sổ đăng ký"
+  },
+  "Registry handles": {
+    "vi": "Handle sổ đăng ký"
+  },
+  "Relocations": {
+    "vi": "Tái định vị"
+  },
+  "Remote clients": {
+    "vi": "Máy khách từ xa"
+  },
+  "Remote port service": {
+    "vi": "Dịch vụ cổng từ xa"
+  },
+  "No answer in %u seconds keeps asking each time.": {
+    "vi": "Nếu không trả lời trong %u giây, hệ thống sẽ tiếp tục hỏi mỗi lần."
+  },
+  "Private RAM is the private working set: RAM-resident memory that is not shared. It differs from Private Bytes, which measures private committed memory whether or not it is currently in RAM. Group rows show the total for the grouped processes.": {
+    "vi": "RAM riêng là tập làm việc riêng: bộ nhớ nằm trong RAM và không được chia sẻ. Nó khác với Private Bytes, giá trị đo bộ nhớ được cam kết riêng dù bộ nhớ đó hiện có nằm trong RAM hay không. Hàng nhóm hiển thị tổng của các tiến trình trong nhóm."
+  },
+  "RAM (WS) is the working set: memory currently resident in RAM, including private and shared pages. It differs from Private Bytes (private commit). Shared pages can appear in multiple processes, so process and group totals overlap and do not represent unique system RAM use. Group rows show the same total whether expanded or collapsed.": {
+    "vi": "RAM (WS) là tập làm việc: bộ nhớ hiện nằm trong RAM, gồm trang riêng và trang chia sẻ. Nó khác với Private Bytes (cam kết riêng). Trang chia sẻ có thể xuất hiện ở nhiều tiến trình, nên tổng của tiến trình và nhóm có phần trùng lặp, không thể hiện mức sử dụng RAM hệ thống không trùng lặp. Hàng nhóm hiển thị cùng một tổng dù mở rộng hay thu gọn."
+  },
+  "Rename": {
+    "vi": "Đổi tên"
+  },
+  "Reparse tag": {
+    "vi": "Thẻ phân tích lại"
+  },
+  "Required State Failure": {
+    "vi": "Lỗi trạng thái bắt buộc"
+  },
+  "Reset persistent layout": {
+    "vi": "Đặt lại bố cục đã lưu"
+  },
+  "Reset to defaults": {
+    "vi": "Đặt lại về mặc định"
+  },
+  "Resolve DNS over HTTPS (DoH)": {
+    "vi": "Phân giải DNS qua HTTPS (DoH)"
+  },
+  "Resolve ghost windows to hung windows": {
+    "vi": "Xác định cửa sổ bị treo từ cửa sổ bóng"
+  },
+  "Resolving symbols...": {
+    "vi": "Đang phân giải ký hiệu..."
+  },
+  "Revoke grants": {
+    "vi": "Thu hồi quyền đã cấp"
+  },
+  "Run as &package...\bCtrl+Shift+P": {
+    "vi": "Chạy với tư cách gói...(&p)\bCtrl+Shift+P"
+  },
+  "Runtime Debug": {
+    "vi": "Gỡ lỗi thời gian chạy"
+  },
+  "S&hadow stack...": {
+    "vi": "Ngăn xếp bóng...(&h)"
+  },
+  "SEH Handler": {
+    "vi": "Trình xử lý SEH"
+  },
+  "Sa&ve column set...": {
+    "vi": "Lưu bộ cột...(&v)"
+  },
+  "Save resource...": {
+    "vi": "Lưu tài nguyên..."
+  },
+  "Scanning disabled": {
+    "vi": "Đã tắt quét"
+  },
+  "Scroll Down": {
+    "vi": "Cuộn xuống"
+  },
+  "Scroll Right": {
+    "vi": "Cuộn sang phải"
+  },
+  "Search Assemblies (Ctrl+K)": {
+    "vi": "Tìm assembly (Ctrl+K)"
+  },
+  "Search Processes (Ctrl+K)": {
+    "vi": "Tìm tiến trình (Ctrl+K)"
+  },
+  "Search Windows (Ctrl+K)": {
+    "vi": "Tìm cửa sổ (Ctrl+K)"
+  },
+  "Search disabled": {
+    "vi": "Đã tắt tìm kiếm"
+  },
+  "Secure Boot Certificates": {
+    "vi": "Chứng chỉ khởi động an toàn"
+  },
+  "Segment Heap": {
+    "vi": "Heap phân đoạn"
+  },
+  "Segment Heap (LFH)": {
+    "vi": "Heap phân đoạn (LFH)"
+  },
+  "Segment Heap (Lookaside)": {
+    "vi": "Heap phân đoạn (Lookaside)"
+  },
+  "Select Close to exit setup.": {
+    "vi": "Chọn Đóng để thoát trình cài đặt."
+  },
+  "Select Close to exit.": {
+    "vi": "Chọn Đóng để thoát."
+  },
+  "Select a Process": {
+    "vi": "Chọn tiến trình"
+  },
+  "Selected private bytes: ": {
+    "vi": "Byte riêng đã chọn: "
+  },
+  "Semaphore": {
+    "vi": "Semaphore"
+  },
+  "Send bytes delta": {
+    "vi": "Độ chênh byte gửi"
+  },
+  "Session Properties": {
+    "vi": "Thuộc tính phiên"
+  },
+  "Session grants": {
+    "vi": "Quyền đã cấp trong phiên"
+  },
+  "Setting Editor": {
+    "vi": "Trình sửa cài đặt"
+  },
+  "Shadow Stack": {
+    "vi": "Ngăn xếp bóng"
+  },
+  "Shadow stack": {
+    "vi": "Ngăn xếp bóng"
+  },
+  "Shadow stack...": {
+    "vi": "Ngăn xếp bóng..."
+  },
+  "Severity": {
+    "vi": "Mức độ nghiêm trọng"
+  },
+  "Shadow stack (thread %lu)": {
+    "vi": "Ngăn xếp bóng (luồng %lu)"
+  },
+  "Shareable WS": {
+    "vi": "Tập làm việc có thể chia sẻ"
+  },
+  "Shared WS": {
+    "vi": "Tập làm việc chia sẻ"
+  },
+  "Shared commit": {
+    "vi": "Cam kết chia sẻ"
+  },
+  "Shared state directory:": {
+    "vi": "Thư mục trạng thái chia sẻ:"
+  },
+  "Shared state key:": {
+    "vi": "Khóa trạng thái chia sẻ:"
+  },
+  "Show all-valid (no CFG) ranges": {
+    "vi": "Hiện vùng hợp lệ hoàn toàn (không có CFG)"
+  },
+  "Shu&t down": {
+    "vi": "Tắt máy(&t)"
+  },
+  "Shu&t down (Critical)": {
+    "vi": "Tắt máy (quan trọng)(&t)"
+  },
+  "Shu&t down (Native)": {
+    "vi": "Tắt máy (native)(&t)"
+  },
+  "Silo": {
+    "vi": "Silo"
+  },
+  "Size all columns to fit": {
+    "vi": "Tự động chỉnh độ rộng mọi cột"
+  },
+  "Size column to fit": {
+    "vi": "Tự động chỉnh độ rộng cột"
+  },
+  "Sizes in bytes": {
+    "vi": "Kích thước theo byte"
+  },
+  "Skip .text section": {
+    "vi": "Bỏ qua phần .text"
+  },
+  "Skip high entropy sections": {
+    "vi": "Bỏ qua phần có entropy cao"
+  },
+  "Skip strings with numbers": {
+    "vi": "Bỏ qua chuỗi chứa số"
+  },
+  "Skip strings with symbols": {
+    "vi": "Bỏ qua chuỗi chứa ký hiệu"
+  },
+  "Socket": {
+    "vi": "Socket"
+  },
+  "Sort &child processes": {
+    "vi": "Sắp xếp tiến trình con(&c)"
+  },
+  "Sort &root processes": {
+    "vi": "Sắp xếp tiến trình gốc(&r)"
+  },
+  "Standby": {
+    "vi": "Chờ"
+  },
+  "Start address (Native)": {
+    "vi": "Địa chỉ bắt đầu (gốc)"
+  },
+  "Start program when setup exits": {
+    "vi": "Chạy chương trình khi trình cài đặt thoát"
+  },
+  "Start t&ype": {
+    "vi": "Kiểu khởi động(&y)"
+  },
+  "Start type": {
+    "vi": "Kiểu khởi động"
+  },
+  "Start type:": {
+    "vi": "Kiểu khởi động:"
+  },
+  "Startup delay (seconds):": {
+    "vi": "Độ trễ khởi động (giây):"
+  },
+  "State": {
+    "vi": "Trạng thái"
+  },
+  "String/Ordinal": {
+    "vi": "Chuỗi/Số thứ tự"
+  },
+  "Strings": {
+    "vi": "Chuỗi"
+  },
+  "Strings...": {
+    "vi": "Chuỗi..."
+  },
+  "Subprocesses": {
+    "vi": "Tiến trình con"
+  },
+  "Superseded": {
+    "vi": "Đã được thay thế"
+  },
+  "Symbol": {
+    "vi": "Ký hiệu"
+  },
+  "Symbol path:": {
+    "vi": "Đường dẫn ký hiệu:"
+  },
+  "Symbols": {
+    "vi": "Ký hiệu"
+  },
+  "System Informer Setup": {
+    "vi": "Trình cài đặt System Informer"
+  },
+  "System Informer Setup Wizard failed": {
+    "vi": "Trình hướng dẫn cài đặt System Informer thất bại"
+  },
+  "System Informer has been uninstalled.": {
+    "vi": "Đã gỡ cài đặt System Informer."
+  },
+  "System file cache emptied: ": {
+    "vi": "Bộ đệm tệp hệ thống đã làm trống: "
+  },
+  "shut down": {
+    "vi": "Tắt máy"
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nFirst target: %s\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "vi": "System Informer: cho phép tác nhân đang kết nối %s trong thời gian còn lại của phiên này?\n\nMục tiêu đầu tiên: %s\n\nYêu cầu bởi: %s\n\nChỉ xác nhận nếu bạn chủ đích thực hiện thao tác này."
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "vi": "System Informer: cho phép tác nhân đang kết nối %s trong thời gian còn lại của phiên này?\n\nYêu cầu bởi: %s\n\nChỉ xác nhận nếu bạn chủ đích thực hiện thao tác này."
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\n%s\n\nRequested by: %s\n\nThis request was made by an AI agent through System Informer. Confirm only if you intended it.": {
+    "vi": "System Informer: cho phép tác nhân đang kết nối %s%s%s?\n\n%s\n\nYêu cầu bởi: %s\n\nYêu cầu này do tác nhân AI thực hiện thông qua System Informer. Chỉ xác nhận nếu bạn chủ đích thực hiện thao tác này."
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\nRequested by: %s\n\nThis sends the request off this machine to a service on the internet. Confirm only if you intended it.": {
+    "vi": "System Informer: cho phép tác nhân đang kết nối %s%s%s?\n\nYêu cầu bởi: %s\n\nThao tác này gửi yêu cầu ra khỏi máy này đến một dịch vụ trên Internet. Chỉ xác nhận nếu bạn chủ đích thực hiện thao tác này."
+  },
+  "Topology": {
+    "vi": "Tô-pô"
+  },
+  "Total free": {
+    "vi": "Tổng dung lượng trống"
+  },
+  "Total handles found:": {
+    "vi": "Tổng handle tìm thấy:"
+  },
+  "Total rate": {
+    "vi": "Tổng tốc độ"
+  },
+  "Total rate average": {
+    "vi": "Tổng tốc độ trung bình"
+  },
+  "Total sectors": {
+    "vi": "Tổng số cung"
+  },
+  "Transparent tray icons": {
+    "vi": "Biểu tượng khay trong suốt"
+  },
+  "Trigger": {
+    "vi": "Bộ kích hoạt"
+  },
+  "UIAccess:": {
+    "vi": "UIAccess:"
+  },
+  "Unable to capture the thread shadow stack.": {
+    "vi": "Không thể chụp ngăn xếp bóng của luồng."
+  },
+  "Unable to commit detours transaction.": {
+    "vi": "Không thể xác nhận giao dịch Detours."
+  },
+  "Unable to enumerate process handles": {
+    "vi": "Không thể liệt kê handle tiến trình"
+  },
+  "Unable to enumerate the CFG bitmap.": {
+    "vi": "Không thể liệt kê bitmap CFG."
+  },
+  "Unable to load the stack.": {
+    "vi": "Không thể nạp ngăn xếp."
+  },
+  "Unable to locate routines.": {
+    "vi": "Không thể tìm thấy thủ tục."
+  },
+  "Unable to log off the computer.": {
+    "vi": "Không thể đăng xuất khỏi máy tính."
+  },
+  "Unable to logoff the session": {
+    "vi": "Không thể đăng xuất phiên"
+  },
+  "Unable to open the timer": {
+    "vi": "Không thể mở bộ định thời"
+  },
+  "Unable to query pagefile information.": {
+    "vi": "Không thể truy vấn thông tin tệp hoán trang."
+  },
+  "Unable to query process affinity.": {
+    "vi": "Không thể truy vấn tiến trình Affinity."
+  },
+  "Unable to query the current affinity.": {
+    "vi": "Không thể truy vấn ái lực CPU hiện tại."
+  },
+  "Unable to read memory": {
+    "vi": "Không thể đọc bộ nhớ"
+  },
+  "Unable to refresh the stack.": {
+    "vi": "Không thể làm mới ngăn xếp."
+  },
+  "Unable to remove the reparse point.": {
+    "vi": "Không thể xóa điểm phân tích lại."
+  },
+  "Unable to save resource.": {
+    "vi": "Không thể lưu tài nguyên."
+  },
+  "Unable to save the live kernel dump.": {
+    "vi": "Không thể lưu kết xuất nhân trực tiếp."
+  },
+  "Unable to shutdown WSL instances.": {
+    "vi": "Không thể tắt các phiên bản thực thể WSL."
+  },
+  "Unable to terminate the job": {
+    "vi": "Không thể kết thúc job"
+  },
+  "Unable to terminate the task.": {
+    "vi": "Không thể kết thúc tác vụ."
+  },
+  "Unable to unload the module": {
+    "vi": "Không thể dỡ nạp mô-đun"
+  },
+  "Unable to write memory": {
+    "vi": "Không thể ghi bộ nhớ"
+  },
+  "Undo": {
+    "vi": "Hoàn tác"
+  },
+  "Unicast": {
+    "vi": "Đơn hướng"
+  },
+  "Uninstall complete.": {
+    "vi": "Gỡ cài đặt hoàn tất."
+  },
+  "Uninstall failed with an error.": {
+    "vi": "Gỡ cài đặt thất bại do lỗi."
+  },
+  "Uninstalling": {
+    "vi": "Đang gỡ cài đặt"
+  },
+  "Uninstalling System Informer...": {
+    "vi": "Đang gỡ cài đặt System Informer..."
+  },
+  "Unloaded Modules": {
+    "vi": "Mô-đun đã dỡ nạp"
+  },
+  "Untrusted": {
+    "vi": "Không đáng tin cậy"
+  },
+  "Unwind": {
+    "vi": "Tháo ngăn xếp"
+  },
+  "Update and shut down": {
+    "vi": "Cập nhật và tắt máy"
+  },
+  "Uptime": {
+    "vi": "Thời gian hoạt động"
+  },
+  "User time (period)": {
+    "vi": "Thời gian người dùng (chu kỳ)"
+  },
+  "Verified signer": {
+    "vi": "Người ký đã xác minh"
+  },
+  "Thread Context": {
+    "vi": "Ngữ cảnh luồng"
+  },
+  "Thread Exit": {
+    "vi": "Thoát luồng"
+  },
+  "Thread Stack": {
+    "vi": "Ngăn xếp luồng"
+  },
+  "Thread Stack Scan": {
+    "vi": "Quét ngăn xếp luồng"
+  },
+  "Thread local storage": {
+    "vi": "Lưu trữ cục bộ luồng"
+  },
+  "Thumbprint": {
+    "vi": "Dấu vân tay"
+  },
+  "Thumbprint (SHA1)": {
+    "vi": "Dấu vân tay (SHA1)"
+  },
+  "Time Stamp": {
+    "vi": "Dấu thời gian"
+  },
+  "Time stamp": {
+    "vi": "Dấu thời gian"
+  },
+  "Timeout": {
+    "vi": "Thời gian chờ"
+  },
+  "Timeout (s):": {
+    "vi": "Thời gian chờ (s):"
+  },
+  "Timer": {
+    "vi": "Bộ định thời"
+  },
+  "Timestamp": {
+    "vi": "Dấu thời gian"
+  },
+  "Toggle elevation": {
+    "vi": "Chuyển trạng thái nâng quyền"
+  },
+  "Volume": {
+    "vi": "Ổ đĩa"
+  },
+  "Volume creation time": {
+    "vi": "Thời gian tạo ổ đĩa"
+  },
+  "Volume partition identifier(s)": {
+    "vi": "Mã định danh phân vùng ổ đĩa"
+  },
+  "Volume trim bytes": {
+    "vi": "Số byte TRIM ổ đĩa"
+  },
+  "Volume trim count": {
+    "vi": "Số lần TRIM ổ đĩa"
+  },
+  "Volume trim skipped bytes": {
+    "vi": "Số byte bị bỏ qua khi TRIM ổ đĩa"
+  },
+  "Volume trim skipped count": {
+    "vi": "Số lần TRIM ổ đĩa bị bỏ qua"
+  },
+  "Volume unique identifier": {
+    "vi": "Mã định danh duy nhất của ổ đĩa"
+  },
+  "Volume(s)": {
+    "vi": "Ổ đĩa"
+  },
+  "WMI Root Namespace": {
+    "vi": "Không gian tên gốc WMI"
+  },
+  "WS Watch": {
+    "vi": "Giám sát tập làm việc"
+  },
+  "WS watch is enabled.": {
+    "vi": "Đã bật giám sát tập làm việc."
+  },
+  "Wait Chain Traversal": {
+    "vi": "Duyệt chuỗi chờ"
+  },
+  "Waiting exclusive count": {
+    "vi": "Số lượt chờ độc quyền"
+  },
+  "Waiting shared count": {
+    "vi": "Số lượt chờ chia sẻ"
+  },
+  "Welcome to the System Informer Setup Wizard": {
+    "vi": "Chào mừng đến với trình hướng dẫn cài đặt System Informer"
+  },
+  "Welcome to the System Informer Uninstall Wizard": {
+    "vi": "Chào mừng đến với trình hướng dẫn gỡ cài đặt System Informer"
+  },
+  "Windows Defender Offline Scan": {
+    "vi": "Quét ngoại tuyến Windows Defender"
+  },
+  "With AVX state context registers": {
+    "vi": "Bao gồm thanh ghi ngữ cảnh trạng thái AVX"
+  },
+  "With full auxiliary state": {
+    "vi": "Bao gồm toàn bộ trạng thái phụ trợ"
+  },
+  "With handle data": {
+    "vi": "Bao gồm dữ liệu handle"
+  },
+  "With indirectly referenced memory": {
+    "vi": "Bao gồm bộ nhớ được tham chiếu gián tiếp"
+  },
+  "With private write-copy memory": {
+    "vi": "Bao gồm bộ nhớ sao chép khi ghi riêng"
+  },
+  "With process and thread data": {
+    "vi": "Với dữ liệu tiến trình và thread"
+  },
+  "With unloaded modules": {
+    "vi": "Bao gồm mô-đun đã dỡ nạp"
+  },
+  "Without auxiliary state": {
+    "vi": "Không có trạng thái phụ trợ"
+  },
+  "Worker Factory": {
+    "vi": "Worker Factory"
+  },
+  "Worker thread context: Unknown": {
+    "vi": "Ngữ cảnh luồng xử lý: Không rõ"
+  },
+  "Worker thread start: Unknown": {
+    "vi": "Địa chỉ bắt đầu luồng xử lý: Không rõ"
+  },
+  "Write": {
+    "vi": "Ghi"
+  },
+  "Write bytes delta": {
+    "vi": "Độ chênh byte ghi"
+  },
+  "Write rate": {
+    "vi": "Tốc độ ghi"
+  },
+  "Write rate average": {
+    "vi": "Tốc độ ghi trung bình"
+  },
+  "Write:": {
+    "vi": "Ghi:"
+  },
+  "Writes": {
+    "vi": "Lần ghi"
+  },
+  "Writes delta": {
+    "vi": "Độ chênh số lần ghi"
+  },
+  "critical handle(s)": {
+    "vi": "Handle quan trọng"
+  },
+  "critical process handle(s)": {
+    "vi": "Handle tiến trình quan trọng"
+  },
+  "process memory": {
+    "vi": "Bộ nhớ tiến trình"
+  },
+  "the job": {
+    "vi": "Đối tượng job"
+  },
+  "the repase point": {
+    "vi": "Điểm phân tích lại"
+  },
+  "the selected handle": {
+    "vi": "Handle đã chọn"
+  },
+  "the selected handles": {
+    "vi": "Handle đã chọn"
+  },
+  "the window property": {
+    "vi": "Thuộc tính cửa sổ"
+  },
+  "write": {
+    "vi": "Ghi"
+  },
+  ".NET Core %lu.%lu.%lu.%lu": {
+    "vi": ".NET Core %lu.%lu.%lu.%lu"
+  },
+  ".NET Framework %lu.%lu.%lu.%lu": {
+    "vi": ".NET Framework %lu.%lu.%lu.%lu"
+  },
+  "Add privilege": {
+    "vi": "Thêm đặc quyền"
+  },
+  "CFG export suppression": {
+    "vi": "Chặn mục xuất CFG"
+  },
+  "CPU history": {
+    "vi": "Lịch sử CPU"
+  },
+  "Characteristics": {
+    "vi": "Đặc tính"
+  },
+  "Column Set Name": {
+    "vi": "Tên bộ cột"
+  },
+  "Connect to session": {
+    "vi": "Kết nối vào phiên"
+  },
+  "Country": {
+    "vi": "Quốc gia"
+  },
+  "Desktop Windows": {
+    "vi": "Cửa sổ màn hình nền"
+  },
+  "Display windows for the following desktop:": {
+    "vi": "Hiện cửa sổ của màn hình nền sau:"
+  },
+  "Edit entry": {
+    "vi": "Sửa mục"
+  },
+  "Edit the value:": {
+    "vi": "Sửa giá trị:"
+  },
+  "Enter a custom integrity level:": {
+    "vi": "Nhập mức toàn vẹn tùy chỉnh:"
+  },
+  "Enter a name for this column set:": {
+    "vi": "Nhập tên cho bộ cột này:"
+  },
+  "Enter an address:": {
+    "vi": "Nhập địa chỉ:"
+  },
+  "Enter an offset:": {
+    "vi": "Nhập độ lệch:"
+  },
+  "Enter new Window DPI:": {
+    "vi": "Nhập DPI mới của cửa sổ:"
+  },
+  "Enter the filter pattern:": {
+    "vi": "Nhập mẫu bộ lọc:"
+  },
+  "Enter the new value:": {
+    "vi": "Nhập giá trị mới:"
+  },
+  "Forwarded name": {
+    "vi": "Tên chuyển tiếp"
+  },
+  "Go to Offset": {
+    "vi": "Đi đến độ lệch"
+  },
+  "Hint": {
+    "vi": "Gợi ý"
+  },
+  "I/O history": {
+    "vi": "Lịch sử I/O"
+  },
+  "Integrity Level": {
+    "vi": "Mức toàn vẹn"
+  },
+  "New entry": {
+    "vi": "Mục mới"
+  },
+  "Ordinal": {
+    "vi": "Số thứ tự"
+  },
+  "Ordinal name": {
+    "vi": "Tên theo số thứ tự"
+  },
+  "Ping the Hostname or IP Address": {
+    "vi": "Ping tên máy chủ hoặc địa chỉ IP"
+  },
+  "Private bytes history": {
+    "vi": "Lịch sử byte riêng"
+  },
+  "RAW (end)": {
+    "vi": "RAW (cuối)"
+  },
+  "RAW (size)": {
+    "vi": "RAW (kích thước)"
+  },
+  "RAW (start)": {
+    "vi": "RAW (đầu)"
+  },
+  "RVA (size)": {
+    "vi": "RVA (kích thước)"
+  },
+  "Read/Write Address": {
+    "vi": "Đọc/ghi địa chỉ"
+  },
+  "Select a privilege to add:": {
+    "vi": "Chọn đặc quyền cần thêm:"
+  },
+  "Slack space": {
+    "vi": "Vùng trống dư"
+  },
+  "String": {
+    "vi": "Chuỗi"
+  },
+  "Symbol name": {
+    "vi": "Tên ký hiệu"
+  },
+  "System Idle Process": {
+    "vi": "Tiến trình nhàn rỗi hệ thống"
+  },
+  "Timeline": {
+    "vi": "Dòng thời gian"
+  },
+  "Tracert the Hostname or IP Address": {
+    "vi": "Truy vết tuyến tên máy chủ hoặc địa chỉ IP"
+  },
+  "Undecorated name": {
+    "vi": "Tên đã bỏ trang trí"
+  },
+  "Whois the Hostname or IP Address": {
+    "vi": "Tra cứu Whois tên máy chủ hoặc địa chỉ IP"
+  },
+  "You can use an IPv4 or IPv6 address as the target or a fully qualified domain name (FQDN) or a website URL as the target.": {
+    "vi": "Bạn có thể dùng địa chỉ IPv4 hoặc IPv6, tên miền đầy đủ (FQDN) hoặc URL trang web làm mục tiêu."
+  },
+  "Thanks to:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Contributors</a> - thank you for your additions!\n    Donors - thank you for your support!\n\nSystem Informer uses the following components:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> by Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> by Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> by Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> by Michael Clark\n    MD5 code by Jouni Malinen\n    SHA1 code by Filip Navara, based on code by Steve Reid\n": {
+    "vi": "Cảm ơn:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Người đóng góp</a> - cảm ơn những đóng góp của bạn!\n    Nhà tài trợ - cảm ơn sự hỗ trợ của bạn!\n\nSystem Informer sử dụng các thành phần sau:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> bởi Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> bởi Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> bởi Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> bởi Michael Clark\n    MD5 bởi Jouni Malinen\n    Mã SHA1 bởi Filip Navara, dựa trên mã của Steve Reid\n"
+  },
+  "Possible values:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nModifiers:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n": {
+    "vi": "Giá trị có thể:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nCờ bổ sung:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n"
+  },
+  "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s": {
+    "vi": "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s"
+  },
+  "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu": {
+    "vi": "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu"
+  },
+  "accept: application/json": {
+    "vi": "accept: application/json"
+  },
+  "Winsider Seminars & Solutions Inc.": {
+    "vi": "Winsider Seminars & Solutions Inc."
+  },
+  "Copyright (c) Winsider Seminars && Solutions, Inc.": {
+    "vi": "Bản quyền (c) Winsider Seminars && Solutions, Inc."
+  },
+  "Enter a full path, for example C:\\Program Files\\SystemInformer.": {
+    "vi": "Nhập đường dẫn đầy đủ, ví dụ C:\\Program Files\\SystemInformer."
+  },
+  "False": {
+    "vi": "Sai"
+  },
+  "No.": {
+    "vi": "STT"
+  },
+  "Release": {
+    "vi": "Bản phát hành"
+  },
+  "Resuming a process tree will cause the process and its descendants to be resumed.": {
+    "vi": "Tiếp tục cây tiến trình sẽ tiếp tục tiến trình đó và mọi tiến trình con cháu."
+  },
+  "Setup is currently in progress. Cancelling now may leave System Informer partially installed or updated.\r\n\r\nAre you sure you want to cancel?": {
+    "vi": "Quá trình cài đặt đang diễn ra. Hủy lúc này có thể khiến System Informer chỉ được cài đặt hoặc cập nhật một phần.\r\n\r\nBạn có chắc muốn hủy?"
+  },
+  "Terminated due to job limits": {
+    "vi": "Kết thúc do giới hạn job"
+  },
+  "Terminating a job will terminate all processes assigned to it.": {
+    "vi": "Kết thúc job sẽ kết thúc tất cả tiến trình được gán cho job đó."
+  },
+  "The repase point will be permanently deleted.": {
+    "vi": "Điểm phân tích lại sẽ bị xóa vĩnh viễn."
+  },
+  "True": {
+    "vi": "Đúng"
+  },
+  "Working set watch allows you to monitor page faults that occur in a process. You must enable WS watch for the process to start the monitoring. Once WS watch is enabled, it cannot be disabled.": {
+    "vi": "Giám sát tập làm việc cho phép theo dõi lỗi trang trong tiến trình. Bạn phải bật giám sát tập làm việc cho tiến trình để bắt đầu theo dõi. Khi đã bật, không thể tắt giám sát tập làm việc."
+  },
+  "algorithm %lu, RSA %lu-bit (exponent %lu bytes, modulus %lu bytes)": {
+    "vi": "Thuật toán %lu, RSA %lu bit (số mũ %lu byte, mô-đun %lu byte)"
+  },
+  "false": {
+    "vi": "Sai"
+  },
+  "true": {
+    "vi": "Đúng"
+  },
+  "🪟 WinDbg (Preview)\n%s": {
+    "vi": "🪟 WinDbg (Xem trước)\n%s"
+  },
+  "ProdID SHA-256 (PE Viewer)": {
+    "vi": "ProdID SHA-256 (Trình xem PE)"
+  },
+  "ProdID count SHA-256 (PE Viewer)": {
+    "vi": "ProdID số lượng SHA-256 (Trình xem PE)"
+  },
+  "ProdID version SHA-256 (PE Viewer)": {
+    "vi": "ProdID phiên bản SHA-256 (Trình xem PE)"
+  },
+  "ProdID version count SHA-256 (PE Viewer)": {
+    "vi": "ProdID phiên bản số lượng SHA-256 (Trình xem PE)"
+  },
+  "Rich header MD5 (deobfuscated)": {
+    "vi": "Tiêu đề Rich MD5 (đã gỡ rối)"
+  },
+  "Rich header MD5 (obfuscated)": {
+    "vi": "Tiêu đề Rich MD5 (đã làm rối)"
+  },
+  "Rich header SHA-1 (deobfuscated)": {
+    "vi": "Tiêu đề Rich SHA-1 (đã gỡ rối)"
+  },
+  "Rich header SHA-1 (obfuscated)": {
+    "vi": "Tiêu đề Rich SHA-1 (đã làm rối)"
+  },
+  "Sorted ProdID SHA-256 (PE Viewer)": {
+    "vi": "Đã sắp xếp ProdID SHA-256 (Trình xem PE)"
+  },
+  "Sorted ProdID count SHA-256 (PE Viewer)": {
+    "vi": "Đã sắp xếp ProdID số lượng SHA-256 (Trình xem PE)"
+  },
+  "Sorted ProdID version SHA-256 (PE Viewer)": {
+    "vi": "Đã sắp xếp ProdID phiên bản SHA-256 (Trình xem PE)"
+  },
+  "Sorted ProdID version count SHA-256 (PE Viewer)": {
+    "vi": "Đã sắp xếp ProdID phiên bản số lượng SHA-256 (Trình xem PE)"
+  },
+  "Eco mode for this process": {
+    "vi": "Eco Mode cho tiến trình này"
+  },
+  "Eco mode will lower process priority and improve power efficiency but may cause instability in some processes.": {
+    "vi": "Eco mode sẽ làm giảm ưu tiên tiến trình và cải thiện hiệu quả năng lượng nhưng có thể gây bất ổn trong một số tiến trình."
+  },
+  "Enable Services submenu for processes": {
+    "vi": "Bật trình đơn con Dịch vụ cho tiến trình"
+  },
+  "Enabling or disabling virtualization for a process may alter its functionality and produce undesirable effects.": {
+    "vi": "Tạo hoặc tắt khả năng ảo hóa cho một tiến trình có thể thay đổi chức năng của nó và tạo ra tác dụng không mong muốn."
+  },
+  "Failed to get process start key.": {
+    "vi": "Không nhận được khóa khởi động tiến trình."
+  },
+  "Group processes by application (show group totals)": {
+    "vi": "Các tiến trình nhóm theo ứng dụng (show group total))"
+  },
+  "Highlight alert by thread ID": {
+    "vi": "Tô sáng cảnh báo theo ID luồng"
+  },
+  "Icon processes:": {
+    "vi": "Icon tiến trình:"
+  },
+  "If the process ends, the operating system will shut down immediately.": {
+    "vi": "Nếu tiến trình kết thúc, hệ điều hành sẽ bị đóng cửa ngay lập tức."
+  },
+  "Non-existent process (": {
+    "vi": "tiến trình không tồn tại ("
+  },
+  "Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "vi": "Lưu ý: để dùng mức ưu tiên thời gian thực, người dùng phải có SeIncreaseBasePriorityPrivilege hoặc tiến trình phải chạy với quyền quản trị viên."
+  },
+  "Processes highlighted red are hidden while those highlighted grey have terminated.": {
+    "vi": "Các tiến trình được nhấn mạnh màu đỏ được ẩn trong khi những tiến trình được nhấn mạnh màu xám đã kết thúc."
+  },
+  "Removing privileges may reduce the functionality of the process, and is permanent for the lifetime of the process.": {
+    "vi": "Việc loại bỏ các đặc quyền có thể làm giảm chức năng của tiến trình, và là vĩnh viễn trong suốt cuộc đời của tiến trình."
+  },
+  "Removing this flag may reduce the functionality of the process provided it is an accessibility application.": {
+    "vi": "Việc loại bỏ lá cờ này có thể làm giảm chức năng của tiến trình miễn là nó là một ứng dụng khả dụng."
+  },
+  "Select a process from the list below.": {
+    "vi": "Chọn một tiến trình từ danh sách dưới đây."
+  },
+  "Select a system debugger to use for this process:": {
+    "vi": "Chọn một hệ thống debugger để sử dụng cho tiến trình này:"
+  },
+  "Select the default process page priority.": {
+    "vi": "Chọn ưu tiên trang tiến trình mặc định."
+  },
+  "Select the default process priority.": {
+    "vi": "Chọn ưu tiên tiến trình mặc định."
+  },
+  "Select the process activity moderation throttling state.": {
+    "vi": "Chọn trạng thái điều tiết hoạt động của tiến trình."
+  },
+  "Selected private bytes: N/A": {
+    "vi": "Byte riêng đã chọn: N/A"
+  },
+  "Show &details for all processes": {
+    "vi": "Hiển thị chi tiết cho tất cả các tiến trình(&d)"
+  },
+  "Show commit charge instead of physical memory in summary view": {
+    "vi": "Hiện bộ nhớ cam kết thay cho bộ nhớ vật lý trong chế độ tóm tắt"
+  },
+  "Some programs may restrict access or ban your account when editing the environment variable(s) of the process.": {
+    "vi": "Một số chương trình có thể hạn chế quyền truy cập hoặc cấm tài khoản của bạn khi chỉnh sửa biến môi trường của tiến trình."
+  },
+  "Some programs may restrict access or ban your account when editing the memory of the process.": {
+    "vi": "Một số chương trình có thể hạn chế quyền truy cập hoặc cấm tài khoản của bạn khi chỉnh sửa bộ nhớ của tiến trình."
+  },
+  "Some programs may restrict access or ban your account when loading modules into the process.": {
+    "vi": "Một số chương trình có thể hạn chế quyền truy cập hoặc cấm tài khoản của bạn khi tải các module vào tiến trình."
+  },
+  "Suspending a process tree will cause the process and its descendants to be suspended.": {
+    "vi": "Việc đình chỉ một cây tiến trình sẽ khiến tiến trình và người kế thừa của nó bị đình chỉ."
+  },
+  "System Informer has partnered with Hybrid-Analysis to provide automatic reputation analysis for processes, loaded modules, and services.": {
+    "vi": "System Informer đã hợp tác với Hybrid-Analysis để cung cấp phân tích danh tiếng tự động cho các tiến trình, mô-đun tải và dịch vụ."
+  },
+  "T&erminated processes": {
+    "vi": "Các tiến trình chấm dứt(&e)"
+  },
+  "Terminating a Zombie process may cause the system to become unstable or crash.": {
+    "vi": "Kết thúc một tiến trình zombie có thể làm cho hệ thống trở nên không ổn định hoặc sụp đổ."
+  },
+  "Terminating a process tree will cause the process and its descendants to be terminated.": {
+    "vi": "Việc chấm dứt một cây tiến trình sẽ làm cho tiến trình và người kế thừa của nó bị chấm dứt."
+  },
+  "The IO priority will be applied by Windows even when System Informer isn't currently running. Note: High IO priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "vi": "Mức ưu tiên I/O sẽ được Windows áp dụng ngay cả khi System Informer không chạy. Lưu ý: để dùng mức ưu tiên I/O cao, người dùng phải có SeIncreaseBasePriorityPrivilege hoặc tiến trình phải chạy với quyền quản trị viên."
+  },
+  "The process ": {
+    "vi": "tiến trình "
+  },
+  "The process continues to run instead of being suspended or terminated by process lifetime management (PLM).": {
+    "vi": "Quá trình tiếp tục chạy thay vì bị đình chỉ hoặc chấm dứt bởi quản lý suốt đời của tiến trình (PLM)."
+  },
+  "The process is in a job, but opening one has no user-mode route: it comes from the System Informer driver, which is not available to this instance (access level: %s).": {
+    "vi": "Tiến trình thuộc một job nhưng không có cách mở job từ chế độ người dùng. Cần trình điều khiển System Informer, nhưng phiên bản thực thể này không có quyền truy cập trình điều khiển (mức truy cập: %s)."
+  },
+  "The process priority will be applied by Windows even when System Informer isn't currently running. Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "vi": "Mức ưu tiên tiến trình sẽ được Windows áp dụng ngay cả khi System Informer không chạy. Lưu ý: để dùng mức ưu tiên thời gian thực, người dùng phải có SeIncreaseBasePriorityPrivilege hoặc tiến trình phải chạy với quyền quản trị viên."
+  },
+  "Unable to add the process to the job": {
+    "vi": "Không thể thêm tiến trình vào công việc"
+  },
+  "Unable to clone the process": {
+    "vi": "Không thể clone tiến trình"
+  },
+  "Unable to create a process structure for the selected process.": {
+    "vi": "Không thể tạo một cấu trúc tiến trình cho tiến trình được chọn."
+  },
+  "Unable to enumerate processes": {
+    "vi": "Không thể liệt kê các tiến trình"
+  },
+  "Unable to open the process": {
+    "vi": "Không thể mở tiến trình"
+  },
+  "Unable to open the process.": {
+    "vi": "Không thể mở tiến trình."
+  },
+  "Unable to query process boost.": {
+    "vi": "Không thể truy vấn tiến trình boost."
+  },
+  "Unable to query process efficiency mode.": {
+    "vi": "Không thể truy vấn chế độ hiệu quả tiến trình."
+  },
+  "Unable to query the process.": {
+    "vi": "Không thể truy vấn tiến trình."
+  },
+  "Unable to terminate the process": {
+    "vi": "Không thể chấm dứt tiến trình"
+  },
+  "Unknown process": {
+    "vi": "tiến trình chưa biết"
+  },
+  "You can configure processes for which notifications are displayed. Wildcards can be used, and ordering is considered.": {
+    "vi": "Bạn có thể thiết lập các tiến trình mà thông báo được hiển thị. Wildcards có thể được sử dụng, và đặt hàng được xem xét."
+  },
+  "an unknown process": {
+    "vi": "một tiến trình chưa biết"
+  },
+  "critical status on the process": {
+    "vi": "Tình trạng quan trọng trong tiến trình"
+  },
+  "virtualization for the process": {
+    "vi": "Virtualization cho tiến trình"
+  },
+  "A license key and account number are required to download GeoLite database updates and either the key or number are not configured.\n\nGeoLite license keys and accounts are free. If you're unsure how to create keys then please review the documentation here: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nOnce you've created the key you can copy/paste the text into the Options window > NetworkTools settings and System Informer can start downloading GeoLite database updates.\n\nSpecial thanks to MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) for continuing free GeoLite services <3": {
+    "vi": "Cần khóa giấy phép và số tài khoản để tải bản cập nhật cơ sở dữ liệu GeoLite, nhưng một trong hai chưa được cấu hình.\n\nKhóa giấy phép và tài khoản GeoLite đều miễn phí. Nếu chưa biết cách tạo khóa, hãy xem tài liệu: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nSau khi tạo khóa, sao chép và dán văn bản khóa vào cửa sổ Tùy chọn > cài đặt NetworkTools để System Informer có thể tải bản cập nhật cơ sở dữ liệu GeoLite.\n\nĐặc biệt cảm ơn MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) đã tiếp tục cung cấp dịch vụ GeoLite miễn phí <3"
+  },
+  "Later requests to %s are confirmed by the connected client instead of by System Informer, which cannot check how the client presents them.": {
+    "vi": "Các yêu cầu %s tiếp theo sẽ được máy khách đang kết nối xác nhận thay cho System Informer. System Informer không thể kiểm tra cách máy khách trình bày chúng."
+  },
+  "Unable to query handle information:\n%s": {
+    "vi": "Không thể truy vấn thông tin handle:\n%s"
+  },
+  "This will install System Informer on your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "vi": "Thao tác này sẽ cài đặt System Informer trên máy tính của bạn. System Informer giúp bạn giám sát tài nguyên hệ thống, gỡ lỗi phần mềm và phát hiện phần mềm độc hại."
+  },
+  "This will uninstall System Informer from your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "vi": "Thao tác này sẽ gỡ cài đặt System Informer khỏi máy tính của bạn. System Informer giúp bạn giám sát tài nguyên hệ thống, gỡ lỗi phần mềm và phát hiện phần mềm độc hại."
+  },
+  "Unable to retrieve unload event trace information.": {
+    "vi": "Không thể lấy thông tin theo dõi sự kiện dỡ nạp mô-đun."
+  },
+  "•  Files unknown to Hybrid-Analysis are uploaded for full analysis": {
+    "vi": "•  Tệp mà Hybrid-Analysis chưa biết sẽ được tải lên để phân tích đầy đủ"
+  },
+  "Connected agents": {
+    "vi": "Các tác nhân liên kết"
+  },
+  "Connected agents will be able to use it without anyone being asked.": {
+    "vi": "Các tác nhân kết nối sẽ có thể sử dụng nó mà không có ai được yêu cầu."
+  },
+  "No agents connected.": {
+    "vi": "Không có tác nhân liên kết."
+  },
+  "an MCP client that did not identify itself": {
+    "vi": "máy khách MCP không cung cấp thông tin nhận dạng"
+  },
+  "an unidentified client": {
+    "vi": "máy khách chưa xác định danh tính"
+  },
+  "Activity moderation": {
+    "vi": "Điều tiết hoạt động"
+  },
+  "Enable cycle-based CPU usage": {
+    "vi": "Bật mức sử dụng CPU dựa trên chu kỳ"
+  },
+  "Enable fixed graph scaling (experimental)": {
+    "vi": "Bật tỷ lệ biểu đồ cố định (thử nghiệm)"
+  },
+  "Enable persistent layout": {
+    "vi": "Bật lưu bố cục"
+  },
+  "Enable start as admin (experimental)": {
+    "vi": "Bật khởi chạy với quyền quản trị viên (thử nghiệm)"
+  },
+  "Hash check failed. Click Retry to download the channel again.": {
+    "vi": "Kiểm tra mã băm thất bại. Nhấp Thử lại để tải lại kênh."
+  },
+  "Read/Write &address...": {
+    "vi": "Đọc/ghi địa chỉ...(&a)"
+  },
+  "Reads": {
+    "vi": "Lần đọc"
+  },
+  "The page priority will be applied by Windows even when System Informer isn't currently running.": {
+    "vi": "Mức ưu tiên trang sẽ được Windows áp dụng ngay cả khi System Informer không chạy."
+  },
+  "Disk    R: ": {
+    "vi": "Đĩa    R: "
+  },
+  "Disposition: ": {
+    "vi": "Kết quả xử lý: "
+  },
+  "Disposition: Created": {
+    "vi": "Kết quả xử lý: Đã tạo"
+  },
+  "Disposition: Opened": {
+    "vi": "Kết quả xử lý: Đã mở"
+  },
+  "Extended character set": {
+    "vi": "Bộ ký tự mở rộng"
+  },
+  "Failed logon attempts since": {
+    "vi": "Số lần đăng nhập thất bại kể từ"
+  },
+  "Flush heaps": {
+    "vi": "Xả heap"
+  },
+  "OpFlags: 0x": {
+    "vi": "OpFlags: 0x"
+  },
+  "Stack parameter #1": {
+    "vi": "Tham số ngăn xếp #1"
+  },
+  "Stack parameter #2": {
+    "vi": "Tham số ngăn xếp #2"
+  },
+  "Stack parameter #3": {
+    "vi": "Tham số ngăn xếp #3"
+  },
+  "Stack parameter #4": {
+    "vi": "Tham số ngăn xếp #4"
+  },
+  "Unable to preview CLR table rows because CLR metadata is unavailable.": {
+    "vi": "Không thể xem trước hàng trong bảng CLR vì siêu dữ liệu CLR không có sẵn."
+  },
+  "- Process Hacker was renamed System Informer.\n- Process Hacker does not support Windows 10 or 11.\n- Process Hacker will not be updated.\n- Process Hacker will not be uninstalled.\n\nThis update will now install System Informer.\n\nPlease remember to uninstall Process Hacker. Thanks <3": {
+    "vi": "- Process Hacker đã đổi tên thành System Informer.\n- Process Hacker không hỗ trợ Windows 10 hoặc 11.\n- Process Hacker sẽ không được cập nhật.\n- Process Hacker sẽ không được gỡ cài đặt.\n\nBản cập nhật này sẽ cài đặt System Informer.\n\nHãy nhớ gỡ cài đặt Process Hacker. Cảm ơn <3"
+  },
+  "Line %lu": {
+    "vi": "Dòng %lu"
+  },
+  "Note: FPS monitoring requires either administrative privileges or the current user a member of the \"Performance Log Users\" group.": {
+    "vi": "Lưu ý: giám sát FPS yêu cầu quyền quản trị viên hoặc người dùng hiện tại thuộc nhóm \"Performance Log Users\"."
+  },
+  "Setting handle attributes requires a connection to the kernel driver.": {
+    "vi": "Đặt thuộc tính handle yêu cầu kết nối với trình điều khiển nhân."
+  },
+  "&Disable all": {
+    "vi": "Vô hiệu hóa tất cả(&D)"
+  },
+  "&Edit columns…": {
+    "vi": "Sửa cột…(&E)"
+  },
+  "Disable all": {
+    "vi": "Vô hiệu hóa tất cả"
+  },
+  "Choose Columns": {
+    "vi": "Chọn cột"
+  },
+  "Choose columns...": {
+    "vi": "Chọn cột..."
+  },
+  "Hide column": {
+    "vi": "Ẩn cột"
+  },
+  "Hide parameters": {
+    "vi": "Ẩn tham số"
+  },
+  "Loa&d column set": {
+    "vi": "Nạp bộ cột(&d)"
+  },
+  "New &processes": {
+    "vi": "Tiến trình mới(&p)"
+  },
+  "Allow sandboxed clients (AppContainer or low integrity)": {
+    "vi": "Cho phép máy khách sandboxed (AppContainer hoặc tính toàn vẹn thấp)"
+  },
+  "Adapter": {
+    "vi": "Bộ điều hợp"
+  },
+  "Adapter ": {
+    "vi": "Bộ điều hợp "
+  },
+  "Hide code": {
+    "vi": "Ẩn mã"
+  },
+  "&Inherit": {
+    "vi": "Kế thừa(&I)"
+  },
+  "Inherit": {
+    "vi": "Kế thừa"
+  },
+  "\nLauncher: %s (self-reported)": {
+    "vi": "\nTrình khởi chạy: %s (tự khai báo)"
+  },
+  " (Antimalware)": {
+    "vi": " (Chống phần mềm độc hại)"
+  },
+  ", Core ": {
+    "vi": ", Lõi "
+  },
+  "%s\r\n\r\nThis folder is a link to %s, which is a protected folder.": {
+    "vi": "%s\r\n\r\nThư mục này là liên kết đến %s, một thư mục được bảo vệ."
+  },
+  "Edit Environment Variable": {
+    "vi": "Sửa biến môi trường"
+  },
+  "Enable Disk and Network graphs": {
+    "vi": "Bật biểu đồ đĩa và mạng"
+  },
+  "Enable Disk and Network monitoring": {
+    "vi": "Bật giám sát đĩa và mạng"
+  },
+  "Enable modern icons": {
+    "vi": "Bật biểu tượng hiện đại"
+  },
+  "Enable scanning": {
+    "vi": "Bật quét"
+  },
+  "Enable theme support": {
+    "vi": "Bật hỗ trợ giao diện"
+  },
+  "Enable transparent icons": {
+    "vi": "Bật biểu tượng trong suốt"
+  },
+  "Enable warnings": {
+    "vi": "Bật cảnh báo"
+  },
+  "File propert&ies": {
+    "vi": "Thuộc tính tệp(&i)"
+  },
+  "Graph layout": {
+    "vi": "Bố cục biểu đồ"
+  },
+  "Interrupts": {
+    "vi": "Ngắt"
+  },
+  "Latency": {
+    "vi": "Độ trễ"
+  },
+  "Launcher": {
+    "vi": "Trình khởi chạy"
+  },
+  "Logon ID": {
+    "vi": "ID đăng nhập"
+  },
+  "Logon domain": {
+    "vi": "Miền đăng nhập"
+  },
+  "NTFS SecurityID": {
+    "vi": "NTFS SecurityID"
+  },
+  "New Environment Variable": {
+    "vi": "Biến môi trường mới"
+  },
+  "Right Edge": {
+    "vi": "Mép phải"
+  },
+  "Run Container": {
+    "vi": "Chạy container"
+  },
+  "Signature owner": {
+    "vi": "Chủ sở hữu chữ ký"
+  },
+  "Select the default process IO priority.": {
+    "vi": "Chọn tiến trình mặc định IO Mức ưu tiên."
+  },
+  "Total processes": {
+    "vi": "Toàn bộ tiến trình"
+  },
+  "Unable to create the window property.": {
+    "vi": "Không thể tạo thuộc tính cửa sổ."
+  },
+  "Variable": {
+    "vi": "Biến"
+  },
+  "&About": {
+    "vi": "Giới thiệu(&A)"
+  },
+  "About": {
+    "vi": "Giới thiệu"
+  },
+  "Keep enabled": {
+    "vi": "Luôn bật"
+  },
+  "UEFI Variable": {
+    "vi": "Biến UEFI"
+  },
+  "Windows list": {
+    "vi": "Danh sách cửa sổ"
+  },
+  "Extracting updated files...": {
+    "vi": "Đang giải nén tệp cập nhật..."
+  },
+  " (MFT record: ": {
+    "vi": " (Bản ghi MFT: "
+  },
+  "Core:": {
+    "vi": "Lõi:"
+  },
+  "Deviation: 0.00 ms": {
+    "vi": "Độ lệch: 0.00 ms"
+  },
+  "Granted: ": {
+    "vi": "Đã cấp: "
+  },
+  "Scrol&l to new processes": {
+    "vi": "Scroll vào các tiến trình mới(&l)"
+  },
+  "Static": {
+    "vi": "Tĩnh"
+  },
+  "The install folder is a link.": {
+    "vi": "Thư mục cài đặt là liên kết."
+  },
+  "The install folder is not empty.": {
+    "vi": "Thư mục cài đặt không trống."
+  },
+  "Thread Stacks": {
+    "vi": "Ngăn xếp luồng"
+  },
+  "Scope": {
+    "vi": "Phạm vi"
+  },
+  "Resources exhausted": {
+    "vi": "Tài nguyên cạn kiệt"
+  },
+  "No process": {
+    "vi": "Không tiến trình"
+  },
+  "\nSequence: %I64u": {
+    "vi": "\nSố thứ tự: %I64u"
+  },
+  "Desktop": {
+    "vi": "Màn hình nền"
+  },
+  "Desktop:": {
+    "vi": "Màn hình nền:"
+  },
+  "Desktops": {
+    "vi": "Màn hình nền"
+  },
+  "Hardware": {
+    "vi": "Phần cứng"
+  },
+  "Process dump": {
+    "vi": "tiến trình dump"
+  },
+  "%s [sequence %I64u, %s]": {
+    "vi": "%s [số thứ tự %I64u, %s]"
+  },
+  "Direction": {
+    "vi": "Hướng"
+  },
+  "Anonymous": {
+    "vi": "Ẩn danh"
+  },
+  "Extracting files...": {
+    "vi": "Đang giải nén tệp..."
+  },
+  "Protocol": {
+    "vi": "Giao thức"
+  },
+  "Only for processes with the same command line": {
+    "vi": "Chỉ cho các tiến trình với cùng một dòng lệnh"
+  },
+  "Process name": {
+    "vi": "Tên tiến trình"
+  },
+  "Show processes for all users": {
+    "vi": "Hiển thị các tiến trình cho tất cả người dùng"
+  },
+  "Update Key": {
+    "vi": "Cập nhật khóa"
+  },
+  "A hard restart does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "vi": "Khởi động lại cưỡng bức không tắt Windows theo đúng trình tự và có thể làm hỏng tệp hoặc gây mất ổn định hệ thống."
+  },
+  "A critical restart forces Windows to restart immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "vi": "Khởi động lại khẩn cấp buộc Windows khởi động lại ngay mà không tắt theo đúng trình tự, có thể làm hỏng tệp hoặc gây mất ổn định hệ thống."
+  },
+  "A hard shutdown does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "vi": "Tắt máy cưỡng bức không tắt Windows theo đúng trình tự và có thể làm hỏng tệp hoặc gây mất ổn định hệ thống."
+  },
+  "A critical shutdown forces Windows to shut down immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "vi": "Tắt máy khẩn cấp buộc Windows tắt ngay mà không theo đúng trình tự, có thể làm hỏng tệp hoặc gây mất ổn định hệ thống."
+  },
+  "This operation will affect one or more system processes.": {
+    "vi": "Thao tác này sẽ ảnh hưởng đến một hoặc nhiều tiến trình hệ thống."
+  },
+  "This operation will affect one or more critical processes.": {
+    "vi": "Thao tác này sẽ ảnh hưởng đến một hoặc nhiều tiến trình quan trọng."
+  },
+  "Terminating one or more critical processes will shut down the operating system immediately.": {
+    "vi": "Kết thúc một hoặc nhiều tiến trình quan trọng sẽ khiến hệ điều hành tắt ngay lập tức."
+  },
+  "%s (process tree)": {
+    "vi": "%s (cây tiến trình)"
+  },
+  "Unable to set the I/O priority of %s": {
+    "vi": "Không thể đặt mức ưu tiên I/O cho %s"
+  },
+  "Unable to set the priority class of %s": {
+    "vi": "Không thể đặt lớp ưu tiên cho %s"
+  },
+  "Action in progress": {
+    "vi": "Đang thực hiện thao tác"
+  },
+  "Unable to %s %s.": {
+    "vi": "Không thể %s %s."
+  },
+  "the selected service": {
+    "vi": "dịch vụ đã chọn"
+  },
+  "the selected services": {
+    "vi": "các dịch vụ đã chọn"
+  },
+  "services": {
+    "vi": "dịch vụ"
+  },
+  "the selected process": {
+    "vi": "tiến trình đã chọn"
+  },
+  "the selected processes": {
+    "vi": "các tiến trình đã chọn"
+  },
+  "processes": {
+    "vi": "tiến trình"
+  },
+  "Completed": {
+    "vi": "Đã hoàn tất"
+  },
+  "One or more selected items could not be processed.": {
+    "vi": "Không thể xử lý một hoặc nhiều mục đã chọn."
+  },
+  "Starting a service might prevent the system from functioning properly.": {
+    "vi": "Khởi chạy dịch vụ có thể khiến hệ thống không hoạt động đúng."
+  },
+  "Continuing a service might prevent the system from functioning properly.": {
+    "vi": "Tiếp tục chạy dịch vụ có thể khiến hệ thống không hoạt động đúng."
+  },
+  "Pausing a service might prevent the system from functioning properly.": {
+    "vi": "Tạm dừng dịch vụ có thể khiến hệ thống không hoạt động đúng."
+  },
+  "Stopping a service might prevent the system from functioning properly.": {
+    "vi": "Dừng dịch vụ có thể khiến hệ thống không hoạt động đúng."
+  },
+  "Restarting a service might prevent the system from functioning properly.": {
+    "vi": "Khởi động lại dịch vụ có thể khiến hệ thống không hoạt động đúng."
+  },
+  "start": {
+    "vi": "khởi chạy"
+  },
+  "continue": {
+    "vi": "tiếp tục"
+  },
+  "pause": {
+    "vi": "tạm dừng"
+  },
+  "stop": {
+    "vi": "dừng"
+  },
+  "Terminating a process will cause unsaved data to be lost.": {
+    "vi": "Kết thúc tiến trình sẽ làm mất dữ liệu chưa lưu."
+  }
+}

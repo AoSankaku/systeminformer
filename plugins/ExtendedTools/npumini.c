@@ -39,7 +39,7 @@ BOOLEAN EtpNpuListSectionCallback(
             PH_FORMAT format[3];
 
             // NPU    %.2f%%
-            PhInitFormatS(&format[0], L"NPU    ");
+            PhInitFormatS(&format[0], PhTranslate(L"NPU    "));
             PhInitFormatF(&format[1], EtNpuNodeUsage * 100, EtMaxPrecisionUnit);
             PhInitFormatC(&format[2], L'%');
 

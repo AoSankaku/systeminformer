@@ -419,7 +419,7 @@ VOID SearchBoxCreate(
     PhCreateSearchControl(
         MainWindowHandle,
         SearchboxHandle,
-        L"Search Processes (Ctrl+K)",
+        PhTranslate(L"Search Processes (Ctrl+K)"),
         SearchControlCallback,
         NULL
         );

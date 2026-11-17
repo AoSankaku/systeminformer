@@ -137,7 +137,7 @@ VOID PhZombieProcessesCleanupList(
         PhDereferenceObject(UpdateList);
     }
     {
-        PPH_STRING string = PhFormatString(L"%u zombie process(es), %u terminated process(es).",
+        PPH_STRING string = PhFormatString(PhTranslate(L"%u zombie process(es), %u terminated process(es)."),
             NumberOfZombieProcesses, NumberOfTerminatedProcesses);
         PhSetDialogItemText(PhZombieProcessesWindowHandle, IDC_DESCRIPTION, string->Buffer);
         InvalidateRect(GetDlgItem(PhZombieProcessesWindowHandle, IDC_DESCRIPTION), NULL, TRUE);
@@ -230,12 +230,12 @@ INT_PTR CALLBACK PhpZombieProcessesDlgProc(
             ExtendedListView_AddFallbackColumn(lvHandle, 2);
             ExtendedListView_SetItemColorFunction(lvHandle, PhpZombieProcessesColorFunction);
 
-            ComboBox_AddString(methodHandle, L"Brute force");
-            ComboBox_AddString(methodHandle, L"CSR handles");
-            ComboBox_AddString(methodHandle, L"ETW handles");
-            ComboBox_AddString(methodHandle, L"Process handles");
-            ComboBox_AddString(methodHandle, L"Registry handles");
-            ComboBox_AddString(methodHandle, L"Ntdll handles");
+            ComboBox_AddString(methodHandle, PhTranslate(L"Brute force"));
+            ComboBox_AddString(methodHandle, PhTranslate(L"CSR handles"));
+            ComboBox_AddString(methodHandle, PhTranslate(L"ETW handles"));
+            ComboBox_AddString(methodHandle, PhTranslate(L"Process handles"));
+            ComboBox_AddString(methodHandle, PhTranslate(L"Registry handles"));
+            ComboBox_AddString(methodHandle, PhTranslate(L"Ntdll handles"));
             PhSelectComboBoxString(methodHandle, L"Process handles", FALSE);
 
             MinimumSize.left = 0;
@@ -643,7 +643,7 @@ INT_PTR CALLBACK PhpZombieProcessesDlgProc(
             }
             else
             {
-                PhSetDialogItemText(hwndDlg, IDC_DESCRIPTION, L"Scan failed.");
+                PhSetDialogItemText(hwndDlg, IDC_DESCRIPTION, PhTranslate(L"Scan failed."));
                 InvalidateRect(GetDlgItem(hwndDlg, IDC_DESCRIPTION), NULL, TRUE);
 
                 PhShowStatus(hwndDlg, L"Unable to perform the scan", status, 0);

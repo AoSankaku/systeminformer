@@ -868,7 +868,7 @@ BOOLEAN NetworkToolsQueryWhois(
 
     if (Progress)
     {
-        PPH_STRING message = PhFormatString(L"Connecting to %s...", PhGetStringOrEmpty(whoisServerName));
+        PPH_STRING message = PhFormatString(PhTranslate(L"Connecting to %s..."), PhGetStringOrEmpty(whoisServerName));
 
         Progress(PhGetString(message), Context);
         PhDereferenceObject(message);
@@ -891,7 +891,7 @@ BOOLEAN NetworkToolsQueryWhois(
             if (Progress)
             {
                 PPH_STRING message = PhFormatString(
-                    L"%s referred the request to %s\n",
+                    PhTranslate(L"%s referred the request to %s\n"),
                     PhGetString(whoisServerName),
                     PhGetString(whoisReferralServerName)
                     );

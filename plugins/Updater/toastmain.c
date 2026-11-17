@@ -167,7 +167,7 @@ VOID UpdaterUpdateProgressToast(
         PPH_STRING speedString;
 
         speedString = PhFormatSize(bitsPerSecond, ULONG_MAX);
-        statusString = PhFormatString(L"Speed: %s/s", PhGetStringOrEmpty(speedString));
+        statusString = PhFormatString(PhTranslate(L"Speed: %s/s"), PhGetStringOrEmpty(speedString));
         if (speedString)
             PhDereferenceObject(speedString);
     }
@@ -192,7 +192,7 @@ VOID UpdaterUpdateProgressToast(
         }
 
         valueString = PhFormatString(
-            L"%s of %s (%I64u%%)",
+            PhTranslate(L"%s of %s (%I64u%%)"),
             PhGetStringOrEmpty(downloadedString),
             PhGetStringOrEmpty(totalString),
             percent

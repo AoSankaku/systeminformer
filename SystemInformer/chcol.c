@@ -130,10 +130,36 @@ static int __cdecl PhpInactiveColumnsCompareNameTn(
     _In_ const void *elem2
     )
 {
-    PCWSTR column1 = *(PCWSTR *)elem1;
-    PCWSTR column2 = *(PCWSTR *)elem2;
+    PCWSTR column1 = PhTranslate(*(PCWSTR *)elem1);
+    PCWSTR column2 = PhTranslate(*(PCWSTR *)elem2);
 
     return PhCompareStringZ(column1, column2, FALSE);
+}
+
+static LONG PhpColumnsInsertListBoxItem(
+    _In_ HWND ListBoxHandle,
+    _In_ LONG Index,
+    _In_ PCWSTR ItemText
+    )
+{
+    LONG itemIndex;
+
+    itemIndex = (LONG)ListBox_InsertString(ListBoxHandle, Index, PhTranslate(ItemText));
+
+    if (itemIndex >= 0)
+        ListBox_SetItemData(ListBoxHandle, itemIndex, (LPARAM)ItemText);
+
+    return itemIndex;
+}
+
+static PCWSTR PhpColumnsGetListBoxItem(
+    _In_ HWND ListBoxHandle,
+    _In_ LONG ItemIndex
+    )
+{
+    LRESULT itemData = ListBox_GetItemData(ListBoxHandle, ItemIndex);
+
+    return itemData == LB_ERR ? NULL : (PCWSTR)itemData;
 }
 
 /**
@@ -549,7 +575,7 @@ VOID PhpColumnsResetListBox(
     {
         for (ULONG i = 0; i < Array->Count; i++)
         {
-            ListBox_InsertString(ListBoxHandle, i, Array->Items[i]);
+            PhpColumnsInsertListBoxItem(ListBoxHandle, i, Array->Items[i]);
         }
     }
     else
@@ -559,12 +585,13 @@ VOID PhpColumnsResetListBox(
         for (ULONG i = 0; i < Array->Count; i++)
         {
             PH_STRINGREF text;
+            PCWSTR translatedText = PhTranslate(Array->Items[i]);
 
-            PhInitializeStringRefLongHint(&text, Array->Items[i]);
+            PhInitializeStringRefLongHint(&text, translatedText);
 
             if (PhSearchControlMatch(MatchHandle, &text))
             {
-                ListBox_InsertString(ListBoxHandle, index, Array->Items[i]);
+                PhpColumnsInsertListBoxItem(ListBoxHandle, index, Array->Items[i]);
                 index++;
             }
         }
@@ -590,7 +617,7 @@ static VOID PhpColumnsMoveActiveItem(
 {
     LONG count;
     LONG target;
-    PPH_STRING string;
+    PCWSTR string;
     ULONG arrayFrom;
     ULONG arrayTo;
     PVOID item;
@@ -604,15 +631,12 @@ static VOID PhpColumnsMoveActiveItem(
     if (ToIndex == FromIndex || ToIndex == FromIndex + 1) // no-op move
         return;
 
-    string = PhGetListBoxString(Context->ActiveWindowHandle, FromIndex);
+    string = PhpColumnsGetListBoxItem(Context->ActiveWindowHandle, FromIndex);
 
-    if (PhIsNullOrEmptyString(string))
-    {
-        PhClearReference(&string);
+    if (!string)
         return;
-    }
 
-    arrayFrom = PhIndexOfStringInList(Context->ActiveListArray, string->Buffer);
+    arrayFrom = PhIndexOfStringInList(Context->ActiveListArray, string);
 
     if (arrayFrom != ULONG_MAX)
     {
@@ -624,10 +648,9 @@ static VOID PhpColumnsMoveActiveItem(
         }
         else
         {
-            PPH_STRING targetString = PhGetListBoxString(Context->ActiveWindowHandle, ToIndex);
+            PCWSTR targetString = PhpColumnsGetListBoxItem(Context->ActiveWindowHandle, ToIndex);
 
-            arrayTo = targetString ? PhIndexOfStringInList(Context->ActiveListArray, targetString->Buffer) : ULONG_MAX;
-            PhClearReference(&targetString);
+            arrayTo = targetString ? PhIndexOfStringInList(Context->ActiveListArray, targetString) : ULONG_MAX;
 
             if (arrayTo == ULONG_MAX)
                 arrayTo = Context->ActiveListArray->Count;
@@ -647,14 +670,13 @@ static VOID PhpColumnsMoveActiveItem(
             target--;
 
         ListBox_DeleteString(Context->ActiveWindowHandle, FromIndex);
-        ListBox_InsertString(Context->ActiveWindowHandle, target, item);
+        PhpColumnsInsertListBoxItem(Context->ActiveWindowHandle, target, item);
         ListBox_SetCurSel(Context->ActiveWindowHandle, target);
 
         EnableWindow(Context->MoveUpHandle, target != 0);
         EnableWindow(Context->MoveDownHandle, target != count - 1);
     }
 
-    PhClearReference(&string);
 }
 
 // Moves the item at inactive listbox row InactiveIndex into the active list at
@@ -673,7 +695,7 @@ static VOID PhpColumnsShowItem(
     )
 {
     LONG count;
-    PPH_STRING string;
+    PCWSTR string;
 
     count = ListBox_GetCount(Context->InactiveWindowHandle);
 
@@ -682,11 +704,11 @@ static VOID PhpColumnsShowItem(
 
     PhpColumnsSetHotItem(Context, NULL, LB_ERR);
 
-    string = PhGetListBoxString(Context->InactiveWindowHandle, InactiveIndex);
+    string = PhpColumnsGetListBoxItem(Context->InactiveWindowHandle, InactiveIndex);
 
-    if (!PhIsNullOrEmptyString(string))
+    if (string)
     {
-        ULONG index = PhIndexOfStringInList(Context->InactiveListArray, string->Buffer);
+        ULONG index = PhIndexOfStringInList(Context->InactiveListArray, string);
 
         if (index != ULONG_MAX)
         {
@@ -703,10 +725,9 @@ static VOID PhpColumnsShowItem(
             }
             else
             {
-                PPH_STRING targetString = PhGetListBoxString(Context->ActiveWindowHandle, ActiveInsertIndex);
+                PCWSTR targetString = PhpColumnsGetListBoxItem(Context->ActiveWindowHandle, ActiveInsertIndex);
 
-                arrayTo = targetString ? PhIndexOfStringInList(Context->ActiveListArray, targetString->Buffer) : ULONG_MAX;
-                PhClearReference(&targetString);
+                arrayTo = targetString ? PhIndexOfStringInList(Context->ActiveListArray, targetString) : ULONG_MAX;
 
                 if (arrayTo == ULONG_MAX)
                     arrayTo = Context->ActiveListArray->Count;
@@ -715,7 +736,7 @@ static VOID PhpColumnsShowItem(
             PhInsertItemList(Context->ActiveListArray, arrayTo, item);
 
             ListBox_DeleteString(Context->InactiveWindowHandle, InactiveIndex);
-            ListBox_InsertString(Context->ActiveWindowHandle, ActiveInsertIndex, item);
+            PhpColumnsInsertListBoxItem(Context->ActiveWindowHandle, ActiveInsertIndex, item);
         }
 
         count--;
@@ -729,7 +750,6 @@ static VOID PhpColumnsShowItem(
         }
     }
 
-    PhClearReference(&string);
 }
 
 // Moves the item at active listbox row ActiveIndex back into the (sorted) inactive list.
@@ -745,7 +765,7 @@ static VOID PhpColumnsHideItem(
     )
 {
     LONG count;
-    PPH_STRING string;
+    PCWSTR string;
 
     count = ListBox_GetCount(Context->ActiveWindowHandle);
 
@@ -754,11 +774,11 @@ static VOID PhpColumnsHideItem(
 
     PhpColumnsSetHotItem(Context, NULL, LB_ERR);
 
-    string = PhGetListBoxString(Context->ActiveWindowHandle, ActiveIndex);
+    string = PhpColumnsGetListBoxItem(Context->ActiveWindowHandle, ActiveIndex);
 
-    if (!PhIsNullOrEmptyString(string))
+    if (string)
     {
-        ULONG index = PhIndexOfStringInList(Context->ActiveListArray, string->Buffer);
+        ULONG index = PhIndexOfStringInList(Context->ActiveListArray, string);
 
         if (index != ULONG_MAX)
         {
@@ -785,7 +805,6 @@ static VOID PhpColumnsHideItem(
         }
     }
 
-    PhClearReference(&string);
 }
 
 // Returns the insert row under the cursor for a drag list target, count when the
@@ -999,7 +1018,7 @@ INT_PTR CALLBACK PhpColumnsDlgProc(
             PhCreateSearchControl(
                 hwndDlg,
                 context->SearchInactiveHandle,
-                L"Inactive columns...",
+                PhTranslate(L"Inactive columns..."),
                 PhpInactiveColumnsSearchControlCallback,
                 context
                 );
@@ -1007,7 +1026,7 @@ INT_PTR CALLBACK PhpColumnsDlgProc(
             PhCreateSearchControl(
                 hwndDlg,
                 context->SearchActiveHandle,
-                L"Active columns...",
+                PhTranslate(L"Active columns..."),
                 PhpActiveColumnsSearchControlCallback,
                 context
                 );
@@ -1109,7 +1128,7 @@ INT_PTR CALLBACK PhpColumnsDlgProc(
                         PPH_TREENEW_COLUMN copy = displayOrderList->Items[i];
 
                         PhAddItemList(context->ActiveListArray, (PWSTR)copy->Text);
-                        ListBox_InsertString(context->ActiveWindowHandle, i, copy->Text);
+                        PhpColumnsInsertListBoxItem(context->ActiveWindowHandle, i, copy->Text);
                     }
                 }
 

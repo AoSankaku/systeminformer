@@ -1335,22 +1335,14 @@ PPH_STRING GraphicsGetNodeEngineTypeString(
     if (PhBeginInitOnce(&initOnce))
     {
         static CONST PH_STRINGREF name3DString = PH_STRINGREF_INIT(L"3D");
-        static CONST PH_STRINGREF nameDecodeString = PH_STRINGREF_INIT(L"Video Decode");
-        static CONST PH_STRINGREF nameEncodeString = PH_STRINGREF_INIT(L"Video Encode");
-        static CONST PH_STRINGREF nameProcessingString = PH_STRINGREF_INIT(L"Video Processing");
-        static CONST PH_STRINGREF nameAssemblyString = PH_STRINGREF_INIT(L"Scene Assembly");
-        static CONST PH_STRINGREF nameCopyString = PH_STRINGREF_INIT(L"Copy");
-        static CONST PH_STRINGREF nameOverlayString = PH_STRINGREF_INIT(L"Overlay");
-        static CONST PH_STRINGREF nameCryptoString = PH_STRINGREF_INIT(L"Crypto");
-
         name3D = PhCreateString2(&name3DString);
-        decode = PhCreateString2(&nameDecodeString);
-        encode = PhCreateString2(&nameEncodeString);
-        processing = PhCreateString2(&nameProcessingString);
-        assembly = PhCreateString2(&nameAssemblyString);
-        copy = PhCreateString2(&nameCopyString);
-        overlay = PhCreateString2(&nameOverlayString);
-        crypto = PhCreateString2(&nameCryptoString);
+        decode = PhCreateString(PhTranslate(L"Video Decode"));
+        encode = PhCreateString(PhTranslate(L"Video Encode"));
+        processing = PhCreateString(PhTranslate(L"Video Processing"));
+        assembly = PhCreateString(PhTranslate(L"Scene Assembly"));
+        copy = PhCreateString(PhTranslate(L"Copy"));
+        overlay = PhCreateString(PhTranslate(L"Overlay"));
+        crypto = PhCreateString(PhTranslate(L"Crypto"));
 
         PhEndInitOnce(&initOnce);
     }

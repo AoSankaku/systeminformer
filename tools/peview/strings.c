@@ -12,8 +12,6 @@
 #include <peview.h>
 #include <strsrch.h>
 
-static PH_STRINGREF EmptyStringsText = PH_STRINGREF_INIT(L"There are no strings to display.");
-static PH_STRINGREF LoadingStringsText = PH_STRINGREF_INIT(L"Loading strings from image...");
 
 typedef struct _PV_STRINGS_SETTINGS
 {
@@ -839,7 +837,9 @@ VOID PvpSearchStrings(
     Context->EndPointer = PTR_ADD_OFFSET(Context->ReadPointer, PvMappedImage.ViewSize);
     Context->RegionSkips = PhCreateList(5);
 
-    TreeNew_SetEmptyText(Context->TreeNewHandle, &LoadingStringsText, 0);
+    PH_STRINGREF loadingText;
+    PhInitializeStringRef(&loadingText, PhTranslate(L"Loading strings from image..."));
+    TreeNew_SetEmptyText(Context->TreeNewHandle, &loadingText, 0);
     TreeNew_NodesStructured(Context->TreeNewHandle);
     TreeNew_SetRedraw(Context->TreeNewHandle, TRUE);
 
@@ -1088,7 +1088,9 @@ INT_PTR CALLBACK PvStringsDlgProc(
         {
             PvpAddPendingStringsNodes(context);
 
-            TreeNew_SetEmptyText(context->TreeNewHandle, &EmptyStringsText, 0);
+            PH_STRINGREF emptyText;
+            PhInitializeStringRef(&emptyText, PhTranslate(L"There are no strings to display."));
+            TreeNew_SetEmptyText(context->TreeNewHandle, &emptyText, 0);
 
             TreeNew_NodesStructured(context->TreeNewHandle);
         }

@@ -51,7 +51,7 @@ static INT_PTR CALLBACK PhpAboutDlgProc(
             PhDereferenceObject(versionString);
 
             PhSetDialogItemText(hwndDlg, IDC_CREDITS,
-                L"Thanks to:\n"
+                PhTranslate(L"Thanks to:\n"
                 L"    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n"
                 L"    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n"
                 L"    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n"
@@ -65,7 +65,7 @@ static INT_PTR CALLBACK PhpAboutDlgProc(
                 L"    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> by Philip Hazel\n"
                 L"    <a href=\"https://github.com/json-c/json-c\">json-c</a> by Michael Clark\n"
                 L"    MD5 code by Jouni Malinen\n"
-                L"    SHA1 code by Filip Navara, based on code by Steve Reid\n"
+                L"    SHA1 code by Filip Navara, based on code by Steve Reid\n")
                 );
 
             PhSetDialogFocus(hwndDlg, GetDlgItem(hwndDlg, IDOK));
@@ -263,7 +263,7 @@ PPH_STRING PhGetApplicationVersionString(
         PH_FORMAT format[11];
 
         // "System Informer %lu.%lu.%lu (<a href=\"https://github.com/winsiderss/systeminformer/commit/%hs\">%hs</a>) %ls"
-        PhInitFormatS(&format[0], L"System Informer ");
+        PhInitFormatS(&format[0], PhTranslate(L"System Informer "));
         PhInitFormatSR(&format[1], commitVersionString->sr);
         PhInitFormatS(&format[2], L" (<a href=\"https://github.com/winsiderss/systeminformer/commit/");
         PhInitFormatSR(&format[3], commitHashString->sr);
@@ -282,7 +282,7 @@ PPH_STRING PhGetApplicationVersionString(
         PH_FORMAT format[9];
 
         // "System Informer %lu.%lu.%lu (%hs) %ls"
-        PhInitFormatS(&format[0], L"System Informer ");
+        PhInitFormatS(&format[0], PhTranslate(L"System Informer "));
         PhInitFormatSR(&format[1], commitVersionString->sr);
         PhInitFormatS(&format[2], L" (");
         PhInitFormatSR(&format[3], commitHashString->sr);
@@ -298,7 +298,7 @@ PPH_STRING PhGetApplicationVersionString(
     PH_FORMAT format[4];
 
     // "System Informer %lu.%lu %ls"
-    PhInitFormatS(&format[0], L"System Informer ");
+    PhInitFormatS(&format[0], PhTranslate(L"System Informer "));
     PhInitFormatSR(&format[1], commitVersionString->sr);
     PhInitFormatC(&format[2], L' ');
     PhInitFormatS(&format[3], channelNameString);

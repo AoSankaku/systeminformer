@@ -907,6 +907,52 @@ CleanupExit:
 //    return STATUS_SUCCESS;
 //}
 
+static BOOLEAN PhpIsUserInterfaceResourceType(
+    _In_ PCWSTR Type
+    )
+{
+    ULONG_PTR typeValue = (ULONG_PTR)Type;
+
+    if (typeValue > 0xFFFF)
+        return FALSE;
+
+    return typeValue == (ULONG_PTR)RT_DIALOG ||
+        typeValue == (ULONG_PTR)RT_MENU ||
+        typeValue == (ULONG_PTR)RT_STRING ||
+        typeValue == (ULONG_PTR)RT_ACCELERATOR ||
+        typeValue == (ULONG_PTR)RT_MESSAGETABLE ||
+        typeValue == (ULONG_PTR)RT_DLGINCLUDE;
+}
+
+static NTSTATUS PhpFindResourceByLanguage(
+    _In_ PVOID DllBase,
+    _In_ PCWSTR Name,
+    _In_ PCWSTR Type,
+    _In_ LANGID LanguageId,
+    _Out_ PIMAGE_RESOURCE_DATA_ENTRY* ResourceData
+    )
+{
+    NTSTATUS status;
+    ULONG_PTR resourcePath[] = {
+        (ULONG_PTR)Type,
+        (ULONG_PTR)Name,
+        LanguageId
+    };
+
+    *ResourceData = NULL;
+
+    __try
+    {
+        status = LdrFindResource_U(DllBase, resourcePath, RTL_NUMBER_OF(resourcePath), ResourceData);
+    }
+    __except (EXCEPTION_EXECUTE_HANDLER)
+    {
+        status = GetExceptionCode();
+    }
+
+    return status;
+}
+
 /**
  * Finds and returns the address of a resource.
  *
@@ -933,19 +979,55 @@ NTSTATUS PhLoadResource(
     PIMAGE_RESOURCE_DATA_ENTRY resourceData = NULL;
     PVOID resourceBuffer = NULL;
     ULONG resourceLength;
-    ULONG_PTR resourcePath[] = {
-        (ULONG_PTR)Type,
-        (ULONG_PTR)Name,
-        MAKELANGID(LANG_NEUTRAL, SUBLANG_NEUTRAL)
-    };
 
-    __try
+    if (PhpIsUserInterfaceResourceType(Type))
     {
-        status = LdrFindResource_U(DllBase, resourcePath, RTL_NUMBER_OF(resourcePath), &resourceData);
+        LANGID selectedLanguage = PhGetUILanguageId();
+
+        status = PhpFindResourceByLanguage(DllBase, Name, Type, selectedLanguage, &resourceData);
+
+        if (!NT_SUCCESS(status) && selectedLanguage != MAKELANGID(LANG_ENGLISH, SUBLANG_ENGLISH_US))
+        {
+            status = PhpFindResourceByLanguage(
+                DllBase,
+                Name,
+                Type,
+                MAKELANGID(LANG_ENGLISH, SUBLANG_ENGLISH_US),
+                &resourceData
+                );
+        }
+
+        if (!NT_SUCCESS(status) && selectedLanguage != MAKELANGID(LANG_ENGLISH, SUBLANG_DEFAULT))
+        {
+            status = PhpFindResourceByLanguage(
+                DllBase,
+                Name,
+                Type,
+                MAKELANGID(LANG_ENGLISH, SUBLANG_DEFAULT),
+                &resourceData
+                );
+        }
+
+        if (!NT_SUCCESS(status))
+        {
+            status = PhpFindResourceByLanguage(
+                DllBase,
+                Name,
+                Type,
+                MAKELANGID(LANG_NEUTRAL, SUBLANG_NEUTRAL),
+                &resourceData
+                );
+        }
     }
-    __except (EXCEPTION_EXECUTE_HANDLER)
+    else
     {
-        status = GetExceptionCode();
+        status = PhpFindResourceByLanguage(
+            DllBase,
+            Name,
+            Type,
+            MAKELANGID(LANG_NEUTRAL, SUBLANG_NEUTRAL),
+            &resourceData
+            );
     }
 
     if (!NT_SUCCESS(status))

@@ -130,3 +130,5 @@ END
 /////////////////////////////////////////////////////////////////////////////
 #endif    // not APSTUDIO_INVOKED
 
+
+#include "../../localization/generated/resources/plugins_UserNotes_UserNotes.rc"

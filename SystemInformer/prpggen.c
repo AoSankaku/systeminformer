@@ -262,7 +262,7 @@ VOID PhpUpdateProcessMitigationPolicies(
             }
             else
             {
-                PhSetDialogItemText(hwndDlg, IDC_MITIGATION, L"None");
+                PhSetDialogItemText(hwndDlg, IDC_MITIGATION, PhTranslate(L"None"));
             }
 
             PhDeleteStringBuilder(&sb);

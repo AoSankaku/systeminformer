@@ -83,7 +83,7 @@ VOID ShowProgressDialog(
     config.lpCallbackData = (LONG_PTR)Context;
     config.pfCallback = ShowProgressCallbackProc;
 
-    config.pszWindowTitle = L"System Informer - Updater";
+    config.pszWindowTitle = PhTranslate(L"System Informer - Updater");
     if (Context->SwitchingChannel)
     {
         PCWSTR channelName;
@@ -114,7 +114,7 @@ VOID ShowProgressDialog(
         config.pszMainInstruction = PhaFormatString(L"Downloading update %s...", PhGetStringOrEmpty(Context->Version))->Buffer;
     }
 
-    config.pszContent = L"Downloaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s";
+    config.pszContent = PhTranslate(L"Downloaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s");
 
     PhTaskDialogNavigatePage(Context->DialogHandle, &config);
 }

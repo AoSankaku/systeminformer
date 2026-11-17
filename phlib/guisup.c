@@ -1738,7 +1738,7 @@ LONG PhAddTabControlTab(
     TCITEM item;
 
     item.mask = TCIF_TEXT;
-    item.pszText = (PWSTR)Text;
+    item.pszText = (PWSTR)PhTranslate(Text);
 
     return TabCtrl_InsertItem(TabControlHandle, Index, &item);
 }

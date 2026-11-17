@@ -122,8 +122,7 @@ BOOLEAN PhMwpProcessesPageCallback(
             PhInsertEMenuItem(menu, PhCreateEMenuItem(0, ID_VIEW_HIDEMICROSOFTPROCESSES, L"Hide &system processes", NULL, NULL), ULONG_MAX);
             PhInsertEMenuItem(menu, PhCreateEMenuItem(0, ID_VIEW_SCROLLTONEWPROCESSES, L"Scrol&l to new processes", NULL, NULL), ULONG_MAX);
             PhInsertEMenuItem(menu, PhCreateEMenuItem(0, ID_VIEW_GROUPPROCESSES,
-                PRIMARYLANGID(GetUserDefaultUILanguage()) == LANG_JAPANESE ?
-                L"同じアプリのプロセスをまとめる(&G)" : L"&Group processes by application", NULL, NULL), ULONG_MAX);
+                L"&Group processes by application", NULL, NULL), ULONG_MAX);
             PhInsertEMenuItem(menu, PhCreateEMenuItem(0, ID_VIEW_SORTCHILDPROCESSES, L"Sort &child processes", NULL, NULL), ULONG_MAX);
             PhInsertEMenuItem(menu, PhCreateEMenuItem(0, ID_VIEW_SORTROOTPROCESSES, L"Sort &root processes", NULL, NULL), ULONG_MAX);
             PhInsertEMenuItem(menu, PhCreateEMenuItem(0, ID_VIEW_SHOWCPUBELOW001, L"Show CPU &below 0.01", NULL, NULL), ULONG_MAX);
@@ -1270,11 +1269,11 @@ VOID PhMwpOnProcessAdded(
                 PhMwpLastNotificationDetails.ProcessId = ProcessItem->ProcessId;
 
                 // The process %s (%lu) was created by %s (%lu)
-                PhInitFormatS(&format[0], L"The process ");
+                PhInitFormatS(&format[0], PhTranslate(L"The process "));
                 PhInitFormatSR(&format[1], ProcessItem->ProcessName->sr);
                 PhInitFormatS(&format[2], L" (");
                 PhInitFormatU(&format[3], HandleToUlong(ProcessItem->ProcessId));
-                PhInitFormatS(&format[4], L") was created by ");
+                PhInitFormatS(&format[4], PhTranslate(L") was created by "));
                 PhInitFormatS(&format[5], PhGetStringOrDefault(parentName, L"Unknown process")); // todo: SR type (dmex)
                 PhInitFormatS(&format[6], L" (");
                 PhInitFormatU(&format[7], HandleToUlong(ProcessItem->ParentProcessId));
@@ -1370,11 +1369,11 @@ VOID PhMwpOnProcessRemoved(
             PhMwpLastNotificationDetails.ProcessId = ProcessItem->ProcessId;
 
             // The process %s (%lu) was terminated with status 0x%x
-            PhInitFormatS(&format[0], L"The process ");
+            PhInitFormatS(&format[0], PhTranslate(L"The process "));
             PhInitFormatSR(&format[1], ProcessItem->ProcessName->sr);
             PhInitFormatS(&format[2], L" (");
             PhInitFormatU(&format[3], HandleToUlong(ProcessItem->ProcessId));
-            PhInitFormatS(&format[4], L") was terminated with status 0x");
+            PhInitFormatS(&format[4], PhTranslate(L") was terminated with status 0x"));
             PhInitFormatX(&format[5], exitStatus);
 
             if (PhFormatToBuffer(format, RTL_NUMBER_OF(format), formatBuffer, sizeof(formatBuffer), NULL))

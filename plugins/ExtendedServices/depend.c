@@ -74,7 +74,7 @@ INT_PTR CALLBACK EspServiceDependenciesDlgProc(
             SC_HANDLE serviceHandle;
             NTSTATUS status;
 
-            PhSetDialogItemText(WindowHandle, IDC_MESSAGE, L"This service depends on the following services:");
+            PhSetDialogItemText(WindowHandle, IDC_MESSAGE, PhTranslate(L"This service depends on the following services:"));
 
             PhInitializeLayoutManager(&context->LayoutManager, WindowHandle);
             PhAddLayoutItem(&context->LayoutManager, GetDlgItem(WindowHandle, IDC_SERVICES_LAYOUT), NULL, PH_ANCHOR_ALL);
@@ -207,7 +207,7 @@ INT_PTR CALLBACK EspServiceDependenciesDlgProc(
             SC_HANDLE serviceHandle;
             NTSTATUS status;
 
-            PhSetDialogItemText(WindowHandle, IDC_MESSAGE, L"The following services depend on this service:");
+            PhSetDialogItemText(WindowHandle, IDC_MESSAGE, PhTranslate(L"The following services depend on this service:"));
 
             PhInitializeLayoutManager(&context->LayoutManager, WindowHandle);
             PhAddLayoutItem(&context->LayoutManager, GetDlgItem(WindowHandle, IDC_SERVICES_LAYOUT), NULL, PH_ANCHOR_ALL);

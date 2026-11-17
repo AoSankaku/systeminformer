@@ -313,7 +313,7 @@ private:
     VOID ReleaseCachedLayouts();
 
     HRESULT CreateTextLayout(
-        _In_ PWSTR Text,
+        _In_ PCWSTR Text,
         _In_ SIZE_T TextLen,
         _In_ IDWriteTextFormat* Format,
         _In_ FLOAT MaxWidth,
@@ -3733,11 +3733,12 @@ VOID PH_EMENU_DX::CalculateLayout()
         if (item->Text)
         {
             IDWriteTextLayout* layout = nullptr;
-            PWSTR shortcut = wcschr(item->Text, L'\b');
-            SIZE_T textLen = shortcut ? (shortcut - item->Text) : PhCountStringZ(item->Text);
+            PCWSTR translatedText = PhTranslate(item->Text);
+            PCWSTR shortcut = wcschr(translatedText, L'\b');
+            SIZE_T textLen = shortcut ? (shortcut - translatedText) : PhCountStringZ(translatedText);
 
             // Create layout for the main item text
-            if (HR_SUCCESS(CreateTextLayout(item->Text, textLen, TextFormat, PH_EMENU_DX_MAX_TEXT_WIDTH, ItemHeight, &layout)))
+            if (HR_SUCCESS(CreateTextLayout(translatedText, textLen, TextFormat, PH_EMENU_DX_MAX_TEXT_WIDTH, ItemHeight, &layout)))
             {
                 // Match MFS_DEFAULT: the default item is drawn in bold.
                 if (FlagOn(item->Flags, PH_EMENU_DEFAULT))
@@ -4025,7 +4026,7 @@ VOID PH_EMENU_DX::ReleaseCachedLayouts()
 }
 
 HRESULT PH_EMENU_DX::CreateTextLayout(
-    _In_ PWSTR Text,
+    _In_ PCWSTR Text,
     _In_ SIZE_T TextLen,
     _In_ IDWriteTextFormat* Format,
     _In_ FLOAT MaxWidth,
@@ -4249,7 +4250,7 @@ WCHAR PH_EMENU_DX::GetItemMnemonic(
     _In_ PPH_EMENU_ITEM Item
     )
 {
-    PWSTR text = Item->Text;
+    PCWSTR text = PhTranslate(Item->Text);
 
     if (!text)
         return UNICODE_NULL;

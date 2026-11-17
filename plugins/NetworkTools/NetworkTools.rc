@@ -689,3 +689,5 @@ END
 /////////////////////////////////////////////////////////////////////////////
 #endif    // not APSTUDIO_INVOKED
 
+
+#include "../../localization/generated/resources/plugins_NetworkTools_NetworkTools.rc"

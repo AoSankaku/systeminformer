@@ -18,6 +18,18 @@
 
 EXPORTS
 
+; localization
+    PhGetUILanguages
+    PhGetUILanguage
+    PhGetDefaultUILanguage
+    PhGetUILanguageId
+    PhIsUILanguageRTL
+    PhSetUILanguage
+    PhTranslate
+    PhGetInstallUILanguage
+    PhSaveInstallUILanguage
+    PhTaskDialogNavigatePage
+
 ; main
     PhaChoiceDialog
     PhAddProcessPropPage

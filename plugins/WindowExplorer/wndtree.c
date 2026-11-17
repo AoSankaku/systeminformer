@@ -406,7 +406,7 @@ PPH_STRING WeGetClientIdName(
         PH_FORMAT format[5];
 
         // %s%.*s (%lu)"
-        PhInitFormatS(&format[0], threadIsTerminated ? L"Terminated " : L"");
+        PhInitFormatS(&format[0], threadIsTerminated ? PhTranslate(L"Terminated ") : L"");
         PhInitFormatSR(&format[1], threadNameStringRef);
         PhInitFormatS(&format[2], L" (");
         PhInitFormatU(&format[3], HandleToUlong(ClientId->UniqueThread));
@@ -419,7 +419,7 @@ PPH_STRING WeGetClientIdName(
         PH_FORMAT format[5];
 
         // L"%s%.*s (%lu)"
-        PhInitFormatS(&format[0], processIsTerminated ? L"Terminated " : L"");
+        PhInitFormatS(&format[0], processIsTerminated ? PhTranslate(L"Terminated ") : L"");
         PhInitFormatSR(&format[1], processNameStringRef);
         PhInitFormatS(&format[2], L" (");
         PhInitFormatU(&format[3], HandleToUlong(ClientId->UniqueProcess));

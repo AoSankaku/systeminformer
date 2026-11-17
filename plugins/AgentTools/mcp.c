@@ -1421,7 +1421,7 @@ PVOID AtpCreateElicitationParams(
     if (Action->Tier == AtTierWrite)
     {
         message = PhFormatString(
-            L"System Informer: allow the connected agent to %s%s%s?\n\n%s\n\nRequested by: %s\n\nThis request was made by an AI agent through System Informer. Confirm only if you intended it.",
+            PhTranslate(L"System Informer: allow the connected agent to %s%s%s?\n\n%s\n\nRequested by: %s\n\nThis request was made by an AI agent through System Informer. Confirm only if you intended it."),
             Action->Verb,
             Target && Target->Parameter ? L" to " : L"",
             Target && Target->Parameter ? PhGetString(Target->Parameter) : L"",
@@ -1432,7 +1432,7 @@ PVOID AtpCreateElicitationParams(
     else if (Action->Tier == AtTierSensitiveRead)
     {
         message = PhFormatString(
-            L"System Informer: allow the connected agent to %s for the rest of this session?\n\nFirst target: %s\n\nRequested by: %s\n\nConfirm only if you intended it.",
+            PhTranslate(L"System Informer: allow the connected agent to %s for the rest of this session?\n\nFirst target: %s\n\nRequested by: %s\n\nConfirm only if you intended it."),
             Action->Verb,
             PhGetStringOrDefault(target, L"(none)"),
             PhGetString(caller)
@@ -1441,7 +1441,7 @@ PVOID AtpCreateElicitationParams(
     else if (Action->Tier == AtTierNetworkEgress)
     {
         message = PhFormatString(
-            L"System Informer: allow the connected agent to %s%s%s?\n\nRequested by: %s\n\nThis sends the request off this machine to a service on the internet. Confirm only if you intended it.",
+            PhTranslate(L"System Informer: allow the connected agent to %s%s%s?\n\nRequested by: %s\n\nThis sends the request off this machine to a service on the internet. Confirm only if you intended it."),
             Action->Verb,
             Target && Target->Parameter ? L" " : L"",
             Target && Target->Parameter ? PhGetString(Target->Parameter) : L"",
@@ -1451,7 +1451,7 @@ PVOID AtpCreateElicitationParams(
     else
     {
         message = PhFormatString(
-            L"System Informer: allow the connected agent to %s for the rest of this session?\n\nRequested by: %s\n\nConfirm only if you intended it.",
+            PhTranslate(L"System Informer: allow the connected agent to %s for the rest of this session?\n\nRequested by: %s\n\nConfirm only if you intended it."),
             Action->Verb,
             PhGetString(caller)
             );

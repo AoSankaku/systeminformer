@@ -698,7 +698,7 @@ VOID PhpPopulateObjectTypes(
     objectTypeList = PhCreateList(100);
 
     // Add a custom object type for searching all objects.
-    ComboBox_AddString(Context->TypeWindowHandle, L"Everything");
+    ComboBox_AddString(Context->TypeWindowHandle, PhTranslate(L"Everything"));
     ComboBox_SetCurSel(Context->TypeWindowHandle, 0);
 
     // Enumerate the available object types.
@@ -1385,7 +1385,7 @@ INT_PTR CALLBACK PhFindObjectsDlgProc(
                             break;
                         }
 
-                        PhSetDialogItemText(hwndDlg, IDOK, L"Cancel");
+                        PhSetDialogItemText(hwndDlg, IDOK, PhTranslate(L"Cancel"));
 
                         PhSetCursor(PhLoadCursor(NULL, IDC_APPSTARTING));
                     }
@@ -1735,7 +1735,7 @@ INT_PTR CALLBACK PhFindObjectsDlgProc(
             context->SearchThreadHandle = NULL;
             context->SearchStop = FALSE;
 
-            PhSetDialogItemText(hwndDlg, IDOK, L"Find");
+            PhSetDialogItemText(hwndDlg, IDOK, PhTranslate(L"Find"));
             EnableWindow(GetDlgItem(hwndDlg, IDOK), TRUE);
             PhSetCursor(PhLoadCursor(NULL, IDC_ARROW));
 

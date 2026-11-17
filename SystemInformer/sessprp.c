@@ -91,7 +91,7 @@ static PPH_STRING PhpSessionNltestFormatAccess(
     PH_STRING_BUILDER sb;
 
     if ((AccessMask & USER_ALL_ACCESS) == USER_ALL_ACCESS)
-        return PhFormatString(L"Full Control (0x%lx)", AccessMask);
+        return PhFormatString(PhTranslate(L"Full Control (0x%lx)"), AccessMask);
 
     PhInitializeStringBuilder(&sb, 64);
 
@@ -156,7 +156,7 @@ static VOID PhpSessionNltestAddAcl(
             break;
         default:
             PhAddItemList(List, PhCreateString(Sacl ? L"Audit" : L"Allow"));
-            PhAddItemList(List, PhFormatString(L"Unsupported ACE type %u", ace->AceType));
+            PhAddItemList(List, PhFormatString(PhTranslate(L"Unsupported ACE type %u"), ace->AceType));
             continue;
         }
 

@@ -113,8 +113,8 @@ BOOLEAN PhpShowElevatePrompt(
     config.pszWindowTitle = PhApplicationName;
     config.pszMainIcon = TD_ERROR_ICON;
     config.pszMainInstruction = PhaConcatStrings2(Message, L".")->Buffer;
-    config.pszContent = L"You will need to provide administrator permission. "
-        L"Click Continue to complete this operation.";
+    config.pszContent = PhTranslate(L"You will need to provide administrator permission. "
+        L"Click Continue to complete this operation.");
     config.dwCommonButtons = TDCBF_CANCEL_BUTTON;
 
     config.cButtons = 1;
@@ -650,19 +650,12 @@ BOOLEAN PhUiRestartComputer(
         break;
     case PH_POWERACTION_TYPE_NATIVE:
         {
-            PPH_STRING messageText;
-
-            messageText = PhaFormatString(
-                L"This option %s %s in a disorderly manner and may cause file corruption or system instability.",
-                L"performs a hard",
-                L"restart");
-
             // Ignore the EnableWarnings preference and always show the warning prompt. (dmex)
             if (PhShowConfirmMessage(
                 WindowHandle,
                 L"restart",
                 L"the computer",
-                messageText->Buffer,
+                PhTranslate(L"A hard restart does not shut down Windows in an orderly manner and may cause file corruption or system instability."),
                 TRUE
                 ))
             {
@@ -679,19 +672,12 @@ BOOLEAN PhUiRestartComputer(
         break;
     case PH_POWERACTION_TYPE_CRITICAL:
         {
-            PPH_STRING messageText;
-
-            messageText = PhaFormatString(
-                L"This option %s %s in an disorderly manner and may cause corrupted files or instability in the system.",
-                L"forces a critical",
-                L"restart");
-
             // Ignore the EnableWarnings preference and always show the warning prompt. (dmex)
             if (PhShowConfirmMessage(
                 WindowHandle,
                 L"restart",
                 L"the computer",
-                messageText->Buffer,
+                PhTranslate(L"A critical restart forces Windows to restart immediately without an orderly shutdown and may cause file corruption or system instability."),
                 TRUE
                 ))
             {
@@ -908,19 +894,12 @@ BOOLEAN PhUiShutdownComputer(
         break;
     case PH_POWERACTION_TYPE_NATIVE:
         {
-            PPH_STRING messageText;
-
-            messageText = PhaFormatString(
-                L"This option %s %s in an disorderly manner and may cause corrupted files or instability in the system.",
-                L"performs a hard",
-                L"shut down");
-
             // Ignore the EnableWarnings preference and always show the warning prompt. (dmex)
             if (PhShowConfirmMessage(
                 WindowHandle,
                 L"shut down",
                 L"the computer",
-                messageText->Buffer,
+                PhTranslate(L"A hard shutdown does not shut down Windows in an orderly manner and may cause file corruption or system instability."),
                 TRUE
                 ))
             {
@@ -937,19 +916,12 @@ BOOLEAN PhUiShutdownComputer(
         break;
     case PH_POWERACTION_TYPE_CRITICAL:
         {
-            PPH_STRING messageText;
-
-            messageText = PhaFormatString(
-                L"This option %s %s in an disorderly manner and may cause corrupted files or instability in the system.",
-                L"forces a critical",
-                L"shut down");
-
             // Ignore the EnableWarnings preference and always show the warning prompt. (dmex)
             if (PhShowConfirmMessage(
                 WindowHandle,
                 L"shut down",
                 L"the computer",
-                messageText->Buffer,
+                PhTranslate(L"A critical shutdown forces Windows to shut down immediately without an orderly shutdown and may cause file corruption or system instability."),
                 TRUE
                 ))
             {
@@ -1677,7 +1649,7 @@ static BOOLEAN PhpShowContinueMessageProcesses(
             object = PhaConcatStrings(
                 3,
                 Processes[0]->ProcessName->Buffer,
-                L" and ",
+                L", ",
                 Processes[1]->ProcessName->Buffer
                 )->Buffer;
         }
@@ -1702,12 +1674,7 @@ static BOOLEAN PhpShowContinueMessageProcesses(
                 WindowHandle,
                 Verb,
                 object,
-                PhaConcatStrings(
-                3,
-                L"You are about to ",
-                Verb,
-                L" one or more system processes."
-                )->Buffer,
+                PH_UI_TEXT(L"This operation will affect one or more system processes."),
                 TRUE
                 );
         }
@@ -1717,21 +1684,11 @@ static BOOLEAN PhpShowContinueMessageProcesses(
 
             if (PhEqualStringZ(Verb, L"terminate", FALSE))
             {
-                message = PhaConcatStrings(
-                    3,
-                    L"You are about to ",
-                    Verb,
-                    L" one or more critical processes. This will shut down the operating system immediately."
-                    );
+                message = PhaCreateString(PH_UI_TEXT(L"Terminating one or more critical processes will shut down the operating system immediately."));
             }
             else
             {
-                message = PhaConcatStrings(
-                    3,
-                    L"You are about to ",
-                    Verb,
-                    L" one or more critical processes."
-                    );
+                message = PhaCreateString(PH_UI_TEXT(L"This operation will affect one or more critical processes."));
             }
 
             cont = PhShowConfirmMessage(
@@ -1818,8 +1775,8 @@ BOOLEAN PhUiTerminateProcesses(
 
     if (!PhpShowContinueMessageProcesses(
         WindowHandle,
-        L"terminate",
-        L"Terminating a process will cause unsaved data to be lost.",
+        PH_UI_TEXT(L"terminate"),
+        PH_UI_TEXT(L"Terminating a process will cause unsaved data to be lost."),
         FALSE,
         Processes,
         NumberOfProcesses
@@ -2191,8 +2148,8 @@ BOOLEAN PhUiTerminateTreeProcess(
         PhpShowProcessTreeProgressDialog(
             WindowHandle,
             Process,
-            L"terminate",
-            L"Terminating a process tree will cause the process and its descendants to be terminated.",
+            PH_UI_TEXT(L"terminate"),
+            PH_UI_TEXT(L"Terminating a process tree will cause the process and its descendants to be terminated."),
             PhpProcessTerminateActionCallback,
             PhSvcControlProcessTerminate
             );
@@ -2204,9 +2161,9 @@ BOOLEAN PhUiTerminateTreeProcess(
     {
         cont = PhShowConfirmMessage(
             WindowHandle,
-            L"terminate",
-            PhaConcatStrings2(Process->ProcessName->Buffer, L" and its descendants")->Buffer,
-            L"Terminating a process tree will cause the process and its descendants to be terminated.",
+            PH_UI_TEXT(L"terminate"),
+            PhaFormatString(PhTranslate(L"%s (process tree)"), Process->ProcessName->Buffer)->Buffer,
+            PH_UI_TEXT(L"Terminating a process tree will cause the process and its descendants to be terminated."),
             FALSE
             );
     }
@@ -2250,7 +2207,7 @@ BOOLEAN PhUiSuspendProcesses(
 
     if (!PhpShowContinueMessageProcesses(
         WindowHandle,
-        L"suspend",
+        PH_UI_TEXT(L"suspend"),
         NULL,
         TRUE,
         Processes,
@@ -2426,8 +2383,8 @@ BOOLEAN PhUiSuspendTreeProcess(
         PhpShowProcessTreeProgressDialog(
             WindowHandle,
             Process,
-            L"suspend",
-            L"Suspending a process tree will cause the process and its descendants to be suspended.",
+            PH_UI_TEXT(L"suspend"),
+            PH_UI_TEXT(L"Suspending a process tree will cause the process and its descendants to be suspended."),
             PhpProcessSuspendActionCallback,
             PhSvcControlProcessSuspend
             );
@@ -2439,9 +2396,9 @@ BOOLEAN PhUiSuspendTreeProcess(
     {
         result = PhShowConfirmMessage(
             WindowHandle,
-            L"suspend",
-            PhaConcatStrings2(Process->ProcessName->Buffer, L" and its descendants")->Buffer,
-            L"Suspending a process tree will cause the process and its descendants to be suspended.",
+            PH_UI_TEXT(L"suspend"),
+            PhaFormatString(PhTranslate(L"%s (process tree)"), Process->ProcessName->Buffer)->Buffer,
+            PH_UI_TEXT(L"Suspending a process tree will cause the process and its descendants to be suspended."),
             FALSE
             );
     }
@@ -2485,7 +2442,7 @@ BOOLEAN PhUiResumeProcesses(
 
     if (!PhpShowContinueMessageProcesses(
         WindowHandle,
-        L"resume",
+        PH_UI_TEXT(L"resume"),
         NULL,
         TRUE,
         Processes,
@@ -2661,8 +2618,8 @@ BOOLEAN PhUiResumeTreeProcess(
         PhpShowProcessTreeProgressDialog(
             WindowHandle,
             Process,
-            L"resume",
-            L"Resuming a process tree will cause the process and its descendants to be resumed.",
+            PH_UI_TEXT(L"resume"),
+            PH_UI_TEXT(L"Resuming a process tree will cause the process and its descendants to be resumed."),
             PhpProcessResumeActionCallback,
             PhSvcControlProcessResume
             );
@@ -2674,9 +2631,9 @@ BOOLEAN PhUiResumeTreeProcess(
     {
         result = PhShowConfirmMessage(
             WindowHandle,
-            L"resume",
-            PhConcatStringRefZ(&Process->ProcessName->sr, L" and its descendants")->Buffer,
-            L"Resuming a process tree will cause the process and its descendants to be resumed.",
+            PH_UI_TEXT(L"resume"),
+            PhaFormatString(PhTranslate(L"%s (process tree)"), Process->ProcessName->Buffer)->Buffer,
+            PH_UI_TEXT(L"Resuming a process tree will cause the process and its descendants to be resumed."),
             FALSE
             );
     }
@@ -3431,7 +3388,7 @@ BOOLEAN PhUiDebugProcess(
         }
         if (windbgPreviewPath = PhFindDebuggerPath(L"windbgx.exe"))
         {
-            windbgPreviewButtonText = PhFormatString(L"\U0001FA9F WinDbg (Preview)\n%s", windbgPreviewPath->Buffer);
+            windbgPreviewButtonText = PhFormatString(PhTranslate(L"\U0001FA9F WinDbg (Preview)\n%s"), windbgPreviewPath->Buffer);
             buttons[buttonCount++] = (TASKDIALOG_BUTTON){ 102, windbgPreviewButtonText->Buffer };
         }
         //if (vs2026Path = PhFindVisualStudioDebugger(SREF(L"[18.0,19.0)")))
@@ -3453,7 +3410,7 @@ BOOLEAN PhUiDebugProcess(
         if (registryDebuggerPath)
         {
             registryButtonText = PhFormatString(
-                L"\U00002699 (System Default)\n%s",
+                PhTranslate(L"\U00002699 (System Default)\n%s"),
                 registryDebuggerPath->Buffer
                 );
             buttons[buttonCount++] = (TASKDIALOG_BUTTON){ 106, registryButtonText->Buffer };
@@ -3466,8 +3423,8 @@ BOOLEAN PhUiDebugProcess(
         config.hMainIcon = PhGetApplicationIcon(FALSE, PhGetWindowDpi(WindowHandle));
         config.dwCommonButtons = TDCBF_CANCEL_BUTTON;
         config.pszWindowTitle = PhApplicationName;
-        config.pszMainInstruction = L"Select a system debugger to use for this process:";
-        config.pszContent = L"You can choose from the installed debugging tools below.";
+        config.pszMainInstruction = PhTranslate(L"Select a system debugger to use for this process:");
+        config.pszContent = PhTranslate(L"You can choose from the installed debugging tools below.");
         config.cButtons = buttonCount;
         config.pButtons = buttons;
 
@@ -3712,7 +3669,7 @@ BOOLEAN PhUiSetActivityModeration(
     config.dwFlags = TDF_USE_HICON_MAIN | TDF_ALLOW_DIALOG_CANCELLATION | TDF_CAN_BE_MINIMIZED | TDF_POSITION_RELATIVE_TO_WINDOW;
     config.hMainIcon = PhGetApplicationIcon(FALSE, PhGetWindowDpi(WindowHandle));
     config.pszWindowTitle = PhApplicationName;
-    config.pszMainInstruction = L"Select the process activity moderation throttling state.";
+    config.pszMainInstruction = PhTranslate(L"Select the process activity moderation throttling state.");
     config.nDefaultButton = IDCANCEL;
     config.pRadioButtons = TaskDialogRadioButtonArray;
     config.cRadioButtons = RTL_NUMBER_OF(TaskDialogRadioButtonArray);
@@ -4033,7 +3990,7 @@ BOOLEAN PhUiSetExecutionRequiredProcess(
         if (!PhShowConfirmMessage(
             WindowHandle,
             L"change the execution required state",
-            PhaConcatStrings2(L"of ", Process->ProcessName->Buffer)->Buffer,
+            Process->ProcessName->Buffer,
             L"The process continues to run instead of being suspended or terminated by process lifetime management (PLM).",
             FALSE
             ))
@@ -4248,7 +4205,10 @@ BOOLEAN PhUiSetIoPriorityProcesses(
             // The operation may have failed due to the lack of SeIncreaseBasePriorityPrivilege.
             if (!cancelled && PhpShowErrorAndConnectToPhSvc(
                 WindowHandle,
-                PhaConcatStrings2(L"Unable to set the I/O priority of ", Processes[i]->ProcessName->Buffer)->Buffer,
+                PhaFormatString(
+                    PhTranslate(L"Unable to set the I/O priority of %s"),
+                    Processes[i]->ProcessName->Buffer
+                    )->Buffer,
                 status,
                 &connected,
                 &cancelled
@@ -4381,7 +4341,10 @@ BOOLEAN PhUiSetPriorityClassProcesses(
             // The operation may have failed due to the lack of SeIncreaseBasePriorityPrivilege.
             if (!cancelled && PhpShowErrorAndConnectToPhSvc(
                 WindowHandle,
-                PhaConcatStrings2(L"Unable to set the priority class of ", Processes[i]->ProcessName->Buffer)->Buffer,
+                PhaFormatString(
+                    PhTranslate(L"Unable to set the priority class of %s"),
+                    Processes[i]->ProcessName->Buffer
+                    )->Buffer,
                 status,
                 &connected,
                 &cancelled
@@ -4582,36 +4545,43 @@ VOID PhShowActionProgressDialogStatusPage(
 #pragma endregion
 
 /**
- * Internal function to initialize text for the service progress dialog.
- *
- * \param Context A pointer to the service progress dialog context.
- * \param Verb A pointer to a string that receives the lowercase verb.
- * \param VerbCaps A pointer to a string that receives the capitalized verb.
- * \param Action A pointer to a string that receives the action text.
- * \param Object A pointer to a string that receives the object text.
+ * Helpers for preparing localized Action and Target text in the progress dialog.
  */
-VOID PhpShowActionProgressInitializeText(
-    _In_ PPH_UI_ACTION_PROGRESS_DIALOG Context,
-    _Out_ PPH_STRING* Verb,
-    _Out_ PPH_STRING* VerbCaps,
-    _Out_ PPH_STRING* Action,
-    _Out_ PCWSTR* Object
+static PCWSTR PhpGetActionProgressTarget(
+    _In_ PPH_UI_ACTION_PROGRESS_DIALOG Context
     )
 {
     if (Context->ItemList->Count == 1)
-        *Object = Context->Vtable->ObjectSingular;
-    else
-        *Object = Context->Vtable->ObjectPlural;
+        return PhTranslate(Context->Vtable->ObjectSingular);
 
-    // Make sure the verb is all lowercase.
-    *Verb = PhaLowerString(PhaCreateString(Context->Verb));
+    return PhTranslate(Context->Vtable->ObjectPlural);
+}
 
-    // "terminate" -> "Terminate"
-    *VerbCaps = PhaDuplicateString(*Verb);
-    if (!PhIsNullOrEmptyString(*VerbCaps)) (*VerbCaps)->Buffer[0] = PhUpcaseUnicodeChar((*VerbCaps)->Buffer[0]);
+static PPH_STRING PhpCreateActionProgressVerbButtonText(
+    _In_ PPH_UI_ACTION_PROGRESS_DIALOG Context
+    )
+{
+    PPH_STRING verbCaps = PhCreateString(PhTranslate(Context->Verb));
 
-    // "terminate", "the process" -> "terminate the process"
-    *Action = PhaConcatStrings(3, (*Verb)->Buffer, L" ", *Object);
+    // Capitalize the English button label without changing translated verb text.
+    if (PhEqualStringZ(PhGetUILanguage(), L"en", FALSE) && !PhIsNullOrEmptyString(verbCaps))
+        verbCaps->Buffer[0] = PhUpcaseUnicodeChar(verbCaps->Buffer[0]);
+
+    return verbCaps;
+}
+
+static PPH_STRING PhpFormatActionProgressDetails(
+    _In_ PPH_UI_ACTION_PROGRESS_DIALOG Context,
+    _In_ PCWSTR Object
+    )
+{
+    return PhFormatString(
+        L"%s: %s\r\n%s: %s",
+        PhTranslate(L"Action"),
+        PhTranslate(Context->Verb),
+        PhTranslate(L"Target"),
+        Object
+        );
 }
 
 /**
@@ -4673,17 +4643,18 @@ VOID PhUiNavigateActionErrorDialogPage(
     _In_opt_ PPH_STRING MainContent
     )
 {
-    static CONST TASKDIALOG_BUTTON buttons[2] =
-    {
-        { IDRETRY, L"Retry" },
-        { IDNO, L"Close" }
-    };
-    static CONST TASKDIALOG_BUTTON buttonsElevation[2] =
-    {
-        { IDYES, L"Continue" },
-        { IDNO, L"Cancel" },
-    };
+    TASKDIALOG_BUTTON buttons[2];
+    TASKDIALOG_BUTTON buttonsElevation[2];
     TASKDIALOGCONFIG config;
+
+    buttons[0].nButtonID = IDRETRY;
+    buttons[0].pszButtonText = PhTranslate(L"Retry");
+    buttons[1].nButtonID = IDNO;
+    buttons[1].pszButtonText = PhTranslate(L"Close");
+    buttonsElevation[0].nButtonID = IDYES;
+    buttonsElevation[0].pszButtonText = PhTranslate(L"Continue");
+    buttonsElevation[1].nButtonID = IDNO;
+    buttonsElevation[1].pszButtonText = PhTranslate(L"Cancel");
 
     memset(&config, 0, sizeof(TASKDIALOGCONFIG));
     config.cbSize = sizeof(TASKDIALOGCONFIG);
@@ -4791,7 +4762,7 @@ static VOID PhpAppendActionProgressResultText(
 
     if (NT_SUCCESS(Result->Status))
     {
-        PhAppendStringBuilder2(StringBuilder, L"Completed");
+        PhAppendStringBuilder2(StringBuilder, PhTranslate(L"Completed"));
     }
     else
     {
@@ -4935,16 +4906,25 @@ NTSTATUS PhpUiActionPendingStartCallback(
         if (InterlockedCompareExchange(&Context->RequireElevation, FALSE, FALSE))
         {
             PhAppendStringBuilder2(&stringBuilder, L"\r\n\r\n");
-            PhAppendStringBuilder2(&stringBuilder, L"You will need to provide administrator permission. "
-                L"Click Continue to complete this operation.");
+            PhAppendStringBuilder2(&stringBuilder, PhTranslate(L"You will need to provide administrator permission. Click Continue to complete this operation."));
         }
 
         {
             PPH_STRING message;
             PPH_STRING content;
+            PPH_STRING resultContent;
 
-            message = PhFormatString(L"Unable to %s one or more %s:", Context->Verb, Context->Vtable->ObjectCollection);
-            content = PhFinalStringBuilderString(&stringBuilder);
+            message = PhCreateString(PhTranslate(L"One or more selected items could not be processed."));
+            resultContent = PhFinalStringBuilderString(&stringBuilder);
+            content = PhFormatString(
+                L"%s: %s\r\n%s: %s\r\n\r\n%s",
+                PhTranslate(L"Action"),
+                PhTranslate(Context->Verb),
+                PhTranslate(L"Target"),
+                PhTranslate(Context->Vtable->ObjectPlural),
+                resultContent->Buffer
+                );
+            PhDereferenceObject(resultContent);
 
             {
                 PPH_STRING oldMessage = InterlockedExchangePointer(&Context->StatusMessage, message);
@@ -5024,12 +5004,11 @@ VOID PhShowActionProgressDialogStatusPage(
     )
 {
     TASKDIALOGCONFIG config;
-    PPH_STRING verb;
-    PPH_STRING verbCaps;
-    PPH_STRING action;
+    PPH_STRING content;
     PCWSTR object;
 
-    PhpShowActionProgressInitializeText(Context, &verb, &verbCaps, &action, &object);
+    object = PhpGetActionProgressTarget(Context);
+    content = PhpFormatActionProgressDetails(Context, object);
 
     memset(&config, 0, sizeof(TASKDIALOGCONFIG));
     config.cbSize = sizeof(TASKDIALOGCONFIG);
@@ -5039,10 +5018,12 @@ VOID PhShowActionProgressDialogStatusPage(
     config.dwCommonButtons = TDCBF_CANCEL_BUTTON;
     config.lpCallbackData = (LONG_PTR)Context;
     config.pfCallback = PhpUiActionProgressDialogCallbackProc;
-    config.pszMainInstruction = PhaConcatStrings(5, L"Attempting to ", PhGetString(verb), L" ", object, L"...")->Buffer;
+    config.pszMainInstruction = PhTranslate(L"Action in progress");
+    config.pszContent = content->Buffer;
     config.cxWidth = 200;
 
     PhTaskDialogNavigatePage(Context->WindowHandle, &config);
+    PhDereferenceObject(content);
 }
 
 /**
@@ -5094,12 +5075,20 @@ VOID PhShowActionProgressDialogConfirmMessage(
 {
     TASKDIALOGCONFIG config;
     TASKDIALOG_BUTTON buttons[2];
-    PPH_STRING verb;
     PPH_STRING verbCaps;
-    PPH_STRING action;
+    PPH_STRING content;
     PCWSTR object;
 
-    PhpShowActionProgressInitializeText(Context, &verb, &verbCaps, &action, &object);
+    object = PhpGetActionProgressTarget(Context);
+    verbCaps = PhpCreateActionProgressVerbButtonText(Context);
+    content = PhpFormatActionProgressDetails(Context, object);
+
+    if (Context->Message)
+    {
+        PPH_STRING warning = PhConcatStrings(3, content->Buffer, L"\r\n\r\n", PhTranslate(Context->Message));
+        PhDereferenceObject(content);
+        content = warning;
+    }
 
     memset(&config, 0, sizeof(TASKDIALOGCONFIG));
     config.cbSize = sizeof(TASKDIALOGCONFIG);
@@ -5108,13 +5097,13 @@ VOID PhShowActionProgressDialogConfirmMessage(
     config.lpCallbackData = (LONG_PTR)Context;
     config.pfCallback = PhpUiActionConfirmDialogCallbackProc;
     config.pszMainIcon = Context->Warning ? TD_WARNING_ICON : TD_INFORMATION_ICON;
-    config.pszMainInstruction = PhaConcatStrings(3, L"Do you want to ", action->Buffer, L"?")->Buffer;
-    if (Context->Message) config.pszContent = PhaConcatStrings2(Context->Message, L" Are you sure you want to continue?")->Buffer;
+    config.pszMainInstruction = PhTranslate(L"Do you want to continue?");
+    config.pszContent = content->Buffer;
 
     buttons[0].nButtonID = IDYES;
     buttons[0].pszButtonText = verbCaps->Buffer;
     buttons[1].nButtonID = IDNO;
-    buttons[1].pszButtonText = L"Cancel";
+    buttons[1].pszButtonText = PhTranslate(L"Cancel");
 
     config.cButtons = 2;
     config.pButtons = buttons;
@@ -5122,6 +5111,8 @@ VOID PhShowActionProgressDialogConfirmMessage(
     config.cxWidth = 200;
 
     PhTaskDialogNavigatePage(Context->WindowHandle, &config);
+    PhDereferenceObject(content);
+    PhDereferenceObject(verbCaps);
 }
 
 /**
@@ -5271,7 +5262,7 @@ NTSTATUS PhShowActionProgressDialogThread(
     config.dwFlags = TDF_ALLOW_DIALOG_CANCELLATION | TDF_CAN_BE_MINIMIZED;
     config.pfCallback = PhpUiActionInitializeDialogCallbackProc;
     config.lpCallbackData = (LONG_PTR)Context;
-    config.pszContent = L"Initializing...";
+    config.pszContent = PhTranslate(L"Initializing...");
     config.cxWidth = 200;
 
     PhShowTaskDialog(&config, NULL, NULL, NULL);
@@ -5380,9 +5371,9 @@ static CONST PH_UI_ACTION_PROGRESS_VTABLE PhServiceActionVtable =
 {
     PhpServiceActionElevatedCallback,
     PhpServiceActionFormatName,
-    L"the selected service",
-    L"the selected services",
-    L"services"
+    PH_UI_TEXT(L"the selected service"),
+    PH_UI_TEXT(L"the selected services"),
+    PH_UI_TEXT(L"services")
 };
 
 VOID PhShowServiceProgressDialog(
@@ -5433,10 +5424,14 @@ static VOID NTAPI PhpProcessActionFormatName(
     }
     else
     {
+        PCWSTR processName = PhIsNullOrEmptyString(processItem->ProcessName) ?
+            PhTranslate(L"Unknown process") :
+            processItem->ProcessName->Buffer;
+
         PhAppendFormatStringBuilder(
             StringBuilder,
-            L"%s (PID %lu)",
-            PhGetStringOrDefault(processItem->ProcessName, L"Unknown process"),
+            PhTranslate(L"%s (PID %lu)"),
+            processName,
             HandleToUlong(processItem->ProcessId)
             );
     }
@@ -5461,9 +5456,9 @@ static CONST PH_UI_ACTION_PROGRESS_VTABLE PhProcessActionVtable =
 {
     PhpProcessActionElevatedCallback,
     PhpProcessActionFormatName,
-    L"the selected process",
-    L"the selected processes",
-    L"processes"
+    PH_UI_TEXT(L"the selected process"),
+    PH_UI_TEXT(L"the selected processes"),
+    PH_UI_TEXT(L"processes")
 };
 
 /**
@@ -5539,11 +5534,11 @@ static BOOLEAN PhpShowContinueMessageServices(
 
         if (NumberOfServices == 1)
         {
-            object = L"the selected service";
+            object = PhTranslate(L"the selected service");
         }
         else
         {
-            object = L"the selected services";
+            object = PhTranslate(L"the selected services");
         }
 
         return PhShowConfirmMessage(
@@ -5581,10 +5576,10 @@ static BOOLEAN PhpShowErrorService(
     return PhShowContinueStatus(
         WindowHandle,
         PhaFormatString(
-        L"Unable to %s %s.",
-        Verb,
-        Service->Name->Buffer
-        )->Buffer,
+            PhTranslate(L"Unable to %s %s."),
+            PhTranslate(Verb),
+            Service->Name->Buffer
+            )->Buffer,
         Status,
         Win32Result
         );
@@ -5635,8 +5630,8 @@ BOOLEAN PhUiStartServices(
     {
         PhShowServiceProgressDialog(
             WindowHandle,
-            L"start",
-            L"Starting a service might prevent the system from functioning properly.",
+            PH_UI_TEXT(L"start"),
+            PH_UI_TEXT(L"Starting a service might prevent the system from functioning properly."),
             FALSE,
             Services,
             NumberOfServices,
@@ -5844,8 +5839,8 @@ BOOLEAN PhUiContinueServices(
     {
         PhShowServiceProgressDialog(
             WindowHandle,
-            L"continue",
-            L"Continuing a service might prevent the system from functioning properly.",
+            PH_UI_TEXT(L"continue"),
+            PH_UI_TEXT(L"Continuing a service might prevent the system from functioning properly."),
             FALSE,
             Services,
             NumberOfServices,
@@ -6076,8 +6071,8 @@ BOOLEAN PhUiPauseServices(
     {
         PhShowServiceProgressDialog(
             WindowHandle,
-            L"pause",
-            L"Pausing a service might prevent the system from functioning properly.",
+            PH_UI_TEXT(L"pause"),
+            PH_UI_TEXT(L"Pausing a service might prevent the system from functioning properly."),
             FALSE,
             Services,
             NumberOfServices,
@@ -6308,8 +6303,8 @@ BOOLEAN PhUiStopServices(
     {
         PhShowServiceProgressDialog(
             WindowHandle,
-            L"stop",
-            L"Stopping a service might prevent the system from functioning properly.",
+            PH_UI_TEXT(L"stop"),
+            PH_UI_TEXT(L"Stopping a service might prevent the system from functioning properly."),
             FALSE,
             Services,
             NumberOfServices,
@@ -6636,8 +6631,8 @@ BOOLEAN PhUiRestartServices(
     {
         PhShowServiceProgressDialog(
             WindowHandle,
-            L"restart",
-            L"Restarting a service might prevent the system from functioning properly.",
+            PH_UI_TEXT(L"restart"),
+            PH_UI_TEXT(L"Restarting a service might prevent the system from functioning properly."),
             FALSE,
             Services,
             NumberOfServices,

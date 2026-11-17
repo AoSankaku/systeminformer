@@ -31,7 +31,6 @@
 #include <proctree.h>
 #include <secedit.h>
 
-static CONST PH_STRINGREF EmptyHandlesText = PH_STRINGREF_INIT(L"There are no handles to display.");
 
 _Function_class_(PH_CALLBACK_FUNCTION)
 static VOID NTAPI HandleAddedHandler(
@@ -960,12 +959,14 @@ INT_PTR CALLBACK PhpProcessHandlesDlgProc(
 
                 if (NT_SUCCESS(status))
                 {
-                    TreeNew_SetEmptyText(handlesContext->TreeNewHandle, &EmptyHandlesText, 0);
+                    PH_STRINGREF emptyText;
+                    PhInitializeStringRef(&emptyText, PhTranslate(L"There are no handles to display."));
+                    TreeNew_SetEmptyText(handlesContext->TreeNewHandle, &emptyText, 0);
                 }
                 else
                 {
                     message = PhGetStatusMessage(status, 0);
-                    PhMoveReference(&handlesContext->ErrorMessage, PhFormatString(L"Unable to query handle information:\n%s", PhGetStringOrDefault(message, L"Unknown error.")));
+                    PhMoveReference(&handlesContext->ErrorMessage, PhFormatString(PhTranslate(L"Unable to query handle information:\n%s"), PhGetStringOrDefault(message, L"Unknown error.")));
                     PhClearReference(&message);
                     TreeNew_SetEmptyText(handlesContext->TreeNewHandle, &handlesContext->ErrorMessage->sr, 0);
                 }

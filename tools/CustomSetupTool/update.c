@@ -30,7 +30,7 @@ NTSTATUS CALLBACK SetupUpdateBuild(
     context->LastStatus = STATUS_SUCCESS; // clear any error from a previous attempt (Retry)
 
 #if !defined(PH_BUILD_API)
-    SetupSetProgressText(context, L"Downloading update...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Downloading update..."), NULL);
 
     if (!NT_SUCCESS(status = SetupDownloadBuildZip(context)))
     {
@@ -44,7 +44,7 @@ NTSTATUS CALLBACK SetupUpdateBuild(
     //
 
     SetupSetProgressMarquee(context, TRUE);
-    SetupSetProgressText(context, L"Preparing the update directory...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Preparing the update directory..."), NULL);
 
     if (!NT_SUCCESS(status = PhCreateDirectoryWin32(&context->SetupInstallPath->sr)))
     {
@@ -71,7 +71,7 @@ NTSTATUS CALLBACK SetupUpdateBuild(
     // Stop the application.
     //
 
-    SetupSetProgressText(context, L"Stopping System Informer...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Stopping System Informer..."), NULL);
 
     if (!NT_SUCCESS(status = SetupShutdownApplication(context)))
     {
@@ -83,7 +83,7 @@ NTSTATUS CALLBACK SetupUpdateBuild(
     // Stop the kernel driver.
     //
 
-    SetupSetProgressText(context, L"Stopping the kernel driver...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Stopping the kernel driver..."), NULL);
 
     if (!NT_SUCCESS(status = SetupUninstallDriver(context)))
     {
@@ -95,7 +95,7 @@ NTSTATUS CALLBACK SetupUpdateBuild(
     // Create the uninstaller.
     //
 
-    SetupSetProgressText(context, L"Updating the uninstaller...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Updating the uninstaller..."), NULL);
 
     if (!NT_SUCCESS(status = SetupCreateUninstallFile(context)))
     {
@@ -107,7 +107,7 @@ NTSTATUS CALLBACK SetupUpdateBuild(
     // Extract the updated files.
     //
 
-    SetupSetProgressText(context, L"Extracting updated files...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Extracting updated files..."), NULL);
 
     //
     // Keep the backups until the whole update succeeded so a later failure can still roll back.
@@ -129,21 +129,21 @@ NTSTATUS CALLBACK SetupUpdateBuild(
     // Upgrade the settings file.
     //
 
-    SetupSetProgressText(context, L"Updating settings...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Updating settings..."), NULL);
     SetupUpgradeSettingsFile();
 
     //
     // Convert the settings file.
     //
 
-    SetupSetProgressText(context, L"Converting settings...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Converting settings..."), NULL);
     SetupConvertSettingsFile();
 
     //
     // Create the ARP uninstall config.
     //
 
-    SetupSetProgressText(context, L"Updating uninstall registration...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Updating uninstall registration..."), NULL);
     if (!NT_SUCCESS(status = SetupCreateUninstallKey(Context)))
     {
         context->LastStatus = status;
@@ -156,14 +156,14 @@ NTSTATUS CALLBACK SetupUpdateBuild(
     // Create Windows Error Reporting config.
     //
 
-    SetupSetProgressText(context, L"Updating LocalDumps configuration...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Updating LocalDumps configuration..."), NULL);
     SetupCreateLocalDumpsKey();
 
     //
     // Create the application path config.
     //
 
-    SetupSetProgressText(context, L"Updating Windows integration...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Updating Windows integration..."), NULL);
     SetupCreateWindowsOptions(Context);
 
     //
@@ -173,6 +173,15 @@ NTSTATUS CALLBACK SetupUpdateBuild(
     // longer the installed one.
 
     SetupRepairAutoRunEntry(Context);
+
+    // An automatic update retains the installation default. Only an explicit
+    // installer choice replaces it, after all fallible update steps succeeded.
+    if (context->SetupLanguageExplicit &&
+        !PhSaveInstallUILanguage(PhGetString(context->SetupInstallPath), context->SetupLanguage))
+    {
+        context->LastStatus = STATUS_UNSUCCESSFUL;
+        goto CleanupExit;
+    }
 
     //
     // The update succeeded: remove the backups, then the lock (last).
@@ -185,7 +194,7 @@ NTSTATUS CALLBACK SetupUpdateBuild(
     // Show the update success page.
     //
 
-    SetupSetProgressText(context, L"Update complete.", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Update complete."), NULL);
     SetupSetProgressValue(context, 100);
     context->SetupProgressActive = FALSE;
     SetupDeleteBuildZip(context);
@@ -203,7 +212,7 @@ CleanupExit:
     if (lockCreated)
         SetupDeleteUpdateLock(context);
 
-    SetupSetProgressText(context, L"Update failed.", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Update failed."), NULL);
     context->SetupProgressActive = FALSE;
     SetupDeleteBuildZip(context);
     PostMessage(context->DialogHandle, SETUP_SHOWUPDATEERROR, 0, 0);
@@ -357,15 +366,17 @@ VOID ShowUpdatePageDialog(
     memset(&config, 0, sizeof(TASKDIALOGCONFIG));
     config.cbSize = sizeof(TASKDIALOGCONFIG);
     config.dwFlags = TDF_USE_HICON_MAIN | TDF_ALLOW_DIALOG_CANCELLATION | TDF_CAN_BE_MINIMIZED | TDF_SHOW_MARQUEE_PROGRESS_BAR;
+    if (SetupIsLanguageRightToLeft())
+        config.dwFlags |= TDF_RTL_LAYOUT;
     config.dwCommonButtons = TDCBF_CANCEL_BUTTON;
     config.hMainIcon = Context->IconLargeHandle;
     config.pfCallback = SetupUpdatingTaskDialogCallbackProc;
     config.lpCallbackData = (LONG_PTR)Context;
 
     config.cxWidth = 200;
-    config.pszWindowTitle = PhApplicationName;
+    config.pszWindowTitle = PhTranslate(L"System Informer Setup");
     config.pszMainInstruction = PhaFormatString(
-        L"Updating to version %lu.%lu.%lu.%lu...",
+        PhTranslate(L"Updating to version %lu.%lu.%lu.%lu..."),
         PHAPP_VERSION_MAJOR,
         PHAPP_VERSION_MINOR,
         PHAPP_VERSION_BUILD,
@@ -390,15 +401,17 @@ VOID ShowUpdateCompletedPageDialog(
     memset(&config, 0, sizeof(TASKDIALOGCONFIG));
     config.cbSize = sizeof(TASKDIALOGCONFIG);
     config.dwFlags = TDF_USE_HICON_MAIN | TDF_ALLOW_DIALOG_CANCELLATION | TDF_CAN_BE_MINIMIZED;
+    if (SetupIsLanguageRightToLeft())
+        config.dwFlags |= TDF_RTL_LAYOUT;
     config.dwCommonButtons = TDCBF_CLOSE_BUTTON;
     config.hMainIcon = Context->IconLargeHandle;
     config.pfCallback = SetupCompletedTaskDialogCallbackProc;
     config.lpCallbackData = (LONG_PTR)Context;
 
     config.cxWidth = 200;
-    config.pszWindowTitle = PhApplicationName;
-    config.pszMainInstruction = L"Update complete.";
-    config.pszContent = L"Select Close to exit.";
+    config.pszWindowTitle = PhTranslate(L"System Informer Setup");
+    config.pszMainInstruction = PhTranslate(L"Update complete.");
+    config.pszContent = PhTranslate(L"Select Close to exit.");
 
     PhTaskDialogNavigatePage(Context->DialogHandle, &config);
 }
@@ -412,16 +425,18 @@ VOID ShowUpdateErrorPageDialog(
     _In_ PPH_SETUP_CONTEXT Context
     )
 {
-    static TASKDIALOG_BUTTON TaskDialogButtonArray[] =
+    TASKDIALOG_BUTTON TaskDialogButtonArray[] =
     {
-        { IDYES, L"Retry" },
-        { IDCLOSE, L"Close" },
+        { IDYES, PhTranslate(L"Retry") },
+        { IDCLOSE, PhTranslate(L"Close") },
     };
     TASKDIALOGCONFIG config;
 
     memset(&config, 0, sizeof(TASKDIALOGCONFIG));
     config.cbSize = sizeof(TASKDIALOGCONFIG);
     config.dwFlags = TDF_USE_HICON_MAIN | TDF_ALLOW_DIALOG_CANCELLATION | TDF_CAN_BE_MINIMIZED;
+    if (SetupIsLanguageRightToLeft())
+        config.dwFlags |= TDF_RTL_LAYOUT;
     //config.dwCommonButtons = TDCBF_CLOSE_BUTTON;
     config.hMainIcon = Context->IconLargeHandle;
     config.pfCallback = SetupErrorTaskDialogCallbackProc;
@@ -429,8 +444,8 @@ VOID ShowUpdateErrorPageDialog(
     config.pButtons = TaskDialogButtonArray;
     config.cButtons = ARRAYSIZE(TaskDialogButtonArray);
     config.cxWidth = 200;
-    config.pszWindowTitle = PhApplicationName;
-    config.pszMainInstruction = L"Error updating to the latest version.";
+    config.pszWindowTitle = PhTranslate(L"System Informer Setup");
+    config.pszMainInstruction = PhTranslate(L"Error updating to the latest version.");
 
     if (Context->LastStatus)
     {

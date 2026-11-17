@@ -1,0 +1,5633 @@
+{
+  "\n\nRevoke grants on the Agents options page, or disconnecting the agent, undoes it.": {
+    "ja": "\n\nエージェントのオプションページで許可を取り消すか、エージェントの接続を切断すると、元に戻ります。"
+  },
+  "\nBroker: %s (verified)": {
+    "ja": "\nブローカー: %s (検証済み)"
+  },
+  "\nClient: a console": {
+    "ja": "\nクライアント: コンソール"
+  },
+  "\nClient: not verified": {
+    "ja": "\nクライアント: 未検証"
+  },
+  "\nLimit: ": {
+    "ja": "\n上限: "
+  },
+  "\nObject: ": {
+    "ja": "\nオブジェクト: "
+  },
+  "\nSequence: %I64u": {
+    "ja": "\nシーケンス: %I64u"
+  },
+  "\nSigner: Trusted (": {
+    "ja": "\n署名者: 信頼済み ("
+  },
+  "\nSigner: not trusted": {
+    "ja": "\n署名者: 信頼されていません"
+  },
+  "\nSigner: not verified": {
+    "ja": "\n署名者: 未検証"
+  },
+  "\nStart type: %s": {
+    "ja": "\nスタートアップの種類: %s"
+  },
+  "\nState: %s": {
+    "ja": "\n状態: %s"
+  },
+  "\nTotal: ": {
+    "ja": "\n合計: "
+  },
+  " (Antimalware)": {
+    "ja": " (マルウェア対策)"
+  },
+  " (Arg0: 0x": {
+    "ja": " (Arg0: 0x"
+  },
+  " (Authenticode)": {
+    "ja": " (Authenticode)"
+  },
+  " (Sequence number: ": {
+    "ja": " (シーケンス番号: "
+  },
+  " (unverified)": {
+    "ja": " (未検証)"
+  },
+  " (unverified) launched via ": {
+    "ja": " (未検証) 起動元: "
+  },
+  " Referenced handle": {
+    "ja": " 参照ハンドル"
+  },
+  " String": {
+    "ja": " 文字列"
+  },
+  " load": {
+    "ja": " 負荷"
+  },
+  " mA": {
+    "ja": " mA"
+  },
+  " mV": {
+    "ja": " mV"
+  },
+  " mtCO2e": {
+    "ja": " mtCO2e"
+  },
+  " nJ": {
+    "ja": " nJ"
+  },
+  " seconds.": {
+    "ja": " 秒。"
+  },
+  " strings": {
+    "ja": " 文字列"
+  },
+  " uJ": {
+    "ja": " uJ"
+  },
+  "%ls (always absent)": {
+    "ja": "%ls (常に不在)"
+  },
+  "%lu frames, symbols loaded": {
+    "ja": "%lu フレーム、シンボル読み込み済み"
+  },
+  "%s\n\nThis sends the request off this machine to a service on the internet.": {
+    "ja": "%s\n\nこの要求は、このコンピューターからインターネット上のサービスに送信されます。"
+  },
+  "%s\r\n\r\nSelect Close to exit setup.": {
+    "ja": "%s\r\n\r\n［閉じる］を選択してセットアップを終了してください。"
+  },
+  "%s\r\n\r\nThe folder could not be resolved, or it points to the root of a drive.": {
+    "ja": "%s\r\n\r\nフォルダーを解決できないか、ドライブのルートを指しています。"
+  },
+  "%s\r\n\r\nThis folder is a link to %s, which is a protected folder.": {
+    "ja": "%s\r\n\r\nこのフォルダーは、保護されたフォルダー %s へのリンクです。"
+  },
+  "%s\r\n\r\nUninstalling System Informer will delete this folder and everything in it, including files that were not installed by setup. Continue?": {
+    "ja": "%s\r\n\r\nSystem Informer をアンインストールすると、セットアップでインストールされていないファイルも含め、このフォルダーとその内容がすべて削除されます。続行しますか？"
+  },
+  "%s\r\n\r\nUninstalling removes the entire install folder. Choose a dedicated folder, for example C:\\Program Files\\SystemInformer.": {
+    "ja": "%s\r\n\r\nアンインストールすると、インストールフォルダー全体が削除されます。C:\\Program Files\\SystemInformer などの専用フォルダーを選択してください。"
+  },
+  "%s\r\n\r\npoints to\r\n\r\n%s\r\n\r\nSystem Informer will be installed into the target folder, and uninstalling will delete the target folder and everything in it. Continue?": {
+    "ja": "%s\r\n\r\nのリンク先:\r\n\r\n%s\r\n\r\nSystem Informer はリンク先のフォルダーにインストールされます。アンインストールすると、リンク先のフォルダーとその内容がすべて削除されます。続行しますか？"
+  },
+  "%s (%lu entries)": {
+    "ja": "%s (%lu 項目)"
+  },
+  "%s (%s ago)": {
+    "ja": "%s (%s 前)"
+  },
+  "%s (%s) (deterministic)": {
+    "ja": "%s (%s) (決定論的)"
+  },
+  "%s (0x%lx) (0x%s) (deterministic)": {
+    "ja": "%s (0x%lx) (0x%s) (決定論的)"
+  },
+  "%s (Delay)": {
+    "ja": "%s (遅延)"
+  },
+  "%s (Forwarded)": {
+    "ja": "%s (転送済み)"
+  },
+  "%s (deterministic)": {
+    "ja": "%s (決定論的)"
+  },
+  "%s (incorrect, %s) (overlay, %s - %s)": {
+    "ja": "%s (不正、%s) (オーバーレイ、%s - %s)"
+  },
+  "%s [Alias: %s]": {
+    "ja": "%s [別名: %s]"
+  },
+  "%s [sequence %I64u, %s]": {
+    "ja": "%s [シーケンス %I64u、%s]"
+  },
+  "%s ago (%s)": {
+    "ja": "%s 前 (%s)"
+  },
+  "%s complete.": {
+    "ja": "%s が完了しました。"
+  },
+  "%s of %s (%I64u%%)": {
+    "ja": "%s / %s (%I64u%%)"
+  },
+  "%s referred the request to %s\n": {
+    "ja": "%s は要求を %s に転送しました\n"
+  },
+  "%s strings found...": {
+    "ja": "%s 個の文字列が見つかりました..."
+  },
+  "%u epilogues, %u bytes, %u branches (%u byte elems)": {
+    "ja": "%u エピローグ、%u バイト、%u 分岐 (%u バイトの要素)"
+  },
+  "%u h %u m %u s ago": {
+    "ja": "%u 時間 %u 分 %u 秒前"
+  },
+  "%u h %u m ago": {
+    "ja": "%u 時間 %u 分前"
+  },
+  "%u h %u s ago": {
+    "ja": "%u 時間 %u 秒前"
+  },
+  "%u h ago": {
+    "ja": "%u 時間前"
+  },
+  "%u m %u s ago": {
+    "ja": "%u 分 %u 秒前"
+  },
+  "%u m ago": {
+    "ja": "%u 分前"
+  },
+  "%u s ago": {
+    "ja": "%u 秒前"
+  },
+  "%u zombie process(es), %u terminated process(es).": {
+    "ja": "ゾンビプロセス: %u、終了したプロセス: %u。"
+  },
+  "&About": {
+    "ja": "バージョン情報(&A)"
+  },
+  "&Above normal": {
+    "ja": "通常以上(&A)"
+  },
+  "&Always on top": {
+    "ja": "常に最前面に表示(&A)"
+  },
+  "&Arrived devices": {
+    "ja": "接続されたデバイス(&A)"
+  },
+  "&Below normal": {
+    "ja": "通常以下(&B)"
+  },
+  "&Below normal (2s)": {
+    "ja": "通常以下 (2s)(&B)"
+  },
+  "&Boost": {
+    "ja": "ブースト(&B)"
+  },
+  "&Collapse all": {
+    "ja": "すべて折りたたむ(&C)"
+  },
+  "&Combine memory pages": {
+    "ja": "メモリページを結合(&C)"
+  },
+  "&Computer": {
+    "ja": "コンピューター(&C)"
+  },
+  "&Connect": {
+    "ja": "接続(&C)"
+  },
+  "&Critical": {
+    "ja": "クリティカル(&C)"
+  },
+  "&Deleted services": {
+    "ja": "削除されたサービス(&D)"
+  },
+  "&Detach from debugger": {
+    "ja": "デバッガーからデタッチ(&D)"
+  },
+  "&Disable": {
+    "ja": "無効化(&D)"
+  },
+  "&Disable all": {
+    "ja": "すべて無効化(&D)"
+  },
+  "&Disconnect": {
+    "ja": "切断(&D)"
+  },
+  "&Edit columns…": {
+    "ja": "列の編集…(&E)"
+  },
+  "&Empty": {
+    "ja": "空にする(&E)"
+  },
+  "&Empty working set...": {
+    "ja": "ワーキングセットを空にする...(&E)"
+  },
+  "&Enable": {
+    "ja": "有効化(&E)"
+  },
+  "&Enable all": {
+    "ja": "すべて有効化(&E)"
+  },
+  "&Expand all": {
+    "ja": "すべて展開(&E)"
+  },
+  "&Fast (0.5s)": {
+    "ja": "高速 (0.5s)(&F)"
+  },
+  "&Free": {
+    "ja": "解放(&F)"
+  },
+  "&Freeze": {
+    "ja": "凍結(&F)"
+  },
+  "&Group processes by application": {
+    "ja": "アプリケーション別にプロセスをグループ化(&G)"
+  },
+  "&Group services by": {
+    "ja": "サービスのグループ化(&G)"
+  },
+  "&Hibernate": {
+    "ja": "休止状態(&H)"
+  },
+  "&Hide processes from other users": {
+    "ja": "他のユーザーのプロセスを非表示(&H)"
+  },
+  "&Hide waiting connections": {
+    "ja": "待機中の接続を非表示(&H)"
+  },
+  "&I/O priority": {
+    "ja": "I/O 優先度(&I)"
+  },
+  "&Inherit": {
+    "ja": "継承(&I)"
+  },
+  "&Load order group": {
+    "ja": "読み込み順序グループ(&L)"
+  },
+  "&Logoff": {
+    "ja": "ログオフ(&L)"
+  },
+  "&Medium": {
+    "ja": "中(&M)"
+  },
+  "&Miscellaneous": {
+    "ja": "その他(&M)"
+  },
+  "&Modified services": {
+    "ja": "変更されたサービス(&M)"
+  },
+  "&Normal": {
+    "ja": "通常(&N)"
+  },
+  "&Normal (1s)": {
+    "ja": "通常 (1s)(&N)"
+  },
+  "&Normal...": {
+    "ja": "通常...(&N)"
+  },
+  "&One graph per row": {
+    "ja": "1 行に 1 グラフ(&O)"
+  },
+  "&Opacity": {
+    "ja": "不透明度(&O)"
+  },
+  "&Opaque": {
+    "ja": "不透明(&O)"
+  },
+  "&Open file location": {
+    "ja": "ファイルの場所を開く(&O)"
+  },
+  "&Open link\bEnter": {
+    "ja": "リンクを開く(&O)\bEnter"
+  },
+  "&Pagefiles": {
+    "ja": "ページファイル(&P)"
+  },
+  "&Pause": {
+    "ja": "一時停止(&P)"
+  },
+  "&Permissions": {
+    "ja": "アクセス許可(&P)"
+  },
+  "&Ping": {
+    "ja": "Ping(&P)"
+  },
+  "&Priority": {
+    "ja": "優先度(&P)"
+  },
+  "&Priority class": {
+    "ja": "優先度クラス(&P)"
+  },
+  "&Read/Write memory": {
+    "ja": "メモリの読み書き(&R)"
+  },
+  "&Read/Write memory...": {
+    "ja": "メモリの読み書き...(&R)"
+  },
+  "&Registers...": {
+    "ja": "レジスター...(&R)"
+  },
+  "&Removed devices": {
+    "ja": "取り外されたデバイス(&R)"
+  },
+  "&Reset sort": {
+    "ja": "並べ替えをリセット(&R)"
+  },
+  "&Restore": {
+    "ja": "元に戻す(&R)"
+  },
+  "&Run as...": {
+    "ja": "別のユーザーとして実行...(&R)"
+  },
+  "&Show one graph per CPU": {
+    "ja": "CPU ごとにグラフを表示(&S)"
+  },
+  "&Show/Hide System Informer": {
+    "ja": "System Informer の表示/非表示(&S)"
+  },
+  "&Sleep": {
+    "ja": "スリープ(&S)"
+  },
+  "&Slow (5s)": {
+    "ja": "低速 (5s)(&S)"
+  },
+  "&Svchost group": {
+    "ja": "Svchost グループ(&S)"
+  },
+  "&Thaw": {
+    "ja": "凍結解除(&T)"
+  },
+  "&Traceroute": {
+    "ja": "Traceroute(&T)"
+  },
+  "&Tray icons": {
+    "ja": "トレイアイコン(&T)"
+  },
+  "&Two graphs per row": {
+    "ja": "1 行に 2 グラフ(&T)"
+  },
+  "&Unload\bDel": {
+    "ja": "アンロード(&U)\bDel"
+  },
+  "&Very slow (10s)": {
+    "ja": "非常に低速 (10s)(&V)"
+  },
+  "&Whois": {
+    "ja": "Whois(&W)"
+  },
+  "&Window": {
+    "ja": "ウィンドウ(&W)"
+  },
+  "(Not responding) ": {
+    "ja": "(応答なし) "
+  },
+  "(Octet string of ": {
+    "ja": "(オクテット文字列: "
+  },
+  "(Repurposed)": {
+    "ja": "(再利用済み)"
+  },
+  "(unknown)": {
+    "ja": "(不明)"
+  },
+  "(unknown: %lu)": {
+    "ja": "(不明: %lu)"
+  },
+  "(unnamed)": {
+    "ja": "(名前なし)"
+  },
+  ") (Arg0: 0x": {
+    "ja": ") (Arg0: 0x"
+  },
+  ") exited with ": {
+    "ja": ") 終了コード: "
+  },
+  ") exited with 0x": {
+    "ja": ") 終了コード: 0x"
+  },
+  ") started by ": {
+    "ja": ") 起動元: "
+  },
+  ") was created": {
+    "ja": ") が作成されました"
+  },
+  ") was created by ": {
+    "ja": ") の作成元: "
+  },
+  ") was started": {
+    "ja": ") が開始されました"
+  },
+  ") was stopped": {
+    "ja": ") が停止されました"
+  },
+  ") was terminated with status 0x": {
+    "ja": ") 終了ステータス: 0x"
+  },
+  "); exit status ": {
+    "ja": "); 終了ステータス: "
+  },
+  ", ActiveConsoleId: ": {
+    "ja": ", ActiveConsoleId: "
+  },
+  ", Attributes: ": {
+    "ja": ", 属性: "
+  },
+  ", Deepest wake ": {
+    "ja": ", 最深の復帰可能状態: "
+  },
+  ", Dest PID: ": {
+    "ja": ", 宛先 PID: "
+  },
+  ", Dest: ": {
+    "ja": ", 宛先: "
+  },
+  ", Exclusive: ": {
+    "ja": ", 排他: "
+  },
+  ", HostSilo: Yes": {
+    "ja": ", HostSilo: はい"
+  },
+  ", Kernel handle: Yes": {
+    "ja": ", カーネルハンドル: はい"
+  },
+  ", ServerActiveConsoleId: ": {
+    "ja": ", ServerActiveConsoleId: "
+  },
+  ", ServerContainerId: ": {
+    "ja": ", ServerContainerId: "
+  },
+  ", ServerHostSilo: Yes": {
+    "ja": ", ServerHostSilo: はい"
+  },
+  ", ServerServiceSessionId: ": {
+    "ja": ", ServerServiceSessionId: "
+  },
+  ", ServerSiloIdentifier: ": {
+    "ja": ", ServerSiloIdentifier: "
+  },
+  ", ServerSiloName: ": {
+    "ja": ", ServerSiloName: "
+  },
+  ", ServiceSessionId: ": {
+    "ja": ", ServiceSessionId: "
+  },
+  ", ShareMode: ": {
+    "ja": ", 共有モード: "
+  },
+  ", SiloIdentifier: ": {
+    "ja": ", SiloIdentifier: "
+  },
+  "- Process Hacker was renamed System Informer.\n- Process Hacker does not support Windows 10 or 11.\n- Process Hacker will not be updated.\n- Process Hacker will not be uninstalled.\n\nThis update will now install System Informer.\n\nPlease remember to uninstall Process Hacker. Thanks <3": {
+    "ja": "- Process Hacker は System Informer に改名されました。\n- Process Hacker は Windows 10 と 11 をサポートしていません。\n- Process Hacker は今後更新されません。\n- Process Hacker は自動ではアンインストールされません。\n\nこの更新で System Informer がインストールされます。\n\nProcess Hacker を忘れずにアンインストールしてください。ありがとうございます <3"
+  },
+  ".NET assemblies": {
+    "ja": ".NET アセンブリ"
+  },
+  "0x%I32x (incorrect, real 0x%I32x)": {
+    "ja": "0x%I32x (不正、実際の値 0x%I32x)"
+  },
+  "0x0 (real 0x%I32x)": {
+    "ja": "0x0 (実際の値 0x%I32x)"
+  },
+  "1 day": {
+    "ja": "1 日"
+  },
+  ": line ": {
+    "ja": ": 行 "
+  },
+  "; running as %s at %s integrity": {
+    "ja": "; 実行ユーザー: %s、整合性レベル: %s"
+  },
+  "< Hide": {
+    "ja": "< 非表示"
+  },
+  "<a href=\"https://systeminformer.sourceforge.io\">System Informer on SourceForge.net</a>": {
+    "ja": "<a href=\"https://systeminformer.sourceforge.io\">SourceForge.net の System Informer</a>"
+  },
+  "A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.": {
+    "ja": "システムリソースの監視、ソフトウェアのデバッグ、マルウェアの検出に役立つ、無料で高機能な多目的ツールです。"
+  },
+  "A newer build of System Informer is available.": {
+    "ja": "System Informer の新しいビルドが利用可能です。"
+  },
+  "A reboot is required to complete the uninstall.": {
+    "ja": "アンインストールを完了するには再起動が必要です。"
+  },
+  "ACPI Tables": {
+    "ja": "ACPI テーブル"
+  },
+  "About": {
+    "ja": "バージョン情報"
+  },
+  "Above normal": {
+    "ja": "通常以上"
+  },
+  "Acquire": {
+    "ja": "取得"
+  },
+  "Active columns...": {
+    "ja": "表示する列..."
+  },
+  "Active columns:": {
+    "ja": "表示する列:"
+  },
+  "Active time": {
+    "ja": "稼働時間"
+  },
+  "Activity moderation": {
+    "ja": "アクティビティの抑制"
+  },
+  "AddressSection: %lu, Flags: %s%s%s": {
+    "ja": "AddressSection: %lu、フラグ: %s%s%s"
+  },
+  "Advanced": {
+    "ja": "詳細設定"
+  },
+  "Alertable": {
+    "ja": "アラート可能"
+  },
+  "Alias": {
+    "ja": "別名"
+  },
+  "Allocation base": {
+    "ja": "割り当てベースアドレス"
+  },
+  "Allocations (delta)": {
+    "ja": "割り当て回数 (差分)"
+  },
+  "Allocations (total)": {
+    "ja": "割り当て回数 (合計)"
+  },
+  "Allocs delta": {
+    "ja": "割り当て回数の差分"
+  },
+  "Allow only one instance": {
+    "ja": "複数のインスタンスの起動を許可しない"
+  },
+  "Allow sandboxed clients (AppContainer or low integrity)": {
+    "ja": "サンドボックス内のクライアントを許可 (AppContainer または低整合性)"
+  },
+  "Allowed, not restricted": {
+    "ja": "許可、制限なし"
+  },
+  "Allowed, restricted": {
+    "ja": "許可、制限あり"
+  },
+  "Altering the integrity label for a process may produce undesirable results, instability or data corruption.": {
+    "ja": "プロセスの整合性ラベルを変更すると、予期しない動作、動作の不安定化、データ破損が発生する可能性があります。"
+  },
+  "Always on top": {
+    "ja": "常に最前面に表示"
+  },
+  "An unknown error occurred.": {
+    "ja": "不明なエラーが発生しました。"
+  },
+  "Anon replies: 0": {
+    "ja": "匿名の応答: 0"
+  },
+  "AppDomain: ": {
+    "ja": "AppDomain: "
+  },
+  "AppUserModelId:": {
+    "ja": "AppUserModelId:"
+  },
+  "Append /fail=%1% to pass the fail count to the program.": {
+    "ja": "プログラムに失敗回数を渡すには /fail=%1% を追加してください。"
+  },
+  "Application font:": {
+    "ja": "アプリケーションのフォント:"
+  },
+  "Architecture": {
+    "ja": "アーキテクチャ"
+  },
+  "Are you sure you want to uninstall System Informer?": {
+    "ja": "System Informer をアンインストールしますか？"
+  },
+  "Ask before allowing an agent to connect": {
+    "ja": "エージェントの接続を許可する前に確認する"
+  },
+  "Attach": {
+    "ja": "アタッチ"
+  },
+  "Attach to Process": {
+    "ja": "プロセスにアタッチ"
+  },
+  "Attached PID": {
+    "ja": "アタッチ先 PID"
+  },
+  "Attached process": {
+    "ja": "アタッチ先プロセス"
+  },
+  "Attached start key": {
+    "ja": "アタッチ先の開始キー"
+  },
+  "Attributes": {
+    "ja": "属性"
+  },
+  "Auth rights": {
+    "ja": "認証権限"
+  },
+  "Authorization": {
+    "ja": "承認"
+  },
+  "Auto-hide main menu (Alt or F10 key toggle)": {
+    "ja": "メインメニューを自動的に隠す (Alt または F10 キーで切り替え)"
+  },
+  "Auto-scroll": {
+    "ja": "自動スクロール"
+  },
+  "Automatic submission": {
+    "ja": "自動送信"
+  },
+  "Automatically denied in ": {
+    "ja": "自動拒否まで "
+  },
+  "Automatically denied in %u seconds.": {
+    "ja": "%u 秒後に自動的に拒否します。"
+  },
+  "Available status bar entries:": {
+    "ja": "利用可能なステータスバーの項目:"
+  },
+  "Bad replies: 0": {
+    "ja": "不正な応答: 0"
+  },
+  "Base priority": {
+    "ja": "基本優先度"
+  },
+  "A license key and account number are required to download GeoLite database updates and either the key or number are not configured.\n\nGeoLite license keys and accounts are free. If you're unsure how to create keys then please review the documentation here: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nOnce you've created the key you can copy/paste the text into the Options window > NetworkTools settings and System Informer can start downloading GeoLite database updates.\n\nSpecial thanks to MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) for continuing free GeoLite services <3": {
+    "ja": "GeoLite データベースの更新のダウンロードにはライセンスキーとアカウント番号が必要ですが、いずれかが設定されていません。\n\nGeoLite のライセンスキーとアカウントは無料です。キーの作成方法が分からない場合は、次のドキュメントを参照してください: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">ライセンスキーの生成</a>\n\nキーを作成したら、オプション画面の NetworkTools 設定にコピーして貼り付けることで、System Informer で GeoLite データベースの更新をダウンロードできるようになります。\n\nGeoLite サービスを無料で提供し続けてくださる MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) に感謝します <3"
+  },
+  "Base priority (actual)": {
+    "ja": "基本優先度 (実際)"
+  },
+  "Before restarting, send this message to computers on the network:": {
+    "ja": "再起動する前に、ネットワーク上のコンピューターに次のメッセージを送信:"
+  },
+  "Below normal": {
+    "ja": "通常以下"
+  },
+  "Binding": {
+    "ja": "バインド"
+  },
+  "Boot Configuration Log": {
+    "ja": "起動構成ログ"
+  },
+  "Bottom": {
+    "ja": "下"
+  },
+  "Bring to &front": {
+    "ja": "手前に表示(&f)"
+  },
+  "Bring to front": {
+    "ja": "手前に表示"
+  },
+  "Broadcast": {
+    "ja": "ブロードキャスト"
+  },
+  "Brute force": {
+    "ja": "総当たり"
+  },
+  "By address:": {
+    "ja": "アドレスで検索:"
+  },
+  "By name:": {
+    "ja": "名前で検索:"
+  },
+  "By type:": {
+    "ja": "種類で検索:"
+  },
+  "Bytes (delta)": {
+    "ja": "バイト数 (差分)"
+  },
+  "Bytes (total)": {
+    "ja": "バイト数 (合計)"
+  },
+  "Bytes delta": {
+    "ja": "バイト数の差分"
+  },
+  "Bytes per cluster": {
+    "ja": "クラスターあたりのバイト数"
+  },
+  "Bytes per file record segment": {
+    "ja": "ファイルレコードセグメントあたりのバイト数"
+  },
+  "Bytes per sector": {
+    "ja": "セクターあたりのバイト数"
+  },
+  "Bytes read": {
+    "ja": "読み取りバイト数"
+  },
+  "Bytes received": {
+    "ja": "受信バイト数"
+  },
+  "Bytes sent": {
+    "ja": "送信バイト数"
+  },
+  "Bytes total": {
+    "ja": "合計バイト数"
+  },
+  "Bytes written": {
+    "ja": "書き込みバイト数"
+  },
+  "C&ontinue": {
+    "ja": "続行(&o)"
+  },
+  "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)": {
+    "ja": "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)"
+  },
+  "CF Guard": {
+    "ja": "CF Guard"
+  },
+  "CLR Imports": {
+    "ja": "CLR インポート"
+  },
+  "CLR Tables": {
+    "ja": "CLR テーブル"
+  },
+  "COM Launch Permissions": {
+    "ja": "COM 起動アクセス許可"
+  },
+  "COM Launch Restrictions": {
+    "ja": "COM 起動制限"
+  },
+  "COM apartment": {
+    "ja": "COM アパートメント"
+  },
+  "COM flags": {
+    "ja": "COM フラグ"
+  },
+  "CPU (relative)": {
+    "ja": "CPU (相対)"
+  },
+  "CPU history: ": {
+    "ja": "CPU 履歴: "
+  },
+  "CPU usage: ": {
+    "ja": "CPU 使用率: "
+  },
+  "Cache Latency": {
+    "ja": "キャッシュの遅延"
+  },
+  "Call VA": {
+    "ja": "呼び出し先 VA"
+  },
+  "Calls": {
+    "ja": "呼び出し回数"
+  },
+  "Cancel Setup?": {
+    "ja": "セットアップをキャンセルしますか？"
+  },
+  "Capabilities": {
+    "ja": "ケーパビリティ"
+  },
+  "Capability: ": {
+    "ja": "ケーパビリティ: "
+  },
+  "Capability: %s": {
+    "ja": "ケーパビリティ: %s"
+  },
+  "Capture Hypervisor pages": {
+    "ja": "ハイパーバイザーのページをキャプチャ"
+  },
+  "Changelog": {
+    "ja": "変更履歴"
+  },
+  "Check for an updated System Informer release?": {
+    "ja": "System Informer の新しいリリースを確認しますか？"
+  },
+  "Check for updates automatically": {
+    "ja": "更新を自動的に確認"
+  },
+  "Check images for coherency": {
+    "ja": "イメージの整合性を確認"
+  },
+  "Check images for digital signatures": {
+    "ja": "イメージのデジタル署名を確認"
+  },
+  "Check services for digital signatures": {
+    "ja": "サービスのデジタル署名を確認"
+  },
+  "Checking for an updated release...": {
+    "ja": "新しいリリースを確認しています..."
+  },
+  "Checking for pending platform update...": {
+    "ja": "保留中のプラットフォーム更新を確認しています..."
+  },
+  "Checking the canary channel...": {
+    "ja": "Canary チャネルを確認しています..."
+  },
+  "Checking the channel...": {
+    "ja": "チャネルを確認しています..."
+  },
+  "Checking the release channel...": {
+    "ja": "リリースチャネルを確認しています..."
+  },
+  "Checkout <a href=\"\">How-to-generate-a-license-key</a>": {
+    "ja": "<a href=\"\">ライセンスキーの生成方法</a>を参照してください"
+  },
+  "Checkout <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">How-to-generate-a-license-key</a>": {
+    "ja": "<a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">ライセンスキーの生成方法</a>を参照してください"
+  },
+  "Checksum": {
+    "ja": "チェックサム"
+  },
+  "Checksum valid": {
+    "ja": "チェックサムは有効"
+  },
+  "Child": {
+    "ja": "子"
+  },
+  "Choose Columns": {
+    "ja": "列の選択"
+  },
+  "Choose columns...": {
+    "ja": "列の選択..."
+  },
+  "Cleanup": {
+    "ja": "クリーンアップ"
+  },
+  "Clear": {
+    "ja": "クリア"
+  },
+  "Clear &list": {
+    "ja": "リストをクリア(&l)"
+  },
+  "Cleared": {
+    "ja": "クリア済み"
+  },
+  "Click Check to continue.": {
+    "ja": "［確認］をクリックして続行してください。"
+  },
+  "Click Repair to continue, or click Back if you want to review or change any settings.": {
+    "ja": "［修復］をクリックして続行してください。設定を確認または変更する場合は［戻る］をクリックしてください。"
+  },
+  "Click Retry to download the channel again.": {
+    "ja": "［再試行］をクリックしてチャネルを再度ダウンロードしてください。"
+  },
+  "Click Retry to download the update again.": {
+    "ja": "［再試行］をクリックして更新を再度ダウンロードしてください。"
+  },
+  "Click Update to continue with the installation, or click Back if you want to review or change any settings.": {
+    "ja": "［更新］をクリックしてインストールを続行してください。設定を確認または変更する場合は［戻る］をクリックしてください。"
+  },
+  "Click close to exit setup.": {
+    "ja": "［閉じる］をクリックしてセットアップを終了してください。"
+  },
+  "Click retry to try again or close to exit setup.": {
+    "ja": "［再試行］をクリックして再試行するか、［閉じる］をクリックしてセットアップを終了してください。"
+  },
+  "Clusters per File record segment": {
+    "ja": "ファイルレコードセグメントあたりのクラスター数"
+  },
+  "Code entry range %lu": {
+    "ja": "コードエントリ範囲 %lu"
+  },
+  "Code range %lu": {
+    "ja": "コード範囲 %lu"
+  },
+  "Code range %lu AMD64": {
+    "ja": "コード範囲 %lu AMD64"
+  },
+  "Code range %lu ARM64": {
+    "ja": "コード範囲 %lu ARM64"
+  },
+  "Code range %lu ARM64EC": {
+    "ja": "コード範囲 %lu ARM64EC"
+  },
+  "Code range %lu Native": {
+    "ja": "コード範囲 %lu ネイティブ"
+  },
+  "Code range %lu UNKNOWN (%lu)": {
+    "ja": "コード範囲 %lu 不明 (%lu)"
+  },
+  "CodePage data": {
+    "ja": "コードページデータ"
+  },
+  "Collapse": {
+    "ja": "折りたたむ"
+  },
+  "Collapse all": {
+    "ja": "すべて折りたたむ"
+  },
+  "Collapse services on start": {
+    "ja": "起動時にサービスを折りたたむ"
+  },
+  "Combining memory pages...": {
+    "ja": "メモリページを結合しています..."
+  },
+  "Comment": {
+    "ja": "コメント"
+  },
+  "Committed": {
+    "ja": "コミット済み"
+  },
+  "Compartment ID": {
+    "ja": "コンパートメント ID"
+  },
+  "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx": {
+    "ja": "CompilandId: %lu、フラグ: %s%s%s%s%s%s、DataCrc: 0x%08lx、RelocationsCrc: 0x%08lx"
+  },
+  "Completion mode": {
+    "ja": "完了モード"
+  },
+  "Compress memory pages": {
+    "ja": "メモリページを圧縮"
+  },
+  "Config": {
+    "ja": "構成"
+  },
+  "Confirm Parent Visibility Change": {
+    "ja": "親の表示設定の変更を確認"
+  },
+  "Connected": {
+    "ja": "接続済み"
+  },
+  "Connected agents": {
+    "ja": "接続中のエージェント"
+  },
+  "Connected agents will be able to use it without anyone being asked.": {
+    "ja": "接続中のエージェントは、確認なしでこれを使用できるようになります。"
+  },
+  "Connecting to %s...": {
+    "ja": "%s に接続しています..."
+  },
+  "ContainerId: ": {
+    "ja": "ContainerId: "
+  },
+  "Contains (case-insensitive)...": {
+    "ja": "含む (大文字と小文字を区別しない)..."
+  },
+  "Contains...": {
+    "ja": "含む..."
+  },
+  "Contention count": {
+    "ja": "競合回数"
+  },
+  "Context switches delta": {
+    "ja": "コンテキストスイッチの差分"
+  },
+  "Continue": {
+    "ja": "続行"
+  },
+  "Converting settings...": {
+    "ja": "設定を変換しています..."
+  },
+  "Copy &Full Name\bCtrl+Alt+C": {
+    "ja": "完全な名前をコピー(&F)\bCtrl+Alt+C"
+  },
+  "Copy &path": {
+    "ja": "パスをコピー(&p)"
+  },
+  "Copy Object &Address\bCtrl+Shift+C": {
+    "ja": "オブジェクトのアドレスをコピー(&A)\bCtrl+Shift+C"
+  },
+  "Copy source &link": {
+    "ja": "ソースリンクをコピー(&l)"
+  },
+  "Copyright (c) Winsider Seminars && Solutions, Inc.": {
+    "ja": "Copyright (c) Winsider Seminars && Solutions, Inc."
+  },
+  "Cores": {
+    "ja": "コア数"
+  },
+  "Count": {
+    "ja": "数"
+  },
+  "Count:": {
+    "ja": "数:"
+  },
+  "Counter": {
+    "ja": "カウンター"
+  },
+  "Create dump fi&le": {
+    "ja": "ダンプファイルの作成(&l)"
+  },
+  "Create live kernel dump fi&le": {
+    "ja": "ライブカーネルダンプファイルの作成(&l)"
+  },
+  "Create suspended": {
+    "ja": "中断状態で作成"
+  },
+  "Create this task with Administrative privileges.": {
+    "ja": "管理者特権でこのタスクを作成します。"
+  },
+  "Create this task with TrustedInstaller privileges.": {
+    "ja": "TrustedInstaller の特権でこのタスクを作成します。"
+  },
+  "Created": {
+    "ja": "作成日時"
+  },
+  "Creating": {
+    "ja": "作成中"
+  },
+  "Creating LocalDumps configuration...": {
+    "ja": "LocalDumps の構成を作成しています..."
+  },
+  "Creating Windows integration...": {
+    "ja": "Windows との統合を設定しています..."
+  },
+  "Creating shortcuts...": {
+    "ja": "ショートカットを作成しています..."
+  },
+  "Creating the minidump file...": {
+    "ja": "ミニダンプファイルを作成しています..."
+  },
+  "Creating uninstall files...": {
+    "ja": "アンインストール用ファイルを作成しています..."
+  },
+  "Creating uninstall registration...": {
+    "ja": "アンインストール情報を登録しています..."
+  },
+  "Critical": {
+    "ja": "クリティカル"
+  },
+  "Critical section": {
+    "ja": "クリティカルセクション"
+  },
+  "Crypto": {
+    "ja": "暗号"
+  },
+  "Current (delta)": {
+    "ja": "現在 (差分)"
+  },
+  "Current (total)": {
+    "ja": "現在 (合計)"
+  },
+  "Current Power Scheme": {
+    "ja": "現在の電源プラン"
+  },
+  "Current Window Desktop": {
+    "ja": "現在のウィンドウのデスクトップ"
+  },
+  "Current count:": {
+    "ja": "現在のカウント:"
+  },
+  "Current count: %d/%d": {
+    "ja": "現在のカウント: %d/%d"
+  },
+  "Current instances": {
+    "ja": "現在のインスタンス数"
+  },
+  "Current status bar entries:": {
+    "ja": "現在のステータスバーの項目:"
+  },
+  "Custom": {
+    "ja": "カスタム"
+  },
+  "Custom...": {
+    "ja": "カスタム..."
+  },
+  "Customize Status Bar": {
+    "ja": "ステータスバーのカスタマイズ"
+  },
+  "Customize Toolbar": {
+    "ja": "ツールバーのカスタマイズ"
+  },
+  "Cut": {
+    "ja": "切り取り"
+  },
+  "Cycles delta": {
+    "ja": "サイクル数の差分"
+  },
+  "D3DKMT scheduling priority": {
+    "ja": "D3DKMT スケジューリング優先度"
+  },
+  "DPCs delta": {
+    "ja": "DPC の差分"
+  },
+  "DPI awareness": {
+    "ja": "DPI 対応"
+  },
+  "DanS signature present": {
+    "ja": "DanS シグネチャあり"
+  },
+  "Dark": {
+    "ja": "ダーク"
+  },
+  "Date": {
+    "ja": "日付"
+  },
+  "Date modified": {
+    "ja": "更新日時"
+  },
+  "De&bug": {
+    "ja": "デバッグ(&b)"
+  },
+  "Debu&g console": {
+    "ja": "デバッグコンソール(&g)"
+  },
+  "Debug": {
+    "ja": "デバッグ"
+  },
+  "Debug Print": {
+    "ja": "デバッグ出力"
+  },
+  "Debugger": {
+    "ja": "デバッガー"
+  },
+  "Dedicated memory": {
+    "ja": "専用メモリ"
+  },
+  "Dedicated memory:": {
+    "ja": "専用メモリ:"
+  },
+  "Default IME highlight color...": {
+    "ja": "既定の IME 強調表示色..."
+  },
+  "Deferred procedure calls": {
+    "ja": "遅延プロシージャ呼び出し"
+  },
+  "Delegate to client uses the client's prompt. Not required never asks.": {
+    "ja": "［クライアントに委任］はクライアント側で確認します。［不要］は確認しません。"
+  },
+  "Deleting a service can prevent the system from starting or functioning properly.": {
+    "ja": "サービスを削除すると、システムが正常に起動または動作しなくなる可能性があります。"
+  },
+  "Deltas": {
+    "ja": "差分"
+  },
+  "Deselect all": {
+    "ja": "すべての選択を解除"
+  },
+  "Detect Unicode": {
+    "ja": "Unicode を検出"
+  },
+  "Deviation: 0.00 ms": {
+    "ja": "偏差: 0.00 ms"
+  },
+  "Dialog": {
+    "ja": "ダイアログ"
+  },
+  "Digest": {
+    "ja": "ダイジェスト"
+  },
+  "Digest value": {
+    "ja": "ダイジェスト値"
+  },
+  "Direction": {
+    "ja": "方向"
+  },
+  "Disable": {
+    "ja": "無効化"
+  },
+  "Disable all": {
+    "ja": "すべて無効化"
+  },
+  "Disabled": {
+    "ja": "無効"
+  },
+  "Disabled (modified)": {
+    "ja": "無効 (変更済み)"
+  },
+  "Disabled / Hyper-V": {
+    "ja": "無効 / Hyper-V"
+  },
+  "Disabled Plugins": {
+    "ja": "無効なプラグイン"
+  },
+  "Disabled plugins (0)": {
+    "ja": "無効なプラグイン (0)"
+  },
+  "Disconnect": {
+    "ja": "切断"
+  },
+  "Disconnected": {
+    "ja": "切断済み"
+  },
+  "Disk    R: ": {
+    "ja": "ディスク    R: "
+  },
+  "Disk monitoring requires System Informer to be restarted with administrative privileges.": {
+    "ja": "ディスクを監視するには、System Informer を管理者特権で再起動する必要があります。"
+  },
+  "Disk writes": {
+    "ja": "ディスク書き込み"
+  },
+  "Display name": {
+    "ja": "表示名"
+  },
+  "Display name:": {
+    "ja": "表示名:"
+  },
+  "Disposition: ": {
+    "ja": "処理結果: "
+  },
+  "Disposition: Created": {
+    "ja": "処理結果: 作成"
+  },
+  "Disposition: Opened": {
+    "ja": "処理結果: オープン"
+  },
+  "Do you want to continue?": {
+    "ja": "続行しますか？"
+  },
+  "Double-click an item to change it.": {
+    "ja": "項目をダブルクリックして変更します。"
+  },
+  "Download the latest GeoLite database?": {
+    "ja": "最新の GeoLite データベースをダウンロードしますか？"
+  },
+  "Download update": {
+    "ja": "更新をダウンロード"
+  },
+  "Downloaded: ": {
+    "ja": "ダウンロード済み: "
+  },
+  "Downloaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s": {
+    "ja": "ダウンロード済み: ~ / ~ (0%)\r\n速度: ~ KB/s"
+  },
+  "Downloaded: ~ of ~ (~%%)\r\nSpeed: ~/s": {
+    "ja": "ダウンロード済み: ~ / ~ (~%%)\r\n速度: ~/s"
+  },
+  "Downloading release %s...": {
+    "ja": "リリース %s をダウンロードしています..."
+  },
+  "Downloading update...": {
+    "ja": "更新をダウンロードしています..."
+  },
+  "Driver Date": {
+    "ja": "ドライバーの日付"
+  },
+  "Duration": {
+    "ja": "継続時間"
+  },
+  "Dynamic Relocations": {
+    "ja": "動的再配置"
+  },
+  "Eco mode will lower process priority and improve power efficiency but may cause instability in some processes.": {
+    "ja": "エコモードはプロセスの優先度を下げて電力効率を改善しますが、一部のプロセスでは動作が不安定になる可能性があります。"
+  },
+  "Elevated:": {
+    "ja": "昇格済み:"
+  },
+  "Elevation": {
+    "ja": "昇格"
+  },
+  "Empty &all": {
+    "ja": "すべて空にする(&a)"
+  },
+  "Empty &compression cache": {
+    "ja": "圧縮キャッシュを空にする(&c)"
+  },
+  "Empty &modified file cache": {
+    "ja": "変更済みファイルキャッシュを空にする(&m)"
+  },
+  "Empty &modified page list": {
+    "ja": "変更済みページリストを空にする(&m)"
+  },
+  "Empty &priority 0 standby list": {
+    "ja": "優先度 0 のスタンバイリストを空にする(&p)"
+  },
+  "Empty &registry cache": {
+    "ja": "レジストリキャッシュを空にする(&r)"
+  },
+  "Empty &standby list": {
+    "ja": "スタンバイリストを空にする(&s)"
+  },
+  "Empty &working sets": {
+    "ja": "ワーキングセットを空にする(&w)"
+  },
+  "Empty system &file cache": {
+    "ja": "システムファイルキャッシュを空にする(&f)"
+  },
+  "Emptying compression store...": {
+    "ja": "圧縮ストアを空にしています..."
+  },
+  "Emptying modified file cache...": {
+    "ja": "変更済みファイルキャッシュを空にしています..."
+  },
+  "Emptying modified page list...": {
+    "ja": "変更済みページリストを空にしています..."
+  },
+  "Emptying priority 0 standby list...": {
+    "ja": "優先度 0 のスタンバイリストを空にしています..."
+  },
+  "Emptying registry cache...": {
+    "ja": "レジストリキャッシュを空にしています..."
+  },
+  "Emptying standby list...": {
+    "ja": "スタンバイリストを空にしています..."
+  },
+  "Emptying system file cache ...": {
+    "ja": "システムファイルキャッシュを空にしています..."
+  },
+  "Emptying working sets...": {
+    "ja": "ワーキングセットを空にしています..."
+  },
+  "Enable": {
+    "ja": "有効化"
+  },
+  "Enable AVX extensions (experimental)": {
+    "ja": "AVX 拡張を有効にする (試験的機能)"
+  },
+  "Enable Disk and Network monitoring": {
+    "ja": "ディスクとネットワークの監視を有効にする"
+  },
+  "Enable FPS monitoring": {
+    "ja": "FPS の監視を有効にする"
+  },
+  "Enable GPU monitoring": {
+    "ja": "GPU の監視を有効にする"
+  },
+  "Enable NPU monitoring": {
+    "ja": "NPU の監視を有効にする"
+  },
+  "Enable actions for stops with errors": {
+    "ja": "エラーによる停止時のアクションを有効にする"
+  },
+  "Enable all": {
+    "ja": "すべて有効化"
+  },
+  "Enable auto focus to search box": {
+    "ja": "検索ボックスに自動的にフォーカスを移す"
+  },
+  "Enable column header totals (experimental)": {
+    "ja": "列ヘッダーに合計を表示する (試験的機能)"
+  },
+  "Enable column remaining space resize": {
+    "ja": "残りの空間に合わせて列幅を変更する"
+  },
+  "Enable cycle-based CPU usage": {
+    "ja": "サイクルに基づく CPU 使用率を有効にする"
+  },
+  "Enable extended TCP statistics": {
+    "ja": "拡張 TCP 統計を有効にする"
+  },
+  "Enable fixed graph scaling (experimental)": {
+    "ja": "グラフのスケールを固定する (試験的機能)"
+  },
+  "Enable icons": {
+    "ja": "アイコンを有効にする"
+  },
+  "Enable initialization delay": {
+    "ja": "初期化の遅延を有効にする"
+  },
+  "Enable kernel-mode driver": {
+    "ja": "カーネルモードドライバーを有効にする"
+  },
+  "Enable legacy properties window": {
+    "ja": "従来のプロパティウィンドウを使用する"
+  },
+  "Enable low-latency mode (experimental)": {
+    "ja": "低遅延モードを有効にする (試験的機能)"
+  },
+  "Enable modern icons": {
+    "ja": "新しいアイコンを有効にする"
+  },
+  "Enable monospace fonts": {
+    "ja": "等幅フォントを使用する"
+  },
+  "Enable new memory strings dialog": {
+    "ja": "新しいメモリ文字列ダイアログを有効にする"
+  },
+  "Enable per-process GPU adapter statistics": {
+    "ja": "プロセスごとの GPU アダプター統計を有効にする"
+  },
+  "Enable persistent layout": {
+    "ja": "レイアウトを保持する"
+  },
+  "Enable process monitor (experimental)": {
+    "ja": "プロセスモニターを有効にする (試験的機能)"
+  },
+  "Enable scanning": {
+    "ja": "スキャンを有効にする"
+  },
+  "Enable smooth graphs": {
+    "ja": "グラフを滑らかに表示する"
+  },
+  "Enable start as admin (experimental)": {
+    "ja": "管理者として起動する (試験的機能)"
+  },
+  "Enable streamer mode (disable window capture) (experimental)": {
+    "ja": "配信者モードを有効にする (ウィンドウキャプチャを無効化) (試験的機能)"
+  },
+  "Enable theme support": {
+    "ja": "テーマを有効にする"
+  },
+  "Enable toolbar menu bar": {
+    "ja": "ツールバーのメニューバーを有効にする"
+  },
+  "Enable transparent icons": {
+    "ja": "透明なアイコンを有効にする"
+  },
+  "Enable undecorated symbols": {
+    "ja": "シンボル名の修飾を解除する"
+  },
+  "Enable view borders": {
+    "ja": "表示領域の境界線を有効にする"
+  },
+  "Enable warnings": {
+    "ja": "警告を有効にする"
+  },
+  "Enabled": {
+    "ja": "有効"
+  },
+  "Enabled (modified)": {
+    "ja": "有効 (変更済み)"
+  },
+  "Enabling or disabling virtualization for a process may alter its functionality and produce undesirable effects.": {
+    "ja": "プロセスの仮想化の有効・無効を切り替えると、動作が変わり、予期しない影響が生じる可能性があります。"
+  },
+  "Enclave size": {
+    "ja": "エンクレーブのサイズ"
+  },
+  "Enclave type": {
+    "ja": "エンクレーブの種類"
+  },
+  "End": {
+    "ja": "終了"
+  },
+  "Enter a full path, for example C:\\Program Files\\SystemInformer.": {
+    "ja": "C:\\Program Files\\SystemInformer などの完全なパスを入力してください。"
+  },
+  "Enter a valid Start Menu folder name.": {
+    "ja": "有効なスタートメニューフォルダー名を入力してください。"
+  },
+  "Enter the command to start as the specified package.": {
+    "ja": "指定されたパッケージとして起動するコマンドを入力してください。"
+  },
+  "Enter the command to start as the specified user.": {
+    "ja": "指定されたユーザーとして起動するコマンドを入力してください。"
+  },
+  "Entries": {
+    "ja": "エントリ"
+  },
+  "Entries: %u, Size: %s": {
+    "ja": "エントリ: %u、サイズ: %s"
+  },
+  "Entry count": {
+    "ja": "エントリ数"
+  },
+  "Entry point": {
+    "ja": "エントリポイント"
+  },
+  "Entry point:": {
+    "ja": "エントリポイント:"
+  },
+  "Enumerate message-only windows": {
+    "ja": "メッセージ専用ウィンドウを列挙"
+  },
+  "Enumerate non-visible windows": {
+    "ja": "非表示のウィンドウを列挙"
+  },
+  "Enumerate windows": {
+    "ja": "ウィンドウを列挙"
+  },
+  "Enumerate windows by owner": {
+    "ja": "所有者順にウィンドウを列挙"
+  },
+  "Enumerate windows by z-order": {
+    "ja": "Z オーダー順にウィンドウを列挙"
+  },
+  "Error downloading GeoLite database.": {
+    "ja": "GeoLite データベースのダウンロードでエラーが発生しました。"
+  },
+  "Error downloading the channel.": {
+    "ja": "チャネルのダウンロードでエラーが発生しました。"
+  },
+  "Error downloading the update.": {
+    "ja": "更新のダウンロードでエラーが発生しました。"
+  },
+  "Error updating to the latest version.": {
+    "ja": "最新バージョンへの更新でエラーが発生しました。"
+  },
+  "Error: UIA COM creation failed": {
+    "ja": "エラー: UIA COM の作成に失敗しました"
+  },
+  "Event Pair": {
+    "ja": "イベントペア"
+  },
+  "Examples:\nUSB*\n*Keyboard*": {
+    "ja": "例:\nUSB*\n*Keyboard*"
+  },
+  "Examples:\nWdi*\nseclogon": {
+    "ja": "例:\nWdi*\nseclogon"
+  },
+  "Examples:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*": {
+    "ja": "例:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*"
+  },
+  "Exception dispatches": {
+    "ja": "例外ディスパッチ"
+  },
+  "Execution required": {
+    "ja": "実行が必要"
+  },
+  "Executive": {
+    "ja": "エグゼクティブ"
+  },
+  "Exit code": {
+    "ja": "終了コード"
+  },
+  "Exit: 0x": {
+    "ja": "終了: 0x"
+  },
+  "Exited": {
+    "ja": "終了済み"
+  },
+  "Exiting": {
+    "ja": "終了中"
+  },
+  "Expand all": {
+    "ja": "すべて展開"
+  },
+  "Expired certificate": {
+    "ja": "期限切れの証明書"
+  },
+  "Exports": {
+    "ja": "エクスポート"
+  },
+  "Extended character set": {
+    "ja": "拡張文字セット"
+  },
+  "Face: %s, Height: %d": {
+    "ja": "書体: %s、高さ: %d"
+  },
+  "Failed logon attempts since": {
+    "ja": "ログオン失敗の集計開始日時"
+  },
+  "Failed to change the device state.": {
+    "ja": "デバイスの状態を変更できませんでした。"
+  },
+  "Failed to get process start key.": {
+    "ja": "プロセスの開始キーを取得できませんでした。"
+  },
+  "Failed to query": {
+    "ja": "照会に失敗しました"
+  },
+  "Failed to read TPM": {
+    "ja": "TPM の読み取りに失敗しました"
+  },
+  "Failed to restart the device.": {
+    "ja": "デバイスを再起動できませんでした。"
+  },
+  "Failed to uninstall the device.": {
+    "ja": "デバイスをアンインストールできませんでした。"
+  },
+  "False": {
+    "ja": "偽"
+  },
+  "Fiber": {
+    "ja": "ファイバー"
+  },
+  "File modified time": {
+    "ja": "ファイル更新日時"
+  },
+  "File propert&ies": {
+    "ja": "ファイルのプロパティ(&i)"
+  },
+  "File read bytes": {
+    "ja": "ファイル読み取りバイト数"
+  },
+  "File trim bytes": {
+    "ja": "ファイルのトリムバイト数"
+  },
+  "File trim time": {
+    "ja": "ファイルのトリム時間"
+  },
+  "File write bytes": {
+    "ja": "ファイル書き込みバイト数"
+  },
+  "File writes": {
+    "ja": "ファイル書き込み"
+  },
+  "Filename": {
+    "ja": "ファイル名"
+  },
+  "Filter memory": {
+    "ja": "メモリをフィルター"
+  },
+  "Filter module paths": {
+    "ja": "モジュールのパスをフィルター"
+  },
+  "Filter non-writable": {
+    "ja": "書き込み不可の領域をフィルター"
+  },
+  "Filter origin": {
+    "ja": "フィルターの由来"
+  },
+  "Filter write-combined memory": {
+    "ja": "書き込み結合メモリをフィルター"
+  },
+  "Finalized": {
+    "ja": "最終処理済み"
+  },
+  "Finalizing": {
+    "ja": "最終処理中"
+  },
+  "Finalizing: ": {
+    "ja": "最終処理中: "
+  },
+  "Firewall": {
+    "ja": "ファイアウォール"
+  },
+  "Firewall monitoring requires System Informer to be restarted with administrative privileges.": {
+    "ja": "ファイアウォールを監視するには、System Informer を管理者特権で再起動する必要があります。"
+  },
+  "Firmware Table": {
+    "ja": "ファームウェアテーブル"
+  },
+  "Flags": {
+    "ja": "フラグ"
+  },
+  "Flags:": {
+    "ja": "フラグ:"
+  },
+  "Flags: %s (0x%lx)": {
+    "ja": "フラグ: %s (0x%lx)"
+  },
+  "Form factor": {
+    "ja": "フォームファクター"
+  },
+  "Fragment": {
+    "ja": "フラグメント"
+  },
+  "Free clusters": {
+    "ja": "空きクラスター"
+  },
+  "Free memory: ": {
+    "ja": "空きメモリ: "
+  },
+  "Frees (delta)": {
+    "ja": "解放回数 (差分)"
+  },
+  "Frees (total)": {
+    "ja": "解放回数 (合計)"
+  },
+  "Frees delta": {
+    "ja": "解放回数の差分"
+  },
+  "Freeze": {
+    "ja": "凍結"
+  },
+  "Freezing does not persist after exiting System Informer.": {
+    "ja": "System Informer を終了すると、凍結は解除されます。"
+  },
+  "FsControlCode: 0x": {
+    "ja": "FsControlCode: 0x"
+  },
+  "FullName: %s": {
+    "ja": "完全な名前: %s"
+  },
+  "Function": {
+    "ja": "関数"
+  },
+  "GPU memory usage: ": {
+    "ja": "GPU メモリ使用量: "
+  },
+  "GPU usage: ": {
+    "ja": "GPU 使用率: "
+  },
+  "GPU/NPU temperature unit:": {
+    "ja": "GPU/NPU 温度の単位:"
+  },
+  "GetProcAddress": {
+    "ja": "GetProcAddress"
+  },
+  "Go to &upper device driver": {
+    "ja": "上位デバイスドライバーへ移動(&u)"
+  },
+  "Go to...": {
+    "ja": "移動..."
+  },
+  "Granted access": {
+    "ja": "許可されたアクセス権"
+  },
+  "Granted access (symbolic)": {
+    "ja": "許可されたアクセス権 (シンボル表記)"
+  },
+  "Granted: ": {
+    "ja": "許可: "
+  },
+  "Graph history length:": {
+    "ja": "グラフ履歴の長さ:"
+  },
+  "Group processes by application (show group totals)": {
+    "ja": "アプリケーション別にプロセスをグループ化 (グループの合計を表示)"
+  },
+  "Guid": {
+    "ja": "GUID"
+  },
+  "Guid Name": {
+    "ja": "GUID 名"
+  },
+  "Guid: ": {
+    "ja": "GUID: "
+  },
+  "H&ybrid shut down": {
+    "ja": "ハイブリッドシャットダウン(&y)"
+  },
+  "Handler": {
+    "ja": "ハンドラー"
+  },
+  "Hash check failed. Click Retry to download the channel again.": {
+    "ja": "ハッシュの検証に失敗しました。［再試行］をクリックしてチャネルを再度ダウンロードしてください。"
+  },
+  "Hide &system processes": {
+    "ja": "システムプロセスを非表示(&s)"
+  },
+  "Hide cmd": {
+    "ja": "CMD を非表示"
+  },
+  "Hide code": {
+    "ja": "コードを非表示"
+  },
+  "Hide column": {
+    "ja": "列を非表示"
+  },
+  "Hide default": {
+    "ja": "既定の項目を非表示"
+  },
+  "Hide default namespace": {
+    "ja": "既定の名前空間を非表示"
+  },
+  "Hide default services": {
+    "ja": "既定のサービスを非表示"
+  },
+  "Hide dynamic": {
+    "ja": "動的な項目を非表示"
+  },
+  "Hide executable": {
+    "ja": "実行可能な項目を非表示"
+  },
+  "Hide exports with invalid RVA": {
+    "ja": "無効な RVA を持つエクスポートを非表示"
+  },
+  "Hide free pages": {
+    "ja": "空きページを非表示"
+  },
+  "Hide guard pages": {
+    "ja": "ガードページを非表示"
+  },
+  "Hide gui": {
+    "ja": "GUI を非表示"
+  },
+  "Hide knowndlls images": {
+    "ja": "KnownDLLs のイメージを非表示"
+  },
+  "Hide low image coherency": {
+    "ja": "整合性の低いイメージを非表示"
+  },
+  "Hide mapped": {
+    "ja": "マップされた項目を非表示"
+  },
+  "Hide modified": {
+    "ja": "変更済みの項目を非表示"
+  },
+  "Hide native": {
+    "ja": "ネイティブの項目を非表示"
+  },
+  "Hide process": {
+    "ja": "プロセスを非表示"
+  },
+  "Hide readable": {
+    "ja": "読み取り可能な項目を非表示"
+  },
+  "Hide reserved pages": {
+    "ja": "予約済みページを非表示"
+  },
+  "Hide si&gned processes": {
+    "ja": "署名済みプロセスを非表示(&g)"
+  },
+  "Hide static": {
+    "ja": "静的な項目を非表示"
+  },
+  "Hide suspended": {
+    "ja": "中断中の項目を非表示"
+  },
+  "Hide system": {
+    "ja": "システムの項目を非表示"
+  },
+  "Hide system frames": {
+    "ja": "システムフレームを非表示"
+  },
+  "Hide user": {
+    "ja": "ユーザーの項目を非表示"
+  },
+  "Hide verified": {
+    "ja": "検証済みの項目を非表示"
+  },
+  "Hide when minimized": {
+    "ja": "最小化時に非表示"
+  },
+  "Hide writable": {
+    "ja": "書き込み可能な項目を非表示"
+  },
+  "Highlight .NET modules": {
+    "ja": ".NET モジュールを強調表示"
+  },
+  "Highlight CFG pages": {
+    "ja": "CFG ページを強調表示"
+  },
+  "Highlight alert by thread ID": {
+    "ja": "スレッド ID によるアラートを強調表示"
+  },
+  "Highlight cmd": {
+    "ja": "CMD を強調表示"
+  },
+  "Highlight code": {
+    "ja": "コードを強調表示"
+  },
+  "Highlight default": {
+    "ja": "既定の項目を強調表示"
+  },
+  "Highlight default IME windows": {
+    "ja": "既定の IME ウィンドウを強調表示"
+  },
+  "Highlight default namespace": {
+    "ja": "既定の名前空間を強調表示"
+  },
+  "Highlight delay execution": {
+    "ja": "遅延実行を強調表示"
+  },
+  "Highlight dynamic": {
+    "ja": "動的な項目を強調表示"
+  },
+  "Highlight executable": {
+    "ja": "実行可能な項目を強調表示"
+  },
+  "Highlight executable pages": {
+    "ja": "実行可能ページを強調表示"
+  },
+  "Highlight executive": {
+    "ja": "エグゼクティブを強調表示"
+  },
+  "Highlight forwarded exports": {
+    "ja": "転送されたエクスポートを強調表示"
+  },
+  "Highlight gui": {
+    "ja": "GUI を強調表示"
+  },
+  "Highlight immersive modules": {
+    "ja": "イマーシブモジュールを強調表示"
+  },
+  "Highlight inline frames": {
+    "ja": "インラインフレームを強調表示"
+  },
+  "Highlight knowndlls images": {
+    "ja": "KnownDLLs のイメージを強調表示"
+  },
+  "Highlight low image coherency": {
+    "ja": "整合性の低いイメージを強調表示"
+  },
+  "Highlight mapped modules": {
+    "ja": "マップされたモジュールを強調表示"
+  },
+  "Highlight message-only windows": {
+    "ja": "メッセージ専用ウィンドウを強調表示"
+  },
+  "Highlight modified": {
+    "ja": "変更済みの項目を強調表示"
+  },
+  "Highlight modified/COW pages": {
+    "ja": "変更済み/COW ページを強調表示"
+  },
+  "Highlight native": {
+    "ja": "ネイティブの項目を強調表示"
+  },
+  "Highlight native modules": {
+    "ja": "ネイティブモジュールを強調表示"
+  },
+  "Highlight ordinal exports": {
+    "ja": "序数によるエクスポートを強調表示"
+  },
+  "Highlight private pages": {
+    "ja": "プライベートページを強調表示"
+  },
+  "Highlight process": {
+    "ja": "プロセスを強調表示"
+  },
+  "Highlight queue": {
+    "ja": "キューを強調表示"
+  },
+  "Highlight readable": {
+    "ja": "読み取り可能な項目を強調表示"
+  },
+  "Highlight relocated modules": {
+    "ja": "再配置されたモジュールを強調表示"
+  },
+  "Highlight suspended": {
+    "ja": "中断中の項目を強調表示"
+  },
+  "Highlight system": {
+    "ja": "システムの項目を強調表示"
+  },
+  "Highlight untrusted modules": {
+    "ja": "信頼されていないモジュールを強調表示"
+  },
+  "Highlight user request": {
+    "ja": "ユーザー要求を強調表示"
+  },
+  "Highlight writable": {
+    "ja": "書き込み可能な項目を強調表示"
+  },
+  "Highlighting duration:": {
+    "ja": "強調表示する時間:"
+  },
+  "Home directory": {
+    "ja": "ホームディレクトリ"
+  },
+  "Home directory drive": {
+    "ja": "ホームディレクトリのドライブ"
+  },
+  "Hyper-V service": {
+    "ja": "Hyper-V サービス"
+  },
+  "I/O deltas": {
+    "ja": "I/O 差分"
+  },
+  "I/O for the selected thread": {
+    "ja": "選択したスレッドの I/O"
+  },
+  "I/O other": {
+    "ja": "I/O その他"
+  },
+  "I/O other bytes": {
+    "ja": "I/O その他のバイト数"
+  },
+  "I/O other delta": {
+    "ja": "I/O その他の差分"
+  },
+  "I/O priority": {
+    "ja": "I/O 優先度"
+  },
+  "I/O read bytes": {
+    "ja": "I/O 読み取りバイト数"
+  },
+  "I/O read+other rate": {
+    "ja": "I/O 読み取り+その他の速度"
+  },
+  "I/O total bytes": {
+    "ja": "I/O 合計バイト数"
+  },
+  "I/O total rate": {
+    "ja": "I/O 合計速度"
+  },
+  "I/O totals": {
+    "ja": "I/O 合計"
+  },
+  "I/O write bytes": {
+    "ja": "I/O 書き込みバイト数"
+  },
+  "I/O write rate": {
+    "ja": "I/O 書き込み速度"
+  },
+  "I/O writes": {
+    "ja": "I/O 書き込み回数"
+  },
+  "I/O writes delta": {
+    "ja": "I/O 書き込み回数の差分"
+  },
+  "IAT %05x reg x%u%ls%ls": {
+    "ja": "IAT %05x reg x%u%ls%ls"
+  },
+  "IATEntry": {
+    "ja": "IAT エントリ"
+  },
+  "IO priority": {
+    "ja": "IO 優先度"
+  },
+  "Icon click toggles visibility": {
+    "ja": "アイコンのクリックで表示/非表示を切り替える"
+  },
+  "Id": {
+    "ja": "ID"
+  },
+  "Id: %lu, ChecksumType: %lu": {
+    "ja": "Id: %lu、ChecksumType: %lu"
+  },
+  "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s": {
+    "ja": "Id: %lu、Index: %lu、TimeStamp: 0x%08lx、PdbAvailableAtILMerge: %s"
+  },
+  "Ideal processor": {
+    "ja": "理想プロセッサ"
+  },
+  "Identifier Authority": {
+    "ja": "識別子機関"
+  },
+  "If the process ends, the operating system will shut down immediately.": {
+    "ja": "このプロセスが終了すると、オペレーティングシステムは直ちにシャットダウンします。"
+  },
+  "If this service fails, the computer will restart.\nRecovery actions are not supported for this service.": {
+    "ja": "このサービスが失敗すると、コンピューターが再起動します。\nこのサービスでは回復アクションはサポートされていません。"
+  },
+  "Ignore inaccessible memory": {
+    "ja": "アクセスできないメモリを無視"
+  },
+  "Image Load": {
+    "ja": "イメージ読み込み"
+  },
+  "Image Verify": {
+    "ja": "イメージ検証"
+  },
+  "Image base: 0x%I64x\r\nImage length: 0x%I64x\r\nLink-time address: 0x%I64x\r\nDevice path length: %I64u bytes": {
+    "ja": "イメージベース: 0x%I64x\r\nイメージの長さ: 0x%I64x\r\nリンク時のアドレス: 0x%I64x\r\nデバイスパスの長さ: %I64u バイト"
+  },
+  "Image coherency": {
+    "ja": "イメージの整合性"
+  },
+  "Image file name (Win32):": {
+    "ja": "イメージファイル名 (Win32):"
+  },
+  "Image file name:": {
+    "ja": "イメージファイル名:"
+  },
+  "Impersonation": {
+    "ja": "偽装"
+  },
+  "Implicit MTA": {
+    "ja": "暗黙的な MTA"
+  },
+  "Imports": {
+    "ja": "インポート"
+  },
+  "Inactive columns...": {
+    "ja": "表示しない列..."
+  },
+  "Inactive columns:": {
+    "ja": "表示しない列:"
+  },
+  "Include nonessential Hypervisor pages": {
+    "ja": "必須でないハイパーバイザーのページを含める"
+  },
+  "Include usage of collapsed processes": {
+    "ja": "折りたたまれたプロセスの使用量を含める"
+  },
+  "Inherit": {
+    "ja": "継承"
+  },
+  "Initialized": {
+    "ja": "初期化済み"
+  },
+  "Initializing System Informer kernel driver...": {
+    "ja": "System Informer のカーネルドライバーを初期化しています..."
+  },
+  "Initializing kernelbase symbols...": {
+    "ja": "kernelbase のシンボルを初期化しています..."
+  },
+  "Initializing...": {
+    "ja": "初期化しています..."
+  },
+  "Input Prompt": {
+    "ja": "入力プロンプト"
+  },
+  "Installation Folder:\r\n\r\nSelect \"Browse\" to continue.": {
+    "ja": "インストールフォルダー:\r\n\r\n［参照］を選択して続行してください。"
+  },
+  "Instruction": {
+    "ja": "命令"
+  },
+  "Integrity": {
+    "ja": "整合性"
+  },
+  "Internal state directory:": {
+    "ja": "内部状態ディレクトリ:"
+  },
+  "Internal state key:": {
+    "ja": "内部状態キー:"
+  },
+  "Interrupts": {
+    "ja": "割り込み"
+  },
+  "Interrupts and DPCs": {
+    "ja": "割り込みと DPC"
+  },
+  "Interrupts delta": {
+    "ja": "割り込み回数の差分"
+  },
+  "Interval: Below normal": {
+    "ja": "間隔: 通常以下"
+  },
+  "Interval: Fast": {
+    "ja": "間隔: 高速"
+  },
+  "Interval: Normal": {
+    "ja": "間隔: 通常"
+  },
+  "Interval: Paused": {
+    "ja": "間隔: 一時停止中"
+  },
+  "Interval: Slow": {
+    "ja": "間隔: 低速"
+  },
+  "Interval: Very slow": {
+    "ja": "間隔: 非常に低速"
+  },
+  "Invalid": {
+    "ja": "無効"
+  },
+  "Invalid Start Menu folder": {
+    "ja": "無効なスタートメニューフォルダー"
+  },
+  "Invalid install location.": {
+    "ja": "無効なインストール先です。"
+  },
+  "IoControlCode: 0x": {
+    "ja": "IoControlCode: 0x"
+  },
+  "Issuer": {
+    "ja": "発行者"
+  },
+  "Job": {
+    "ja": "ジョブ"
+  },
+  "Job Object ID": {
+    "ja": "ジョブオブジェクト ID"
+  },
+  "Keep enabled": {
+    "ja": "有効のままにする"
+  },
+  "Kernel stack usage": {
+    "ja": "カーネルスタック使用量"
+  },
+  "Kernel time": {
+    "ja": "カーネル時間"
+  },
+  "Kernel time (period)": {
+    "ja": "カーネル時間 (期間)"
+  },
+  "Kernel version not supported": {
+    "ja": "カーネルのバージョンがサポートされていません"
+  },
+  "Key modified time": {
+    "ja": "キーの更新日時"
+  },
+  "Kickoff time": {
+    "ja": "強制ログオフ時刻"
+  },
+  "Known Bad": {
+    "ja": "既知の不良"
+  },
+  "Known Bad (Boot Critical)": {
+    "ja": "既知の不良 (起動に必須)"
+  },
+  "Known Good": {
+    "ja": "既知の正常"
+  },
+  "KsiOsBuild: ": {
+    "ja": "KsiOsBuild: "
+  },
+  "LDR flags": {
+    "ja": "LDR フラグ"
+  },
+  "Large Pool Allocations": {
+    "ja": "大きいプール割り当て"
+  },
+  "Last failed logon": {
+    "ja": "最終ログオン失敗日時"
+  },
+  "Last successful logon": {
+    "ja": "最終ログオン成功日時"
+  },
+  "Last system call": {
+    "ja": "最後のシステムコール"
+  },
+  "Last update check: N/A": {
+    "ja": "前回の更新確認: N/A"
+  },
+  "Latency": {
+    "ja": "遅延"
+  },
+  "Later requests to %s are confirmed by the connected client instead of by System Informer, which cannot check how the client presents them.": {
+    "ja": "今後の %s への要求は、System Informer ではなく接続中のクライアントが確認します。System Informer はクライアントでの表示方法を確認できません。"
+  },
+  "Launcher": {
+    "ja": "ランチャー"
+  },
+  "Lazy start": {
+    "ja": "遅延起動"
+  },
+  "Left Edge": {
+    "ja": "左端"
+  },
+  "Limit": {
+    "ja": "上限"
+  },
+  "Limits:": {
+    "ja": "上限:"
+  },
+  "Line %lu": {
+    "ja": "行 %lu"
+  },
+  "Line number": {
+    "ja": "行番号"
+  },
+  "Line of business": {
+    "ja": "業務用"
+  },
+  "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu": {
+    "ja": "LineEnd: %lu、Column: %lu-%lu、Length: %lu、SourceFileId: %lu、CompilandId: %lu"
+  },
+  "Link state": {
+    "ja": "リンク状態"
+  },
+  "Linklocal": {
+    "ja": "リンクローカル"
+  },
+  "Links": {
+    "ja": "リンク"
+  },
+  "Live kernel dump has been created.": {
+    "ja": "ライブカーネルダンプを作成しました。"
+  },
+  "Loa&d column set": {
+    "ja": "列セットを読み込み(&d)"
+  },
+  "Load config": {
+    "ja": "ロード構成"
+  },
+  "Load count": {
+    "ja": "読み込み回数"
+  },
+  "Load module...": {
+    "ja": "モジュールを読み込み..."
+  },
+  "Load reason": {
+    "ja": "読み込み理由"
+  },
+  "Load time": {
+    "ja": "読み込み時刻"
+  },
+  "Loading directories from image...": {
+    "ja": "イメージからディレクトリを読み込んでいます..."
+  },
+  "Loading dynamic relocations from image...": {
+    "ja": "イメージから動的再配置を読み込んでいます..."
+  },
+  "Loading exports from image...": {
+    "ja": "イメージからエクスポートを読み込んでいます..."
+  },
+  "Loading imports from image...": {
+    "ja": "イメージからインポートを読み込んでいます..."
+  },
+  "Loading package information...": {
+    "ja": "パッケージ情報を読み込んでいます..."
+  },
+  "Loading resources from image...": {
+    "ja": "イメージからリソースを読み込んでいます..."
+  },
+  "Loading sections from image...": {
+    "ja": "イメージからセクションを読み込んでいます..."
+  },
+  "Loading strings from image...": {
+    "ja": "イメージから文字列を読み込んでいます..."
+  },
+  "Loading strings...": {
+    "ja": "文字列を読み込んでいます..."
+  },
+  "Loading symbols...": {
+    "ja": "シンボルを読み込んでいます..."
+  },
+  "Loading...": {
+    "ja": "読み込んでいます..."
+  },
+  "Loadlibrary": {
+    "ja": "Loadlibrary"
+  },
+  "Local Service": {
+    "ja": "ローカルサービス"
+  },
+  "Local address": {
+    "ja": "ローカルアドレス"
+  },
+  "Local address class": {
+    "ja": "ローカルアドレスクラス"
+  },
+  "Local address scope": {
+    "ja": "ローカルアドレスのスコープ"
+  },
+  "Local hostname": {
+    "ja": "ローカルホスト名"
+  },
+  "Local port": {
+    "ja": "ローカルポート"
+  },
+  "Local port service": {
+    "ja": "ローカルポートのサービス"
+  },
+  "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s": {
+    "ja": "Locals: %lu、Params: %lu、MaxStack: %lu、Prolog: %lu、Type: %lu、FunctionStart: %s、AllocatesBasePointer: %s、Program: %s"
+  },
+  "Lock the toolbar": {
+    "ja": "ツールバーを固定"
+  },
+  "Locked WS": {
+    "ja": "ロックされた WS"
+  },
+  "Log all events to this file (leave blank to disable this feature):": {
+    "ja": "すべてのイベントを次のファイルに記録 (空欄で無効):"
+  },
+  "Logging": {
+    "ja": "ログ記録"
+  },
+  "Logical processors": {
+    "ja": "論理プロセッサ数"
+  },
+  "Logoff time": {
+    "ja": "ログオフ時刻"
+  },
+  "Logon ID": {
+    "ja": "ログオン ID"
+  },
+  "Logon domain": {
+    "ja": "ログオンドメイン"
+  },
+  "Logon server": {
+    "ja": "ログオンサーバー"
+  },
+  "Logon time": {
+    "ja": "ログオン時刻"
+  },
+  "Logon type": {
+    "ja": "ログオンの種類"
+  },
+  "LongJump": {
+    "ja": "LongJump"
+  },
+  "Longon script": {
+    "ja": "ログオンスクリプト"
+  },
+  "Loopback": {
+    "ja": "ループバック"
+  },
+  "M&inimize": {
+    "ja": "最小化(&i)"
+  },
+  "MFT mirror start": {
+    "ja": "MFT ミラーの開始位置"
+  },
+  "MFT start": {
+    "ja": "MFT 開始位置"
+  },
+  "Main menu (auto-hide)": {
+    "ja": "メインメニュー (自動的に隠す)"
+  },
+  "Mapped": {
+    "ja": "マップ済み"
+  },
+  "Mapped file": {
+    "ja": "マップされたファイル"
+  },
+  "Mapped writes": {
+    "ja": "マップされた書き込み"
+  },
+  "Mapped writes delta": {
+    "ja": "マップされた書き込みの差分"
+  },
+  "Mappings": {
+    "ja": "マッピング"
+  },
+  "Max Tracert Hops:": {
+    "ja": "Tracert の最大ホップ数:"
+  },
+  "Max instances": {
+    "ja": "最大インスタンス数"
+  },
+  "Max. size unit:": {
+    "ja": "サイズ表示の最大単位:"
+  },
+  "Maximum working set": {
+    "ja": "最大ワーキングセット"
+  },
+  "Medium": {
+    "ja": "中"
+  },
+  "Medium +": {
+    "ja": "中 +"
+  },
+  "Memory (Node: ": {
+    "ja": "メモリ (ノード: "
+  },
+  "Memory Bandwidth": {
+    "ja": "メモリ帯域幅"
+  },
+  "Memory pages combined: ": {
+    "ja": "結合されたメモリページ: "
+  },
+  "Metadata disk writes": {
+    "ja": "メタデータのディスク書き込み"
+  },
+  "Metadata read bytes": {
+    "ja": "メタデータ読み取りバイト数"
+  },
+  "Metadata write bytes": {
+    "ja": "メタデータ書き込みバイト数"
+  },
+  "Metadata writes": {
+    "ja": "メタデータ書き込み"
+  },
+  "Mft read bytes": {
+    "ja": "MFT 読み取りバイト数"
+  },
+  "Mft reads": {
+    "ja": "MFT 読み取り"
+  },
+  "Mft write bytes": {
+    "ja": "MFT 書き込みバイト数"
+  },
+  "Mft writes": {
+    "ja": "MFT 書き込み"
+  },
+  "Minimize": {
+    "ja": "最小化"
+  },
+  "Minimum length...": {
+    "ja": "最小の長さ..."
+  },
+  "Minimum length:": {
+    "ja": "最小の長さ:"
+  },
+  "Minimum working set": {
+    "ja": "最小ワーキングセット"
+  },
+  "MinorFunction: 0x": {
+    "ja": "MinorFunction: 0x"
+  },
+  "Mitigation Policies": {
+    "ja": "軽減策ポリシー"
+  },
+  "Mitigation policies": {
+    "ja": "軽減策ポリシー"
+  },
+  "Mitigation policies:": {
+    "ja": "軽減策ポリシー:"
+  },
+  "Modified": {
+    "ja": "変更済み"
+  },
+  "Modified no-write": {
+    "ja": "変更済み (書き込みなし)"
+  },
+  "Modified pagefile": {
+    "ja": "変更済みページファイル"
+  },
+  "Modified pages": {
+    "ja": "変更済みページ"
+  },
+  "Modified pages...": {
+    "ja": "変更済みページ..."
+  },
+  "Modified...": {
+    "ja": "変更済み..."
+  },
+  "Monospace...": {
+    "ja": "等幅フォント..."
+  },
+  "Move Down": {
+    "ja": "下へ移動"
+  },
+  "Move Up": {
+    "ja": "上へ移動"
+  },
+  "Move down": {
+    "ja": "下へ移動"
+  },
+  "Move up": {
+    "ja": "上へ移動"
+  },
+  "Multicast": {
+    "ja": "マルチキャスト"
+  },
+  "Multicast-Linklocal": {
+    "ja": "マルチキャスト・リンクローカル"
+  },
+  "Mutant": {
+    "ja": "ミュータント"
+  },
+  "NPU usage: ": {
+    "ja": "NPU 使用率: "
+  },
+  "NTFS Object Identifiers": {
+    "ja": "NTFS オブジェクト識別子"
+  },
+  "NTFS Reparse Points": {
+    "ja": "NTFS 再解析ポイント"
+  },
+  "NTFS Security Descriptors": {
+    "ja": "NTFS セキュリティ記述子"
+  },
+  "NTFS SecurityID": {
+    "ja": "NTFS セキュリティ ID"
+  },
+  "Named Pipes": {
+    "ja": "名前付きパイプ"
+  },
+  "Namespace": {
+    "ja": "名前空間"
+  },
+  "Native image path": {
+    "ja": "ネイティブイメージのパス"
+  },
+  "Network    R: ": {
+    "ja": "ネットワーク    R: "
+  },
+  "New credentials": {
+    "ja": "新しい資格情報"
+  },
+  "New objects": {
+    "ja": "新しいオブジェクト"
+  },
+  "New objects:": {
+    "ja": "新しいオブジェクト:"
+  },
+  "New value:": {
+    "ja": "新しい値:"
+  },
+  "Next update check: N/A": {
+    "ja": "次回の更新確認: N/A"
+  },
+  "No agents connected.": {
+    "ja": "接続中のエージェントはありません。"
+  },
+  "No answer in %u seconds keeps asking each time.": {
+    "ja": "%u 秒以内に回答しない場合は、今後も毎回確認します。"
+  },
+  "No events to display.": {
+    "ja": "表示するイベントはありません。"
+  },
+  "No forecast data available.": {
+    "ja": "利用可能な予測データはありません。"
+  },
+  "No schema description available.": {
+    "ja": "スキーマの説明はありません。"
+  },
+  "No signature": {
+    "ja": "署名なし"
+  },
+  "No-Execute-Up": {
+    "ja": "上位レベルの実行禁止"
+  },
+  "No-Read-Up": {
+    "ja": "上位レベルの読み取り禁止"
+  },
+  "No-Write-Up": {
+    "ja": "上位レベルへの書き込み禁止"
+  },
+  "No.": {
+    "ja": "番号"
+  },
+  "Non-paged allocations (delta)": {
+    "ja": "非ページ割り当て回数 (差分)"
+  },
+  "Non-paged allocations (total)": {
+    "ja": "非ページ割り当て回数 (合計)"
+  },
+  "Non-paged bytes (delta)": {
+    "ja": "非ページバイト数 (差分)"
+  },
+  "Non-paged bytes (total)": {
+    "ja": "非ページバイト数 (合計)"
+  },
+  "Non-paged current (delta)": {
+    "ja": "非ページ現在量 (差分)"
+  },
+  "Non-paged current (total)": {
+    "ja": "非ページ現在量 (合計)"
+  },
+  "Non-paged frees (delta)": {
+    "ja": "非ページ解放回数 (差分)"
+  },
+  "Non-paged frees (total)": {
+    "ja": "非ページ解放回数 (合計)"
+  },
+  "Non-paged pool": {
+    "ja": "非ページプール"
+  },
+  "Nonpaged size": {
+    "ja": "非ページサイズ"
+  },
+  "Normal": {
+    "ja": "通常"
+  },
+  "Not allowed": {
+    "ja": "不許可"
+  },
+  "Not allowed, not restricted": {
+    "ja": "不許可、制限なし"
+  },
+  "Not allowed, restricted": {
+    "ja": "不許可、制限あり"
+  },
+  "Not capable": {
+    "ja": "対応なし"
+  },
+  "Not started: %s": {
+    "ja": "未開始: %s"
+  },
+  "Not trusted": {
+    "ja": "信頼されていません"
+  },
+  "Note: FPS monitoring requires either administrative privileges or the current user a member of the \"Performance Log Users\" group.": {
+    "ja": "注: FPS の監視には、管理者特権、または現在のユーザーが「Performance Log Users」グループのメンバーであることが必要です。"
+  },
+  "Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "ja": "注: リアルタイム優先度には、ユーザーの SeIncreaseBasePriorityPrivilege 特権、または管理者として実行されているプロセスが必要です。"
+  },
+  "Note: Right-click the toolbar on the main window to customize the icons and graphs.": {
+    "ja": "注: メインウィンドウのツールバーを右クリックすると、アイコンとグラフをカスタマイズできます。"
+  },
+  "Note: You can also download GeoLite updates from the Main menu > Tools > Network Tools > Update GeoLite...": {
+    "ja": "注: GeoLite の更新は、メインメニュー > ツール > ネットワークツール > GeoLite の更新... からもダウンロードできます。"
+  },
+  "Ntdll handles": {
+    "ja": "Ntdll ハンドル"
+  },
+  "Object": {
+    "ja": "オブジェクト"
+  },
+  "Once lowered, the integrity level of the token cannot be raised again.": {
+    "ja": "トークンの整合性レベルは、一度下げると再び上げることはできません。"
+  },
+  "OpFlags: 0x": {
+    "ja": "OpFlags: 0x"
+  },
+  "Opaque": {
+    "ja": "不透明"
+  },
+  "Open &containing folder": {
+    "ja": "格納フォルダーを開く(&c)"
+  },
+  "Open &file location": {
+    "ja": "ファイルの場所を開く(&f)"
+  },
+  "Open &file location\bCtrl+Enter": {
+    "ja": "ファイルの場所を開く(&f)\bCtrl+Enter"
+  },
+  "Open &file location\bEnter": {
+    "ja": "ファイルの場所を開く(&f)\bEnter"
+  },
+  "Open &key": {
+    "ja": "キーを開く(&k)"
+  },
+  "Open &source link": {
+    "ja": "ソースリンクを開く(&s)"
+  },
+  "Open File...": {
+    "ja": "ファイルを開く..."
+  },
+  "Open GeoIP.conf": {
+    "ja": "GeoIP.conf を開く"
+  },
+  "Open a portable executable, library, driver, or debug symbol file.": {
+    "ja": "PE 形式の実行ファイル、ライブラリ、ドライバー、デバッグシンボルファイルを開きます。"
+  },
+  "Open key": {
+    "ja": "キーを開く"
+  },
+  "Open native file location": {
+    "ja": "ネイティブファイルの場所を開く"
+  },
+  "Open recent": {
+    "ja": "最近開いた項目"
+  },
+  "Open recent file": {
+    "ja": "最近使ったファイルを開く"
+  },
+  "OpenResult: ": {
+    "ja": "OpenResult: "
+  },
+  "Ordinal/Hint": {
+    "ja": "序数/ヒント"
+  },
+  "Organi&ze column sets...": {
+    "ja": "列セットの管理...(&z)"
+  },
+  "Organize Column Sets": {
+    "ja": "列セットの管理"
+  },
+  "Other bytes": {
+    "ja": "その他のバイト数"
+  },
+  "Other bytes delta": {
+    "ja": "その他のバイト数の差分"
+  },
+  "Other bytes:": {
+    "ja": "その他のバイト数:"
+  },
+  "Other delta": {
+    "ja": "その他の差分"
+  },
+  "Outbound quota": {
+    "ja": "送信クォータ"
+  },
+  "Overwritten": {
+    "ja": "上書き済み"
+  },
+  "Owner": {
+    "ja": "所有者"
+  },
+  "Owner rights": {
+    "ja": "所有者の権限"
+  },
+  "Owner:": {
+    "ja": "所有者:"
+  },
+  "PCIE Bandwidth": {
+    "ja": "PCIe 帯域幅"
+  },
+  "PCR bank:": {
+    "ja": "PCR バンク:"
+  },
+  "PCR state": {
+    "ja": "PCR 状態"
+  },
+  "PE Viewer": {
+    "ja": "PE ビューアー"
+  },
+  "PE Viewer has crashed :(\r\n\r\n%s": {
+    "ja": "PE ビューアーがクラッシュしました :(\r\n\r\n%s"
+  },
+  "PE viewer:": {
+    "ja": "PE ビューアー:"
+  },
+  "Pa&ge priority": {
+    "ja": "ページ優先度(&g)"
+  },
+  "Page priority": {
+    "ja": "ページ優先度"
+  },
+  "Paged allocations (delta)": {
+    "ja": "ページ割り当て回数 (差分)"
+  },
+  "Paged allocations (total)": {
+    "ja": "ページ割り当て回数 (合計)"
+  },
+  "Paged bytes (delta)": {
+    "ja": "ページバイト数 (差分)"
+  },
+  "Paged bytes (total)": {
+    "ja": "ページバイト数 (合計)"
+  },
+  "Paged current (delta)": {
+    "ja": "ページ現在量 (差分)"
+  },
+  "Paged current (total)": {
+    "ja": "ページ現在量 (合計)"
+  },
+  "Paged frees (delta)": {
+    "ja": "ページ解放回数 (差分)"
+  },
+  "Paged frees (total)": {
+    "ja": "ページ解放回数 (合計)"
+  },
+  "Paged pool": {
+    "ja": "ページプール"
+  },
+  "Paged size": {
+    "ja": "ページサイズ"
+  },
+  "Pagefile writes delta": {
+    "ja": "ページファイル書き込みの差分"
+  },
+  "Pagefiles": {
+    "ja": "ページファイル"
+  },
+  "Paging": {
+    "ja": "ページング"
+  },
+  "Parent": {
+    "ja": "親"
+  },
+  "Parent PID": {
+    "ja": "親 PID"
+  },
+  "Parent base address": {
+    "ja": "親のベースアドレス"
+  },
+  "Parent console PID": {
+    "ja": "親コンソール PID"
+  },
+  "Parent console:": {
+    "ja": "親コンソール:"
+  },
+  "Parent process:": {
+    "ja": "親プロセス:"
+  },
+  "Parent:": {
+    "ja": "親:"
+  },
+  "Parked\n": {
+    "ja": "パーク済み\n"
+  },
+  "Password can set": {
+    "ja": "パスワード変更可能日時"
+  },
+  "Password last set": {
+    "ja": "パスワード最終設定日時"
+  },
+  "Password must set": {
+    "ja": "パスワード変更期限"
+  },
+  "Paste": {
+    "ja": "貼り付け"
+  },
+  "Paste the key below:": {
+    "ja": "キーを以下に貼り付けてください:"
+  },
+  "Paste the license key here:": {
+    "ja": "ライセンスキーをここに貼り付けてください:"
+  },
+  "Path": {
+    "ja": "パス"
+  },
+  "Pause": {
+    "ja": "一時停止"
+  },
+  "Peak job usage": {
+    "ja": "ジョブ使用量のピーク"
+  },
+  "Peak non-paged pool": {
+    "ja": "非ページプールのピーク"
+  },
+  "Peak paged pool": {
+    "ja": "ページプールのピーク"
+  },
+  "Peak private bytes": {
+    "ja": "プライベートバイトのピーク"
+  },
+  "Peak process usage": {
+    "ja": "プロセス使用量のピーク"
+  },
+  "Peak usage": {
+    "ja": "使用量のピーク"
+  },
+  "Peak virtual size": {
+    "ja": "仮想サイズのピーク"
+  },
+  "Peak working set": {
+    "ja": "ワーキングセットのピーク"
+  },
+  "Pending IRP": {
+    "ja": "保留中の IRP"
+  },
+  "Pending...": {
+    "ja": "保留中..."
+  },
+  "Per&missions": {
+    "ja": "アクセス許可(&m)"
+  },
+  "Per-monitor V2": {
+    "ja": "モニターごと V2"
+  },
+  "Per-monitor aware": {
+    "ja": "モニターごとの DPI 対応"
+  },
+  "Permissions": {
+    "ja": "アクセス許可"
+  },
+  "Persist tray icon layout": {
+    "ja": "トレイアイコンのレイアウトを保持"
+  },
+  "Physical memory": {
+    "ja": "物理メモリ"
+  },
+  "Physical memory:": {
+    "ja": "物理メモリ:"
+  },
+  "Physical memory: ": {
+    "ja": "物理メモリ: "
+  },
+  "Pids": {
+    "ja": "PID"
+  },
+  "Ping": {
+    "ja": "Ping"
+  },
+  "Ping continuously": {
+    "ja": "Ping を連続実行"
+  },
+  "Ping packet length:": {
+    "ja": "Ping パケットの長さ:"
+  },
+  "Pinging X with X bytes of data:": {
+    "ja": "X に X バイトのデータで Ping を送信:"
+  },
+  "Pings lost: 0 (0%)": {
+    "ja": "Ping 損失: 0 (0%)"
+  },
+  "Pings sent: 0": {
+    "ja": "Ping 送信: 0"
+  },
+  "Platform rights": {
+    "ja": "プラットフォームの権限"
+  },
+  "Platform support pending review.": {
+    "ja": "プラットフォームのサポートは審査待ちです。"
+  },
+  "Please check the Options > Network Tools > GeoLite ID or Key are configured before downloading geoLite updates.": {
+    "ja": "GeoLite の更新をダウンロードする前に、オプション > ネットワークツールで GeoLite ID とキーが設定されていることを確認してください。"
+  },
+  "Please restart System Informer for the changes to take effect...": {
+    "ja": "変更を反映するには System Informer を再起動してください..."
+  },
+  "Please wait while Setup removes System Informer from your computer.": {
+    "ja": "セットアップが System Informer をコンピューターから削除しています。しばらくお待ちください。"
+  },
+  "Please wait...": {
+    "ja": "しばらくお待ちください..."
+  },
+  "Plugin Properties": {
+    "ja": "プラグインのプロパティ"
+  },
+  "Policy": {
+    "ja": "ポリシー"
+  },
+  "Possible values:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nModifiers:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n": {
+    "ja": "指定可能な値:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\n修飾子:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n"
+  },
+  "Power Policies": {
+    "ja": "電源ポリシー"
+  },
+  "Power Usage": {
+    "ja": "消費電力"
+  },
+  "Power Usage:": {
+    "ja": "消費電力:"
+  },
+  "Power throttling": {
+    "ja": "電力スロットリング"
+  },
+  "Power usage": {
+    "ja": "消費電力"
+  },
+  "Power usage:": {
+    "ja": "消費電力:"
+  },
+  "Present duration": {
+    "ja": "Present 処理時間"
+  },
+  "Present interval": {
+    "ja": "Present 間隔"
+  },
+  "Preshutdown timeout:": {
+    "ja": "シャットダウン前通知のタイムアウト:"
+  },
+  "Primary group:": {
+    "ja": "プライマリグループ:"
+  },
+  "Principal": {
+    "ja": "プリンシパル"
+  },
+  "Priority": {
+    "ja": "優先度"
+  },
+  "Priority (symbolic)": {
+    "ja": "優先度 (シンボル表記)"
+  },
+  "Priority 0": {
+    "ja": "優先度 0"
+  },
+  "Priority 1": {
+    "ja": "優先度 1"
+  },
+  "Priority 2": {
+    "ja": "優先度 2"
+  },
+  "Priority 3": {
+    "ja": "優先度 3"
+  },
+  "Priority 4": {
+    "ja": "優先度 4"
+  },
+  "Priority 5": {
+    "ja": "優先度 5"
+  },
+  "Priority 6": {
+    "ja": "優先度 6"
+  },
+  "Priority 7": {
+    "ja": "優先度 7"
+  },
+  "Priority boost": {
+    "ja": "優先度ブースト"
+  },
+  "Priority class": {
+    "ja": "優先度クラス"
+  },
+  "Process Exit": {
+    "ja": "プロセス終了"
+  },
+  "Process dump": {
+    "ja": "プロセスダンプ"
+  },
+  "Processes highlighted red are hidden while those highlighted grey have terminated.": {
+    "ja": "赤で強調されたプロセスは隠されているプロセスで、灰色で強調されたプロセスは終了済みです。"
+  },
+  "Processes in job:": {
+    "ja": "ジョブ内のプロセス:"
+  },
+  "Processing kernel minidump": {
+    "ja": "カーネルミニダンプを処理しています"
+  },
+  "Processing live kernel dump...": {
+    "ja": "ライブカーネルダンプを処理しています..."
+  },
+  "Processing memory regions": {
+    "ja": "メモリ領域を処理しています"
+  },
+  "ProdID": {
+    "ja": "ProdID"
+  },
+  "ProdID SHA-256 (PE Viewer)": {
+    "ja": "ProdID SHA-256 (PE ビューアー)"
+  },
+  "ProdID count SHA-256 (PE Viewer)": {
+    "ja": "ProdID カウント SHA-256 (PE ビューアー)"
+  },
+  "ProdID version SHA-256 (PE Viewer)": {
+    "ja": "ProdID バージョン SHA-256 (PE ビューアー)"
+  },
+  "ProdID version count SHA-256 (PE Viewer)": {
+    "ja": "ProdID バージョンカウント SHA-256 (PE ビューアー)"
+  },
+  "Profile path": {
+    "ja": "プロファイルのパス"
+  },
+  "Progress": {
+    "ja": "進行状況"
+  },
+  "Property": {
+    "ja": "プロパティ"
+  },
+  "Property Editor": {
+    "ja": "プロパティエディター"
+  },
+  "Property Storage": {
+    "ja": "プロパティストレージ"
+  },
+  "Protected, Inherit": {
+    "ja": "保護、継承"
+  },
+  "PublicKeyToken:": {
+    "ja": "PublicKeyToken:"
+  },
+  "Pull": {
+    "ja": "プル"
+  },
+  "Queue delta": {
+    "ja": "キューの差分"
+  },
+  "RAPL Drives": {
+    "ja": "RAPL ドライブ"
+  },
+  "RECT { left: %.0f, top: %.0f, right: %.0f, bottom: %.0f }": {
+    "ja": "RECT { 左: %.0f, 上: %.0f, 右: %.0f, 下: %.0f }"
+  },
+  "RVA (end)": {
+    "ja": "RVA (終了)"
+  },
+  "Raw data": {
+    "ja": "生データ"
+  },
+  "Read bytes": {
+    "ja": "読み取りバイト数"
+  },
+  "Read bytes delta": {
+    "ja": "読み取りバイト数の差分"
+  },
+  "Read bytes:": {
+    "ja": "読み取りバイト数:"
+  },
+  "Read data available": {
+    "ja": "読み取り可能なデータ"
+  },
+  "Read mode": {
+    "ja": "読み取りモード"
+  },
+  "Read rate": {
+    "ja": "読み取り速度"
+  },
+  "Read rate average": {
+    "ja": "平均読み取り速度"
+  },
+  "Read, Delete": {
+    "ja": "読み取り、削除"
+  },
+  "Read, Write": {
+    "ja": "読み取り、書き込み"
+  },
+  "Read, Write, Delete": {
+    "ja": "読み取り、書き込み、削除"
+  },
+  "Read/Write": {
+    "ja": "読み取り/書き込み"
+  },
+  "Read/Write &address...": {
+    "ja": "アドレスの読み書き...(&a)"
+  },
+  "Read/Write memory": {
+    "ja": "メモリの読み書き"
+  },
+  "Read:": {
+    "ja": "読み取り:"
+  },
+  "Ready": {
+    "ja": "実行可能"
+  },
+  "Ready to Repair": {
+    "ja": "修復の準備完了"
+  },
+  "Ready to Update": {
+    "ja": "更新の準備完了"
+  },
+  "Ready to install update?": {
+    "ja": "更新をインストールしますか？"
+  },
+  "Ready to switch the channel?": {
+    "ja": "チャネルを切り替えますか？"
+  },
+  "Ready to switch to the canary channel?": {
+    "ja": "Canary チャネルに切り替えますか？"
+  },
+  "Ready to switch to the release channel?": {
+    "ja": "リリースチャネルに切り替えますか？"
+  },
+  "Receive bytes": {
+    "ja": "受信バイト数"
+  },
+  "Receive bytes delta": {
+    "ja": "受信バイト数の差分"
+  },
+  "Receive bytes:": {
+    "ja": "受信バイト数:"
+  },
+  "Receives delta": {
+    "ja": "受信回数の差分"
+  },
+  "Recursion count": {
+    "ja": "再帰回数"
+  },
+  "Redirection entry %lu": {
+    "ja": "リダイレクトエントリ %lu"
+  },
+  "Reduce working &set": {
+    "ja": "ワーキングセットを縮小(&s)"
+  },
+  "Reference count": {
+    "ja": "参照数"
+  },
+  "Refresh a&utomatically\bF6": {
+    "ja": "自動的に更新(&u)\bF6"
+  },
+  "Refresh i&nterval": {
+    "ja": "更新間隔(&n)"
+  },
+  "Regex (case-insensitive)...": {
+    "ja": "正規表現 (大文字と小文字を区別しない)..."
+  },
+  "Regex matched against the full file path; automatic scanning only.": {
+    "ja": "完全なファイルパスに対して正規表現を照合します。自動スキャンにのみ適用されます。"
+  },
+  "Regex...": {
+    "ja": "正規表現..."
+  },
+  "Region base": {
+    "ja": "領域のベースアドレス"
+  },
+  "Region size": {
+    "ja": "領域サイズ"
+  },
+  "Region type": {
+    "ja": "領域の種類"
+  },
+  "Registe&rs": {
+    "ja": "レジスター(&r)"
+  },
+  "Register %u": {
+    "ja": "レジスター %u"
+  },
+  "Relocations": {
+    "ja": "再配置"
+  },
+  "Remote address scope": {
+    "ja": "リモートアドレスのスコープ"
+  },
+  "Remote clients": {
+    "ja": "リモートクライアント"
+  },
+  "Remote port": {
+    "ja": "リモートポート"
+  },
+  "Remote port service": {
+    "ja": "リモートポートのサービス"
+  },
+  "Removed objects": {
+    "ja": "削除されたオブジェクト"
+  },
+  "Removed objects:": {
+    "ja": "削除されたオブジェクト:"
+  },
+  "Removing previous Windows integration...": {
+    "ja": "以前の Windows 統合設定を削除しています..."
+  },
+  "Removing previous shortcuts...": {
+    "ja": "以前のショートカットを削除しています..."
+  },
+  "Removing privileges may reduce the functionality of the process, and is permanent for the lifetime of the process.": {
+    "ja": "特権を削除すると、プロセスの機能が制限される可能性があります。削除した特権は、そのプロセスが終了するまで復元できません。"
+  },
+  "Removing this flag may reduce the functionality of the process provided it is an accessibility application.": {
+    "ja": "このプロセスがアクセシビリティアプリケーションの場合、このフラグを解除すると機能が制限される可能性があります。"
+  },
+  "Rename": {
+    "ja": "名前の変更"
+  },
+  "Repair": {
+    "ja": "修復"
+  },
+  "Reparse tag": {
+    "ja": "再解析タグ"
+  },
+  "Requested by ": {
+    "ja": "要求元: "
+  },
+  "Required State Failure": {
+    "ja": "必須状態の不一致"
+  },
+  "Required privileges:": {
+    "ja": "必要な特権:"
+  },
+  "Reserved": {
+    "ja": "予約済み"
+  },
+  "Reserved Memory": {
+    "ja": "予約済みメモリ"
+  },
+  "Reserved clusters": {
+    "ja": "予約済みクラスター"
+  },
+  "Reset fail count after:": {
+    "ja": "失敗回数のリセット間隔:"
+  },
+  "Reset layout": {
+    "ja": "レイアウトをリセット"
+  },
+  "Reset persistent layout": {
+    "ja": "保持されたレイアウトをリセット"
+  },
+  "Reset sort": {
+    "ja": "並べ替えをリセット"
+  },
+  "Resolve DNS over HTTPS (DoH)": {
+    "ja": "DNS over HTTPS (DoH) で名前を解決"
+  },
+  "Resolve ghost windows to hung windows": {
+    "ja": "ゴーストウィンドウの元の応答停止ウィンドウを特定"
+  },
+  "Resource Viewer": {
+    "ja": "リソースビューアー"
+  },
+  "Resources": {
+    "ja": "リソース"
+  },
+  "Resources exhausted": {
+    "ja": "リソース不足"
+  },
+  "Response time": {
+    "ja": "応答時間"
+  },
+  "Response time (ms)": {
+    "ja": "応答時間 (ms)"
+  },
+  "Restart computer options...": {
+    "ja": "コンピューターの再起動オプション..."
+  },
+  "Restart service after:": {
+    "ja": "サービスを再起動するまでの時間:"
+  },
+  "Restart the computer after:": {
+    "ja": "コンピューターを再起動するまでの時間:"
+  },
+  "Restart to advanced options": {
+    "ja": "再起動して詳細オプションを表示"
+  },
+  "Restart to boot &options": {
+    "ja": "再起動して起動オプションを表示(&o)"
+  },
+  "Restart to boot application": {
+    "ja": "再起動してブートアプリケーションを実行"
+  },
+  "Restart to boot options": {
+    "ja": "再起動して起動オプションを表示"
+  },
+  "Restart to firmware application": {
+    "ja": "再起動してファームウェアアプリケーションを実行"
+  },
+  "Restart to firmware options": {
+    "ja": "再起動してファームウェア設定を表示"
+  },
+  "Restore": {
+    "ja": "元に戻す"
+  },
+  "Results appear in the Hybrid-Analysis column. To show it, right-click any column header and select \"Choose columns...\".": {
+    "ja": "結果は Hybrid-Analysis 列に表示されます。表示するには、列ヘッダーを右クリックし、［列の選択...］を選んでください。"
+  },
+  "Resuming a process tree will cause the process and its descendants to be resumed.": {
+    "ja": "プロセスツリーを再開すると、そのプロセスとすべての子孫プロセスが再開されます。"
+  },
+  "Return address": {
+    "ja": "戻りアドレス"
+  },
+  "Revert": {
+    "ja": "元に戻す"
+  },
+  "Revoke grants": {
+    "ja": "許可を取り消す"
+  },
+  "Revoked certificate": {
+    "ja": "失効した証明書"
+  },
+  "Rich header MD5 (deobfuscated)": {
+    "ja": "Rich ヘッダー MD5 (難読化解除済み)"
+  },
+  "Rich header MD5 (obfuscated)": {
+    "ja": "Rich ヘッダー MD5 (難読化済み)"
+  },
+  "Rich header SHA-1 (deobfuscated)": {
+    "ja": "Rich ヘッダー SHA-1 (難読化解除済み)"
+  },
+  "Rich header SHA-1 (obfuscated)": {
+    "ja": "Rich ヘッダー SHA-1 (難読化済み)"
+  },
+  "Right Edge": {
+    "ja": "右端"
+  },
+  "Run &as...\bCtrl+Shift+R": {
+    "ja": "別のユーザーとして実行...(&a)\bCtrl+Shift+R"
+  },
+  "Run As": {
+    "ja": "別のユーザーとして実行"
+  },
+  "Run Container": {
+    "ja": "コンテナーを実行"
+  },
+  "Run as &package...\bCtrl+Shift+P": {
+    "ja": "パッケージとして実行...(&p)\bCtrl+Shift+P"
+  },
+  "Running": {
+    "ja": "実行中"
+  },
+  "Runtime Attestation Report": {
+    "ja": "ランタイム構成証明レポート"
+  },
+  "Runtime Debug": {
+    "ja": "ランタイムデバッグ"
+  },
+  "S&hadow stack...": {
+    "ja": "シャドウスタック...(&h)"
+  },
+  "SEH Handler": {
+    "ja": "SEH ハンドラー"
+  },
+  "SPC publisher/more-information URL": {
+    "ja": "SPC 発行者/詳細情報 URL"
+  },
+  "Sa&ve column set...": {
+    "ja": "列セットを保存...(&v)"
+  },
+  "Scan memory": {
+    "ja": "メモリをスキャン"
+  },
+  "Scanning disabled": {
+    "ja": "スキャンは無効"
+  },
+  "Scene Assembly": {
+    "ja": "シーンのアセンブリ"
+  },
+  "Scrol&l to new processes": {
+    "ja": "新しいプロセスにスクロール(&l)"
+  },
+  "Scroll Down": {
+    "ja": "下にスクロール"
+  },
+  "Scroll Here": {
+    "ja": "ここにスクロール"
+  },
+  "Scroll Left": {
+    "ja": "左にスクロール"
+  },
+  "Scroll Right": {
+    "ja": "右にスクロール"
+  },
+  "Scroll Up": {
+    "ja": "上にスクロール"
+  },
+  "Search &online\bCtrl+M": {
+    "ja": "オンラインで検索(&o)\bCtrl+M"
+  },
+  "Search Assemblies (Ctrl+K)": {
+    "ja": "アセンブリを検索 (Ctrl+K)"
+  },
+  "Search Devices": {
+    "ja": "デバイスを検索"
+  },
+  "Search Disk": {
+    "ja": "ディスクを検索"
+  },
+  "Search Network (Ctrl+K)": {
+    "ja": "ネットワークを検索 (Ctrl+K)"
+  },
+  "Search Objects (Ctrl+K)": {
+    "ja": "オブジェクトを検索 (Ctrl+K)"
+  },
+  "Search Pool Tags (Ctrl+K)": {
+    "ja": "プールタグを検索 (Ctrl+K)"
+  },
+  "Search Processes (Ctrl+K)": {
+    "ja": "プロセスを検索 (Ctrl+K)"
+  },
+  "Search Services (Ctrl+K)": {
+    "ja": "サービスを検索 (Ctrl+K)"
+  },
+  "Search Windows (Ctrl+K)": {
+    "ja": "ウィンドウを検索 (Ctrl+K)"
+  },
+  "Search disabled": {
+    "ja": "検索は無効"
+  },
+  "Search driver update": {
+    "ja": "ドライバーの更新を検索"
+  },
+  "Search in the following types of memory regions:": {
+    "ja": "検索するメモリ領域の種類:"
+  },
+  "Search stack frames": {
+    "ja": "スタックフレームを検索"
+  },
+  "Searching memory strings...": {
+    "ja": "メモリ内の文字列を検索しています..."
+  },
+  "Second failure:": {
+    "ja": "2 回目の失敗:"
+  },
+  "Secure Boot Certificates": {
+    "ja": "セキュアブート証明書"
+  },
+  "Security policy failure": {
+    "ja": "セキュリティポリシー違反"
+  },
+  "Select Close to exit setup.": {
+    "ja": "［閉じる］を選択してセットアップを終了してください。"
+  },
+  "Select Close to exit.": {
+    "ja": "［閉じる］を選択して終了してください。"
+  },
+  "Select a system debugger to use for this process:": {
+    "ja": "このプロセスで使用するシステムデバッガーを選択:"
+  },
+  "Select the columns that will appear in the list.": {
+    "ja": "リストに表示する列を選択してください。"
+  },
+  "Select the default process IO priority.": {
+    "ja": "プロセスの既定の IO 優先度を選択してください。"
+  },
+  "Select the default process page priority.": {
+    "ja": "プロセスの既定のページ優先度を選択してください。"
+  },
+  "Select the default process priority.": {
+    "ja": "プロセスの既定の優先度を選択してください。"
+  },
+  "Select the graphics scheduling priority.": {
+    "ja": "グラフィックスのスケジューリング優先度を選択してください。"
+  },
+  "Select the identity for access to the package file system and registry.": {
+    "ja": "パッケージのファイルシステムとレジストリにアクセスするための ID を選択してください。"
+  },
+  "Select the process activity moderation throttling state.": {
+    "ja": "プロセスのアクティビティ抑制のスロットリング状態を選択してください。"
+  },
+  "Send bytes": {
+    "ja": "送信バイト数"
+  },
+  "Send bytes delta": {
+    "ja": "送信バイト数の差分"
+  },
+  "Send bytes:": {
+    "ja": "送信バイト数:"
+  },
+  "Sends delta": {
+    "ja": "送信回数の差分"
+  },
+  "Serve agent tools (MCP) for this session": {
+    "ja": "このセッションでエージェントツール (MCP) を提供する"
+  },
+  "Server running. Pipe: %s%s%u": {
+    "ja": "サーバーは実行中です。パイプ: %s%s%u"
+  },
+  "Service Control Manager": {
+    "ja": "サービスコントロールマネージャー"
+  },
+  "Service SIDs": {
+    "ja": "サービス SID"
+  },
+  "Services referencing %s in %s (%lu):": {
+    "ja": "%s を %s 内で参照するサービス (%lu):"
+  },
+  "Services referencing %s:": {
+    "ja": "%s を参照するサービス:"
+  },
+  "Session Properties": {
+    "ja": "セッションのプロパティ"
+  },
+  "Session grants": {
+    "ja": "セッション内の許可"
+  },
+  "Set - using your key": {
+    "ja": "設定済み - 指定のキーを使用"
+  },
+  "Set high": {
+    "ja": "High に設定"
+  },
+  "Set low": {
+    "ja": "Low に設定"
+  },
+  "Setting Editor": {
+    "ja": "設定エディター"
+  },
+  "Setting service protection will prevent the service from being controlled, modified, or deleted.": {
+    "ja": "サービスの保護を設定すると、そのサービスの制御、変更、削除ができなくなります。"
+  },
+  "Setup failed with an error.": {
+    "ja": "エラーによりセットアップが失敗しました。"
+  },
+  "Setup is currently in progress. Cancelling now may leave System Informer partially installed or updated.\r\n\r\nAre you sure you want to cancel?": {
+    "ja": "セットアップは実行中です。今キャンセルすると、System Informer のインストールまたは更新が不完全な状態になる場合があります。\r\n\r\nキャンセルしますか？"
+  },
+  "Setup is ready to repair System Informer on your computer.": {
+    "ja": "System Informer を修復する準備ができました。"
+  },
+  "Setup is ready to update System Informer on your computer.": {
+    "ja": "System Informer を更新する準備ができました。"
+  },
+  "Severity": {
+    "ja": "重大度"
+  },
+  "Sh&ow drive volume": {
+    "ja": "ドライブボリュームを表示(&o)"
+  },
+  "Shadow Stack": {
+    "ja": "シャドウスタック"
+  },
+  "Shadow stack": {
+    "ja": "シャドウスタック"
+  },
+  "Shadow stack...": {
+    "ja": "シャドウスタック..."
+  },
+  "Shared state directory:": {
+    "ja": "共有状態ディレクトリ:"
+  },
+  "Shared state key:": {
+    "ja": "共有状態キー:"
+  },
+  "Show >": {
+    "ja": "表示 >"
+  },
+  "Show CPU &below 0.01": {
+    "ja": "0.01 未満の CPU 使用率を表示(&b)"
+  },
+  "Show all-valid (no CFG) ranges": {
+    "ja": "すべて有効な (CFG なしの) 範囲を表示"
+  },
+  "Show allocations": {
+    "ja": "割り当てを表示"
+  },
+  "Show desktop windows": {
+    "ja": "デスクトップウィンドウを表示"
+  },
+  "Show image CFG targets": {
+    "ja": "イメージの CFG ターゲットを表示"
+  },
+  "Show modified/allowed targets": {
+    "ja": "変更済み/許可済みのターゲットを表示"
+  },
+  "Show processes for all users": {
+    "ja": "すべてのユーザーのプロセスを表示"
+  },
+  "Show tooltips instantly": {
+    "ja": "ツールヒントをすぐに表示"
+  },
+  "Show update notifications instead of update prompts": {
+    "ja": "更新確認ダイアログの代わりに通知を表示"
+  },
+  "Show update prompt before main window": {
+    "ja": "メインウィンドウの前に更新確認ダイアログを表示"
+  },
+  "Shu&t down": {
+    "ja": "シャットダウン(&t)"
+  },
+  "Shu&t down (Critical)": {
+    "ja": "シャットダウン (クリティカル)(&t)"
+  },
+  "Shu&t down (Native)": {
+    "ja": "シャットダウン (ネイティブ)(&t)"
+  },
+  "Signaled:": {
+    "ja": "シグナル状態:"
+  },
+  "Signature": {
+    "ja": "署名"
+  },
+  "Signature check failed. Click Retry to download the channel again.": {
+    "ja": "署名の検証に失敗しました。［再試行］をクリックしてチャネルを再度ダウンロードしてください。"
+  },
+  "Signature owner": {
+    "ja": "署名の所有者"
+  },
+  "Signature type": {
+    "ja": "署名の種類"
+  },
+  "Signing level": {
+    "ja": "署名レベル"
+  },
+  "Silo": {
+    "ja": "サイロ"
+  },
+  "Silo Create": {
+    "ja": "サイロ作成"
+  },
+  "Silo Terminate": {
+    "ja": "サイロ終了"
+  },
+  "Silo shared data": {
+    "ja": "サイロ共有データ"
+  },
+  "Single-click tray icons": {
+    "ja": "トレイアイコンをシングルクリックで操作"
+  },
+  "Size all columns to fit": {
+    "ja": "すべての列幅を内容に合わせる"
+  },
+  "Size column to fit": {
+    "ja": "列幅を内容に合わせる"
+  },
+  "Skip .text section": {
+    "ja": ".text セクションをスキップ"
+  },
+  "Skip check for updates and search automatically": {
+    "ja": "更新確認をスキップして自動的に検索"
+  },
+  "Skip high entropy sections": {
+    "ja": "エントロピーの高いセクションをスキップ"
+  },
+  "Skip strings with numbers": {
+    "ja": "数字を含む文字列をスキップ"
+  },
+  "Skip strings with symbols": {
+    "ja": "記号を含む文字列をスキップ"
+  },
+  "Some programs may restrict access or ban your account when editing the environment variable(s) of the process.": {
+    "ja": "プログラムによっては、プロセスの環境変数を編集すると、アクセスの制限やアカウントの利用停止の対象になる場合があります。"
+  },
+  "Some programs may restrict access or ban your account when editing the memory of the process.": {
+    "ja": "プログラムによっては、プロセスのメモリを編集すると、アクセスの制限やアカウントの利用停止の対象になる場合があります。"
+  },
+  "Some programs may restrict access or ban your account when loading modules into the process.": {
+    "ja": "プログラムによっては、プロセスにモジュールを読み込むと、アクセスの制限やアカウントの利用停止の対象になる場合があります。"
+  },
+  "Sort &child processes": {
+    "ja": "子プロセスを並べ替え(&c)"
+  },
+  "Sort &root processes": {
+    "ja": "ルートプロセスを並べ替え(&r)"
+  },
+  "Sorted ProdID SHA-256 (PE Viewer)": {
+    "ja": "ソート済み ProdID SHA-256 (PE ビューアー)"
+  },
+  "Sorted ProdID count SHA-256 (PE Viewer)": {
+    "ja": "ソート済み ProdID カウント SHA-256 (PE ビューアー)"
+  },
+  "Sorted ProdID version SHA-256 (PE Viewer)": {
+    "ja": "ソート済み ProdID バージョン SHA-256 (PE ビューアー)"
+  },
+  "Sorted ProdID version count SHA-256 (PE Viewer)": {
+    "ja": "ソート済み ProdID バージョンカウント SHA-256 (PE ビューアー)"
+  },
+  "St&arted services": {
+    "ja": "開始されたサービス(&a)"
+  },
+  "St&opped services": {
+    "ja": "停止されたサービス(&o)"
+  },
+  "Stack address": {
+    "ja": "スタックアドレス"
+  },
+  "Stack parameter #1": {
+    "ja": "スタックパラメーター #1"
+  },
+  "Stack parameter #2": {
+    "ja": "スタックパラメーター #2"
+  },
+  "Stack parameter #3": {
+    "ja": "スタックパラメーター #3"
+  },
+  "Stack parameter #4": {
+    "ja": "スタックパラメーター #4"
+  },
+  "Stack usage": {
+    "ja": "スタック使用量"
+  },
+  "Standby": {
+    "ja": "スタンバイ"
+  },
+  "Start address": {
+    "ja": "開始アドレス"
+  },
+  "Start address (Native)": {
+    "ja": "開始アドレス (ネイティブ)"
+  },
+  "Start address (Win32)": {
+    "ja": "開始アドレス (Win32)"
+  },
+  "Start address (symbolic)": {
+    "ja": "開始アドレス (シンボル表記)"
+  },
+  "Start hidden": {
+    "ja": "非表示で起動"
+  },
+  "Start key": {
+    "ja": "開始キー"
+  },
+  "Start module": {
+    "ja": "開始モジュール"
+  },
+  "Start program when setup exits": {
+    "ja": "セットアップ終了時にプログラムを起動"
+  },
+  "Start t&ype": {
+    "ja": "スタートアップの種類(&y)"
+  },
+  "Start time": {
+    "ja": "開始時刻"
+  },
+  "Start type": {
+    "ja": "スタートアップの種類"
+  },
+  "Start type:": {
+    "ja": "スタートアップの種類:"
+  },
+  "Start when I log on": {
+    "ja": "ログオン時に起動"
+  },
+  "Started:": {
+    "ja": "開始:"
+  },
+  "Starts in": {
+    "ja": "開始までの時間"
+  },
+  "Startup delay (seconds):": {
+    "ja": "起動時の遅延 (秒):"
+  },
+  "State": {
+    "ja": "状態"
+  },
+  "Static": {
+    "ja": "静的"
+  },
+  "Stopping System Informer...": {
+    "ja": "System Informer を停止しています..."
+  },
+  "String #": {
+    "ja": "文字列 #"
+  },
+  "String Search": {
+    "ja": "文字列検索"
+  },
+  "String/Ordinal": {
+    "ja": "文字列/序数"
+  },
+  "Strings": {
+    "ja": "文字列"
+  },
+  "Strings...": {
+    "ja": "文字列..."
+  },
+  "Subject": {
+    "ja": "サブジェクト"
+  },
+  "Superseded": {
+    "ja": "置き換え済み"
+  },
+  "Suspended": {
+    "ja": "一時停止中"
+  },
+  "Suspending a process tree will cause the process and its descendants to be suspended.": {
+    "ja": "プロセスツリーを一時停止すると、そのプロセスとすべての子孫プロセスが一時停止されます。"
+  },
+  "Symbol": {
+    "ja": "シンボル"
+  },
+  "Symbol path:": {
+    "ja": "シンボルのパス:"
+  },
+  "System Informer has been uninstalled.": {
+    "ja": "System Informer をアンインストールしました。"
+  },
+  "System Informer has crashed :(": {
+    "ja": "System Informer がクラッシュしました :("
+  },
+  "System Informer has crashed :(\r\n\r\n%s": {
+    "ja": "System Informer がクラッシュしました :(\r\n\r\n%s"
+  },
+  "System Informer has partnered with Hybrid-Analysis to provide automatic reputation analysis for processes, loaded modules, and services.": {
+    "ja": "System Informer は Hybrid-Analysis と提携し、プロセス、読み込まれたモジュール、サービスの評判を自動的に分析します。"
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nFirst target: %s\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "ja": "System Informer: このセッションが終了するまで、接続中のエージェントによる「%s」を許可しますか？\n\n最初の対象: %s\n\n要求元: %s\n\n意図した操作である場合にのみ承認してください。"
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "ja": "System Informer: このセッションが終了するまで、接続中のエージェントによる「%s」を許可しますか？\n\n要求元: %s\n\n意図した操作である場合にのみ承認してください。"
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\n%s\n\nRequested by: %s\n\nThis request was made by an AI agent through System Informer. Confirm only if you intended it.": {
+    "ja": "System Informer: 接続中のエージェントによる「%s%s%s」を許可しますか？\n\n%s\n\n要求元: %s\n\nこの要求は、AI エージェントが System Informer を通じて行ったものです。意図した操作である場合にのみ承認してください。"
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\nRequested by: %s\n\nThis sends the request off this machine to a service on the internet. Confirm only if you intended it.": {
+    "ja": "System Informer: 接続中のエージェントによる「%s%s%s」を許可しますか？\n\n要求元: %s\n\nこの要求は、このコンピューターからインターネット上のサービスに送信されます。意図した操作である場合にのみ承認してください。"
+  },
+  "System aware": {
+    "ja": "システム DPI 対応"
+  },
+  "System calls": {
+    "ja": "システムコール"
+  },
+  "System calls delta": {
+    "ja": "システムコールの差分"
+  },
+  "System file cache emptied: ": {
+    "ja": "解放されたシステムファイルキャッシュ: "
+  },
+  "T&erminate WSL processes": {
+    "ja": "WSL プロセスを終了(&e)"
+  },
+  "T&erminated processes": {
+    "ja": "終了したプロセス(&e)"
+  },
+  "TPM write not yet implemented": {
+    "ja": "TPM への書き込みは未実装です"
+  },
+  "Target": {
+    "ja": "対象"
+  },
+  "Target PID: ": {
+    "ja": "対象 PID: "
+  },
+  "Target: ": {
+    "ja": "対象: "
+  },
+  "Telemetry coverage map": {
+    "ja": "テレメトリのカバレッジマップ"
+  },
+  "Terminal Server Listener": {
+    "ja": "ターミナルサーバーリスナー"
+  },
+  "Terminated due to job limits": {
+    "ja": "ジョブの制限により終了"
+  },
+  "Terminating a Zombie process may cause the system to become unstable or crash.": {
+    "ja": "ゾンビプロセスを終了すると、システムが不安定になったり、クラッシュしたりする可能性があります。"
+  },
+  "Terminating a job will terminate all processes assigned to it.": {
+    "ja": "ジョブを終了すると、そのジョブに割り当てられたすべてのプロセスが終了します。"
+  },
+  "Terminating a process tree will cause the process and its descendants to be terminated.": {
+    "ja": "プロセスツリーを終了すると、そのプロセスとすべての子孫プロセスが終了します。"
+  },
+  "Thaw": {
+    "ja": "凍結解除"
+  },
+  "The %s scan": {
+    "ja": "%s のスキャン"
+  },
+  "The GeoLite database has been updated.": {
+    "ja": "GeoLite データベースを更新しました。"
+  },
+  "The IO priority will be applied by Windows even when System Informer isn't currently running. Note: High IO priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "ja": "System Informer が実行されていなくても、この IO 優先度は Windows によって適用されます。注: 高 IO 優先度には、ユーザーの SeIncreaseBasePriorityPrivilege 特権、または管理者として実行されているプロセスが必要です。"
+  },
+  "The channel has been successfully downloaded and verified.\r\n\r\nClick Install to continue.": {
+    "ja": "チャネルのダウンロードと検証が完了しました。\r\n\r\n［インストール］をクリックして続行してください。"
+  },
+  "The following services depend on this service:": {
+    "ja": "このサービスに依存するサービス:"
+  },
+  "The install folder is a link.": {
+    "ja": "インストールフォルダーはリンクです。"
+  },
+  "The install folder is not empty.": {
+    "ja": "インストールフォルダーは空ではありません。"
+  },
+  "The object identifier will be permanently deleted.": {
+    "ja": "オブジェクト識別子は完全に削除されます。"
+  },
+  "The page priority will be applied by Windows even when System Informer isn't currently running.": {
+    "ja": "System Informer が実行されていなくても、このページ優先度は Windows によって適用されます。"
+  },
+  "The parent window(s) of this window are currently invisible.\n\nDo you want to make the parent window(s) visible along with this window?": {
+    "ja": "このウィンドウの親ウィンドウは現在非表示です。\n\nこのウィンドウとともに親ウィンドウも表示しますか？"
+  },
+  "The process continues to run instead of being suspended or terminated by process lifetime management (PLM).": {
+    "ja": "プロセスは、プロセスライフタイム管理 (PLM) によって一時停止または終了されず、実行を続けます。"
+  },
+  "The process does not exist.": {
+    "ja": "プロセスが存在しません。"
+  },
+  "The process is in a job, but opening one has no user-mode route: it comes from the System Informer driver, which is not available to this instance (access level: %s).": {
+    "ja": "このプロセスはジョブに属していますが、ユーザーモードからそのジョブを開く方法はありません。ジョブを開くには System Informer ドライバーが必要ですが、このインスタンスでは利用できません (アクセスレベル: %s)。"
+  },
+  "The process priority will be applied by Windows even when System Informer isn't currently running. Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "ja": "System Informer が実行されていなくても、このプロセス優先度は Windows によって適用されます。注: リアルタイム優先度には、ユーザーの SeIncreaseBasePriorityPrivilege 特権、または管理者として実行されているプロセスが必要です。"
+  },
+  "The process will be restarted with the same command line, working directory and privileges.": {
+    "ja": "同じコマンドライン、作業ディレクトリ、特権でプロセスが再起動されます。"
+  },
+  "The repase point will be permanently deleted.": {
+    "ja": "再解析ポイントは完全に削除されます。"
+  },
+  "The selected installation directory already contains files and data. If you continue this directory and files will be deleted.\r\n\r\nDo you want to change the directory?": {
+    "ja": "選択したインストールディレクトリには、既にファイルとデータが含まれています。続行すると、このディレクトリとファイルは削除されます。\r\n\r\nディレクトリを変更しますか？"
+  },
+  "The service does not exist.": {
+    "ja": "サービスが存在しません。"
+  },
+  "The update has been downloaded and installed.\r\n\r\nRestart System Informer to apply the update.": {
+    "ja": "更新のダウンロードとインストールが完了しました。\r\n\r\n更新を適用するには System Informer を再起動してください。"
+  },
+  "The update has been successfully downloaded and verified.\r\n\r\nClick Install to continue.": {
+    "ja": "更新のダウンロードと検証が完了しました。\r\n\r\n［インストール］をクリックして続行してください。"
+  },
+  "The window property will be permanently deleted.": {
+    "ja": "ウィンドウのプロパティは完全に削除されます。"
+  },
+  "There are no attributes to display.": {
+    "ja": "表示する属性はありません。"
+  },
+  "There are no capabilities to display.": {
+    "ja": "表示するケーパビリティはありません。"
+  },
+  "There are no claims to display.": {
+    "ja": "表示するクレームはありません。"
+  },
+  "There are no directories to display.": {
+    "ja": "表示するディレクトリはありません。"
+  },
+  "There are no dynamic relocations to display.": {
+    "ja": "表示する動的再配置はありません。"
+  },
+  "There are no exports to display.": {
+    "ja": "表示するエクスポートはありません。"
+  },
+  "There are no imports to display.": {
+    "ja": "表示するインポートはありません。"
+  },
+  "There are no memory regions to display.": {
+    "ja": "表示するメモリ領域はありません。"
+  },
+  "There are no modules to display.": {
+    "ja": "表示するモジュールはありません。"
+  },
+  "There are no policies to display.": {
+    "ja": "表示するポリシーはありません。"
+  },
+  "There are no resources to display.": {
+    "ja": "表示するリソースはありません。"
+  },
+  "There are no sections to display.": {
+    "ja": "表示するセクションはありません。"
+  },
+  "There are no strings to display.": {
+    "ja": "表示する文字列はありません。"
+  },
+  "There are no symbols to display.": {
+    "ja": "表示するシンボルはありません。"
+  },
+  "There are no windows to display.": {
+    "ja": "表示するウィンドウはありません。"
+  },
+  "Third failure:": {
+    "ja": "3 回目の失敗:"
+  },
+  "This connection will be able to %s without being asked again.": {
+    "ja": "この接続では、今後確認なしで「%s」を実行できるようになります。"
+  },
+  "This connection will be able to %s, against any target, without being asked again.": {
+    "ja": "この接続では、どの対象に対しても、今後確認なしで「%s」を実行できるようになります。"
+  },
+  "This kernel version is not yet supported. For the latest kernel support switch to the Canary update channel (Help > Check for updates > Canary > Check).": {
+    "ja": "このカーネルバージョンはまだサポートされていません。最新のカーネルサポートを利用するには、Canary 更新チャネルに切り替えてください (ヘルプ > 更新の確認 > Canary > 確認)。"
+  },
+  "This kernel version is not yet supported. Your kernel version is pending review on the development branch.": {
+    "ja": "このカーネルバージョンはまだサポートされていません。開発ブランチでの審査を待っています。"
+  },
+  "This location can't be used.": {
+    "ja": "この場所は使用できません。"
+  },
+  "This service depends on the following services:": {
+    "ja": "このサービスが依存するサービス:"
+  },
+  "This service has registered the following PnP devices:": {
+    "ja": "このサービスに登録された PnP デバイス:"
+  },
+  "This service type doesn't support PnP devices.": {
+    "ja": "このサービスの種類は PnP デバイスをサポートしていません。"
+  },
+  "Thumbprint": {
+    "ja": "拇印"
+  },
+  "Thumbprint (SHA1)": {
+    "ja": "拇印 (SHA1)"
+  },
+  "Time &critical": {
+    "ja": "タイムクリティカル(&c)"
+  },
+  "Time Stamp": {
+    "ja": "タイムスタンプ"
+  },
+  "Time critical": {
+    "ja": "タイムクリティカル"
+  },
+  "Time until frame displayed": {
+    "ja": "フレーム表示までの時間"
+  },
+  "Time until frame rendered": {
+    "ja": "フレーム描画までの時間"
+  },
+  "Timeout (s):": {
+    "ja": "タイムアウト (s):"
+  },
+  "Timer": {
+    "ja": "タイマー"
+  },
+  "Timestamp": {
+    "ja": "タイムスタンプ"
+  },
+  "To end the remote control session, press this key and the modifiers selected below:": {
+    "ja": "リモートコントロールセッションを終了するには、このキーと以下で選択した修飾キーを押してください:"
+  },
+  "Toggle elevation": {
+    "ja": "昇格を切り替え"
+  },
+  "Total": {
+    "ja": "合計"
+  },
+  "Total CPU time": {
+    "ja": "合計 CPU 時間"
+  },
+  "Total Memory": {
+    "ja": "合計メモリ"
+  },
+  "Total WS": {
+    "ja": "合計 WS"
+  },
+  "Total bytes": {
+    "ja": "合計バイト数"
+  },
+  "Total clusters": {
+    "ja": "合計クラスター数"
+  },
+  "Total compressed: ": {
+    "ja": "圧縮量の合計: "
+  },
+  "Total free": {
+    "ja": "空き容量の合計"
+  },
+  "Total memory saved: ": {
+    "ja": "節約されたメモリの合計: "
+  },
+  "Total physical": {
+    "ja": "物理メモリの合計"
+  },
+  "Total processes": {
+    "ja": "合計プロセス数"
+  },
+  "Total rate": {
+    "ja": "合計速度"
+  },
+  "Total rate average": {
+    "ja": "平均合計速度"
+  },
+  "Total sectors": {
+    "ja": "合計セクター数"
+  },
+  "Total usage": {
+    "ja": "合計使用量"
+  },
+  "Total used": {
+    "ja": "使用量の合計"
+  },
+  "Total:": {
+    "ja": "合計:"
+  },
+  "Totals": {
+    "ja": "合計"
+  },
+  "Traceroute": {
+    "ja": "Traceroute"
+  },
+  "Tracing route to xyz...": {
+    "ja": "xyz への経路を追跡しています..."
+  },
+  "Transparent tray icons": {
+    "ja": "透明なトレイアイコン"
+  },
+  "Tray Icon": {
+    "ja": "トレイアイコン"
+  },
+  "Tree": {
+    "ja": "ツリー"
+  },
+  "True": {
+    "ja": "真"
+  },
+  "Trusted Platform Module": {
+    "ja": "トラステッドプラットフォームモジュール"
+  },
+  "Type the name of a program, folder, document, or Internet resource, and Windows will open it for you.": {
+    "ja": "プログラム、フォルダー、ドキュメント、またはインターネットリソースの名前を入力すると、Windows が開きます。"
+  },
+  "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s": {
+    "ja": "種類: %d、HWND: 0x%Ix、Tech: %d、Res: %dx%d、BPP: %dx%d、Org: (%ld,%ld)、Clip: %d [%ld,%ld,%ld,%ld]、Bitmap: 0x%Ix、サイズ: %s"
+  },
+  "UIAccess:": {
+    "ja": "UIAccess:"
+  },
+  "Un&load": {
+    "ja": "アンロード(&l)"
+  },
+  "Unable to add the process to the job": {
+    "ja": "プロセスをジョブに追加できません"
+  },
+  "Unable to cancel synchronous I/O": {
+    "ja": "同期 I/O をキャンセルできません"
+  },
+  "Unable to capture the thread shadow stack.": {
+    "ja": "スレッドのシャドウスタックを取得できません。"
+  },
+  "Unable to change the thread critical status.": {
+    "ja": "スレッドのクリティカル状態を変更できません。"
+  },
+  "Unable to close the TCP connection": {
+    "ja": "TCP 接続を閉じることができません"
+  },
+  "Unable to close the window.": {
+    "ja": "ウィンドウを閉じることができません。"
+  },
+  "Unable to commit detours transaction.": {
+    "ja": "Detours トランザクションをコミットできません。"
+  },
+  "Unable to configure IFEO priority for this image.": {
+    "ja": "このイメージの IFEO 優先度を設定できません。"
+  },
+  "Unable to create the CLR table preview window.": {
+    "ja": "CLR テーブルのプレビューウィンドウを作成できません。"
+  },
+  "Unable to create the window property.": {
+    "ja": "ウィンドウのプロパティを作成できません。"
+  },
+  "Unable to destroy the window.": {
+    "ja": "ウィンドウを破棄できません。"
+  },
+  "Unable to determine whether the thread is waiting.": {
+    "ja": "スレッドが待機中かどうかを判定できません。"
+  },
+  "Unable to disable UIAccess flag.": {
+    "ja": "UIAccess フラグを無効化できません。"
+  },
+  "Unable to disconnect the session": {
+    "ja": "セッションを切断できません"
+  },
+  "Unable to display Find dialog.": {
+    "ja": "検索ダイアログを表示できません。"
+  },
+  "Unable to display window properties.": {
+    "ja": "ウィンドウのプロパティを表示できません。"
+  },
+  "Unable to download GeoLite database updates.": {
+    "ja": "GeoLite データベースの更新をダウンロードできません。"
+  },
+  "Unable to download GeoLite update.": {
+    "ja": "GeoLite の更新をダウンロードできません。"
+  },
+  "Unable to edit memory": {
+    "ja": "メモリを編集できません"
+  },
+  "Unable to edit the memory region.": {
+    "ja": "メモリ領域を編集できません。"
+  },
+  "Unable to empty the region working set.": {
+    "ja": "領域のワーキングセットを空にできません。"
+  },
+  "Unable to enable WS watch.": {
+    "ja": "WS 監視を有効にできません。"
+  },
+  "Unable to enable environment privilege.": {
+    "ja": "環境特権を有効にできません。"
+  },
+  "Unable to enable start as admin.": {
+    "ja": "管理者としての起動を有効にできません。"
+  },
+  "Unable to enumerate the CFG bitmap.": {
+    "ja": "CFG ビットマップを列挙できません。"
+  },
+  "Unable to enumerate the image resources.": {
+    "ja": "イメージのリソースを列挙できません。"
+  },
+  "Unable to enumerate the objects.": {
+    "ja": "オブジェクトを列挙できません。"
+  },
+  "Unable to execute the command.": {
+    "ja": "コマンドを実行できません。"
+  },
+  "Unable to execute the setup.": {
+    "ja": "セットアップを実行できません。"
+  },
+  "Unable to find the memory region for the selected address.": {
+    "ja": "選択したアドレスのメモリ領域が見つかりません。"
+  },
+  "Unable to hibernate the computer.": {
+    "ja": "コンピューターを休止状態にできません。"
+  },
+  "Unable to initialize desktop policy.": {
+    "ja": "デスクトップポリシーを初期化できません。"
+  },
+  "Unable to load the archive file": {
+    "ja": "アーカイブファイルを読み込めません"
+  },
+  "Unable to load the file.": {
+    "ja": "ファイルを読み込めません。"
+  },
+  "Unable to load the pdb file": {
+    "ja": "PDB ファイルを読み込めません"
+  },
+  "Unable to load the settings file.": {
+    "ja": "設定ファイルを読み込めません。"
+  },
+  "Unable to load the stack.": {
+    "ja": "スタックを読み込めません。"
+  },
+  "Unable to locate the resource data.": {
+    "ja": "リソースデータが見つかりません。"
+  },
+  "Unable to log off the computer.": {
+    "ja": "コンピューターをログオフできません。"
+  },
+  "Unable to logoff the session": {
+    "ja": "セッションをログオフできません"
+  },
+  "Unable to map a view of the section.": {
+    "ja": "セクションのビューをマップできません。"
+  },
+  "Unable to monitor the named pipe directory": {
+    "ja": "名前付きパイプのディレクトリを監視できません"
+  },
+  "Unable to open LSA policy": {
+    "ja": "LSA ポリシーを開けません"
+  },
+  "Unable to open the event pair": {
+    "ja": "イベントペアを開けません"
+  },
+  "Unable to perform the operation.": {
+    "ja": "操作を実行できません。"
+  },
+  "Unable to preview CLR table rows": {
+    "ja": "CLR テーブルの行をプレビューできません"
+  },
+  "Unable to preview CLR table rows because CLR metadata is unavailable.": {
+    "ja": "CLR メタデータを利用できないため、CLR テーブルの行をプレビューできません。"
+  },
+  "Unable to query IO priority.": {
+    "ja": "IO 優先度を取得できません。"
+  },
+  "Unable to query directory object.": {
+    "ja": "ディレクトリオブジェクトを照会できません。"
+  },
+  "Unable to query graphics scheduling priority": {
+    "ja": "グラフィックスのスケジューリング優先度を取得できません"
+  },
+  "Unable to query handle information:\n%s": {
+    "ja": "ハンドル情報を取得できません:\n%s"
+  },
+  "Unable to query memory information:\n%s": {
+    "ja": "メモリ情報を取得できません:\n%s"
+  },
+  "Unable to query page priority.": {
+    "ja": "ページ優先度を取得できません。"
+  },
+  "Unable to query pagefile information.": {
+    "ja": "ページファイル情報を取得できません。"
+  },
+  "Unable to query priority.": {
+    "ja": "優先度を取得できません。"
+  },
+  "Unable to query process affinity.": {
+    "ja": "プロセスのアフィニティを取得できません。"
+  },
+  "Unable to query process boost.": {
+    "ja": "プロセスの優先度ブーストを取得できません。"
+  },
+  "Unable to query process efficiency mode.": {
+    "ja": "プロセスの効率モードを取得できません。"
+  },
+  "Unable to query the EFI variable.": {
+    "ja": "EFI 変数を取得できません。"
+  },
+  "Unable to query the TPM": {
+    "ja": "TPM を照会できません"
+  },
+  "Unable to query the current affinity.": {
+    "ja": "現在のアフィニティを取得できません。"
+  },
+  "Unable to query the process.": {
+    "ja": "プロセスを照会できません。"
+  },
+  "Unable to query the section.": {
+    "ja": "セクションを照会できません。"
+  },
+  "Unable to query the service.": {
+    "ja": "サービスを照会できません。"
+  },
+  "Unable to query the thread context.": {
+    "ja": "スレッドのコンテキストを取得できません。"
+  },
+  "Unable to read TPM": {
+    "ja": "TPM を読み取れません"
+  },
+  "Unable to read memory": {
+    "ja": "メモリを読み取れません"
+  },
+  "Unable to read the mapped image.": {
+    "ja": "マップされたイメージを読み取れません。"
+  },
+  "Unable to read the measured boot log": {
+    "ja": "メジャードブートのログを読み取れません"
+  },
+  "Unable to refresh the stack.": {
+    "ja": "スタックを更新できません。"
+  },
+  "Unable to remove the object identifier.": {
+    "ja": "オブジェクト識別子を削除できません。"
+  },
+  "Unable to remove the reparse point.": {
+    "ja": "再解析ポイントを削除できません。"
+  },
+  "Unable to remove the window property.": {
+    "ja": "ウィンドウのプロパティを削除できません。"
+  },
+  "Unable to retrieve unload event trace information.": {
+    "ja": "アンロードイベントのトレース情報を取得できません。"
+  },
+  "Unable to save resource.": {
+    "ja": "リソースを保存できません。"
+  },
+  "Unable to set the integrity label": {
+    "ja": "整合性ラベルを設定できません"
+  },
+  "Unable to set the integrity level": {
+    "ja": "整合性レベルを設定できません"
+  },
+  "Unable to shut down the computer.": {
+    "ja": "コンピューターをシャットダウンできません。"
+  },
+  "Unable to shutdown WSL instances.": {
+    "ja": "WSL インスタンスをシャットダウンできません。"
+  },
+  "Unable to sleep the computer.": {
+    "ja": "コンピューターをスリープ状態にできません。"
+  },
+  "Unable to terminate the job": {
+    "ja": "ジョブを終了できません"
+  },
+  "Unable to terminate the task.": {
+    "ja": "タスクを終了できません。"
+  },
+  "Unable to unload the module": {
+    "ja": "モジュールをアンロードできません"
+  },
+  "Unable to update graphics scheduling priority": {
+    "ja": "グラフィックスのスケジューリング優先度を更新できません"
+  },
+  "Unable to update the EFI variable.": {
+    "ja": "EFI 変数を更新できません。"
+  },
+  "Unable to update the IFEO for IO priority.": {
+    "ja": "IO 優先度の IFEO を更新できません。"
+  },
+  "Unable to update the IFEO for page priority.": {
+    "ja": "ページ優先度の IFEO を更新できません。"
+  },
+  "Unable to update the IFEO for priority.": {
+    "ja": "優先度の IFEO を更新できません。"
+  },
+  "Unable to update the IFEO key for priority.": {
+    "ja": "優先度の IFEO キーを更新できません。"
+  },
+  "Unable to update the window property.": {
+    "ja": "ウィンドウのプロパティを更新できません。"
+  },
+  "Unable to write memory": {
+    "ja": "メモリに書き込めません"
+  },
+  "Unable to write to the TPM": {
+    "ja": "TPM に書き込めません"
+  },
+  "Unavailable": {
+    "ja": "利用不可"
+  },
+  "Unaware": {
+    "ja": "DPI 非対応"
+  },
+  "Unaware (GDI scaled)": {
+    "ja": "DPI 非対応 (GDI スケーリング)"
+  },
+  "Undefined": {
+    "ja": "未定義"
+  },
+  "Undo": {
+    "ja": "元に戻す"
+  },
+  "Unicast": {
+    "ja": "ユニキャスト"
+  },
+  "Unidentified third party object.": {
+    "ja": "識別できないサードパーティーのオブジェクトです。"
+  },
+  "Uninstall complete.": {
+    "ja": "アンインストールが完了しました。"
+  },
+  "Uninstall failed with an error.": {
+    "ja": "エラーによりアンインストールが失敗しました。"
+  },
+  "Uninstall failed.": {
+    "ja": "アンインストールに失敗しました。"
+  },
+  "Uninstalling": {
+    "ja": "アンインストール中"
+  },
+  "Uninstalling System Informer...": {
+    "ja": "System Informer をアンインストールしています..."
+  },
+  "Unknown": {
+    "ja": "不明"
+  },
+  "Unknown SRAT Entry Type ": {
+    "ja": "不明な SRAT エントリの種類 "
+  },
+  "Unknown process": {
+    "ja": "不明なプロセス"
+  },
+  "Unload": {
+    "ja": "アンロード"
+  },
+  "Unloaded Modules": {
+    "ja": "アンロード済みモジュール"
+  },
+  "Unnamed file: ": {
+    "ja": "名前のないファイル: "
+  },
+  "Unset - optional": {
+    "ja": "未設定 - 任意"
+  },
+  "Unsigned": {
+    "ja": "未署名"
+  },
+  "Unspecified": {
+    "ja": "未指定"
+  },
+  "Untrusted": {
+    "ja": "信頼されていません"
+  },
+  "Unwind": {
+    "ja": "アンワインド"
+  },
+  "Update Key": {
+    "ja": "キーを更新"
+  },
+  "Update MaxMind License Key": {
+    "ja": "MaxMind ライセンスキーを更新"
+  },
+  "Update and shut down": {
+    "ja": "更新してシャットダウン"
+  },
+  "Update complete.": {
+    "ja": "更新が完了しました。"
+  },
+  "Update failed.": {
+    "ja": "更新に失敗しました。"
+  },
+  "Update installed.": {
+    "ja": "更新をインストールしました。"
+  },
+  "Updater Options": {
+    "ja": "更新のオプション"
+  },
+  "Updating Windows integration...": {
+    "ja": "Windows との統合を更新しています..."
+  },
+  "Updating the uninstaller...": {
+    "ja": "アンインストーラーを更新しています..."
+  },
+  "Updating to version %lu.%lu.%lu.%lu...": {
+    "ja": "バージョン %lu.%lu.%lu.%lu に更新しています..."
+  },
+  "Updating uninstall registration...": {
+    "ja": "アンインストール情報の登録を更新しています..."
+  },
+  "Uploaded: ": {
+    "ja": "アップロード済み: "
+  },
+  "Uploaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s": {
+    "ja": "アップロード済み: ~ / ~ (0%)\r\n速度: ~ KB/s"
+  },
+  "Uploading %s...": {
+    "ja": "%s をアップロードしています..."
+  },
+  "Uptime": {
+    "ja": "稼働時間"
+  },
+  "Usage": {
+    "ja": "使用量"
+  },
+  "Use default message": {
+    "ja": "既定のメッセージを使用"
+  },
+  "Use dump storage stack": {
+    "ja": "ダンプ用ストレージスタックを使用"
+  },
+  "Use old colors (black background)": {
+    "ja": "従来の配色を使用 (黒の背景)"
+  },
+  "Use snapshot window finder": {
+    "ja": "スナップショットによるウィンドウ検索を使用"
+  },
+  "Use this answer for all connections until restart": {
+    "ja": "再起動するまで、すべての接続にこの回答を適用"
+  },
+  "Used": {
+    "ja": "使用済み"
+  },
+  "Used: ": {
+    "ja": "使用量: "
+  },
+  "User flags": {
+    "ja": "ユーザーフラグ"
+  },
+  "User principal name": {
+    "ja": "ユーザープリンシパル名"
+  },
+  "User time (period)": {
+    "ja": "ユーザー時間 (期間)"
+  },
+  "Utilization:": {
+    "ja": "使用率:"
+  },
+  "Valid from": {
+    "ja": "有効期間の開始"
+  },
+  "Valid to": {
+    "ja": "有効期間の終了"
+  },
+  "Value (0 = auto / unlimited)": {
+    "ja": "値 (0 = 自動 / 無制限)"
+  },
+  "Values (one per line):": {
+    "ja": "値 (1 行に 1 つ):"
+  },
+  "Vendor ID": {
+    "ja": "ベンダー ID"
+  },
+  "Verification status": {
+    "ja": "検証状態"
+  },
+  "Verified signer": {
+    "ja": "検証済みの署名者"
+  },
+  "Version": {
+    "ja": "バージョン"
+  },
+  "Version ": {
+    "ja": "バージョン "
+  },
+  "Version:": {
+    "ja": "バージョン:"
+  },
+  "Video Encode": {
+    "ja": "ビデオエンコード"
+  },
+  "View on Github": {
+    "ja": "GitHub で表示"
+  },
+  "Virtual machine": {
+    "ja": "仮想マシン"
+  },
+  "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu": {
+    "ja": "VirtualFile: %s、ObjectFile: %s、Crc: 0x%08lx、Compression: %lu"
+  },
+  "Visibility": {
+    "ja": "表示状態"
+  },
+  "Visible": {
+    "ja": "表示"
+  },
+  "Visible: ": {
+    "ja": "表示: "
+  },
+  "Visible: N/A": {
+    "ja": "表示: N/A"
+  },
+  "Volatile Metadata": {
+    "ja": "揮発性メタデータ"
+  },
+  "Volume creation time": {
+    "ja": "ボリュームの作成日時"
+  },
+  "Volume file system": {
+    "ja": "ボリュームのファイルシステム"
+  },
+  "Volume partition identifier(s)": {
+    "ja": "ボリュームのパーティション識別子"
+  },
+  "Volume serial number": {
+    "ja": "ボリュームのシリアル番号"
+  },
+  "Volume trim bytes": {
+    "ja": "ボリュームのトリムバイト数"
+  },
+  "Volume trim count": {
+    "ja": "ボリュームのトリム回数"
+  },
+  "Volume trim skipped bytes": {
+    "ja": "ボリュームのトリムスキップバイト数"
+  },
+  "Volume trim skipped count": {
+    "ja": "ボリュームのトリムスキップ回数"
+  },
+  "Volume trim time": {
+    "ja": "ボリュームのトリム時間"
+  },
+  "Volume unique identifier": {
+    "ja": "ボリュームの一意識別子"
+  },
+  "Volume(s)": {
+    "ja": "ボリューム"
+  },
+  "WMI Root Namespace": {
+    "ja": "WMI ルート名前空間"
+  },
+  "WS Watch": {
+    "ja": "WS 監視"
+  },
+  "WS watch is enabled.": {
+    "ja": "WS 監視は有効です。"
+  },
+  "Wait Chain Traversal": {
+    "ja": "待機チェーンの走査"
+  },
+  "Wait time": {
+    "ja": "待機時間"
+  },
+  "Waiting": {
+    "ja": "待機中"
+  },
+  "Waiting connections": {
+    "ja": "待機中の接続"
+  },
+  "Waiting exclusive count": {
+    "ja": "排他待機数"
+  },
+  "Waiting shared count": {
+    "ja": "共有待機数"
+  },
+  "Watch for changes": {
+    "ja": "変更を監視"
+  },
+  "What is shared with Hybrid-Analysis": {
+    "ja": "Hybrid-Analysis と共有される情報"
+  },
+  "Whois": {
+    "ja": "Whois"
+  },
+  "Width: %u, Height: %u, Depth: %u, Size: %s": {
+    "ja": "幅: %u、高さ: %u、深度: %u、サイズ: %s"
+  },
+  "Window": {
+    "ja": "ウィンドウ"
+  },
+  "Windows Defender Offline Scan": {
+    "ja": "Windows Defender オフラインスキャン"
+  },
+  "Winsider Seminars & Solutions Inc.": {
+    "ja": "Winsider Seminars & Solutions Inc."
+  },
+  "With AVX state context registers": {
+    "ja": "AVX 状態のコンテキストレジスターを含める"
+  },
+  "With Intel processor trace data": {
+    "ja": "Intel プロセッサのトレースデータを含める"
+  },
+  "With code segments": {
+    "ja": "コードセグメントを含める"
+  },
+  "With data segments": {
+    "ja": "データセグメントを含める"
+  },
+  "With filter triage data": {
+    "ja": "フィルタートリアージデータを含める"
+  },
+  "With full auxiliary state": {
+    "ja": "完全な補助状態を含める"
+  },
+  "With full memory": {
+    "ja": "メモリ全体を含める"
+  },
+  "With full memory info": {
+    "ja": "完全なメモリ情報を含める"
+  },
+  "With indirectly referenced memory": {
+    "ja": "間接参照されたメモリを含める"
+  },
+  "With module headers": {
+    "ja": "モジュールヘッダーを含める"
+  },
+  "With private read-write memory": {
+    "ja": "プライベートな読み書き可能メモリを含める"
+  },
+  "With private write-copy memory": {
+    "ja": "プライベートな書き込みコピーメモリを含める"
+  },
+  "With unloaded modules": {
+    "ja": "アンロード済みモジュールを含める"
+  },
+  "Without auxiliary state": {
+    "ja": "補助状態を含めない"
+  },
+  "Without optional data": {
+    "ja": "任意データを含めない"
+  },
+  "Worker Factory": {
+    "ja": "ワーカーファクトリ"
+  },
+  "Working set watch allows you to monitor page faults that occur in a process. You must enable WS watch for the process to start the monitoring. Once WS watch is enabled, it cannot be disabled.": {
+    "ja": "ワーキングセット監視では、プロセスで発生するページフォールトを監視できます。監視を開始するには、そのプロセスの WS 監視を有効にする必要があります。一度有効にすると無効に戻すことはできません。"
+  },
+  "Would you like to download the Canary build?": {
+    "ja": "Canary ビルドをダウンロードしますか？"
+  },
+  "Would you like to download the Release build?": {
+    "ja": "Release ビルドをダウンロードしますか？"
+  },
+  "Would you like to download the update?": {
+    "ja": "更新をダウンロードしますか？"
+  },
+  "Write": {
+    "ja": "書き込み"
+  },
+  "Write bytes": {
+    "ja": "書き込みバイト数"
+  },
+  "Write bytes delta": {
+    "ja": "書き込みバイト数の差分"
+  },
+  "Write bytes:": {
+    "ja": "書き込みバイト数:"
+  },
+  "Write rate": {
+    "ja": "書き込み速度"
+  },
+  "Write rate average": {
+    "ja": "平均書き込み速度"
+  },
+  "Write, Delete": {
+    "ja": "書き込み、削除"
+  },
+  "Write:": {
+    "ja": "書き込み:"
+  },
+  "You can choose from the installed debugging tools below.": {
+    "ja": "インストール済みのデバッグツールから選択できます。"
+  },
+  "You can configure devices for which notifications are displayed. Wildcards can be used, and ordering is considered.": {
+    "ja": "通知を表示するデバイスを設定できます。ワイルドカードを使用でき、指定順序も考慮されます。"
+  },
+  "You can configure processes for which notifications are displayed. Wildcards can be used, and ordering is considered.": {
+    "ja": "通知を表示するプロセスを設定できます。ワイルドカードを使用でき、指定順序も考慮されます。"
+  },
+  "You can configure services for which notifications are displayed. Wildcards can be used, and ordering is considered.": {
+    "ja": "通知を表示するサービスを設定できます。ワイルドカードを使用でき、指定順序も考慮されます。"
+  },
+  "You will need to provide administrator permission. Click Continue to complete this operation.": {
+    "ja": "管理者の許可が必要です。［続行］をクリックしてこの操作を完了してください。"
+  },
+  "You're running a pre-release build.": {
+    "ja": "プレリリースビルドを実行しています。"
+  },
+  "You're running the latest version.": {
+    "ja": "最新バージョンを実行しています。"
+  },
+  "Your kernel version is pending review on the development branch. Your kernel will be supported in the next build!": {
+    "ja": "このカーネルバージョンは開発ブランチでの審査待ちです。次のビルドでサポートされる予定です。"
+  },
+  "Zero pad addresses": {
+    "ja": "アドレスをゼロ埋め"
+  },
+  "Zeroed": {
+    "ja": "ゼロクリア済み"
+  },
+  "accept: application/json": {
+    "ja": "accept: application/json"
+  },
+  "algorithm %lu, %lu byte signature": {
+    "ja": "アルゴリズム %lu、%lu バイトの署名"
+  },
+  "algorithm %lu, RSA %lu-bit (exponent %lu bytes, modulus %lu bytes)": {
+    "ja": "アルゴリズム %lu、RSA %lu ビット (指数 %lu バイト、法 %lu バイト)"
+  },
+  "an MCP client that did not identify itself": {
+    "ja": "識別情報を提供していない MCP クライアント"
+  },
+  "an unidentified client": {
+    "ja": "識別できないクライアント"
+  },
+  "an unknown process": {
+    "ja": "不明なプロセス"
+  },
+  "change the execution required state": {
+    "ja": "実行要求状態を変更"
+  },
+  "connection %s of %s": {
+    "ja": "接続 %s / %s"
+  },
+  "critical handle(s)": {
+    "ja": "クリティカルハンドル"
+  },
+  "critical process handle(s)": {
+    "ja": "クリティカルプロセスのハンドル"
+  },
+  "critical status on the process": {
+    "ja": "プロセスのクリティカル状態"
+  },
+  "critical status on the thread": {
+    "ja": "スレッドのクリティカル状態"
+  },
+  "days": {
+    "ja": "日"
+  },
+  "disable": {
+    "ja": "無効化"
+  },
+  "enable": {
+    "ja": "有効化"
+  },
+  "end": {
+    "ja": "終了"
+  },
+  "false": {
+    "ja": "偽"
+  },
+  "feature 0x%lx": {
+    "ja": "機能 0x%lx"
+  },
+  "freeze": {
+    "ja": "凍結"
+  },
+  "in %u h": {
+    "ja": "%u 時間後"
+  },
+  "in %u h %u m": {
+    "ja": "%u 時間 %u 分後"
+  },
+  "in %u h %u m %u s": {
+    "ja": "%u 時間 %u 分 %u 秒後"
+  },
+  "in %u h %u s": {
+    "ja": "%u 時間 %u 秒後"
+  },
+  "in %u m": {
+    "ja": "%u 分後"
+  },
+  "in %u m %u s": {
+    "ja": "%u 分 %u 秒後"
+  },
+  "in %u s": {
+    "ja": "%u 秒後"
+  },
+  "logoff": {
+    "ja": "ログオフ"
+  },
+  "logon session": {
+    "ja": "ログオンセッション"
+  },
+  "minutes": {
+    "ja": "分"
+  },
+  "not connected": {
+    "ja": "未接続"
+  },
+  "page priority %I64u (%s)": {
+    "ja": "ページ優先度 %I64u (%s)"
+  },
+  "shut down": {
+    "ja": "シャットダウン"
+  },
+  "the UIAccess flag": {
+    "ja": "UIAccess フラグ"
+  },
+  "the authorization for %u tools": {
+    "ja": "%u 個のツールの承認"
+  },
+  "the computer": {
+    "ja": "コンピューター"
+  },
+  "the computer for Windows Defender Offline Scan": {
+    "ja": "Windows Defender オフラインスキャンのためのコンピューター"
+  },
+  "the integrity label": {
+    "ja": "整合性ラベル"
+  },
+  "the integrity level": {
+    "ja": "整合性レベル"
+  },
+  "the job": {
+    "ja": "ジョブ"
+  },
+  "the memory region": {
+    "ja": "メモリ領域"
+  },
+  "the object identifier": {
+    "ja": "オブジェクト識別子"
+  },
+  "the repase point": {
+    "ja": "再解析ポイント"
+  },
+  "the selected handle": {
+    "ja": "選択したハンドル"
+  },
+  "the selected handles": {
+    "ja": "選択したハンドル"
+  },
+  "the selected privilege(s)": {
+    "ja": "選択した特権"
+  },
+  "the selected process(es)": {
+    "ja": "選択したプロセス"
+  },
+  "the window property": {
+    "ja": "ウィンドウのプロパティ"
+  },
+  "true": {
+    "ja": "真"
+  },
+  "unknown": {
+    "ja": "不明"
+  },
+  "update and shutdown": {
+    "ja": "更新してシャットダウン"
+  },
+  "window 0x%I64x": {
+    "ja": "ウィンドウ 0x%I64x"
+  },
+  "window 0x%I64x %s": {
+    "ja": "ウィンドウ 0x%I64x %s"
+  },
+  "write": {
+    "ja": "書き込み"
+  },
+  "•  Files unknown to Hybrid-Analysis are uploaded for full analysis": {
+    "ja": "•  Hybrid-Analysis に未登録のファイルは、完全な分析のためにアップロードされます"
+  },
+  "•  SHA-256 hashes of scanned images, for reputation lookup": {
+    "ja": "•  評判の照会のため、スキャンしたイメージの SHA-256 ハッシュを共有します"
+  },
+  "🪟 WinDbg (Preview)\n%s": {
+    "ja": "🪟 WinDbg (Preview)\n%s"
+  },
+  "\nLauncher: %s (self-reported)": {
+    "ja": "\nランチャー: %s (自己申告)"
+  },
+  " D1 latency": {
+    "ja": " D1 遅延"
+  },
+  " D2 latency": {
+    "ja": " D2 遅延"
+  },
+  " D3 latency": {
+    "ja": " D3 遅延"
+  },
+  " of ": {
+    "ja": " / "
+  },
+  "&Custom...": {
+    "ja": "カスタム...(&C)"
+  },
+  "&Go to lower device driver": {
+    "ja": "下位デバイスドライバーへ移動(&G)"
+  },
+  "&High": {
+    "ja": "高(&H)"
+  },
+  "&Low": {
+    "ja": "低(&L)"
+  },
+  "&More": {
+    "ja": "その他(&M)"
+  },
+  "0x%x (unknown)": {
+    "ja": "0x%x (不明)"
+  },
+  "AgentTools: connection %u (%s, client %s) %s on %s%s%s: %s": {
+    "ja": "AgentTools: 接続 %u (%s、クライアント %s) %s 対象 %s%s%s: %s"
+  },
+  "AgentTools: connection %u (%s, client %s) %s: %s": {
+    "ja": "AgentTools: 接続 %u (%s、クライアント %s) %s: %s"
+  },
+  "Average display latency": {
+    "ja": "平均表示遅延"
+  },
+  "CFG target": {
+    "ja": "CFG ターゲット"
+  },
+  "Closed": {
+    "ja": "閉じています"
+  },
+  "Destroy": {
+    "ja": "破棄"
+  },
+  "Enclave base address": {
+    "ja": "エンクレーブのベースアドレス"
+  },
+  "Exclude": {
+    "ja": "除外"
+  },
+  "Free": {
+    "ja": "空き"
+  },
+  "Hey there, before we continue...": {
+    "ja": "続行する前に..."
+  },
+  "High": {
+    "ja": "高"
+  },
+  "Highlight system frames": {
+    "ja": "システムフレームを強調表示"
+  },
+  "Highlight system modules": {
+    "ja": "システムモジュールを強調表示"
+  },
+  "Highlight system pages": {
+    "ja": "システムページを強調表示"
+  },
+  "Highlight user": {
+    "ja": "ユーザーの項目を強調表示"
+  },
+  "Highlight user frames": {
+    "ja": "ユーザーフレームを強調表示"
+  },
+  "Highlighting": {
+    "ja": "強調表示"
+  },
+  "Inbox": {
+    "ja": "OS 標準"
+  },
+  "LFS version": {
+    "ja": "LFS バージョン"
+  },
+  "Log o&ff": {
+    "ja": "ログオフ(&f)"
+  },
+  "Low": {
+    "ja": "低"
+  },
+  "Minimum": {
+    "ja": "最小"
+  },
+  "Minimum: 0.00 ms": {
+    "ja": "最小: 0.00 ms"
+  },
+  "Object identifier": {
+    "ja": "オブジェクト識別子"
+  },
+  "Opened": {
+    "ja": "開いています"
+  },
+  "Original name": {
+    "ja": "元の名前"
+  },
+  "Original pages": {
+    "ja": "元のページ"
+  },
+  "Original protection": {
+    "ja": "元の保護属性"
+  },
+  "Other": {
+    "ja": "その他"
+  },
+  "Paste the license key below:": {
+    "ja": "ライセンスキーを以下に貼り付けてください:"
+  },
+  "Preparing the update directory...": {
+    "ja": "更新ディレクトリを準備しています..."
+  },
+  "Read": {
+    "ja": "読み取り"
+  },
+  "Register": {
+    "ja": "レジスター"
+  },
+  "Relative start time": {
+    "ja": "相対開始時刻"
+  },
+  "Rem&ote control": {
+    "ja": "リモートコントロール(&o)"
+  },
+  "Remote Control": {
+    "ja": "リモートコントロール"
+  },
+  "Remote address": {
+    "ja": "リモートアドレス"
+  },
+  "Remote hostname": {
+    "ja": "リモートホスト名"
+  },
+  "Reset to defaults": {
+    "ja": "既定に戻す"
+  },
+  "Runtime version:": {
+    "ja": "ランタイムバージョン:"
+  },
+  "Select disk devices to show on the system information window:": {
+    "ja": "システム情報ウィンドウに表示するディスクデバイスを選択:"
+  },
+  "Select graphics devices to show on the system information window:": {
+    "ja": "システム情報ウィンドウに表示するグラフィックデバイスを選択:"
+  },
+  "Select network devices to show on the system information window:": {
+    "ja": "システム情報ウィンドウに表示するネットワークデバイスを選択:"
+  },
+  "Selected WS: ": {
+    "ja": "選択した WS: "
+  },
+  "Selected WS: N/A": {
+    "ja": "選択した WS: N/A"
+  },
+  "Semaphore": {
+    "ja": "セマフォ"
+  },
+  "Sizes in bytes": {
+    "ja": "サイズ (バイト)"
+  },
+  "Start &Task Manager": {
+    "ja": "タスクマネージャーを起動(&T)"
+  },
+  "Style: %u, Width: %u, Color: 0x%08x": {
+    "ja": "スタイル: %u、幅: %u、色: 0x%08x"
+  },
+  "Style: 0x%x, Width: %u, Color: 0x%08x": {
+    "ja": "スタイル: 0x%x、幅: %u、色: 0x%08x"
+  },
+  "Target version:": {
+    "ja": "対象バージョン:"
+  },
+  "Tls": {
+    "ja": "TLS"
+  },
+  "Top": {
+    "ja": "上端"
+  },
+  "WDDM Version": {
+    "ja": "WDDM バージョン"
+  },
+  "Thanks to:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Contributors</a> - thank you for your additions!\n    Donors - thank you for your support!\n\nSystem Informer uses the following components:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> by Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> by Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> by Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> by Michael Clark\n    MD5 code by Jouni Malinen\n    SHA1 code by Filip Navara, based on code by Steve Reid\n": {
+    "ja": "謝辞:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">貢献者</a> - 改良へのご協力ありがとうございます！\n    寄付者の皆様 - ご支援ありがとうございます！\n\nSystem Informer は以下のコンポーネントを使用しています:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> - Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> - Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> - Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> - Michael Clark\n    MD5 コード: Jouni Malinen\n    SHA1 コード: Filip Navara (Steve Reid のコードに基づく)\n"
+  },
+  "Unable to access the dump file": {
+    "ja": "ダンプファイルにアクセスできません"
+  },
+  "Unable to change memory protection": {
+    "ja": "メモリ保護を変更できません"
+  },
+  "Unable to change memory protection.": {
+    "ja": "メモリ保護を変更できません。"
+  },
+  "Unable to change service configuration.": {
+    "ja": "サービス設定を変更できません。"
+  },
+  "Unable to change service information.": {
+    "ja": "サービス情報の変更ができません。"
+  },
+  "Unable to change service recovery information.": {
+    "ja": "サービス回復情報の変更ができません。"
+  },
+  "Unable to change service trigger information.": {
+    "ja": "サービストリガー情報を変更できません。"
+  },
+  "Unable to clone the process": {
+    "ja": "プロセスをクローンできません"
+  },
+  "Unable to configure termination policy.": {
+    "ja": "終了ポリシーを設定できません。"
+  },
+  "Unable to configure the advanced boot options.": {
+    "ja": "高度なブートオプションを設定できません。"
+  },
+  "Unable to configure the boot application.": {
+    "ja": "ブートアプリケーションを設定できません。"
+  },
+  "Unable to connect to the session": {
+    "ja": "セッションに接続できません"
+  },
+  "Unable to create a process structure for the selected process.": {
+    "ja": "選択したプロセスのプロセス構造を作成できません。"
+  },
+  "Unable to create live kernel dump.": {
+    "ja": "ライブカーネルダンプを作成できません。"
+  },
+  "Unable to create the file": {
+    "ja": "ファイルを作成できません"
+  },
+  "Unable to create the minidump": {
+    "ja": "ミニダンプを作成できません"
+  },
+  "Unable to create the minidump.": {
+    "ja": "ミニダンプを作成できません。"
+  },
+  "Unable to create the search thread": {
+    "ja": "検索スレッドを作成できません"
+  },
+  "Unable to create the service.": {
+    "ja": "サービスを作成できません。"
+  },
+  "Unable to create the window context.": {
+    "ja": "ウィンドウコンテキストを作成できません。"
+  },
+  "Unable to create the window.": {
+    "ja": "ウィンドウを作成できません。"
+  },
+  "Unable to delete firmware variable.": {
+    "ja": "ファームウェア変数を削除できません。"
+  },
+  "Unable to delete the environment variable.": {
+    "ja": "環境変数を削除できません。"
+  },
+  "Unable to display the whois window.": {
+    "ja": "Whois ウィンドウを表示できません。"
+  },
+  "Unable to duplicate the token.": {
+    "ja": "トークンを複製できません。"
+  },
+  "Unable to empty the memory list.": {
+    "ja": "メモリリストを空にできません。"
+  },
+  "Unable to enumerate process handles": {
+    "ja": "プロセスハンドルを列挙できません"
+  },
+  "Unable to enumerate processes": {
+    "ja": "プロセスを列挙できません"
+  },
+  "Unable to execute the program.": {
+    "ja": "プログラムを実行できません。"
+  },
+  "Unable to locate routines.": {
+    "ja": "ルーチンが見つかりません。"
+  },
+  "Unable to locate the application directory.": {
+    "ja": "アプリケーションディレクトリが見つかりません。"
+  },
+  "Unable to locate the file.": {
+    "ja": "ファイルが見つかりません。"
+  },
+  "Unable to locate the target.": {
+    "ja": "対象が見つかりません。"
+  },
+  "Unable to lock the computer.": {
+    "ja": "コンピューターをロックできません。"
+  },
+  "Unable to open the event": {
+    "ja": "イベントを開けません"
+  },
+  "Unable to open the process": {
+    "ja": "プロセスを開けません"
+  },
+  "Unable to open the process.": {
+    "ja": "プロセスを開けません。"
+  },
+  "Unable to open the semaphore": {
+    "ja": "セマフォを開けません"
+  },
+  "Unable to open the thread": {
+    "ja": "スレッドを開けません"
+  },
+  "Unable to open the thread.": {
+    "ja": "スレッドを開けません。"
+  },
+  "Unable to open the timer": {
+    "ja": "タイマーを開けません"
+  },
+  "Unable to open the token": {
+    "ja": "トークンを開けません"
+  },
+  "Unable to open the token.": {
+    "ja": "トークンを開けません。"
+  },
+  "Unable to perform the scan": {
+    "ja": "スキャンを実行できません"
+  },
+  "Unable to query heap information.": {
+    "ja": "ヒープ情報を取得できません。"
+  },
+  "Unable to query lock information.": {
+    "ja": "ロック情報を取得できません。"
+  },
+  "Unable to query module information:\n%s": {
+    "ja": "モジュール情報を取得できません:\n%s"
+  },
+  "Unable to query module references.": {
+    "ja": "モジュール参照を取得できません。"
+  },
+  "Unable to read the log file": {
+    "ja": "ログファイルを読み取れません"
+  },
+  "Unable to register window class.": {
+    "ja": "ウィンドウクラスを登録できません。"
+  },
+  "Unable to remote control the session": {
+    "ja": "セッションをリモートコントロールできません"
+  },
+  "Unable to remove attribute.": {
+    "ja": "属性を削除できません。"
+  },
+  "Unable to replace Task Manager": {
+    "ja": "タスクマネージャーを置き換えられません"
+  },
+  "Unable to restart the application.": {
+    "ja": "アプリケーションを再起動できません。"
+  },
+  "Unable to restart the computer.": {
+    "ja": "コンピューターを再起動できません。"
+  },
+  "Unable to save application settings.": {
+    "ja": "アプリケーション設定を保存できません。"
+  },
+  "Unable to save the live kernel dump.": {
+    "ja": "ライブ・カーネル・ダンプを保存できません。"
+  },
+  "Unable to send the message": {
+    "ja": "メッセージを送信できません"
+  },
+  "Unable to set the environment variable.": {
+    "ja": "環境変数を設定できません。"
+  },
+  "Unable to start the program.": {
+    "ja": "プログラムを開始できません。"
+  },
+  "Unable to terminate the process": {
+    "ja": "プロセスを終了できません"
+  },
+  ".NET Core %lu.%lu.%lu.%lu": {
+    "ja": ".NET Core %lu.%lu.%lu.%lu"
+  },
+  ".NET Framework %lu.%lu.%lu.%lu": {
+    "ja": ".NET Framework %lu.%lu.%lu.%lu"
+  },
+  "Add privilege": {
+    "ja": "特権の追加"
+  },
+  "CFG export suppression": {
+    "ja": "CFG エクスポート抑制"
+  },
+  "CPU history": {
+    "ja": "CPU 履歴"
+  },
+  "Characteristics": {
+    "ja": "特性"
+  },
+  "Column Set Name": {
+    "ja": "列セット名"
+  },
+  "Connect to session": {
+    "ja": "セッションへの接続"
+  },
+  "Country": {
+    "ja": "国"
+  },
+  "Desktop Windows": {
+    "ja": "デスクトップのウィンドウ"
+  },
+  "Display windows for the following desktop:": {
+    "ja": "次のデスクトップのウィンドウを表示:"
+  },
+  "Edit entry": {
+    "ja": "項目の編集"
+  },
+  "Edit the value:": {
+    "ja": "値を編集してください:"
+  },
+  "Enter a custom integrity level:": {
+    "ja": "カスタムの整合性レベルを入力してください:"
+  },
+  "Enter a name for this column set:": {
+    "ja": "この列セットの名前を入力してください:"
+  },
+  "Enter an address:": {
+    "ja": "アドレスを入力してください:"
+  },
+  "Enter an offset:": {
+    "ja": "オフセットを入力してください:"
+  },
+  "Enter new Window DPI:": {
+    "ja": "新しいウィンドウ DPI を入力してください:"
+  },
+  "Enter the filter pattern:": {
+    "ja": "フィルターパターンを入力してください:"
+  },
+  "Enter the new value:": {
+    "ja": "新しい値を入力してください:"
+  },
+  "Forwarded name": {
+    "ja": "転送先名"
+  },
+  "Go to Offset": {
+    "ja": "オフセットへ移動"
+  },
+  "Hint": {
+    "ja": "ヒント"
+  },
+  "I/O history": {
+    "ja": "I/O 履歴"
+  },
+  "Integrity Level": {
+    "ja": "整合性レベル"
+  },
+  "New entry": {
+    "ja": "新しい項目"
+  },
+  "Ordinal": {
+    "ja": "序数"
+  },
+  "Ordinal name": {
+    "ja": "序数名"
+  },
+  "Ping the Hostname or IP Address": {
+    "ja": "ホスト名または IP アドレスへの Ping"
+  },
+  "Private bytes history": {
+    "ja": "プライベートコミット履歴"
+  },
+  "RAW (end)": {
+    "ja": "RAW (終端)"
+  },
+  "RAW (size)": {
+    "ja": "RAW (サイズ)"
+  },
+  "RAW (start)": {
+    "ja": "RAW (開始)"
+  },
+  "RVA (size)": {
+    "ja": "RVA (サイズ)"
+  },
+  "Read/Write Address": {
+    "ja": "アドレスの読み取り/書き込み"
+  },
+  "Select a privilege to add:": {
+    "ja": "追加する特権を選択してください:"
+  },
+  "Slack space": {
+    "ja": "未使用領域"
+  },
+  "String": {
+    "ja": "文字列"
+  },
+  "Symbol name": {
+    "ja": "シンボル名"
+  },
+  "System Idle Process": {
+    "ja": "System Idle Process"
+  },
+  "Timeline": {
+    "ja": "タイムライン"
+  },
+  "Tracert the Hostname or IP Address": {
+    "ja": "ホスト名または IP アドレスの経路追跡"
+  },
+  "Undecorated name": {
+    "ja": "非修飾名"
+  },
+  "Whois the Hostname or IP Address": {
+    "ja": "ホスト名または IP アドレスの Whois"
+  },
+  "You can use an IPv4 or IPv6 address as the target or a fully qualified domain name (FQDN) or a website URL as the target.": {
+    "ja": "対象には IPv4 または IPv6 アドレス、完全修飾ドメイン名 (FQDN)、または Web サイトの URL を指定できます。"
+  },
+  "Windows list": {
+    "ja": "ウィンドウ一覧"
+  },
+  "A hard restart does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "ja": "ハード再起動では Windows が正常な手順で終了されないため、ファイルの破損やシステムの不安定化を招くおそれがあります。"
+  },
+  "A critical restart forces Windows to restart immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "ja": "緊急再起動は、正常な終了処理なしで Windows を直ちに再起動します。ファイルの破損やシステムの不安定化を招くおそれがあります。"
+  },
+  "A hard shutdown does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "ja": "ハードシャットダウンでは Windows が正常な手順で終了されないため、ファイルの破損やシステムの不安定化を招くおそれがあります。"
+  },
+  "A critical shutdown forces Windows to shut down immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "ja": "緊急シャットダウンは、正常な終了処理なしで Windows を直ちに終了します。ファイルの破損やシステムの不安定化を招くおそれがあります。"
+  },
+  "This operation will affect one or more system processes.": {
+    "ja": "この操作は1つ以上のシステムプロセスに影響します。"
+  },
+  "This operation will affect one or more critical processes.": {
+    "ja": "この操作は1つ以上の重要なプロセスに影響します。"
+  },
+  "Terminating one or more critical processes will shut down the operating system immediately.": {
+    "ja": "重要なプロセスを1つでも終了すると、オペレーティングシステムが直ちにシャットダウンされます。"
+  },
+  "%s (process tree)": {
+    "ja": "%s（プロセスツリー）"
+  },
+  "Unable to set the I/O priority of %s": {
+    "ja": "%s のI/O優先度を設定できません"
+  },
+  "Unable to set the priority class of %s": {
+    "ja": "%s の優先度クラスを設定できません"
+  },
+  "Action in progress": {
+    "ja": "操作を実行中"
+  },
+  "Unable to %s %s.": {
+    "ja": "次の操作を実行できません（%s / %s）。"
+  },
+  "the selected service": {
+    "ja": "選択したサービス"
+  },
+  "the selected services": {
+    "ja": "選択したサービス"
+  },
+  "services": {
+    "ja": "サービス"
+  },
+  "the selected process": {
+    "ja": "選択したプロセス"
+  },
+  "the selected processes": {
+    "ja": "選択したプロセス"
+  },
+  "processes": {
+    "ja": "プロセス"
+  },
+  "Completed": {
+    "ja": "完了"
+  },
+  "One or more selected items could not be processed.": {
+    "ja": "選択した項目のうち、1つ以上を処理できませんでした。"
+  },
+  "Starting a service might prevent the system from functioning properly.": {
+    "ja": "サービスを開始すると、システムが正常に機能しなくなるおそれがあります。"
+  },
+  "Continuing a service might prevent the system from functioning properly.": {
+    "ja": "サービスを再開すると、システムが正常に機能しなくなるおそれがあります。"
+  },
+  "Pausing a service might prevent the system from functioning properly.": {
+    "ja": "サービスを一時停止すると、システムが正常に機能しなくなるおそれがあります。"
+  },
+  "Stopping a service might prevent the system from functioning properly.": {
+    "ja": "サービスを停止すると、システムが正常に機能しなくなるおそれがあります。"
+  },
+  "Restarting a service might prevent the system from functioning properly.": {
+    "ja": "サービスを再起動すると、システムが正常に機能しなくなるおそれがあります。"
+  },
+  "start": {
+    "ja": "開始"
+  },
+  "continue": {
+    "ja": "再開"
+  },
+  "pause": {
+    "ja": "一時停止"
+  },
+  "stop": {
+    "ja": "停止"
+  },
+  "Terminating a process will cause unsaved data to be lost.": {
+    "ja": "プロセスを終了すると、保存されていないデータが失われます。"
+  }
+}

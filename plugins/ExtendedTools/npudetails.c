@@ -243,7 +243,7 @@ VOID EtpNpuQueryAdapterPerfInfo(
         WCHAR formatBuffer[256];
 
         PhInitFormatI64U(&format[0], adapterPerfData.MemoryFrequency / 1000 / 1000);
-        PhInitFormatS(&format[1], L" MHz");
+        PhInitFormatS(&format[1], PhTranslate(L" MHz"));
 
         if (PhFormatToBuffer(format, 2, formatBuffer, sizeof(formatBuffer), NULL))
             PhSetListViewSubItem(ListViewHandle, NPUADAPTER_DETAILS_INDEX_MEMORYFREQUENCY, 1, formatBuffer);

@@ -603,20 +603,20 @@ PPH_STRING NTAPI PhGetMemoryRegionUseText(
         return PhFormatString(L"PEB%s", type == Peb32Region ? L" 32-bit" : L"");
     case TebRegion:
     case Teb32Region:
-        return PhFormatString(L"TEB%s (thread %lu)",
+        return PhFormatString(PhTranslate(L"TEB%s (thread %lu)"),
             type == Teb32Region ? L" 32-bit" : L"", HandleToUlong(MemoryItem->u.Teb.ThreadId));
     case StackRegion:
     case Stack32Region:
-        return PhFormatString(L"Stack%s (thread %lu)",
+        return PhFormatString(PhTranslate(L"Stack%s (thread %lu)"),
             type == Stack32Region ? L" 32-bit" : L"", HandleToUlong(MemoryItem->u.Stack.ThreadId));
     case HeapRegion:
     case Heap32Region:
-        return PhFormatString(L"%s%s (ID %lu)",
+        return PhFormatString(PhTranslate(L"%s%s (ID %lu)"),
             MemoryItem->u.Heap.ClassValid ? PhGetProcessHeapClassText(MemoryItem->u.Heap.Class) : L"Heap",
             type == Heap32Region ? L" 32-bit" : L"", (ULONG)MemoryItem->u.Heap.Index + 1);
     case HeapSegmentRegion:
     case HeapSegment32Region:
-        return PhFormatString(L"%s Segment%s (ID %lu)",
+        return PhFormatString(PhTranslate(L"%s Segment%s (ID %lu)"),
             MemoryItem->u.HeapSegment.HeapItem->u.Heap.ClassValid ? PhGetProcessHeapClassText(MemoryItem->u.HeapSegment.HeapItem->u.Heap.Class) : L"Heap",
             type == HeapSegment32Region ? L" 32-bit" : L"", (ULONG)MemoryItem->u.HeapSegment.HeapItem->u.Heap.Index + 1);
     case CfgBitmapRegion:
@@ -626,37 +626,37 @@ PPH_STRING NTAPI PhGetMemoryRegionUseText(
     case ApiSetMapRegion:
         return PhFormatString(L"ApiSetMap");
     case ReadOnlySharedMemoryRegion:
-        return PhFormatString(L"CSR shared memory");
+        return PhFormatString(PhTranslate(L"CSR shared memory"));
     case CodePageDataRegion:
-        return PhFormatString(L"CodePage data");
+        return PhFormatString(PhTranslate(L"CodePage data"));
     case GdiSharedHandleTableRegion:
-        return PhFormatString(L"GDI shared handle table");
+        return PhFormatString(PhTranslate(L"GDI shared handle table"));
     case ShimDataRegion:
-        return PhFormatString(L"Shim data");
+        return PhFormatString(PhTranslate(L"Shim data"));
     case ActivationContextDataRegion:
         switch (MemoryItem->u.ActivationContextData.Type)
         {
         case ProcessActivationContext:
-            return PhFormatString(L"Process activation context data");
+            return PhFormatString(PhTranslate(L"Process activation context data"));
         case SystemActivationContext:
-            return PhFormatString(L"System activation context data");
+            return PhFormatString(PhTranslate(L"System activation context data"));
         default:
-            return PhFormatString(L"Activation context data");
+            return PhFormatString(PhTranslate(L"Activation context data"));
         }
     case WerRegistrationDataRegion:
-        return PhFormatString(L"WER registration data");
+        return PhFormatString(PhTranslate(L"WER registration data"));
     case SiloSharedDataRegion:
-        return PhFormatString(L"Silo shared data");
+        return PhFormatString(PhTranslate(L"Silo shared data"));
     case TelemetryCoverageRegion:
-        return PhFormatString(L"Telemetry coverage map");
+        return PhFormatString(PhTranslate(L"Telemetry coverage map"));
     case ProcessParametersRegion:
         return PhFormatString(L"USER_PROCESS_PARAMETERS");
     case LeapSecondDataRegion:
         return PhFormatString(L"LEAP_SECOND_DATA");
     case DesktopHeapRegion:
-        return PhFormatString(L"Desktop heap");
+        return PhFormatString(PhTranslate(L"Desktop heap"));
     case ShadowStackRegion:
-        return PhFormatString(L"Shadow stack (thread %lu)", HandleToUlong(MemoryItem->u.ShadowStack.ThreadId));
+        return PhFormatString(PhTranslate(L"Shadow stack (thread %lu)"), HandleToUlong(MemoryItem->u.ShadowStack.ThreadId));
     default:
         return NULL;
     }

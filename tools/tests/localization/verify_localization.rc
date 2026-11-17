@@ -1,0 +1,4 @@
+#include <winres.h>
+#include "../../../SystemInformer/resource.h"
+#include "../../../localization/generated/catalogs.rc"
+#include "../../../localization/generated/resources/SystemInformer_SystemInformer.rc"

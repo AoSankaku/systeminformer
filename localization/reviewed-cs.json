@@ -1,0 +1,4775 @@
+{
+  "\n\nRevoke grants on the Agents options page, or disconnecting the agent, undoes it.": {
+    "cs": "\n\nZrušení oprávnění v možnostech agentů nebo odpojení agenta tuto změnu vrátí."
+  },
+  "\nBroker: %s (verified)": {
+    "cs": "\nZprostředkovatel: %s (ověřen)"
+  },
+  "\nClient: ": {
+    "cs": "\nKlient: "
+  },
+  "\nClient: a console": {
+    "cs": "\nKlient: konzole"
+  },
+  "\nClient: not verified": {
+    "cs": "\nKlient: neověřen"
+  },
+  "\nInstance: ": {
+    "cs": "\nInstance: "
+  },
+  "\nSigner: Trusted (": {
+    "cs": "\nPodepisující: důvěryhodný ("
+  },
+  "\nSigner: not trusted": {
+    "cs": "\nPodepisující: nedůvěryhodný"
+  },
+  "\nSigner: not verified": {
+    "cs": "\nPodepisující: neověřen"
+  },
+  "\nStart type: %s": {
+    "cs": "\nTyp spouštění: %s"
+  },
+  "\nState: %s": {
+    "cs": "\nStav: %s"
+  },
+  " (Arg0: 0x": {
+    "cs": " (Arg0: 0x"
+  },
+  " (Authenticode)": {
+    "cs": " (Authenticode)"
+  },
+  " (unverified)": {
+    "cs": " (neověřeno)"
+  },
+  " (unverified) launched via ": {
+    "cs": " (neověřeno), spuštěno pomocí "
+  },
+  " D1 latency": {
+    "cs": " Latence D1"
+  },
+  " D2 latency": {
+    "cs": " Latence D2"
+  },
+  " D3 latency": {
+    "cs": " Latence D3"
+  },
+  " Referenced handle": {
+    "cs": " Odkazovaný popisovač"
+  },
+  " String": {
+    "cs": " Řetězec"
+  },
+  " bytes)": {
+    "cs": " bajtů)"
+  },
+  " mA": {
+    "cs": " mA"
+  },
+  " mV": {
+    "cs": " mV"
+  },
+  " mtCO2e": {
+    "cs": " mtCO2e"
+  },
+  " nJ": {
+    "cs": " nJ"
+  },
+  " strings": {
+    "cs": " řetězců"
+  },
+  " uJ": {
+    "cs": " uJ"
+  },
+  "%\nNode ": {
+    "cs": "%\nUzel "
+  },
+  "% (Node ": {
+    "cs": "% (Uzel "
+  },
+  "%lu bytes": {
+    "cs": "%lu bajtů"
+  },
+  "%lu frames, symbols loaded": {
+    "cs": "Rámců: %lu, symboly načteny"
+  },
+  "%s\r\n\r\nSelect Close to exit setup.": {
+    "cs": "%s\r\n\r\nVýběrem „Zavřít“ ukončíte instalaci."
+  },
+  "%s\r\n\r\nThe folder could not be resolved, or it points to the root of a drive.": {
+    "cs": "%s\r\n\r\nNelze určit cestu složky nebo složka odkazuje na kořen disku."
+  },
+  "%s\r\n\r\nUninstalling System Informer will delete this folder and everything in it, including files that were not installed by setup. Continue?": {
+    "cs": "%s\r\n\r\nOdinstalování System Informer odstraní tuto složku i veškerý její obsah včetně souborů, které nevytvořil instalátor. Pokračovat?"
+  },
+  "%s\r\n\r\nUninstalling removes the entire install folder. Choose a dedicated folder, for example C:\\Program Files\\SystemInformer.": {
+    "cs": "%s\r\n\r\nOdinstalace odstraní celou instalační složku. Zvolte samostatnou složku, například C:\\Program Files\\SystemInformer."
+  },
+  "%s\r\n\r\npoints to\r\n\r\n%s\r\n\r\nSystem Informer will be installed into the target folder, and uninstalling will delete the target folder and everything in it. Continue?": {
+    "cs": "%s\r\n\r\nodkazuje na\r\n\r\n%s\r\n\r\nSystem Informer bude nainstalován do cílové složky. Odinstalace odstraní cílovou složku i veškerý její obsah. Pokračovat?"
+  },
+  "%s (%lu entries)": {
+    "cs": "%s (%lu položek)"
+  },
+  "%s (Forwarded)": {
+    "cs": "%s (přesměrováno)"
+  },
+  "%s (incorrect, %s) (overlay, %s - %s)": {
+    "cs": "%s (nesprávné, %s) (překryv, %s - %s)"
+  },
+  "%s [Alias: %s]": {
+    "cs": "%s [Alias: %s]"
+  },
+  "%s complete.": {
+    "cs": "%s dokončeno."
+  },
+  "%s referred the request to %s\n": {
+    "cs": "%s předal požadavek na %s\n"
+  },
+  "%s strings found...": {
+    "cs": "Nalezeno řetězců: %s..."
+  },
+  "%u bytes": {
+    "cs": "%u bajtů"
+  },
+  "%u epilogues, %u bytes, %u branches (%u byte elems)": {
+    "cs": "%u epilogů, %u bajtů, %u větví (prvky po %u bajtech)"
+  },
+  "&Above normal": {
+    "cs": "Nad normální(&A)"
+  },
+  "&Below normal": {
+    "cs": "Pod normální(&B)"
+  },
+  "&Below normal (2s)": {
+    "cs": "Pod normální (2s)(&B)"
+  },
+  "&Collapse all": {
+    "cs": "Sbalit vše(&C)"
+  },
+  "&Critical": {
+    "cs": "Kritický(&C)"
+  },
+  "&Custom...": {
+    "cs": "Vlastní...(&C)"
+  },
+  "&Decommit": {
+    "cs": "Zrušit potvrzení paměti(&D)"
+  },
+  "&Detach from debugger": {
+    "cs": "Odpojit od ladicího programu(&D)"
+  },
+  "&Disable": {
+    "cs": "Zakázat(&D)"
+  },
+  "&Disconnect": {
+    "cs": "Odpojit(&D)"
+  },
+  "&Empty": {
+    "cs": "Vyprázdnit(&E)"
+  },
+  "&Empty working set...": {
+    "cs": "Vyprázdnit pracovní sadu...(&E)"
+  },
+  "&Enable": {
+    "cs": "Povolit(&E)"
+  },
+  "&Enable all": {
+    "cs": "Povolit vše(&E)"
+  },
+  "&Expand all": {
+    "cs": "Rozbalit vše(&E)"
+  },
+  "&Fast (0.5s)": {
+    "cs": "Rychle (0.5s)(&F)"
+  },
+  "&Find handles or DLLs...\bCtrl+F": {
+    "cs": "Najít popisovače nebo DLL...(&F)\bCtrl+F"
+  },
+  "&Free": {
+    "cs": "Uvolnit(&F)"
+  },
+  "&Freeze": {
+    "cs": "Zmrazit(&F)"
+  },
+  "&Go to device driver": {
+    "cs": "Přejít na ovladač zařízení(&G)"
+  },
+  "&Go to lower device driver": {
+    "cs": "Přejít na nižší ovladač(&G)"
+  },
+  "&Go to process": {
+    "cs": "Přejít na proces(&G)"
+  },
+  "&Go to process\bCtrl+Enter": {
+    "cs": "Přejít na proces(&G)\bCtrl+Enter"
+  },
+  "&Go to process\bEnter": {
+    "cs": "Přejít na proces(&G)\bEnter"
+  },
+  "&Go to process...": {
+    "cs": "Přejít na proces...(&G)"
+  },
+  "&Go to thread...": {
+    "cs": "Přejít na vlákno...(&G)"
+  },
+  "&Group processes by application": {
+    "cs": "Seskupit procesy podle aplikace(&G)"
+  },
+  "&Group services by": {
+    "cs": "Seskupit služby podle(&G)"
+  },
+  "&Hibernate": {
+    "cs": "Hibernace(&H)"
+  },
+  "&Hide driver services": {
+    "cs": "Skrýt služby ovladačů(&H)"
+  },
+  "&Hide processes from other users": {
+    "cs": "Skrýt procesy jiných uživatelů(&H)"
+  },
+  "&Idle": {
+    "cs": "Nečinný(&I)"
+  },
+  "&Load order group": {
+    "cs": "Skupina pořadí načítání(&L)"
+  },
+  "&Lock": {
+    "cs": "Zamknout(&L)"
+  },
+  "&Logoff": {
+    "cs": "Odhlásit(&L)"
+  },
+  "&Medium": {
+    "cs": "Střední(&M)"
+  },
+  "&Miscellaneous": {
+    "cs": "Různé(&M)"
+  },
+  "&None": {
+    "cs": "Žádné(&N)"
+  },
+  "&Normal (1s)": {
+    "cs": "Normálně (1s)(&N)"
+  },
+  "&One graph per row": {
+    "cs": "Jeden graf na řádek(&O)"
+  },
+  "&Opacity": {
+    "cs": "Neprůhlednost(&O)"
+  },
+  "&Opaque": {
+    "cs": "Neprůhledné(&O)"
+  },
+  "&Open file location": {
+    "cs": "Otevřít umístění souboru(&O)"
+  },
+  "&Pagefiles": {
+    "cs": "Stránkovací soubory(&P)"
+  },
+  "&Pause": {
+    "cs": "Pozastavit(&P)"
+  },
+  ".NET assemblies": {
+    "cs": "Sestavení .NET"
+  },
+  ".NET performance": {
+    "cs": "Výkon .NET"
+  },
+  "ACPI Tables": {
+    "cs": "Tabulky ACPI"
+  },
+  "Above normal": {
+    "cs": "Nad normální"
+  },
+  "Acquire": {
+    "cs": "Získat"
+  },
+  "Activation context data": {
+    "cs": "Data aktivačního kontextu"
+  },
+  "Active columns...": {
+    "cs": "Aktivní sloupce..."
+  },
+  "Active columns:": {
+    "cs": "Aktivní sloupce:"
+  },
+  "Below normal": {
+    "cs": "Pod normální"
+  },
+  "Collapse all": {
+    "cs": "Sbalit vše"
+  },
+  "Critical": {
+    "cs": "Kritický"
+  },
+  "Custom": {
+    "cs": "Vlastní"
+  },
+  "Custom...": {
+    "cs": "Vlastní..."
+  },
+  "Disable": {
+    "cs": "Zakázat"
+  },
+  "Disconnect": {
+    "cs": "Odpojit"
+  },
+  "Enable": {
+    "cs": "Povolit"
+  },
+  "Enable all": {
+    "cs": "Povolit vše"
+  },
+  "Expand all": {
+    "cs": "Rozbalit vše"
+  },
+  "Find Handles or DLLs": {
+    "cs": "Najít popisovače nebo DLL"
+  },
+  "Free": {
+    "cs": "Volné"
+  },
+  "Freeze": {
+    "cs": "Zmrazit"
+  },
+  "Go to &process...": {
+    "cs": "Přejít na proces...(&p)"
+  },
+  "Go to Process...": {
+    "cs": "Přejít na proces..."
+  },
+  "Go to Thread...": {
+    "cs": "Přejít na vlákno..."
+  },
+  "Go to process...": {
+    "cs": "Přejít na proces..."
+  },
+  "Go to thread...": {
+    "cs": "Přejít na vlákno..."
+  },
+  "Idle": {
+    "cs": "Nečinný"
+  },
+  "Medium": {
+    "cs": "Střední"
+  },
+  "None": {
+    "cs": "Žádné"
+  },
+  "Opaque": {
+    "cs": "Neprůhledné"
+  },
+  "Open &file location": {
+    "cs": "Otevřít umístění souboru(&f)"
+  },
+  "Open &file location\bCtrl+Enter": {
+    "cs": "Otevřít umístění souboru(&f)\bCtrl+Enter"
+  },
+  "Open &file location\bEnter": {
+    "cs": "Otevřít umístění souboru(&f)\bEnter"
+  },
+  "Pagefiles": {
+    "cs": "Stránkovací soubory"
+  },
+  "Pause": {
+    "cs": "Pozastavit"
+  },
+  "disable": {
+    "cs": "Zakázat"
+  },
+  "enable": {
+    "cs": "Povolit"
+  },
+  "freeze": {
+    "cs": "Zmrazit"
+  },
+  "logoff": {
+    "cs": "Odhlásit"
+  },
+  "&Read/Write memory": {
+    "cs": "Čtení/zápis paměti(&R)"
+  },
+  "&Read/Write memory...": {
+    "cs": "Čtení/zápis paměti...(&R)"
+  },
+  "&Registers...": {
+    "cs": "Registry...(&R)"
+  },
+  "&Reset sort": {
+    "cs": "Obnovit řazení(&R)"
+  },
+  "&Run as...": {
+    "cs": "Spustit jako...(&R)"
+  },
+  "&Search thread stacks": {
+    "cs": "Prohledat zásobníky vláken(&S)"
+  },
+  "&Show one graph per CPU": {
+    "cs": "Graf pro každý procesor(&S)"
+  },
+  "&Show/Hide System Informer": {
+    "cs": "Zobrazit/skrýt System Informer(&S)"
+  },
+  "&Slow (5s)": {
+    "cs": "Pomalu (5s)(&S)"
+  },
+  "&Thaw": {
+    "cs": "Rozmrazit(&T)"
+  },
+  "&Traceroute": {
+    "cs": "Sledování trasy(&T)"
+  },
+  "&Tray icons": {
+    "cs": "Ikony v oznamovací oblasti(&T)"
+  },
+  "&Two graphs per row": {
+    "cs": "Dva grafy na řádek(&T)"
+  },
+  "&Unload\bDel": {
+    "cs": "Uvolnit modul(&U)\bDel"
+  },
+  "&Very slow (10s)": {
+    "cs": "Velmi pomalu (10s)(&V)"
+  },
+  "&Whois": {
+    "cs": "Whois(&W)"
+  },
+  "Read/Write memory": {
+    "cs": "Čtení/zápis paměti"
+  },
+  "Registe&rs": {
+    "cs": "Registry(&r)"
+  },
+  "Reset sort": {
+    "cs": "Obnovit řazení"
+  },
+  "Run &as...\bCtrl+Shift+R": {
+    "cs": "Spustit jako...(&a)\bCtrl+Shift+R"
+  },
+  "Run As": {
+    "cs": "Spustit jako"
+  },
+  "Thaw": {
+    "cs": "Rozmrazit"
+  },
+  "Traceroute": {
+    "cs": "Sledování trasy"
+  },
+  "Un&load": {
+    "cs": "Uvolnit modul(&l)"
+  },
+  "Unload": {
+    "cs": "Uvolnit modul"
+  },
+  "Whois": {
+    "cs": "Whois"
+  },
+  ") (Arg0: 0x": {
+    "cs": ") (Arg0: 0x"
+  },
+  ", ActiveConsoleId: ": {
+    "cs": ", ActiveConsoleId: "
+  },
+  ", HostSilo: Yes": {
+    "cs": ", HostSilo: Ano"
+  },
+  ", ServerActiveConsoleId: ": {
+    "cs": ", ServerActiveConsoleId: "
+  },
+  ", ServerContainerId: ": {
+    "cs": ", ServerContainerId: "
+  },
+  ", ServerHostSilo: Yes": {
+    "cs": ", ServerHostSilo: Ano"
+  },
+  ", ServerServiceSessionId: ": {
+    "cs": ", ServerServiceSessionId: "
+  },
+  ", ServerSiloIdentifier: ": {
+    "cs": ", ServerSiloIdentifier: "
+  },
+  ", ServerSiloName: ": {
+    "cs": ", ServerSiloName: "
+  },
+  ", ServiceSessionId: ": {
+    "cs": ", ServiceSessionId: "
+  },
+  ", ShareMode: ": {
+    "cs": ", ShareMode: "
+  },
+  ", SiloIdentifier: ": {
+    "cs": ", SiloIdentifier: "
+  },
+  "%u zombie process(es), %u terminated process(es).": {
+    "cs": "Zombie procesů: %u, ukončených procesů: %u."
+  },
+  "(Octet string of ": {
+    "cs": "(Řetězec oktetů o délce "
+  },
+  "(Repurposed)": {
+    "cs": "(Znovu využito)"
+  },
+  ", Dest PID: ": {
+    "cs": ", Cílové PID: "
+  },
+  ", Dest: ": {
+    "cs": ", Cíl: "
+  },
+  ", Kernel handle: Yes": {
+    "cs": ", Popisovač jádra: Ano"
+  },
+  ", Node ": {
+    "cs": ", Uzel "
+  },
+  ", Socket ": {
+    "cs": ", Soket "
+  },
+  "0x0 (real 0x%I32x)": {
+    "cs": "0x0 (skutečně 0x%I32x)"
+  },
+  "; running as %s at %s integrity": {
+    "cs": "; uživatel: %s, úroveň integrity: %s"
+  },
+  "A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.": {
+    "cs": "Bezplatný výkonný víceúčelový nástroj pro sledování systémových prostředků, ladění softwaru a detekci malwaru."
+  },
+  "A newer build of System Informer is available.": {
+    "cs": "Je k dispozici novější sestavení System Informer."
+  },
+  "A reboot is required to complete the uninstall.": {
+    "cs": "K dokončení odinstalace je nutný restart."
+  },
+  "Adapter Details": {
+    "cs": "Podrobnosti adaptéru"
+  },
+  "Alertable": {
+    "cs": "Přerušitelné čekání"
+  },
+  "Alias": {
+    "cs": "Alias"
+  },
+  "Allocation base": {
+    "cs": "Základ alokace"
+  },
+  "Allocations (delta)": {
+    "cs": "Alokace (Δ)"
+  },
+  "Allocations (total)": {
+    "cs": "Alokace (celkem)"
+  },
+  "Allocs delta": {
+    "cs": "Alokace Δ"
+  },
+  "Allow only one instance": {
+    "cs": "Povolit pouze jednu instanci"
+  },
+  "Attach": {
+    "cs": "Připojit"
+  },
+  "Attach to Process": {
+    "cs": "Připojit k procesu"
+  },
+  "Attached PID": {
+    "cs": "PID připojeného procesu"
+  },
+  "Auth rights": {
+    "cs": "Autorizační práva"
+  },
+  "Authentication package": {
+    "cs": "Ověřovací balíček"
+  },
+  "Base priority (actual)": {
+    "cs": "Základní priorita (skutečná)"
+  },
+  "Bitmap": {
+    "cs": "Bitmapa"
+  },
+  "Boot Configuration Log": {
+    "cs": "Protokol konfigurace spouštění"
+  },
+  "Bring to &front": {
+    "cs": "Přenést do popředí(&f)"
+  },
+  "Bring to front": {
+    "cs": "Přenést do popředí"
+  },
+  "Brute force": {
+    "cs": "Hrubá síla"
+  },
+  "Bytes (delta)": {
+    "cs": "Bajty (Δ)"
+  },
+  "Bytes (total)": {
+    "cs": "Bajty (celkem)"
+  },
+  "Bytes delta": {
+    "cs": "Bajty Δ"
+  },
+  "Bytes per cluster": {
+    "cs": "Bajtů na cluster"
+  },
+  "Bytes per file record segment": {
+    "cs": "Bajtů na segment záznamu souboru"
+  },
+  "Bytes per sector": {
+    "cs": "Bajtů na sektor"
+  },
+  "Bytes read": {
+    "cs": "Přečtené bajty"
+  },
+  "Bytes received": {
+    "cs": "Přijaté bajty"
+  },
+  "Bytes sent": {
+    "cs": "Odeslané bajty"
+  },
+  "Bytes total": {
+    "cs": "Bajtů celkem"
+  },
+  "Bytes written": {
+    "cs": "Zapsané bajty"
+  },
+  "CF Guard": {
+    "cs": "CF Guard"
+  },
+  "CFG bitmap": {
+    "cs": "Bitmapa CFG"
+  },
+  "CFG bitmap...": {
+    "cs": "Bitmapa CFG..."
+  },
+  "CLR Imports": {
+    "cs": "Importy CLR"
+  },
+  "CLR Table": {
+    "cs": "Tabulka CLR"
+  },
+  "CLR Tables": {
+    "cs": "Tabulky CLR"
+  },
+  "COM Launch Permissions": {
+    "cs": "Oprávnění spouštění COM"
+  },
+  "COM apartment": {
+    "cs": "Apartment COM"
+  },
+  "COM flags": {
+    "cs": "Příznaky COM"
+  },
+  "CPU cores": {
+    "cs": "Jádra CPU"
+  },
+  "Cache Latency": {
+    "cs": "Latence mezipaměti"
+  },
+  "Cache WS": {
+    "cs": "Cache WS"
+  },
+  "Call VA": {
+    "cs": "Virtuální adresa volání"
+  },
+  "Cancel Setup?": {
+    "cs": "Zrušit instalaci?"
+  },
+  "Changelog": {
+    "cs": "Seznam změn"
+  },
+  "Checksum": {
+    "cs": "Kontrolní součet"
+  },
+  "Checksum valid": {
+    "cs": "Kontrolní součet je platný"
+  },
+  "Clear": {
+    "cs": "Vymazat"
+  },
+  "Clear &list": {
+    "cs": "Vymazat seznam(&l)"
+  },
+  "Client": {
+    "cs": "Klient"
+  },
+  "Collapse": {
+    "cs": "Sbalit"
+  },
+  "Collapse services on start": {
+    "cs": "Sbalit služby při spuštění"
+  },
+  "Commandline": {
+    "cs": "Příkazový řádek"
+  },
+  "Comment": {
+    "cs": "Komentář"
+  },
+  "Committed": {
+    "cs": "Potvrzeno"
+  },
+  "Compartment ID": {
+    "cs": "ID síťového oddílu"
+  },
+  "Compress memory pages": {
+    "cs": "Komprimovat paměťové stránky"
+  },
+  "Contains (case-insensitive)...": {
+    "cs": "Obsahuje (bez rozlišení velikosti písmen)..."
+  },
+  "Contention count": {
+    "cs": "Počet kolizí"
+  },
+  "Context Switches": {
+    "cs": "Přepnutí kontextu"
+  },
+  "Context switches": {
+    "cs": "Přepnutí kontextu"
+  },
+  "Context switches delta": {
+    "cs": "Přepnutí kontextu Δ"
+  },
+  "Cores": {
+    "cs": "Jádra"
+  },
+  "Count": {
+    "cs": "Počet"
+  },
+  "Count:": {
+    "cs": "Počet:"
+  },
+  "Counter": {
+    "cs": "Čítač"
+  },
+  "Create desktop shortcut": {
+    "cs": "Vytvořit zástupce na ploše"
+  },
+  "Create suspended": {
+    "cs": "Vytvořit v pozastaveném stavu"
+  },
+  "Creating shortcuts...": {
+    "cs": "Vytváření zástupců..."
+  },
+  "Creating uninstall files...": {
+    "cs": "Vytváření odinstalačních souborů..."
+  },
+  "Current (delta)": {
+    "cs": "Aktuální (Δ)"
+  },
+  "Current (total)": {
+    "cs": "Aktuální (celkem)"
+  },
+  "Current Power Scheme": {
+    "cs": "Aktuální schéma napájení"
+  },
+  "Current instances": {
+    "cs": "Aktuální instance"
+  },
+  "Customize...": {
+    "cs": "Přizpůsobit..."
+  },
+  "D3DKMT scheduling priority": {
+    "cs": "Priorita plánování D3DKMT"
+  },
+  "AddressSection: %lu, Flags: %s%s%s": {
+    "cs": "AddressSection: %lu, Flags: %s%s%s"
+  },
+  "Affinity controls which CPUs threads are allowed to execute on.": {
+    "cs": "Spřažení určuje, na kterých procesorech se mohou vlákna spouštět."
+  },
+  "AgentTools: connection %u (%s, client %s) %s on %s%s%s: %s": {
+    "cs": "AgentTools: připojení %u (%s, klient %s), akce %s, cíl %s%s%s: %s"
+  },
+  "AgentTools: connection %u (%s, client %s) %s: %s": {
+    "cs": "AgentTools: připojení %u (%s, klient %s), akce %s: %s"
+  },
+  "Altering the integrity label for a process may produce undesirable results, instability or data corruption.": {
+    "cs": "Změna štítku integrity procesu může způsobit nežádoucí chování, nestabilitu nebo poškození dat."
+  },
+  "AppUserModelId:": {
+    "cs": "AppUserModelId:"
+  },
+  "Append /fail=%1% to pass the fail count to the program.": {
+    "cs": "Přidáním /fail=%1% předáte programu počet selhání."
+  },
+  "Ask before allowing an agent to connect": {
+    "cs": "Ptát se před povolením připojení agenta"
+  },
+  "Auto-hide main menu (Alt or F10 key toggle)": {
+    "cs": "Automaticky skrývat hlavní nabídku (přepínání klávesou Alt nebo F10)"
+  },
+  "Automatically denied in %u seconds.": {
+    "cs": "Automatické zamítnutí za %u s."
+  },
+  "Blob base: 0x%I64x\r\nBlob length: 0x%I64x": {
+    "cs": "Základní adresa datového bloku: 0x%I64x\r\nDélka datového bloku: 0x%I64x"
+  },
+  "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)": {
+    "cs": "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)"
+  },
+  "Capture Hypervisor pages": {
+    "cs": "Zachytit stránky hypervizoru"
+  },
+  "Check for an updated System Informer release?": {
+    "cs": "Zkontrolovat dostupnost novější verze System Informer?"
+  },
+  "Checking the canary channel...": {
+    "cs": "Kontrola kanálu Canary..."
+  },
+  "Checking the release channel...": {
+    "cs": "Kontrola kanálu vydání..."
+  },
+  "Click Finish to exit Setup.": {
+    "cs": "Kliknutím na „Dokončit“ ukončíte instalaci."
+  },
+  "Click Next to continue, or Cancel to exit setup.": {
+    "cs": "Pokračujte kliknutím na „Další“. Kliknutím na „Zrušit“ ukončíte instalaci."
+  },
+  "Click Retry to try again, or Cancel to exit Setup.": {
+    "cs": "Pro další pokus klikněte na „Opakovat“. Kliknutím na „Zrušit“ ukončíte instalaci."
+  },
+  "Click close to exit setup.": {
+    "cs": "Kliknutím na „Zavřít“ ukončíte instalaci."
+  },
+  "Click retry to try again or close to exit setup.": {
+    "cs": "Pro další pokus klikněte na „Opakovat“. Kliknutím na „Zavřít“ ukončíte instalaci."
+  },
+  "Closing handles may cause system instability and data corruption.": {
+    "cs": "Zavírání popisovačů může způsobit nestabilitu systému a poškození dat."
+  },
+  "Commit is Private Bytes: privately committed memory. It can include memory that is not currently resident in RAM, so it differs from RAM usage. Group rows show the total for the grouped processes.": {
+    "cs": "Commit znamená Private Bytes: soukromou potvrzenou paměť. Může zahrnovat paměť, která právě není v RAM, a proto se liší od využití RAM. Řádky skupin zobrazují součet za procesy ve skupině."
+  },
+  "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx": {
+    "cs": "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx"
+  },
+  "ContainerId: ": {
+    "cs": "ContainerId: "
+  },
+  "DanS signature present": {
+    "cs": "Přítomna signatura DanS"
+  },
+  "De&bug": {
+    "cs": "Ladit(&b)"
+  },
+  "Debu&g console": {
+    "cs": "Ladicí konzole(&g)"
+  },
+  "Debug": {
+    "cs": "Ladit"
+  },
+  "Debug Print": {
+    "cs": "Ladicí výstup"
+  },
+  "Debugger": {
+    "cs": "Ladicí program"
+  },
+  "Dedicated memory": {
+    "cs": "Vyhrazená paměť"
+  },
+  "Dedicated memory:": {
+    "cs": "Vyhrazená paměť:"
+  },
+  "Default token": {
+    "cs": "Výchozí token"
+  },
+  "Deferred procedure calls": {
+    "cs": "Odložená volání procedur"
+  },
+  "Delegate to client uses the client's prompt. Not required never asks.": {
+    "cs": "Při delegování na klienta žádá o potvrzení klient. Volba „Nevyžadováno“ se nikdy neptá."
+  },
+  "Deltas": {
+    "cs": "Rozdíly"
+  },
+  "Deselect all": {
+    "cs": "Zrušit výběr všeho"
+  },
+  "Desktop heap": {
+    "cs": "Halda plochy"
+  },
+  "Detect Unicode": {
+    "cs": "Rozpoznat Unicode"
+  },
+  "Digest": {
+    "cs": "Otisk"
+  },
+  "Digest value": {
+    "cs": "Hodnota otisku"
+  },
+  "Directories": {
+    "cs": "Adresáře"
+  },
+  "Disabled": {
+    "cs": "Zakázáno"
+  },
+  "Disabled (modified)": {
+    "cs": "Zakázáno (změněno)"
+  },
+  "Disabled / Hyper-V": {
+    "cs": "Zakázáno / Hyper-V"
+  },
+  "Disabled Plugins": {
+    "cs": "Zakázané moduly"
+  },
+  "Disabled plugins (0)": {
+    "cs": "Zakázané moduly (0)"
+  },
+  "Disconnected": {
+    "cs": "Odpojeno"
+  },
+  "Downloaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s": {
+    "cs": "Staženo: ~ z ~ (0%)\r\nRychlost: ~ KB/s"
+  },
+  "Downloaded: ~ of ~ (~%%)\r\nSpeed: ~/s": {
+    "cs": "Staženo: ~ z ~ (~%%)\r\nRychlost: ~/s"
+  },
+  "Driver": {
+    "cs": "Ovladač"
+  },
+  "Driver Date": {
+    "cs": "Datum ovladače"
+  },
+  "Driver Version": {
+    "cs": "Verze ovladače"
+  },
+  "Driver WS": {
+    "cs": "WS ovladače"
+  },
+  "ELAM Driver": {
+    "cs": "Ovladač ELAM"
+  },
+  "Elevated:": {
+    "cs": "Zvýšená oprávnění:"
+  },
+  "Elevation": {
+    "cs": "Zvýšení oprávnění"
+  },
+  "Empty &compression cache": {
+    "cs": "Vyprázdnit mezipaměť komprese(&c)"
+  },
+  "Empty &modified file cache": {
+    "cs": "Vyprázdnit mezipaměť změněných souborů(&m)"
+  },
+  "Empty &modified page list": {
+    "cs": "Vyprázdnit seznam změněných stránek(&m)"
+  },
+  "Empty &priority 0 standby list": {
+    "cs": "Vyprázdnit pohotovostní seznam s prioritou 0(&p)"
+  },
+  "Empty &registry cache": {
+    "cs": "Vyprázdnit mezipaměť registru(&r)"
+  },
+  "Empty &standby list": {
+    "cs": "Vyprázdnit pohotovostní seznam(&s)"
+  },
+  "Empty &working sets": {
+    "cs": "Vyprázdnit pracovní sady(&w)"
+  },
+  "Empty system &file cache": {
+    "cs": "Vyprázdnit systémovou mezipaměť souborů(&f)"
+  },
+  "Emptying compression store...": {
+    "cs": "Vyprazdňování: úložiště komprese..."
+  },
+  "Emptying modified file cache...": {
+    "cs": "Vyprazdňování: mezipaměť změněných souborů..."
+  },
+  "Emptying modified page list...": {
+    "cs": "Vyprazdňování: seznam změněných stránek..."
+  },
+  "Emptying priority 0 standby list...": {
+    "cs": "Vyprazdňování: pohotovostní seznam s prioritou 0..."
+  },
+  "Emptying registry cache...": {
+    "cs": "Vyprazdňování: mezipaměť registru..."
+  },
+  "Emptying standby list...": {
+    "cs": "Vyprazdňování: pohotovostní seznam..."
+  },
+  "Emptying working sets...": {
+    "cs": "Vyprazdňování: pracovní sady..."
+  },
+  "Enabled": {
+    "cs": "Povoleno"
+  },
+  "Enabled (modified)": {
+    "cs": "Povoleno (změněno)"
+  },
+  "Enclave size": {
+    "cs": "Velikost enklávy"
+  },
+  "Enclave type": {
+    "cs": "Typ enklávy"
+  },
+  "Entries": {
+    "cs": "Položky"
+  },
+  "Entries: %u, Size: %s": {
+    "cs": "Položky: %u, velikost: %s"
+  },
+  "Entry count": {
+    "cs": "Počet položek"
+  },
+  "Enable AVX extensions (experimental)": {
+    "cs": "Povolit rozšíření AVX (experimentální)"
+  },
+  "Enable FPS monitoring": {
+    "cs": "Povolit sledování FPS"
+  },
+  "Enable GPU monitoring": {
+    "cs": "Povolit sledování GPU"
+  },
+  "Enable NPU monitoring": {
+    "cs": "Povolit sledování NPU"
+  },
+  "Enable column header totals (experimental)": {
+    "cs": "Povolit součty v záhlaví sloupců (experimentální)"
+  },
+  "Enable column remaining space resize": {
+    "cs": "Povolit přizpůsobení sloupců zbývajícímu místu"
+  },
+  "Enable extended TCP statistics": {
+    "cs": "Povolit rozšířené statistiky TCP"
+  },
+  "Enable initialization delay": {
+    "cs": "Povolit zpoždění inicializace"
+  },
+  "Enable legacy properties window": {
+    "cs": "Povolit starší okno vlastností"
+  },
+  "Enable low-latency mode (experimental)": {
+    "cs": "Povolit režim nízké latence (experimentální)"
+  },
+  "Enable monospace fonts": {
+    "cs": "Povolit neproporcionální písma"
+  },
+  "Enable new memory strings dialog": {
+    "cs": "Povolit nový dialog řetězců paměti"
+  },
+  "Enable per-process GPU adapter statistics": {
+    "cs": "Povolit statistiky adaptérů GPU pro procesy"
+  },
+  "Enable process monitor (experimental)": {
+    "cs": "Povolit sledování procesů (experimentální)"
+  },
+  "Enable streamer mode (disable window capture) (experimental)": {
+    "cs": "Režim streamování (zakázat zachycení okna) (experimentální)"
+  },
+  "Enable tray information window": {
+    "cs": "Povolit informační okno oznamovací oblasti"
+  },
+  "Enable undecorated symbols": {
+    "cs": "Povolit nedekorované názvy symbolů"
+  },
+  "Enable view borders": {
+    "cs": "Povolit okraje zobrazení"
+  },
+  "Event Pair": {
+    "cs": "Pár událostí"
+  },
+  "Examples:\nWdi*\nseclogon": {
+    "cs": "Příklady:\nWdi*\nseclogon"
+  },
+  "Examples:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*": {
+    "cs": "Příklady:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*"
+  },
+  "Exception dispatches": {
+    "cs": "Předání výjimek"
+  },
+  "Exited": {
+    "cs": "Ukončeno"
+  },
+  "Expired certificate": {
+    "cs": "Certifikát vypršel"
+  },
+  "Exports": {
+    "cs": "Exporty"
+  },
+  "Face: %s, Height: %d": {
+    "cs": "Písmo: %s, výška: %d"
+  },
+  "Fiber": {
+    "cs": "Vlákno Fiber"
+  },
+  "File read bytes": {
+    "cs": "Přečtené bajty souborů"
+  },
+  "File trim bytes": {
+    "cs": "Bajty TRIM souboru"
+  },
+  "File trim time": {
+    "cs": "Čas TRIM souboru"
+  },
+  "File write bytes": {
+    "cs": "Zapsané bajty souborů"
+  },
+  "Filename": {
+    "cs": "Název souboru"
+  },
+  "Filter non-writable": {
+    "cs": "Filtrovat nezapisovatelné oblasti"
+  },
+  "Filter write-combined memory": {
+    "cs": "Filtrovat paměť se slučováním zápisů"
+  },
+  "Firewall": {
+    "cs": "Brána firewall"
+  },
+  "Firmware Table": {
+    "cs": "Tabulka firmwaru"
+  },
+  "Flags": {
+    "cs": "Příznaky"
+  },
+  "Flags:": {
+    "cs": "Příznaky:"
+  },
+  "Flags: %s (0x%lx)": {
+    "cs": "Příznaky: %s (0x%lx)"
+  },
+  "Form factor": {
+    "cs": "Provedení"
+  },
+  "Free clusters": {
+    "cs": "Volné clustery"
+  },
+  "Free memory: ": {
+    "cs": "Volná paměť: "
+  },
+  "Frees (delta)": {
+    "cs": "Uvolnění (Δ)"
+  },
+  "Frees (total)": {
+    "cs": "Uvolnění (celkem)"
+  },
+  "Frees delta": {
+    "cs": "Uvolnění Δ"
+  },
+  "FsControlCode: 0x": {
+    "cs": "FsControlCode: 0x"
+  },
+  "GDI shared handle table": {
+    "cs": "Sdílená tabulka popisovačů GDI"
+  },
+  "GPU Adapter Details": {
+    "cs": "Podrobnosti adaptéru GPU"
+  },
+  "GPU Nodes": {
+    "cs": "Uzly GPU"
+  },
+  "GetProcAddress": {
+    "cs": "GetProcAddress"
+  },
+  "Go to &upper device driver": {
+    "cs": "Přejít na vyšší ovladač(&u)"
+  },
+  "Granted access (symbolic)": {
+    "cs": "Udělený přístup (symbolicky)"
+  },
+  "Guid": {
+    "cs": "GUID"
+  },
+  "Guid Name": {
+    "cs": "Název GUID"
+  },
+  "Guid: ": {
+    "cs": "GUID: "
+  },
+  "Handle Create (Desktop)": {
+    "cs": "Vytvoření popisovače (plocha)"
+  },
+  "Handle Create (Process)": {
+    "cs": "Vytvoření popisovače (proces)"
+  },
+  "Handle Create (Thread)": {
+    "cs": "Vytvoření popisovače (vlákno)"
+  },
+  "Handle Duplicate (Desktop)": {
+    "cs": "Duplikace popisovače (plocha)"
+  },
+  "Handle Duplicate (Process)": {
+    "cs": "Duplikace popisovače (proces)"
+  },
+  "Handle Duplicate (Thread)": {
+    "cs": "Duplikace popisovače (vlákno)"
+  },
+  "Handle Statistics": {
+    "cs": "Statistiky popisovačů"
+  },
+  "Handle count": {
+    "cs": "Počet popisovačů"
+  },
+  "Handle snapshots": {
+    "cs": "Snímky popisovačů"
+  },
+  "Handler": {
+    "cs": "Obslužná rutina"
+  },
+  "Hashes": {
+    "cs": "Hashe"
+  },
+  "Headers": {
+    "cs": "Hlavičky"
+  },
+  "Heap Counters": {
+    "cs": "Čítače hald"
+  },
+  "Heap Size": {
+    "cs": "Velikost haldy"
+  },
+  "Hide &system processes": {
+    "cs": "Skrýt systémové procesy(&s)"
+  },
+  "Hide cmd": {
+    "cs": "Skrýt CMD"
+  },
+  "Hide default": {
+    "cs": "Skrýt výchozí položky"
+  },
+  "Hide default namespace": {
+    "cs": "Skrýt výchozí jmenný prostor"
+  },
+  "Hide default services": {
+    "cs": "Skrýt výchozí služby"
+  },
+  "Hide dynamic": {
+    "cs": "Skrýt dynamické položky"
+  },
+  "Hide etw handles": {
+    "cs": "Skrýt popisovače ETW"
+  },
+  "Hide executable": {
+    "cs": "Skrýt spustitelné položky"
+  },
+  "Hide exports with invalid RVA": {
+    "cs": "Skrýt exporty s neplatným RVA"
+  },
+  "Hide free pages": {
+    "cs": "Skrýt volné stránky"
+  },
+  "Hide guard pages": {
+    "cs": "Skrýt ochranné stránky"
+  },
+  "Hide gui": {
+    "cs": "Skrýt GUI"
+  },
+  "Hide inherit handles": {
+    "cs": "Skrýt děděné popisovače"
+  },
+  "Hide inline frames": {
+    "cs": "Skrýt vložené rámce"
+  },
+  "Hide knowndlls images": {
+    "cs": "Skrýt obrazy KnownDLLs"
+  },
+  "Hide low image coherency": {
+    "cs": "Skrýt obrazy s nízkou konzistencí"
+  },
+  "Hide mapped": {
+    "cs": "Skrýt mapované položky"
+  },
+  "Hide modified": {
+    "cs": "Skrýt změněné položky"
+  },
+  "Hide native": {
+    "cs": "Skrýt nativní položky"
+  },
+  "Hide process": {
+    "cs": "Skrýt procesy"
+  },
+  "Hide protected handles": {
+    "cs": "Skrýt chráněné popisovače"
+  },
+  "Hide readable": {
+    "cs": "Skrýt čitelné položky"
+  },
+  "Hide reserved pages": {
+    "cs": "Skrýt rezervované stránky"
+  },
+  "Hide si&gned processes": {
+    "cs": "Skrýt podepsané procesy(&g)"
+  },
+  "Hide static": {
+    "cs": "Skrýt statické položky"
+  },
+  "Hide suspended": {
+    "cs": "Skrýt pozastavené položky"
+  },
+  "Hide system": {
+    "cs": "Skrýt systémové položky"
+  },
+  "Hide system frames": {
+    "cs": "Skrýt systémové rámce"
+  },
+  "Hide unnamed handles": {
+    "cs": "Skrýt nepojmenované popisovače"
+  },
+  "Hide user": {
+    "cs": "Skrýt uživatelské položky"
+  },
+  "Hide user frames": {
+    "cs": "Skrýt uživatelské rámce"
+  },
+  "Hide verified": {
+    "cs": "Skrýt ověřené položky"
+  },
+  "Hide writable": {
+    "cs": "Skrýt zapisovatelné položky"
+  },
+  "Highlight .NET modules": {
+    "cs": "Zvýraznit moduly .NET"
+  },
+  "Highlight CFG pages": {
+    "cs": "Zvýraznit stránky CFG"
+  },
+  "Highlight cmd": {
+    "cs": "Zvýraznit CMD"
+  },
+  "Highlight code": {
+    "cs": "Zvýraznit kód"
+  },
+  "Highlight default": {
+    "cs": "Zvýraznit výchozí položky"
+  },
+  "Highlight default IME windows": {
+    "cs": "Zvýraznit výchozí okna IME"
+  },
+  "Highlight default namespace": {
+    "cs": "Zvýraznit výchozí jmenný prostor"
+  },
+  "Highlight delay execution": {
+    "cs": "Zvýraznit čekání na odložené provedení"
+  },
+  "Highlight dynamic": {
+    "cs": "Zvýraznit dynamické položky"
+  },
+  "Highlight executable": {
+    "cs": "Zvýraznit spustitelné položky"
+  },
+  "Highlight executable pages": {
+    "cs": "Zvýraznit spustitelné stránky"
+  },
+  "Highlight executive": {
+    "cs": "Zvýraznit čekání Executive"
+  },
+  "Highlight forwarded exports": {
+    "cs": "Zvýraznit přesměrované exporty"
+  },
+  "Highlight gui": {
+    "cs": "Zvýraznit GUI"
+  },
+  "Highlight immersive modules": {
+    "cs": "Zvýraznit moduly Immersive"
+  },
+  "Highlight inherit handles": {
+    "cs": "Zvýraznit děděné popisovače"
+  },
+  "Highlight inline frames": {
+    "cs": "Zvýraznit vložené rámce"
+  },
+  "Highlight knowndlls images": {
+    "cs": "Zvýraznit obrazy KnownDLLs"
+  },
+  "Highlight low image coherency": {
+    "cs": "Zvýraznit obrazy s nízkou konzistencí"
+  },
+  "Highlight mapped modules": {
+    "cs": "Zvýraznit mapované moduly"
+  },
+  "Highlight message-only windows": {
+    "cs": "Zvýraznit okna pouze pro zprávy"
+  },
+  "Highlight modified": {
+    "cs": "Zvýraznit změněné položky"
+  },
+  "Highlight modified/COW pages": {
+    "cs": "Zvýraznit změněné stránky a COW"
+  },
+  "Highlight native": {
+    "cs": "Zvýraznit nativní položky"
+  },
+  "Highlight native modules": {
+    "cs": "Zvýraznit nativní moduly"
+  },
+  "Highlight ordinal exports": {
+    "cs": "Zvýraznit exporty podle pořadového čísla"
+  },
+  "Highlight private pages": {
+    "cs": "Zvýraznit soukromé stránky"
+  },
+  "Highlight process": {
+    "cs": "Zvýraznit procesy"
+  },
+  "Highlight protected handles": {
+    "cs": "Zvýraznit chráněné popisovače"
+  },
+  "Highlight queue": {
+    "cs": "Zvýraznit čekání na frontu"
+  },
+  "Highlight readable": {
+    "cs": "Zvýraznit čitelné položky"
+  },
+  "Highlight relocated modules": {
+    "cs": "Zvýraznit relokované moduly"
+  },
+  "Highlight suspended": {
+    "cs": "Zvýraznit pozastavené položky"
+  },
+  "Highlight system": {
+    "cs": "Zvýraznit systémové položky"
+  },
+  "Highlight system frames": {
+    "cs": "Zvýraznit systémové rámce"
+  },
+  "Highlight system modules": {
+    "cs": "Zvýraznit systémové moduly"
+  },
+  "Highlight system pages": {
+    "cs": "Zvýraznit systémové stránky"
+  },
+  "Highlight untrusted modules": {
+    "cs": "Zvýraznit nedůvěryhodné moduly"
+  },
+  "Highlight user": {
+    "cs": "Zvýraznit uživatelské položky"
+  },
+  "Highlight user frames": {
+    "cs": "Zvýraznit uživatelské rámce"
+  },
+  "Highlight user request": {
+    "cs": "Zvýraznit čekání na uživatelský požadavek"
+  },
+  "Highlight writable": {
+    "cs": "Zvýraznit zapisovatelné položky"
+  },
+  "Highlight": {
+    "cs": "Zvýraznit"
+  },
+  "Highlighting": {
+    "cs": "Zvýraznění"
+  },
+  "Home directory": {
+    "cs": "Domovský adresář"
+  },
+  "Home directory drive": {
+    "cs": "Jednotka domovského adresáře"
+  },
+  "Hostname": {
+    "cs": "Název hostitele"
+  },
+  "I/O for the selected thread": {
+    "cs": "V/V vybraného vlákna"
+  },
+  "I/O other bytes": {
+    "cs": "Ostatní bajty V/V"
+  },
+  "I/O read bytes": {
+    "cs": "Přečtené bajty V/V"
+  },
+  "I/O read+other rate": {
+    "cs": "Rychlost čtení a ostatních V/V"
+  },
+  "I/O total bytes": {
+    "cs": "Bajty V/V celkem"
+  },
+  "I/O total rate": {
+    "cs": "Celková rychlost V/V"
+  },
+  "I/O write bytes": {
+    "cs": "Zapsané bajty V/V"
+  },
+  "I/O write rate": {
+    "cs": "Rychlost zápisu V/V"
+  },
+  "I/O writes delta": {
+    "cs": "Zápisy V/V Δ"
+  },
+  "IAT %05x reg x%u%ls%ls": {
+    "cs": "IAT %05x reg x%u%ls%ls"
+  },
+  "IATEntry": {
+    "cs": "IATEntry"
+  },
+  "Id": {
+    "cs": "Id"
+  },
+  "Id: %lu, ChecksumType: %lu": {
+    "cs": "Id: %lu, ChecksumType: %lu"
+  },
+  "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s": {
+    "cs": "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s"
+  },
+  "Ignore inaccessible memory": {
+    "cs": "Ignorovat nepřístupnou paměť"
+  },
+  "Image Load": {
+    "cs": "Načtení obrazu"
+  },
+  "Image Verify": {
+    "cs": "Ověření obrazu"
+  },
+  "Impersonation": {
+    "cs": "Zosobnění"
+  },
+  "Implicit MTA": {
+    "cs": "Implicitní MTA"
+  },
+  "Imports": {
+    "cs": "Importy"
+  },
+  "Inactive columns...": {
+    "cs": "Neaktivní sloupce..."
+  },
+  "Inactive columns:": {
+    "cs": "Neaktivní sloupce:"
+  },
+  "Include usage of collapsed processes": {
+    "cs": "Zahrnout využití sbalených procesů"
+  },
+  "Initialized": {
+    "cs": "Inicializováno"
+  },
+  "Initializing System Informer kernel driver...": {
+    "cs": "Inicializace ovladače jádra System Informer..."
+  },
+  "Initializing kernelbase symbols...": {
+    "cs": "Inicializace symbolů kernelbase..."
+  },
+  "Initializing...": {
+    "cs": "Inicializace..."
+  },
+  "Input Prompt": {
+    "cs": "Výzva k zadání"
+  },
+  "Internal state directory:": {
+    "cs": "Interní adresář stavu:"
+  },
+  "Internal state key:": {
+    "cs": "Interní klíč stavu:"
+  },
+  "Interrupts and DPCs": {
+    "cs": "Přerušení a DPC"
+  },
+  "Interrupts delta": {
+    "cs": "Přerušení Δ"
+  },
+  "Invalid": {
+    "cs": "Neplatné"
+  },
+  "Invalid hash": {
+    "cs": "Neplatný hash"
+  },
+  "Invalid install location.": {
+    "cs": "Neplatné umístění instalace."
+  },
+  "IoControlCode: 0x": {
+    "cs": "IoControlCode: 0x"
+  },
+  "Issuer": {
+    "cs": "Vydavatel"
+  },
+  "Job Object ID": {
+    "cs": "ID objektu úlohy"
+  },
+  "Kernel time (period)": {
+    "cs": "Čas jádra (období)"
+  },
+  "Key modified time": {
+    "cs": "Čas změny klíče"
+  },
+  "Known Bad": {
+    "cs": "Známý závadný"
+  },
+  "Known Bad (Boot Critical)": {
+    "cs": "Známý závadný (kritický pro spuštění)"
+  },
+  "Known Good": {
+    "cs": "Známý nezávadný"
+  },
+  "KsiOsBuild: ": {
+    "cs": "KsiOsBuild: "
+  },
+  "Large Pool Allocations": {
+    "cs": "Velké alokace fondu"
+  },
+  "Last failed logon": {
+    "cs": "Poslední neúspěšné přihlášení"
+  },
+  "Lazy start": {
+    "cs": "Odložené spuštění"
+  },
+  "Line number": {
+    "cs": "Číslo řádku"
+  },
+  "Link state": {
+    "cs": "Stav spojení"
+  },
+  "Linklocal": {
+    "cs": "Linková lokální adresa"
+  },
+  "Links": {
+    "cs": "Odkazy"
+  },
+  "Live kernel dump": {
+    "cs": "Živý výpis jádra"
+  },
+  "Load config": {
+    "cs": "Konfigurace načítání"
+  },
+  "Load count": {
+    "cs": "Počet načtení"
+  },
+  "Load module...": {
+    "cs": "Načíst modul..."
+  },
+  "Load reason": {
+    "cs": "Důvod načtení"
+  },
+  "Load time": {
+    "cs": "Čas načtení"
+  },
+  "Loadlibrary": {
+    "cs": "Loadlibrary"
+  },
+  "Local port": {
+    "cs": "Místní port"
+  },
+  "Local port service": {
+    "cs": "Služba místního portu"
+  },
+  "Lock the toolbar": {
+    "cs": "Zamknout panel nástrojů"
+  },
+  "Locked WS": {
+    "cs": "Uzamčená pracovní sada"
+  },
+  "Log o&ff": {
+    "cs": "Odhlásit(&f)"
+  },
+  "Logging": {
+    "cs": "Záznam protokolu"
+  },
+  "Logoff time": {
+    "cs": "Čas odhlášení"
+  },
+  "Logon type": {
+    "cs": "Typ přihlášení"
+  },
+  "LongJump": {
+    "cs": "LongJump"
+  },
+  "Longon script": {
+    "cs": "Přihlašovací skript"
+  },
+  "Loopback": {
+    "cs": "Zpětná smyčka"
+  },
+  "Make default...": {
+    "cs": "Nastavit jako výchozí..."
+  },
+  "Mapped": {
+    "cs": "Mapováno"
+  },
+  "Mapped IO": {
+    "cs": "Mapované V/V"
+  },
+  "Mapped file": {
+    "cs": "Mapovaný soubor"
+  },
+  "Mapped reads": {
+    "cs": "Mapovaná čtení"
+  },
+  "Mapped writes": {
+    "cs": "Mapované zápisy"
+  },
+  "Mapped writes delta": {
+    "cs": "Mapované zápisy Δ"
+  },
+  "Mappings": {
+    "cs": "Mapování"
+  },
+  "Max instances": {
+    "cs": "Max. instancí"
+  },
+  "Maximum working set": {
+    "cs": "Max. WS"
+  },
+  "Memory Bandwidth": {
+    "cs": "Propustnost paměti"
+  },
+  "Memory Frequency": {
+    "cs": "Frekvence paměti"
+  },
+  "Metadata disk reads": {
+    "cs": "Čtení metadat z disku"
+  },
+  "Metadata disk writes": {
+    "cs": "Zápisy metadat na disk"
+  },
+  "Metadata read bytes": {
+    "cs": "Přečtené bajty metadat"
+  },
+  "Metadata reads": {
+    "cs": "Čtení metadat"
+  },
+  "Metadata write bytes": {
+    "cs": "Zapsané bajty metadat"
+  },
+  "Metadata writes": {
+    "cs": "Zápisy metadat"
+  },
+  "Mft read bytes": {
+    "cs": "Přečtené bajty MFT"
+  },
+  "Mft write bytes": {
+    "cs": "Zapsané bajty MFT"
+  },
+  "Minimum working set": {
+    "cs": "Min. WS"
+  },
+  "Modified pagefile": {
+    "cs": "Změněné stránky stránkovacího souboru"
+  },
+  "Monospace...": {
+    "cs": "Neproporcionální..."
+  },
+  "Multicast": {
+    "cs": "Multicast"
+  },
+  "Multicast-Linklocal": {
+    "cs": "Linkový multicast"
+  },
+  "Mutant": {
+    "cs": "Mutant"
+  },
+  "NPU Adapter Details": {
+    "cs": "Podrobnosti adaptéru NPU"
+  },
+  "NPU Nodes": {
+    "cs": "Uzly NPU"
+  },
+  "NT Heap (Lookaside)": {
+    "cs": "Halda NT (Lookaside)"
+  },
+  "NTFS Reparse Points": {
+    "cs": "Body opětovné analýzy NTFS"
+  },
+  "Named Pipes": {
+    "cs": "Pojmenované kanály"
+  },
+  "Namespace": {
+    "cs": "Jmenný prostor"
+  },
+  "Native image path": {
+    "cs": "Cesta nativního obrazu"
+  },
+  "Log all events to this file (leave blank to disable this feature):": {
+    "cs": "Zaznamenávat všechny události do tohoto souboru (prázdné pro vypnutí):"
+  },
+  "Memory (Node: ": {
+    "cs": "Paměť (uzel: "
+  },
+  "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu": {
+    "cs": "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu"
+  },
+  "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s": {
+    "cs": "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s"
+  },
+  "MinorFunction: 0x": {
+    "cs": "MinorFunction: 0x"
+  },
+  "Network Stack": {
+    "cs": "Síťový zásobník"
+  },
+  "New credentials": {
+    "cs": "Nové přihlašovací údaje"
+  },
+  "No-Execute-Up": {
+    "cs": "No-Execute-Up"
+  },
+  "No-Read-Up": {
+    "cs": "No-Read-Up"
+  },
+  "No-Write-Up": {
+    "cs": "No-Write-Up"
+  },
+  "Nodes": {
+    "cs": "Uzly"
+  },
+  "Non-paged allocations (delta)": {
+    "cs": "Nestránk. Alokace (Δ)"
+  },
+  "Non-paged allocations (total)": {
+    "cs": "Nestránk. Alokace (celkem)"
+  },
+  "Non-paged bytes (delta)": {
+    "cs": "Nestránk. Bajty (Δ)"
+  },
+  "Non-paged bytes (total)": {
+    "cs": "Nestránk. Bajty (celkem)"
+  },
+  "Non-paged current (delta)": {
+    "cs": "Nestránk. Aktuální (Δ)"
+  },
+  "Non-paged current (total)": {
+    "cs": "Nestránk. Aktuální (celkem)"
+  },
+  "Non-paged frees (delta)": {
+    "cs": "Nestránk. Uvolnění (Δ)"
+  },
+  "Non-paged frees (total)": {
+    "cs": "Nestránk. Uvolnění (celkem)"
+  },
+  "Nonpaged size": {
+    "cs": "Nestránkovaná velikost"
+  },
+  "Ntdll handles": {
+    "cs": "Popisovače Ntdll"
+  },
+  "Offset": {
+    "cs": "Posun"
+  },
+  "Offset: ": {
+    "cs": "Posun: "
+  },
+  "Only kernel thread stacks": {
+    "cs": "Pouze zásobníky vláken jádra"
+  },
+  "Open &containing folder": {
+    "cs": "Otevřít nadřazenou složku(&c)"
+  },
+  "Open &key": {
+    "cs": "Otevřít klíč(&k)"
+  },
+  "Open &source link": {
+    "cs": "Otevřít zdrojový odkaz(&s)"
+  },
+  "Open key": {
+    "cs": "Otevřít klíč"
+  },
+  "Open native file location": {
+    "cs": "Otevřít umístění nativního souboru"
+  },
+  "OpenResult: ": {
+    "cs": "OpenResult: "
+  },
+  "Ordinal/Hint": {
+    "cs": "Pořadí/nápověda"
+  },
+  "Other bytes": {
+    "cs": "Ostatní bajty"
+  },
+  "Other bytes delta": {
+    "cs": "Ostatní bajty Δ"
+  },
+  "Other bytes:": {
+    "cs": "Ostatní bajty:"
+  },
+  "Outbound quota": {
+    "cs": "Kvóta odchozích dat"
+  },
+  "Overlay": {
+    "cs": "Překryv"
+  },
+  "Overwritten": {
+    "cs": "Přepsáno"
+  },
+  "PCR state": {
+    "cs": "Stav PCR"
+  },
+  "PE Viewer": {
+    "cs": "Prohlížeč PE"
+  },
+  "PE viewer:": {
+    "cs": "Prohlížeč PE:"
+  },
+  "Package": {
+    "cs": "Balíček"
+  },
+  "Package:": {
+    "cs": "Balíček:"
+  },
+  "Package: ": {
+    "cs": "Balíček: "
+  },
+  "Page faults delta": {
+    "cs": "Chyby stránek Δ"
+  },
+  "Paged allocations (delta)": {
+    "cs": "Stránk. Alokace (Δ)"
+  },
+  "Paged allocations (total)": {
+    "cs": "Stránk. Alokace (celkem)"
+  },
+  "Paged bytes (delta)": {
+    "cs": "Stránk. Bajty (Δ)"
+  },
+  "Paged bytes (total)": {
+    "cs": "Stránk. Bajty (celkem)"
+  },
+  "Paged current (delta)": {
+    "cs": "Stránk. Aktuální (Δ)"
+  },
+  "Paged current (total)": {
+    "cs": "Stránk. Aktuální (celkem)"
+  },
+  "Paged frees (delta)": {
+    "cs": "Stránk. Uvolnění (Δ)"
+  },
+  "Paged frees (total)": {
+    "cs": "Stránk. Uvolnění (celkem)"
+  },
+  "Paged size": {
+    "cs": "Stránkovaná velikost"
+  },
+  "Paging": {
+    "cs": "Stránkování"
+  },
+  "Parent": {
+    "cs": "Nadřazený objekt"
+  },
+  "Parent PID": {
+    "cs": "PID nadřazeného procesu"
+  },
+  "Parent base address": {
+    "cs": "Základní adresa nadřazeného objektu"
+  },
+  "Parent console PID": {
+    "cs": "PID nadřazené konzole"
+  },
+  "Parent console:": {
+    "cs": "Nadřazená konzole:"
+  },
+  "Parent:": {
+    "cs": "Nadřazený objekt:"
+  },
+  "Password last set": {
+    "cs": "Poslední změna hesla"
+  },
+  "Paste": {
+    "cs": "Vložit"
+  },
+  "Peak": {
+    "cs": "Maximum"
+  },
+  "Peak non-paged pool": {
+    "cs": "Maximum nestránk. fondu"
+  },
+  "Peak paged pool": {
+    "cs": "Maximum stránk. fondu"
+  },
+  "Peak private bytes": {
+    "cs": "Maximum soukromých bajtů"
+  },
+  "Peak virtual size": {
+    "cs": "Maximum virtuální velikosti"
+  },
+  "Peak working set": {
+    "cs": "Max. WS"
+  },
+  "Pending IRP": {
+    "cs": "Čekající IRP"
+  },
+  "Pending...": {
+    "cs": "Čeká..."
+  },
+  "Per-monitor V2": {
+    "cs": "Pro každý monitor V2"
+  },
+  "Per-monitor aware": {
+    "cs": "Podpora DPI jednotlivých monitorů"
+  },
+  "Persist tray icon layout": {
+    "cs": "Ukládat rozložení ikon oznamovací oblasti"
+  },
+  "Pinging X with X bytes of data:": {
+    "cs": "Odesílání ping na X s X bajty dat:"
+  },
+  "Pings lost: 0 (0%)": {
+    "cs": "Ztracené ping: 0 (0%)"
+  },
+  "Policy": {
+    "cs": "Zásada"
+  },
+  "Pool Table": {
+    "cs": "Tabulka fondu"
+  },
+  "Power Policies": {
+    "cs": "Zásady napájení"
+  },
+  "Power throttling": {
+    "cs": "Omezování spotřeby"
+  },
+  "Present duration": {
+    "cs": "Doba trvání Present"
+  },
+  "Present interval": {
+    "cs": "Interval Present"
+  },
+  "Preview": {
+    "cs": "Náhled"
+  },
+  "Principal": {
+    "cs": "Objekt zabezpečení"
+  },
+  "Priority (symbolic)": {
+    "cs": "Priorita (symbolicky)"
+  },
+  "Private": {
+    "cs": "Soukromé"
+  },
+  "Private WS": {
+    "cs": "Soukr. WS"
+  },
+  "Private bytes delta": {
+    "cs": "Soukromé bajty Δ"
+  },
+  "Process Create": {
+    "cs": "Vytvoření procesu"
+  },
+  "Process Exit": {
+    "cs": "Ukončení procesu"
+  },
+  "Process handles": {
+    "cs": "Popisovače procesu"
+  },
+  "Processes in job:": {
+    "cs": "Procesy v úloze:"
+  },
+  "ProdID": {
+    "cs": "ProdID"
+  },
+  "Property": {
+    "cs": "Vlastnost"
+  },
+  "Property Editor": {
+    "cs": "Editor vlastností"
+  },
+  "Property Storage": {
+    "cs": "Úložiště vlastností"
+  },
+  "PublicKeyToken:": {
+    "cs": "PublicKeyToken:"
+  },
+  "Queue delta": {
+    "cs": "Změna fronty"
+  },
+  "Read bytes": {
+    "cs": "Přečtené bajty"
+  },
+  "Read bytes delta": {
+    "cs": "Přečtené bajty Δ"
+  },
+  "Read bytes:": {
+    "cs": "Přečtené bajty:"
+  },
+  "Read rate": {
+    "cs": "Rychlost čtení"
+  },
+  "Read rate average": {
+    "cs": "Průměrná rychlost čtení"
+  },
+  "Reads delta": {
+    "cs": "Čtení Δ"
+  },
+  "Receive bytes": {
+    "cs": "Přijaté bajty"
+  },
+  "Receive bytes delta": {
+    "cs": "Přijaté bajty Δ"
+  },
+  "Receive bytes:": {
+    "cs": "Přijaté bajty:"
+  },
+  "Receives delta": {
+    "cs": "Příjmy Δ"
+  },
+  "Recursion count": {
+    "cs": "Počet rekurzí"
+  },
+  "Reduce working &set": {
+    "cs": "Zmenšit pracovní sadu(&s)"
+  },
+  "Refresh a&utomatically\bF6": {
+    "cs": "Automaticky obnovovat(&u)\bF6"
+  },
+  "Refresh i&nterval": {
+    "cs": "Interval obnovování(&n)"
+  },
+  "Regex (case-insensitive)...": {
+    "cs": "Regulární výraz (bez rozlišení velikosti písmen)..."
+  },
+  "Regex...": {
+    "cs": "Regulární výraz..."
+  },
+  "Region base": {
+    "cs": "Základní adresa oblasti"
+  },
+  "Register": {
+    "cs": "Registr"
+  },
+  "Registry": {
+    "cs": "Registr"
+  },
+  "Registry handles": {
+    "cs": "Popisovače registru"
+  },
+  "Relocations": {
+    "cs": "Relokace"
+  },
+  "Remote clients": {
+    "cs": "Vzdálení klienti"
+  },
+  "Remote hostname": {
+    "cs": "Název vzdáleného hostitele"
+  },
+  "Remote port": {
+    "cs": "Vzdálený port"
+  },
+  "Remote port service": {
+    "cs": "Služba vzdáleného portu"
+  },
+  "No answer in %u seconds keeps asking each time.": {
+    "cs": "Bez odpovědi do %u s se bude potvrzení vyžadovat pokaždé."
+  },
+  "Private RAM is the private working set: RAM-resident memory that is not shared. It differs from Private Bytes, which measures private committed memory whether or not it is currently in RAM. Group rows show the total for the grouped processes.": {
+    "cs": "Private RAM je soukromá pracovní sada: paměť přítomná v RAM, která není sdílená. Liší se od Private Bytes, které měří soukromou potvrzenou paměť bez ohledu na její přítomnost v RAM. Řádky skupin zobrazují součet za procesy ve skupině."
+  },
+  "RAM (WS) is the working set: memory currently resident in RAM, including private and shared pages. It differs from Private Bytes (private commit). Shared pages can appear in multiple processes, so process and group totals overlap and do not represent unique system RAM use. Group rows show the same total whether expanded or collapsed.": {
+    "cs": "RAM (WS) je pracovní sada: paměť přítomná v RAM včetně soukromých a sdílených stránek. Liší se od Private Bytes (soukromé potvrzené paměti). Sdílené stránky mohou být započteny u více procesů, takže součty procesů a skupin se překrývají a nepředstavují jedinečné využití RAM systému. Součet skupiny je stejný při rozbalení i sbalení."
+  },
+  "&Reset": {
+    "cs": "Obnovit výchozí(&R)"
+  },
+  "Re&set": {
+    "cs": "Obnovit výchozí(&s)"
+  },
+  "Rename": {
+    "cs": "Přejmenovat"
+  },
+  "Reparse tag": {
+    "cs": "Značka opětovné analýzy"
+  },
+  "Required State Failure": {
+    "cs": "Neshoda s požadovaným stavem"
+  },
+  "Reserved Memory": {
+    "cs": "Rezervovaná paměť"
+  },
+  "Reset": {
+    "cs": "Obnovit výchozí"
+  },
+  "Reset all to defaults": {
+    "cs": "Obnovit vše na výchozí"
+  },
+  "Reset persistent layout": {
+    "cs": "Obnovit uložené rozložení"
+  },
+  "Resolve DNS over HTTPS (DoH)": {
+    "cs": "Překládat DNS přes HTTPS (DoH)"
+  },
+  "Resolve ghost windows to hung windows": {
+    "cs": "Najít neodpovídající okna podle jejich náhradních oken"
+  },
+  "Revoke grants": {
+    "cs": "Zrušit oprávnění"
+  },
+  "Run as &package...\bCtrl+Shift+P": {
+    "cs": "Spustit jako balíček...(&p)\bCtrl+Shift+P"
+  },
+  "Run program": {
+    "cs": "Spustit program"
+  },
+  "Running": {
+    "cs": "Běží"
+  },
+  "Runtime Debug": {
+    "cs": "Ladění běhového prostředí"
+  },
+  "S&hadow stack...": {
+    "cs": "Stínový zásobník...(&h)"
+  },
+  "SEH Handler": {
+    "cs": "Obslužná rutina SEH"
+  },
+  "Sa&ve column set...": {
+    "cs": "Uložit sadu sloupců...(&v)"
+  },
+  "Save resource...": {
+    "cs": "Uložit prostředek..."
+  },
+  "Scan memory": {
+    "cs": "Skenovat paměť"
+  },
+  "Scanning disabled": {
+    "cs": "Skenování zakázáno"
+  },
+  "Scroll Down": {
+    "cs": "Posunout dolů"
+  },
+  "Scroll Here": {
+    "cs": "Posunout sem"
+  },
+  "Scroll Right": {
+    "cs": "Posunout vpravo"
+  },
+  "Scroll Up": {
+    "cs": "Posunout nahoru"
+  },
+  "Search Assemblies (Ctrl+K)": {
+    "cs": "Hledání sestavení (Ctrl+K)"
+  },
+  "Search Pool Tags (Ctrl+K)": {
+    "cs": "Hledání značek fondu (Ctrl+K)"
+  },
+  "Search Processes (Ctrl+K)": {
+    "cs": "Hledání procesů (Ctrl+K)"
+  },
+  "Search Windows (Ctrl+K)": {
+    "cs": "Hledání oken (Ctrl+K)"
+  },
+  "Search disabled": {
+    "cs": "Vyhledávání zakázáno"
+  },
+  "Search driver update": {
+    "cs": "Hledat aktualizaci ovladače"
+  },
+  "Searching memory strings...": {
+    "cs": "Hledání řetězců v paměti..."
+  },
+  "Secure Boot Certificates": {
+    "cs": "Certifikáty zabezpečeného spouštění"
+  },
+  "Segment Heap": {
+    "cs": "Segmentová halda"
+  },
+  "Segment Heap (LFH)": {
+    "cs": "Segmentová halda (LFH)"
+  },
+  "Segment Heap (Lookaside)": {
+    "cs": "Segmentová halda (Lookaside)"
+  },
+  "Select Close to exit setup.": {
+    "cs": "Kliknutím na „Zavřít“ ukončíte instalaci."
+  },
+  "Semaphore": {
+    "cs": "Semafor"
+  },
+  "Send bytes": {
+    "cs": "Odeslané bajty"
+  },
+  "Send bytes delta": {
+    "cs": "Odeslané bajty Δ"
+  },
+  "Send bytes:": {
+    "cs": "Odeslané bajty:"
+  },
+  "Sends delta": {
+    "cs": "Odeslání Δ"
+  },
+  "Session": {
+    "cs": "Relace"
+  },
+  "Session ID": {
+    "cs": "ID relace"
+  },
+  "Session ID:": {
+    "cs": "ID relace:"
+  },
+  "Session Properties": {
+    "cs": "Vlastnosti relace"
+  },
+  "Session grants": {
+    "cs": "Oprávnění relace"
+  },
+  "Session:": {
+    "cs": "Relace:"
+  },
+  "Setting Editor": {
+    "cs": "Editor nastavení"
+  },
+  "Shadow Stack": {
+    "cs": "Stínový zásobník"
+  },
+  "Shadow stack": {
+    "cs": "Stínový zásobník"
+  },
+  "Shadow stack...": {
+    "cs": "Stínový zásobník..."
+  },
+  "Severity": {
+    "cs": "Závažnost"
+  },
+  "Shadow stack (thread %lu)": {
+    "cs": "Stínový zásobník (vlákno %lu)"
+  },
+  "Shareable WS": {
+    "cs": "Sdílitelná WS"
+  },
+  "Shared WS": {
+    "cs": "Sdílená WS"
+  },
+  "Shared commit": {
+    "cs": "Sdílená potvrzená paměť"
+  },
+  "Shared state directory:": {
+    "cs": "Sdílený adresář stavu:"
+  },
+  "Shared state key:": {
+    "cs": "Sdílený klíč stavu:"
+  },
+  "Show all-valid (no CFG) ranges": {
+    "cs": "Zobrazit plně platné rozsahy (bez CFG)"
+  },
+  "Shu&t down": {
+    "cs": "Vypnout(&t)"
+  },
+  "Shu&t down (Critical)": {
+    "cs": "Vypnout (kritický režim)(&t)"
+  },
+  "Shu&t down (Native)": {
+    "cs": "Vypnout (nativně)(&t)"
+  },
+  "Silo Terminate": {
+    "cs": "Ukončení Silo"
+  },
+  "Skip .text section": {
+    "cs": "Přeskočit sekci .text"
+  },
+  "Skip high entropy sections": {
+    "cs": "Přeskočit sekce s vysokou entropií"
+  },
+  "Skip strings with numbers": {
+    "cs": "Přeskočit řetězce s číslicemi"
+  },
+  "Skip strings with symbols": {
+    "cs": "Přeskočit řetězce se symboly"
+  },
+  "Socket": {
+    "cs": "Soket"
+  },
+  "Sockets": {
+    "cs": "Sokety"
+  },
+  "Sort &child processes": {
+    "cs": "Řadit podřízené procesy(&c)"
+  },
+  "Sort &root processes": {
+    "cs": "Řadit kořenové procesy(&r)"
+  },
+  "Stack address": {
+    "cs": "Adresa zásobníku"
+  },
+  "Stack usage": {
+    "cs": "Využití zásobníku"
+  },
+  "Standby": {
+    "cs": "Pohotovost"
+  },
+  "Start program when setup exits": {
+    "cs": "Spustit program po ukončení instalace"
+  },
+  "Start t&ype": {
+    "cs": "Typ spouštění(&y)"
+  },
+  "Start type": {
+    "cs": "Typ spouštění"
+  },
+  "Start type:": {
+    "cs": "Typ spouštění:"
+  },
+  "State": {
+    "cs": "Stav"
+  },
+  "String Search": {
+    "cs": "Hledání řetězců"
+  },
+  "String/Ordinal": {
+    "cs": "Řetězec/pořadí"
+  },
+  "Strings": {
+    "cs": "Řetězce"
+  },
+  "Strings...": {
+    "cs": "Řetězce..."
+  },
+  "Superseded": {
+    "cs": "Nahrazeno"
+  },
+  "Symbol path:": {
+    "cs": "Cesta k symbolům:"
+  },
+  "System Informer Setup Wizard failed": {
+    "cs": "Průvodce instalací System Informer selhal"
+  },
+  "System Informer has been uninstalled.": {
+    "cs": "System Informer byl odinstalován."
+  },
+  "System calls delta": {
+    "cs": "Systémová volání Δ"
+  },
+  "shut down": {
+    "cs": "Vypnout"
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nFirst target: %s\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "cs": "System Informer: povolit připojenému agentovi následující operaci do konce této relace: %s?\n\nPrvní cíl: %s\n\nŽadatel: %s\n\nPotvrďte pouze operaci, kterou jste zamýšleli."
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "cs": "System Informer: povolit připojenému agentovi následující operaci do konce této relace: %s?\n\nŽadatel: %s\n\nPotvrďte pouze operaci, kterou jste zamýšleli."
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\n%s\n\nRequested by: %s\n\nThis request was made by an AI agent through System Informer. Confirm only if you intended it.": {
+    "cs": "System Informer: povolit připojenému agentovi následující operaci: %s%s%s?\n\n%s\n\nŽadatel: %s\n\nTento požadavek odeslal AI agent prostřednictvím System Informer. Potvrďte pouze operaci, kterou jste zamýšleli."
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\nRequested by: %s\n\nThis sends the request off this machine to a service on the internet. Confirm only if you intended it.": {
+    "cs": "System Informer: povolit připojenému agentovi následující operaci: %s%s%s?\n\nŽadatel: %s\n\nPožadavek bude odeslán z tohoto počítače službě na internetu. Potvrďte pouze operaci, kterou jste zamýšleli."
+  },
+  "Total bytes": {
+    "cs": "Bajtů celkem"
+  },
+  "Total clusters": {
+    "cs": "Clusterů celkem"
+  },
+  "Total free": {
+    "cs": "Celkem volné"
+  },
+  "Total rate": {
+    "cs": "Celková rychlost"
+  },
+  "Total rate average": {
+    "cs": "Průměrná celková rychlost"
+  },
+  "Total sectors": {
+    "cs": "Sektorů celkem"
+  },
+  "Trigger": {
+    "cs": "Aktivační událost"
+  },
+  "Triggers": {
+    "cs": "Aktivační události"
+  },
+  "UIAccess:": {
+    "cs": "UIAccess:"
+  },
+  "Unable to capture the thread shadow stack.": {
+    "cs": "Nelze zachytit stínový zásobník vlákna."
+  },
+  "Unable to change service trigger information.": {
+    "cs": "Nelze změnit informace o aktivačních událostech služby."
+  },
+  "Unable to commit detours transaction.": {
+    "cs": "Nelze potvrdit transakci Detours."
+  },
+  "Unable to create the search thread": {
+    "cs": "Nelze vytvořit vyhledávací vlákno"
+  },
+  "Unable to disconnect the session": {
+    "cs": "Nelze odpojit relaci"
+  },
+  "Unable to enumerate process handles": {
+    "cs": "Nelze vypsat popisovače procesu"
+  },
+  "Unable to enumerate the CFG bitmap.": {
+    "cs": "Nelze vypsat bitmapu CFG."
+  },
+  "Unable to hibernate the computer.": {
+    "cs": "Nelze přepnout počítač do hibernace."
+  },
+  "Unable to load the archive file": {
+    "cs": "Nelze načíst archivní soubor"
+  },
+  "Unable to load the pdb file": {
+    "cs": "Nelze načíst soubor PDB"
+  },
+  "Unable to load the settings file.": {
+    "cs": "Nelze načíst soubor nastavení."
+  },
+  "Unable to load the stack.": {
+    "cs": "Nelze načíst zásobník."
+  },
+  "Unable to locate routines.": {
+    "cs": "Nelze nalézt rutiny."
+  },
+  "Unable to log off the computer.": {
+    "cs": "Nelze odhlásit počítač."
+  },
+  "Unable to logoff the session": {
+    "cs": "Nelze odhlásit relaci"
+  },
+  "Unable to open the semaphore": {
+    "cs": "Nelze otevřít semafor"
+  },
+  "Unable to open the thread": {
+    "cs": "Nelze otevřít vlákno"
+  },
+  "Unable to open the thread.": {
+    "cs": "Nelze otevřít vlákno."
+  },
+  "Unable to open the timer": {
+    "cs": "Nelze otevřít časovač"
+  },
+  "Unable to query pagefile information.": {
+    "cs": "Nelze získat údaje: Informace o stránkovacím souboru."
+  },
+  "Unable to query process affinity.": {
+    "cs": "Nelze získat údaje: Spřažení procesoru procesu."
+  },
+  "Unable to query the current affinity.": {
+    "cs": "Nelze získat údaje: Aktuální spřažení procesoru."
+  },
+  "Unable to read memory": {
+    "cs": "Nelze číst paměť"
+  },
+  "Unable to read the mapped image.": {
+    "cs": "Nelze přečíst mapovaný obraz."
+  },
+  "Unable to refresh the stack.": {
+    "cs": "Nelze obnovit zásobník."
+  },
+  "Unable to remove the reparse point.": {
+    "cs": "Nelze odstranit bod opětovné analýzy."
+  },
+  "Unable to save resource.": {
+    "cs": "Nelze uložit prostředek."
+  },
+  "Unable to save the live kernel dump.": {
+    "cs": "Nelze uložit živý výpis jádra."
+  },
+  "Unable to shutdown WSL instances.": {
+    "cs": "Nelze vypnout instance WSL."
+  },
+  "Unable to terminate the job": {
+    "cs": "Nelze ukončit objekt úlohy"
+  },
+  "Unable to unload the module": {
+    "cs": "Nelze uvolnit modul"
+  },
+  "Unable to write memory": {
+    "cs": "Nelze zapsat paměť"
+  },
+  "Undo": {
+    "cs": "Zpět"
+  },
+  "Unicast": {
+    "cs": "Unicast"
+  },
+  "Uninstall complete.": {
+    "cs": "Odinstalace dokončena."
+  },
+  "Uninstall failed with an error.": {
+    "cs": "Odinstalace selhala s chybou."
+  },
+  "Uninstall failed.": {
+    "cs": "Odinstalace selhala."
+  },
+  "Uninstalling": {
+    "cs": "Odinstalace"
+  },
+  "Uninstalling System Informer...": {
+    "cs": "Odinstalace System Informer..."
+  },
+  "Unloaded Modules": {
+    "cs": "Uvolněné moduly"
+  },
+  "Unsigned": {
+    "cs": "Nepodepsané"
+  },
+  "Untrusted": {
+    "cs": "Nedůvěryhodné"
+  },
+  "Unwind": {
+    "cs": "Rozvinutí zásobníku"
+  },
+  "Update and shut down": {
+    "cs": "Aktualizovat a vypnout"
+  },
+  "Uptime": {
+    "cs": "Doba provozu"
+  },
+  "Verified signer": {
+    "cs": "Ověřený podepisující"
+  },
+  "Thread Context": {
+    "cs": "Kontext vlákna"
+  },
+  "Thread Exit": {
+    "cs": "Ukončení vlákna"
+  },
+  "Thread Stack": {
+    "cs": "Zásobník vlákna"
+  },
+  "Thread Stack Scan": {
+    "cs": "Skenování zásobníků vláken"
+  },
+  "Thread local storage": {
+    "cs": "Lokální úložiště vlákna"
+  },
+  "Thumbprint": {
+    "cs": "Otisk"
+  },
+  "Time Stamp": {
+    "cs": "Časové razítko"
+  },
+  "Time stamp": {
+    "cs": "Časové razítko"
+  },
+  "Timeout": {
+    "cs": "Časový limit"
+  },
+  "Timeout (s):": {
+    "cs": "Časový limit (s):"
+  },
+  "Timer": {
+    "cs": "Časovač"
+  },
+  "Timestamp": {
+    "cs": "Časové razítko"
+  },
+  "Toggle elevation": {
+    "cs": "Přepnout zvýšení oprávnění"
+  },
+  "Volume": {
+    "cs": "Svazek"
+  },
+  "Volume creation time": {
+    "cs": "Čas vytvoření svazku"
+  },
+  "Volume file system": {
+    "cs": "Systém souborů svazku"
+  },
+  "Volume partition identifier(s)": {
+    "cs": "Identifikátory oddílů svazku"
+  },
+  "Volume serial number": {
+    "cs": "Sériové číslo svazku"
+  },
+  "Volume trim bytes": {
+    "cs": "Bajty TRIM svazku"
+  },
+  "Volume trim count": {
+    "cs": "Počet TRIM svazku"
+  },
+  "Volume trim skipped bytes": {
+    "cs": "Přeskočené bajty TRIM svazku"
+  },
+  "Volume trim skipped count": {
+    "cs": "Přeskočení TRIM svazku"
+  },
+  "Volume trim time": {
+    "cs": "Čas TRIM svazku"
+  },
+  "Volume unique identifier": {
+    "cs": "Jedinečné ID svazku"
+  },
+  "Volume version": {
+    "cs": "Verze svazku"
+  },
+  "Volume(s)": {
+    "cs": "Svazky"
+  },
+  "WMI Root Namespace": {
+    "cs": "Kořenový jmenný prostor WMI"
+  },
+  "WS Watch": {
+    "cs": "Sledování pracovní sady"
+  },
+  "WS watch is enabled.": {
+    "cs": "Sledování pracovní sady je povoleno."
+  },
+  "Wait Chain Traversal": {
+    "cs": "Procházení řetězce čekání"
+  },
+  "Waiting exclusive count": {
+    "cs": "Počet výhradně čekajících"
+  },
+  "Waiting shared count": {
+    "cs": "Počet sdíleně čekajících"
+  },
+  "Welcome to the System Informer Setup Wizard": {
+    "cs": "Vítejte v průvodci instalací System Informer"
+  },
+  "Welcome to the System Informer Uninstall Wizard": {
+    "cs": "Vítejte v průvodci odinstalací System Informer"
+  },
+  "Windows Defender Offline Scan": {
+    "cs": "Offline kontrola Windows Defender"
+  },
+  "With AVX state context registers": {
+    "cs": "Zahrnout kontextové registry stavu AVX"
+  },
+  "With full auxiliary state": {
+    "cs": "Zahrnout úplný pomocný stav"
+  },
+  "With full memory": {
+    "cs": "Zahrnout celou paměť"
+  },
+  "With handle data": {
+    "cs": "Zahrnout data popisovačů"
+  },
+  "With indirectly referenced memory": {
+    "cs": "Zahrnout nepřímo odkazovanou paměť"
+  },
+  "With private read-write memory": {
+    "cs": "Zahrnout soukromou paměť pro čtení a zápis"
+  },
+  "With private write-copy memory": {
+    "cs": "Zahrnout soukromou paměť s kopií při zápisu"
+  },
+  "With process and thread data": {
+    "cs": "Zahrnout data procesů a vláken"
+  },
+  "With thread info": {
+    "cs": "Zahrnout informace o vláknech"
+  },
+  "With unloaded modules": {
+    "cs": "Zahrnout uvolněné moduly"
+  },
+  "Without auxiliary state": {
+    "cs": "Bez pomocného stavu"
+  },
+  "Worker Factory": {
+    "cs": "Továrna pracovních vláken"
+  },
+  "Worker thread context: Unknown": {
+    "cs": "Kontext pracovního vlákna: neznámý"
+  },
+  "Worker thread start: Unknown": {
+    "cs": "Začátek pracovního vlákna: neznámý"
+  },
+  "Write bytes": {
+    "cs": "Zapsané bajty"
+  },
+  "Write bytes delta": {
+    "cs": "Zapsané bajty Δ"
+  },
+  "Write bytes:": {
+    "cs": "Zapsané bajty:"
+  },
+  "Write rate": {
+    "cs": "Rychlost zápisu"
+  },
+  "Write rate average": {
+    "cs": "Průměrná rychlost zápisu"
+  },
+  "Writes": {
+    "cs": "Zápisy"
+  },
+  "Writes delta": {
+    "cs": "Zápisy Δ"
+  },
+  "critical handle(s)": {
+    "cs": "kritické popisovače"
+  },
+  "critical process handle(s)": {
+    "cs": "popisovače kritického procesu"
+  },
+  "critical status on the thread": {
+    "cs": "kritický stav vlákna"
+  },
+  "the job": {
+    "cs": "objekt úlohy"
+  },
+  "the repase point": {
+    "cs": "bod opětovné analýzy"
+  },
+  "the selected handle": {
+    "cs": "vybraný popisovač"
+  },
+  "the selected handles": {
+    "cs": "vybrané popisovače"
+  },
+  "the window property": {
+    "cs": "vlastnost okna"
+  },
+  ".NET Core %lu.%lu.%lu.%lu": {
+    "cs": ".NET Core %lu.%lu.%lu.%lu"
+  },
+  ".NET Framework %lu.%lu.%lu.%lu": {
+    "cs": ".NET Framework %lu.%lu.%lu.%lu"
+  },
+  "Add privilege": {
+    "cs": "Přidat oprávnění"
+  },
+  "CFG export suppression": {
+    "cs": "Potlačení exportů CFG"
+  },
+  "CPU history": {
+    "cs": "Historie využití CPU"
+  },
+  "Characteristics": {
+    "cs": "Charakteristiky"
+  },
+  "Column Set Name": {
+    "cs": "Název sady sloupců"
+  },
+  "Connect to session": {
+    "cs": "Připojit k relaci"
+  },
+  "Country": {
+    "cs": "Země"
+  },
+  "Desktop Windows": {
+    "cs": "Okna plochy"
+  },
+  "Display windows for the following desktop:": {
+    "cs": "Zobrazit okna následující plochy:"
+  },
+  "Edit entry": {
+    "cs": "Upravit položku"
+  },
+  "Edit the value:": {
+    "cs": "Upravte hodnotu:"
+  },
+  "Enter a custom integrity level:": {
+    "cs": "Zadejte vlastní úroveň integrity:"
+  },
+  "Enter a name for this column set:": {
+    "cs": "Zadejte název této sady sloupců:"
+  },
+  "Enter an address:": {
+    "cs": "Zadejte adresu:"
+  },
+  "Enter an offset:": {
+    "cs": "Zadejte posun:"
+  },
+  "Enter new Window DPI:": {
+    "cs": "Zadejte nové DPI okna:"
+  },
+  "Enter the filter pattern:": {
+    "cs": "Zadejte vzor filtru:"
+  },
+  "Enter the new value:": {
+    "cs": "Zadejte novou hodnotu:"
+  },
+  "Forwarded name": {
+    "cs": "Přesměrovaný název"
+  },
+  "Go to Offset": {
+    "cs": "Přejít na posun"
+  },
+  "Hint": {
+    "cs": "Nápověda"
+  },
+  "I/O history": {
+    "cs": "Historie V/V"
+  },
+  "Integrity Level": {
+    "cs": "Úroveň integrity"
+  },
+  "New entry": {
+    "cs": "Nová položka"
+  },
+  "Ordinal": {
+    "cs": "Pořadové číslo"
+  },
+  "Ordinal name": {
+    "cs": "Název podle pořadového čísla"
+  },
+  "Ping the Hostname or IP Address": {
+    "cs": "Odeslat ping na název hostitele nebo IP adresu"
+  },
+  "Private bytes history": {
+    "cs": "Historie soukromých bajtů"
+  },
+  "RAW (end)": {
+    "cs": "RAW (konec)"
+  },
+  "RAW (size)": {
+    "cs": "RAW (velikost)"
+  },
+  "RAW (start)": {
+    "cs": "RAW (začátek)"
+  },
+  "RVA (size)": {
+    "cs": "RVA (velikost)"
+  },
+  "Read/Write Address": {
+    "cs": "Čtení/zápis na adrese"
+  },
+  "Select a privilege to add:": {
+    "cs": "Vyberte oprávnění k přidání:"
+  },
+  "Slack space": {
+    "cs": "Nevyužité místo"
+  },
+  "String": {
+    "cs": "Řetězec"
+  },
+  "Symbol name": {
+    "cs": "Název symbolu"
+  },
+  "System Idle Process": {
+    "cs": "Nečinné procesy systému"
+  },
+  "Timeline": {
+    "cs": "Časová osa"
+  },
+  "Tracert the Hostname or IP Address": {
+    "cs": "Sledovat trasu k hostiteli nebo IP adrese"
+  },
+  "Undecorated name": {
+    "cs": "Nedekorovaný název"
+  },
+  "Whois the Hostname or IP Address": {
+    "cs": "Dotaz Whois na název hostitele nebo IP adresu"
+  },
+  "You can use an IPv4 or IPv6 address as the target or a fully qualified domain name (FQDN) or a website URL as the target.": {
+    "cs": "Jako cíl lze použít adresu IPv4 nebo IPv6, plně kvalifikovaný název domény (FQDN) nebo URL webu."
+  },
+  "Thanks to:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Contributors</a> - thank you for your additions!\n    Donors - thank you for your support!\n\nSystem Informer uses the following components:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> by Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> by Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> by Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> by Michael Clark\n    MD5 code by Jouni Malinen\n    SHA1 code by Filip Navara, based on code by Steve Reid\n": {
+    "cs": "Poděkování:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Přispěvatelé</a> — děkujeme za vaše příspěvky!\n    Dárci — děkujeme za podporu!\n\nSystem Informer používá následující součásti:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> by Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> by Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> by Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> by Michael Clark\n    MD5 code by Jouni Malinen\n    SHA1 code by Filip Navara, based on code by Steve Reid\n"
+  },
+  "Possible values:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nModifiers:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n": {
+    "cs": "Možné hodnoty:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nModifikátory:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n"
+  },
+  "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s": {
+    "cs": "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s"
+  },
+  "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu": {
+    "cs": "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu"
+  },
+  "accept: application/json": {
+    "cs": "accept: application/json"
+  },
+  "Winsider Seminars & Solutions Inc.": {
+    "cs": "Winsider Seminars & Solutions Inc."
+  },
+  "Copyright (c) Winsider Seminars && Solutions, Inc.": {
+    "cs": "Copyright (c) Winsider Seminars && Solutions, Inc."
+  },
+  "False": {
+    "cs": "Nepravda"
+  },
+  "No.": {
+    "cs": "Č."
+  },
+  "Release": {
+    "cs": "Uvolnit"
+  },
+  "Resuming a process tree will cause the process and its descendants to be resumed.": {
+    "cs": "Obnovení běhu stromu procesů obnoví proces i všechny jeho potomky."
+  },
+  "Setup has finished installing System Informer on your computer. The application may be launched by selecting the installed shortcuts.": {
+    "cs": "Instalace System Informer byla dokončena. Aplikaci lze spustit pomocí vytvořených zástupců."
+  },
+  "Setup is currently in progress. Cancelling now may leave System Informer partially installed or updated.\r\n\r\nAre you sure you want to cancel?": {
+    "cs": "Instalace právě probíhá. Zrušení nyní může zanechat System Informer částečně nainstalovaný nebo aktualizovaný.\r\n\r\nZrušit instalaci?"
+  },
+  "Terminating a job will terminate all processes assigned to it.": {
+    "cs": "Ukončení objektu úlohy ukončí všechny procesy, které jsou mu přiřazeny."
+  },
+  "The repase point will be permanently deleted.": {
+    "cs": "Bod opětovné analýzy bude trvale odstraněn."
+  },
+  "True": {
+    "cs": "Pravda"
+  },
+  "Working set watch allows you to monitor page faults that occur in a process. You must enable WS watch for the process to start the monitoring. Once WS watch is enabled, it cannot be disabled.": {
+    "cs": "Sledování pracovní sady umožňuje sledovat chyby stránek v procesu. Pro zahájení povolte sledování WS pro tento proces. Po povolení ho nelze zakázat."
+  },
+  "algorithm %lu, RSA %lu-bit (exponent %lu bytes, modulus %lu bytes)": {
+    "cs": "Algoritmus %lu, RSA %lu bitů (exponent %lu bajtů, modulus %lu bajtů)"
+  },
+  "false": {
+    "cs": "Nepravda"
+  },
+  "true": {
+    "cs": "Pravda"
+  },
+  "•  SHA-256 hashes of scanned images, for reputation lookup": {
+    "cs": "•  Hashe SHA-256 skenovaných obrazů pro ověření pověsti"
+  },
+  "🪟 WinDbg (Preview)\n%s": {
+    "cs": "🪟 WinDbg (Preview)\n%s"
+  },
+  "%u h %u m %u s ago": {
+    "cs": "před %u h %u min %u s"
+  },
+  "%u h %u m ago": {
+    "cs": "před %u h %u min"
+  },
+  "%u h %u s ago": {
+    "cs": "před %u h %u s"
+  },
+  "%u h ago": {
+    "cs": "před %u h"
+  },
+  "%u m %u s ago": {
+    "cs": "před %u min %u s"
+  },
+  "%u m ago": {
+    "cs": "před %u min"
+  },
+  "%u s ago": {
+    "cs": "před %u s"
+  },
+  "ProdID SHA-256 (PE Viewer)": {
+    "cs": "ProdID SHA-256 (PE Viewer)"
+  },
+  "ProdID count SHA-256 (PE Viewer)": {
+    "cs": "ProdID count SHA-256 (PE Viewer)"
+  },
+  "ProdID version SHA-256 (PE Viewer)": {
+    "cs": "ProdID version SHA-256 (PE Viewer)"
+  },
+  "ProdID version count SHA-256 (PE Viewer)": {
+    "cs": "ProdID version count SHA-256 (PE Viewer)"
+  },
+  "Rich header MD5 (deobfuscated)": {
+    "cs": "MD5 hlavičky Rich (po odstranění obfuskace)"
+  },
+  "Rich header MD5 (obfuscated)": {
+    "cs": "MD5 hlavičky Rich (obfuskované)"
+  },
+  "Rich header SHA-1 (deobfuscated)": {
+    "cs": "SHA-1 hlavičky Rich (po odstranění obfuskace)"
+  },
+  "Rich header SHA-1 (obfuscated)": {
+    "cs": "SHA-1 hlavičky Rich (obfuskované)"
+  },
+  "Sorted ProdID SHA-256 (PE Viewer)": {
+    "cs": "Sorted ProdID SHA-256 (PE Viewer)"
+  },
+  "Sorted ProdID count SHA-256 (PE Viewer)": {
+    "cs": "Sorted ProdID count SHA-256 (PE Viewer)"
+  },
+  "Sorted ProdID version SHA-256 (PE Viewer)": {
+    "cs": "Sorted ProdID version SHA-256 (PE Viewer)"
+  },
+  "Sorted ProdID version count SHA-256 (PE Viewer)": {
+    "cs": "Sorted ProdID version count SHA-256 (PE Viewer)"
+  },
+  "Enable Services submenu for processes": {
+    "cs": "Povolit podnabídku služeb pro procesy"
+  },
+  "Group processes by application (show group totals)": {
+    "cs": "Seskupit procesy podle aplikace (zobrazit součty skupin)"
+  },
+  "Highlight alert by thread ID": {
+    "cs": "Zvýraznit upozornění podle ID vlákna"
+  },
+  "Image base: 0x%I64x\r\nImage length: 0x%I64x\r\nLink-time address: 0x%I64x\r\nDevice path length: %I64u bytes": {
+    "cs": "Základní adresa obrazu: 0x%I64x\r\nDélka obrazu: 0x%I64x\r\nAdresa při linkování: 0x%I64x\r\nDélka cesty zařízení: %I64u bajtů"
+  },
+  "Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "cs": "Poznámka: Priorita v reálném čase vyžaduje oprávnění SeIncreaseBasePriorityPrivilege uživatele nebo spuštění procesu jako správce."
+  },
+  "Processes highlighted red are hidden while those highlighted grey have terminated.": {
+    "cs": "Červeně jsou zvýrazněny skryté procesy, šedě ukončené."
+  },
+  "Processing thread ": {
+    "cs": "Zpracování vlákna "
+  },
+  "Removing privileges may reduce the functionality of the process, and is permanent for the lifetime of the process.": {
+    "cs": "Odebrání oprávnění může omezit funkčnost procesu. Odebraná oprávnění nelze po dobu života tohoto procesu obnovit."
+  },
+  "Select the default process page priority.": {
+    "cs": "Vyberte výchozí prioritu paměťových stránek procesů."
+  },
+  "Select the default process priority.": {
+    "cs": "Vyberte výchozí prioritu procesů."
+  },
+  "Select the process activity moderation throttling state.": {
+    "cs": "Vyberte stav omezování aktivity procesu."
+  },
+  "Show commit charge instead of physical memory in summary view": {
+    "cs": "V souhrnu zobrazit potvrzenou paměť místo fyzické"
+  },
+  "Suspending a process tree will cause the process and its descendants to be suspended.": {
+    "cs": "Pozastavení stromu procesů pozastaví proces i všechny jeho potomky."
+  },
+  "Terminating a process tree will cause the process and its descendants to be terminated.": {
+    "cs": "Ukončení stromu procesů ukončí proces i všechny jeho potomky."
+  },
+  "The IO priority will be applied by Windows even when System Informer isn't currently running. Note: High IO priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "cs": "Windows použije tuto prioritu V/V i tehdy, když System Informer není spuštěn. Poznámka: Vysoká priorita V/V vyžaduje oprávnění SeIncreaseBasePriorityPrivilege uživatele nebo spuštění procesu jako správce."
+  },
+  "The process is in a job, but opening one has no user-mode route: it comes from the System Informer driver, which is not available to this instance (access level: %s).": {
+    "cs": "Proces patří do úlohy, kterou nelze otevřít z uživatelského režimu. Je potřeba ovladač System Informer, který tato instance nemá k dispozici (úroveň přístupu: %s)."
+  },
+  "The process priority will be applied by Windows even when System Informer isn't currently running. Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "cs": "Windows použije tuto prioritu procesu i tehdy, když System Informer není spuštěn. Poznámka: Priorita v reálném čase vyžaduje oprávnění SeIncreaseBasePriorityPrivilege uživatele nebo spuštění procesu jako správce."
+  },
+  "The process will be restarted with the same command line, working directory and privileges.": {
+    "cs": "Proces se restartuje se stejným příkazovým řádkem, pracovním adresářem a oprávněními."
+  },
+  "There are no threads to display.": {
+    "cs": "Nejsou k dispozici vlákna k zobrazení."
+  },
+  "Thread Create": {
+    "cs": "Vytvoření vlákna"
+  },
+  "Thread Execute": {
+    "cs": "Spuštění vlákna"
+  },
+  "Unable to add the process to the job": {
+    "cs": "Nelze přidat proces do objektu úlohy"
+  },
+  "Unable to change the thread critical status.": {
+    "cs": "Nelze změnit kritický stav vlákna."
+  },
+  "Unable to empty the memory list.": {
+    "cs": "Nelze vyprázdnit seznam paměti."
+  },
+  "Unable to open the process": {
+    "cs": "Nelze otevřít proces"
+  },
+  "Unable to open the process.": {
+    "cs": "Nelze otevřít proces."
+  },
+  "Unable to query memory information:\n%s": {
+    "cs": "Nelze získat údaje: Informace o paměti:\n%s"
+  },
+  "Unable to query process boost.": {
+    "cs": "Nelze získat údaje: Zvýšení priority procesu."
+  },
+  "Unable to query process efficiency mode.": {
+    "cs": "Nelze získat údaje: Režim efektivity procesu."
+  },
+  "Unable to query the process.": {
+    "cs": "Nelze získat údaje: Proces."
+  },
+  "Unable to query the thread context.": {
+    "cs": "Nelze získat údaje: Kontext vlákna."
+  },
+  "With full memory info": {
+    "cs": "Zahrnout úplné informace o paměti"
+  },
+  "critical status on the process": {
+    "cs": "kritický stav procesu"
+  },
+  "the selected process(es)": {
+    "cs": "vybrané procesy"
+  },
+  "A license key and account number are required to download GeoLite database updates and either the key or number are not configured.\n\nGeoLite license keys and accounts are free. If you're unsure how to create keys then please review the documentation here: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nOnce you've created the key you can copy/paste the text into the Options window > NetworkTools settings and System Informer can start downloading GeoLite database updates.\n\nSpecial thanks to MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) for continuing free GeoLite services <3": {
+    "cs": "Ke stažení aktualizací databáze GeoLite je potřeba licenční klíč a číslo účtu, ale některý z těchto údajů není nastaven.\n\nLicenční klíče a účty GeoLite jsou zdarma. Postup vytvoření klíče: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nPo vytvoření klíč zkopírujte a vložte do okna Možnosti > nastavení NetworkTools. System Informer poté bude moci stahovat aktualizace databáze GeoLite.\n\nZvláštní poděkování patří MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) za pokračující bezplatné služby GeoLite <3"
+  },
+  "Later requests to %s are confirmed by the connected client instead of by System Informer, which cannot check how the client presents them.": {
+    "cs": "Další požadavky na %s potvrzuje připojený klient namísto System Informer. System Informer nemůže ověřit způsob jejich zobrazení klientem."
+  },
+  "Unable to query handle information:\n%s": {
+    "cs": "Nelze získat údaje: Informace o popisovači:\n%s"
+  },
+  "The selected installation directory already contains files and data. If you continue this directory and files will be deleted.\r\n\r\nDo you want to change the directory?": {
+    "cs": "Vybraný instalační adresář již obsahuje soubory a data. Pokud budete pokračovat, tento adresář i soubory budou odstraněny.\r\n\r\nZměnit adresář?"
+  },
+  "This will install System Informer on your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "cs": "System Informer bude nainstalován do počítače. System Informer pomáhá sledovat systémové prostředky, ladit software a odhalovat malware."
+  },
+  "This will uninstall System Informer from your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "cs": "System Informer bude odinstalován z počítače. System Informer pomáhá sledovat systémové prostředky, ladit software a odhalovat malware."
+  },
+  "Unable to retrieve unload event trace information.": {
+    "cs": "Nelze získat informace trasování událostí uvolnění modulů."
+  },
+  "change the execution required state": {
+    "cs": "změnit stav požadovaného běhu"
+  },
+  "•  Files unknown to Hybrid-Analysis are uploaded for full analysis": {
+    "cs": "•  Soubory neznámé službě Hybrid-Analysis jsou odeslány k úplné analýze"
+  },
+  "an MCP client that did not identify itself": {
+    "cs": "klient MCP, který neposkytl svou identitu"
+  },
+  "an unidentified client": {
+    "cs": "neidentifikovaný klient"
+  },
+  "Activity moderation": {
+    "cs": "Omezování aktivity"
+  },
+  "Enable cycle-based CPU usage": {
+    "cs": "Povolit výpočet využití CPU podle cyklů"
+  },
+  "Enable fixed graph scaling (experimental)": {
+    "cs": "Povolit pevné měřítko grafů (experimentální)"
+  },
+  "Enable persistent layout": {
+    "cs": "Povolit ukládání rozložení"
+  },
+  "Enable start as admin (experimental)": {
+    "cs": "Povolit spouštění jako správce (experimentální)"
+  },
+  "File reads": {
+    "cs": "Čtení souborů"
+  },
+  "File trim count": {
+    "cs": "Počet TRIM souboru"
+  },
+  "File writes": {
+    "cs": "Zápisy souborů"
+  },
+  "I/O writes": {
+    "cs": "Zápisy V/V"
+  },
+  "Signature check failed. Click Retry to download the channel again.": {
+    "cs": "Ověření podpisu selhalo. Kliknutím na „Opakovat“ stáhněte kanál znovu."
+  },
+  "Time &critical": {
+    "cs": "Časově kritická(&c)"
+  },
+  "Time critical": {
+    "cs": "Časově kritická"
+  },
+  "The page priority will be applied by Windows even when System Informer isn't currently running.": {
+    "cs": "Windows použije tuto prioritu stránek i tehdy, když System Informer není spuštěn."
+  },
+  "Disposition: ": {
+    "cs": "Výsledek otevření: "
+  },
+  "Disposition: Created": {
+    "cs": "Výsledek otevření: Vytvořeno"
+  },
+  "Disposition: Opened": {
+    "cs": "Výsledek otevření: Otevřeno"
+  },
+  "Extended character set": {
+    "cs": "Rozšířená znaková sada"
+  },
+  "Failed logon attempts since": {
+    "cs": "Neúspěšná přihlášení od"
+  },
+  "Flush heaps": {
+    "cs": "Vyprázdnit haldy"
+  },
+  "OpFlags: 0x": {
+    "cs": "OpFlags: 0x"
+  },
+  "Unable to preview CLR table rows because CLR metadata is unavailable.": {
+    "cs": "Nelze zobrazit náhled řádků tabulky CLR, protože metadata CLR nejsou k dispozici."
+  },
+  "- Process Hacker was renamed System Informer.\n- Process Hacker does not support Windows 10 or 11.\n- Process Hacker will not be updated.\n- Process Hacker will not be uninstalled.\n\nThis update will now install System Informer.\n\nPlease remember to uninstall Process Hacker. Thanks <3": {
+    "cs": "- Process Hacker byl přejmenován na System Informer.\n- Process Hacker nepodporuje Windows 10 ani 11.\n- Process Hacker již nebude aktualizován.\n- Process Hacker nebude automaticky odinstalován.\n\nTato aktualizace nainstaluje System Informer.\n\nNezapomeňte odinstalovat Process Hacker. Děkujeme <3"
+  },
+  "Note: FPS monitoring requires either administrative privileges or the current user a member of the \"Performance Log Users\" group.": {
+    "cs": "Poznámka: Sledování FPS vyžaduje oprávnění správce nebo členství aktuálního uživatele ve skupině „Performance Log Users“."
+  },
+  "Setting handle attributes requires a connection to the kernel driver.": {
+    "cs": "Nastavení atributů popisovačů vyžaduje připojení k ovladači jádra."
+  },
+  "&Disable all": {
+    "cs": "Zakázat vše(&D)"
+  },
+  "&Edit columns…": {
+    "cs": "Upravit sloupce…(&E)"
+  },
+  "Disable all": {
+    "cs": "Zakázat vše"
+  },
+  "Choose Columns": {
+    "cs": "Vybrat sloupce"
+  },
+  "Choose columns...": {
+    "cs": "Vybrat sloupce..."
+  },
+  "Hide column": {
+    "cs": "Skrýt sloupec"
+  },
+  "Hide parameters": {
+    "cs": "Skrýt parametry"
+  },
+  "Loa&d column set": {
+    "cs": "Načíst sadu sloupců(&d)"
+  },
+  "Allow sandboxed clients (AppContainer or low integrity)": {
+    "cs": "Povolit klienty v izolovaném prostředí (AppContainer nebo nízká integrita)"
+  },
+  "Hide code": {
+    "cs": "Skrýt kód"
+  },
+  "&Connect": {
+    "cs": "Připojit(&C)"
+  },
+  "&Inherit": {
+    "cs": "Dědit(&I)"
+  },
+  "&Inspect": {
+    "cs": "Prozkoumat(&I)"
+  },
+  "&Inspect\bEnter": {
+    "cs": "Prozkoumat(&I)\bEnter"
+  },
+  "&Sleep": {
+    "cs": "Režim spánku(&S)"
+  },
+  "&Window": {
+    "cs": "Okno(&W)"
+  },
+  "Connected": {
+    "cs": "Připojeno"
+  },
+  "Inherit": {
+    "cs": "Dědit"
+  },
+  "Inspect": {
+    "cs": "Prozkoumat"
+  },
+  "Window": {
+    "cs": "Okno"
+  },
+  "\nLauncher: %s (self-reported)": {
+    "cs": "\nSpouštěč: %s (vlastní údaj)"
+  },
+  " (Antimalware)": {
+    "cs": " (Ochrana proti malwaru)"
+  },
+  " bits)": {
+    "cs": " bitů)"
+  },
+  " load": {
+    "cs": " zatížení"
+  },
+  "&Hide waiting connections": {
+    "cs": "Skrýt čekající připojení(&H)"
+  },
+  "&Open link\bEnter": {
+    "cs": "Otevřít odkaz(&O)\bEnter"
+  },
+  "&Restore": {
+    "cs": "Obnovit(&R)"
+  },
+  "&System variables": {
+    "cs": "Systémové proměnné(&S)"
+  },
+  "&User variables": {
+    "cs": "Uživatelské proměnné(&U)"
+  },
+  "Restore": {
+    "cs": "Obnovit"
+  },
+  "(Not responding) ": {
+    "cs": "(Neodpovídá) "
+  },
+  "(Terminated) ": {
+    "cs": "(Ukončeno) "
+  },
+  "(unnamed)": {
+    "cs": "(Bez názvu)"
+  },
+  ", Core ": {
+    "cs": ", Jádro "
+  },
+  "%s\r\n\r\nThis folder is a link to %s, which is a protected folder.": {
+    "cs": "%s\r\n\r\nTato složka je odkazem na chráněnou složku %s."
+  },
+  "Are you sure you want to uninstall System Informer?": {
+    "cs": "Odinstalovat System Informer?"
+  },
+  "Binary path": {
+    "cs": "Cesta ke spustitelnému souboru"
+  },
+  "Binary path:": {
+    "cs": "Cesta ke spustitelnému souboru:"
+  },
+  "Binding": {
+    "cs": "Vazba"
+  },
+  "Bits": {
+    "cs": "Bity"
+  },
+  "AppDomain: ": {
+    "cs": "AppDomain: "
+  },
+  "Anon replies: 0": {
+    "cs": "Anonymní odpovědi: 0"
+  },
+  "Attached start key": {
+    "cs": "Klíč spuštění připojeného procesu"
+  },
+  "&Create service...": {
+    "cs": "Vytvořit službu...(&C)"
+  },
+  "C&ontinue": {
+    "cs": "Pokračovat(&o)"
+  },
+  "CPU (kernel)": {
+    "cs": "CPU (jádro)"
+  },
+  "CPU (relative)": {
+    "cs": "CPU (relativní)"
+  },
+  "Cleared": {
+    "cs": "Vymazáno"
+  },
+  "CodePage data": {
+    "cs": "Data znakové stránky"
+  },
+  "Configure": {
+    "cs": "Nastavit"
+  },
+  "Contains...": {
+    "cs": "Obsahuje..."
+  },
+  "Continue": {
+    "cs": "Pokračovat"
+  },
+  "Create Service": {
+    "cs": "Vytvořit službu"
+  },
+  "Create UIAccess": {
+    "cs": "Vytvořit UIAccess"
+  },
+  "Create dump fi&le": {
+    "cs": "Vytvořit soubor výpisu(&l)"
+  },
+  "Create live kernel dump fi&le": {
+    "cs": "Vytvořit živý výpis jádra(&l)"
+  },
+  "Crypto": {
+    "cs": "Kryptografie"
+  },
+  "Current Window Desktop": {
+    "cs": "Plocha aktuálního okna"
+  },
+  "Capture user pages": {
+    "cs": "Zachytit uživatelské stránky"
+  },
+  "Change directory": {
+    "cs": "Změnit adresář"
+  },
+  "Check images for coherency": {
+    "cs": "Kontrolovat konzistenci obrazů"
+  },
+  "Check images for digital signatures": {
+    "cs": "Kontrolovat digitální podpisy obrazů"
+  },
+  "Check services for digital signatures": {
+    "cs": "Kontrolovat digitální podpisy služeb"
+  },
+  "Checking for an updated release...": {
+    "cs": "Kontrola dostupnosti nové verze..."
+  },
+  "Checking for pending platform update...": {
+    "cs": "Kontrola čekající aktualizace platformy..."
+  },
+  "Create this task with Administrative privileges.": {
+    "cs": "Vytvořit tuto úlohu s oprávněními správce."
+  },
+  "Create this task with TrustedInstaller privileges.": {
+    "cs": "Vytvořit tuto úlohu s oprávněními TrustedInstaller."
+  },
+  "Cut": {
+    "cs": "Vyjmout"
+  },
+  "Destroy": {
+    "cs": "Zničit"
+  },
+  "Display name": {
+    "cs": "Zobrazovaný název"
+  },
+  "Display name:": {
+    "cs": "Zobrazovaný název:"
+  },
+  "Edit Data": {
+    "cs": "Upravit data"
+  },
+  "Edit Environment Variable": {
+    "cs": "Upravit proměnnou prostředí"
+  },
+  "Edit Text": {
+    "cs": "Upravit text"
+  },
+  "Customize Toolbar": {
+    "cs": "Přizpůsobit panel nástrojů"
+  },
+  "Disk monitoring requires System Informer to be restarted with administrative privileges.": {
+    "cs": "Sledování disků vyžaduje restart System Informer s oprávněními správce."
+  },
+  "Emptying system file cache ...": {
+    "cs": "Vyprazdňování: systémovou mezipaměť souborů..."
+  },
+  "Enable Disk and Network graphs": {
+    "cs": "Povolit grafy disku a sítě"
+  },
+  "Enable Disk and Network monitoring": {
+    "cs": "Povolit sledování disku a sítě"
+  },
+  "Enable actions for stops with errors": {
+    "cs": "Povolit akce při zastavení s chybami"
+  },
+  "Enable auto focus to search box": {
+    "cs": "Povolit automatické zaměření vyhledávacího pole"
+  },
+  "Enable icons": {
+    "cs": "Povolit ikony"
+  },
+  "Enable kernel-mode driver": {
+    "cs": "Povolit ovladač režimu jádra"
+  },
+  "Enable large toolbar icons": {
+    "cs": "Povolit velké ikony panelu nástrojů"
+  },
+  "Enable modern icons": {
+    "cs": "Povolit moderní ikony"
+  },
+  "Enable plugins": {
+    "cs": "Povolit moduly"
+  },
+  "Enable scanning": {
+    "cs": "Povolit skenování"
+  },
+  "Enable single click icons": {
+    "cs": "Povolit ovládání ikon jedním kliknutím"
+  },
+  "Enable smooth graphs": {
+    "cs": "Povolit vyhlazování grafů"
+  },
+  "Enable status bar": {
+    "cs": "Povolit stavový řádek"
+  },
+  "Enable theme support": {
+    "cs": "Povolit podporu motivů"
+  },
+  "Enable theme support (experimental)": {
+    "cs": "Povolit podporu motivů (experimentální)"
+  },
+  "Enable toolbar": {
+    "cs": "Povolit panel nástrojů"
+  },
+  "Enable transparent icons": {
+    "cs": "Povolit průhledné ikony"
+  },
+  "Enable warnings": {
+    "cs": "Povolit varování"
+  },
+  "Examples:\nUSB*\n*Keyboard*": {
+    "cs": "Příklady:\nUSB*\n*Keyboard*"
+  },
+  "I/O other": {
+    "cs": "Ostatní V/V"
+  },
+  "I/O other delta": {
+    "cs": "Ostatní V/V Δ"
+  },
+  "File propert&ies": {
+    "cs": "Vlastnosti souboru(&i)"
+  },
+  "Filter origin": {
+    "cs": "Původ filtru"
+  },
+  "Graph layout": {
+    "cs": "Rozložení grafů"
+  },
+  "Hash": {
+    "cs": "Hash"
+  },
+  "Firewall monitoring requires System Informer to be restarted with administrative privileges.": {
+    "cs": "Sledování brány firewall vyžaduje restart System Informer s oprávněními správce."
+  },
+  "Freezing does not persist after exiting System Informer.": {
+    "cs": "Po ukončení System Informer se zmrazení zruší."
+  },
+  "Interrupts": {
+    "cs": "Přerušení"
+  },
+  "Kernel CPU time": {
+    "cs": "Čas CPU jádra"
+  },
+  "Kernel WS": {
+    "cs": "WS jádra"
+  },
+  "Kernel stack usage": {
+    "cs": "Využití zásobníku jádra"
+  },
+  "Kernel time": {
+    "cs": "Čas jádra"
+  },
+  "Kickoff time": {
+    "cs": "Čas vynuceného odhlášení"
+  },
+  "Last successful logon": {
+    "cs": "Poslední úspěšné přihlášení"
+  },
+  "Last system call": {
+    "cs": "Poslední systémové volání"
+  },
+  "Latency": {
+    "cs": "Latence"
+  },
+  "Launcher": {
+    "cs": "Spouštěč"
+  },
+  "Left Edge": {
+    "cs": "Levý okraj"
+  },
+  "Light": {
+    "cs": "Světlý"
+  },
+  "Linked Token": {
+    "cs": "Propojený token"
+  },
+  "Linked token": {
+    "cs": "Propojený token"
+  },
+  "Lock count": {
+    "cs": "Počet zámků"
+  },
+  "Logon ID": {
+    "cs": "ID přihlášení"
+  },
+  "Logon domain": {
+    "cs": "Doména přihlášení"
+  },
+  "Logon server": {
+    "cs": "Server přihlášení"
+  },
+  "Logon time": {
+    "cs": "Čas přihlášení"
+  },
+  "M&aximize": {
+    "cs": "Maximalizovat(&a)"
+  },
+  "M&inimize": {
+    "cs": "Minimalizovat(&i)"
+  },
+  "Maximize": {
+    "cs": "Maximalizovat"
+  },
+  "Minimize": {
+    "cs": "Minimalizovat"
+  },
+  "Mft reads": {
+    "cs": "Čtení MFT"
+  },
+  "Mft writes": {
+    "cs": "Zápisy MFT"
+  },
+  "Mitigation Policies": {
+    "cs": "Zásady zmírnění rizik"
+  },
+  "Mitigation policies": {
+    "cs": "Zásady zmírnění rizik"
+  },
+  "Mitigation policies:": {
+    "cs": "Zásady zmírnění rizik:"
+  },
+  "Move Down": {
+    "cs": "Posunout dolů"
+  },
+  "Move Up": {
+    "cs": "Posunout nahoru"
+  },
+  "Move down": {
+    "cs": "Posunout dolů"
+  },
+  "Move up": {
+    "cs": "Posunout nahoru"
+  },
+  "NTFS Object Identifiers": {
+    "cs": "Identifikátory objektů NTFS"
+  },
+  "NTFS Security Descriptors": {
+    "cs": "Popisovače zabezpečení NTFS"
+  },
+  "NTFS SecurityID": {
+    "cs": "ID zabezpečení NTFS"
+  },
+  "New Environment Variable": {
+    "cs": "Nová proměnná prostředí"
+  },
+  "New variable...": {
+    "cs": "Nová proměnná..."
+  },
+  "Object address": {
+    "cs": "Adresa objektu"
+  },
+  "Object identifier": {
+    "cs": "Identifikátor objektu"
+  },
+  "Open File...": {
+    "cs": "Otevřít soubor..."
+  },
+  "Open recent": {
+    "cs": "Otevřít nedávné"
+  },
+  "Open recent file": {
+    "cs": "Otevřít nedávný soubor"
+  },
+  "Open a portable executable, library, driver, or debug symbol file.": {
+    "cs": "Otevřít spustitelný soubor PE, knihovnu, ovladač nebo soubor ladicích symbolů."
+  },
+  "PE Viewer has crashed :(\r\n\r\n%s": {
+    "cs": "Prohlížeč PE havaroval :(\r\n\r\n%s"
+  },
+  "Peak job usage": {
+    "cs": "Maximum využití úlohy"
+  },
+  "Peak process usage": {
+    "cs": "Maximum využití procesu"
+  },
+  "Peak usage": {
+    "cs": "Maximum využití"
+  },
+  "Raw data": {
+    "cs": "Nezpracovaná data"
+  },
+  "Parked\n": {
+    "cs": "Zaparkováno\n"
+  },
+  "Password can set": {
+    "cs": "Heslo lze změnit od"
+  },
+  "Password must set": {
+    "cs": "Heslo musí být změněno do"
+  },
+  "Pings sent: 0": {
+    "cs": "Odeslané ping: 0"
+  },
+  "RECT { left: %.0f, top: %.0f, right: %.0f, bottom: %.0f }": {
+    "cs": "RECT { left: %.0f, top: %.0f, right: %.0f, bottom: %.0f }"
+  },
+  "Read data available": {
+    "cs": "Data dostupná ke čtení"
+  },
+  "Read mode": {
+    "cs": "Režim čtení"
+  },
+  "Reference count": {
+    "cs": "Počet odkazů"
+  },
+  "Relative start time": {
+    "cs": "Relativní čas spuštění"
+  },
+  "Remote address": {
+    "cs": "Vzdálená adresa"
+  },
+  "Remote address scope": {
+    "cs": "Rozsah vzdálené adresy"
+  },
+  "Removed objects": {
+    "cs": "Odstraněné objekty"
+  },
+  "Removed objects:": {
+    "cs": "Odstraněné objekty:"
+  },
+  "Required privileges:": {
+    "cs": "Požadovaná oprávnění:"
+  },
+  "Revert": {
+    "cs": "Vrátit změny"
+  },
+  "Revoked certificate": {
+    "cs": "Odvolaný certifikát"
+  },
+  "Right Edge": {
+    "cs": "Pravý okraj"
+  },
+  "Run &as this user...": {
+    "cs": "Spustit jako tento uživatel...(&a)"
+  },
+  "Run Container": {
+    "cs": "Spustit kontejner"
+  },
+  "Scan exclusions": {
+    "cs": "Výjimky skenování"
+  },
+  "Scene Assembly": {
+    "cs": "Sestavení scény"
+  },
+  "Scroll Left": {
+    "cs": "Posunout vlevo"
+  },
+  "Search stack frames": {
+    "cs": "Prohledat rámce zásobníku"
+  },
+  "Service SIDs": {
+    "cs": "SID služeb"
+  },
+  "Show tooltips instantly": {
+    "cs": "Zobrazovat tipy okamžitě"
+  },
+  "Signature owner": {
+    "cs": "Vlastník podpisu"
+  },
+  "Select the default process IO priority.": {
+    "cs": "Vyberte výchozí prioritu V/V procesů."
+  },
+  "Select the graphics scheduling priority.": {
+    "cs": "Vyberte prioritu plánování grafiky."
+  },
+  "Show update notifications instead of update prompts": {
+    "cs": "Zobrazovat oznámení o aktualizaci místo potvrzovacích dialogů."
+  },
+  "Show update prompt before main window": {
+    "cs": "Zobrazit dialog aktualizace před hlavním oknem"
+  },
+  "Search Devices": {
+    "cs": "Hledání zařízení"
+  },
+  "Search Disk": {
+    "cs": "Hledání disku"
+  },
+  "Search Network (Ctrl+K)": {
+    "cs": "Hledání síťových připojení (Ctrl+K)"
+  },
+  "Search Objects (Ctrl+K)": {
+    "cs": "Hledání objektů (Ctrl+K)"
+  },
+  "Search Services (Ctrl+K)": {
+    "cs": "Hledání služeb (Ctrl+K)"
+  },
+  "Start hidden": {
+    "cs": "Spustit skrytě"
+  },
+  "Store": {
+    "cs": "Úložiště"
+  },
+  "Table": {
+    "cs": "Tabulka"
+  },
+  "The window property will be permanently deleted.": {
+    "cs": "Vlastnost okna bude trvale odstraněna."
+  },
+  "This connection will be able to %s without being asked again.": {
+    "cs": "Toto připojení bude moci provádět následující operaci bez dalšího potvrzení: %s."
+  },
+  "This connection will be able to %s, against any target, without being asked again.": {
+    "cs": "Toto připojení bude moci provádět následující operaci na libovolném cíli bez dalšího potvrzení: %s."
+  },
+  "Total physical": {
+    "cs": "Fyzická paměť celkem"
+  },
+  "Total processes": {
+    "cs": "Procesů celkem"
+  },
+  "Tree": {
+    "cs": "Strom"
+  },
+  "Unable to access the dump file": {
+    "cs": "Nelze přistoupit k souboru výpisu"
+  },
+  "Unable to cancel synchronous I/O": {
+    "cs": "Nelze zrušit synchronní V/V"
+  },
+  "Unable to close the TCP connection": {
+    "cs": "Nelze zavřít spojení TCP"
+  },
+  "Unable to configure IFEO priority for this image.": {
+    "cs": "Nelze nastavit prioritu IFEO pro tento obraz."
+  },
+  "Unable to create the CLR table preview window.": {
+    "cs": "Nelze vytvořit okno náhledu tabulky CLR."
+  },
+  "Unable to create the window property.": {
+    "cs": "Nelze vytvořit vlastnost okna."
+  },
+  "Unable to determine whether the thread is waiting.": {
+    "cs": "Nelze určit, zda vlákno čeká."
+  },
+  "Unable to display Find dialog.": {
+    "cs": "Nelze zobrazit dialog hledání."
+  },
+  "Unable to display the whois window.": {
+    "cs": "Nelze zobrazit okno Whois."
+  },
+  "Unable to empty the region working set.": {
+    "cs": "Nelze vyprázdnit pracovní sadu oblasti."
+  },
+  "Unable to enable WS watch.": {
+    "cs": "Nelze povolit sledování pracovní sady."
+  },
+  "Unable to enable environment privilege.": {
+    "cs": "Nelze povolit oprávnění prostředí."
+  },
+  "Unable to execute the setup.": {
+    "cs": "Nelze spustit instalační program."
+  },
+  "Unable to locate the application directory.": {
+    "cs": "Nelze nalézt adresář aplikace."
+  },
+  "Unable to locate the target.": {
+    "cs": "Nelze nalézt cíl."
+  },
+  "Unable to lock the computer.": {
+    "cs": "Nelze zamknout počítač."
+  },
+  "Unable to map a view of the section.": {
+    "cs": "Nelze mapovat zobrazení sekce."
+  },
+  "Unable to monitor the named pipe directory": {
+    "cs": "Nelze sledovat adresář pojmenovaných kanálů"
+  },
+  "Unable to open LSA policy": {
+    "cs": "Nelze otevřít zásady LSA"
+  },
+  "Unable to query IO priority.": {
+    "cs": "Nelze získat údaje: Priorita V/V."
+  },
+  "Unable to query directory object.": {
+    "cs": "Nelze získat údaje: Objekt adresáře."
+  },
+  "Unable to query graphics scheduling priority": {
+    "cs": "Nelze získat údaje: Priorita plánování grafiky"
+  },
+  "Unable to query heap information.": {
+    "cs": "Nelze získat údaje: Informace o haldě."
+  },
+  "Unable to query lock information.": {
+    "cs": "Nelze získat údaje: Informace o zámcích."
+  },
+  "Unable to query module information:\n%s": {
+    "cs": "Nelze získat údaje: Informace o modulu:\n%s"
+  },
+  "Unable to query module references.": {
+    "cs": "Nelze získat údaje: Odkazy na modul."
+  },
+  "Unable to query page priority.": {
+    "cs": "Nelze získat údaje: Priorita stránek."
+  },
+  "Unable to query priority.": {
+    "cs": "Nelze získat údaje: Priorita."
+  },
+  "Unable to query the EFI variable.": {
+    "cs": "Nelze získat údaje: Proměnná EFI."
+  },
+  "Unable to query the TPM": {
+    "cs": "Nelze získat údaje: TPM"
+  },
+  "Unable to query the section.": {
+    "cs": "Nelze získat údaje: Sekce."
+  },
+  "Unable to query the service.": {
+    "cs": "Nelze získat údaje: Služba."
+  },
+  "Unable to open the event pair": {
+    "cs": "Nelze otevřít pár událostí"
+  },
+  "Unable to preview CLR table rows": {
+    "cs": "Nelze zobrazit náhled řádků tabulky CLR"
+  },
+  "Unable to read the log file": {
+    "cs": "Nelze přečíst soubor protokolu"
+  },
+  "Unable to read the measured boot log": {
+    "cs": "Nelze přečíst protokol měřeného spouštění"
+  },
+  "Unable to remove attribute.": {
+    "cs": "Nelze odstranit atribut."
+  },
+  "Unable to remove the window property.": {
+    "cs": "Nelze odstranit vlastnost okna."
+  },
+  "Unable to set the environment variable.": {
+    "cs": "Nelze nastavit proměnnou prostředí."
+  },
+  "Unable to set the integrity label": {
+    "cs": "Nelze nastavit štítek integrity"
+  },
+  "Unable to set the integrity level": {
+    "cs": "Nelze nastavit úroveň integrity"
+  },
+  "Unable to sleep the computer.": {
+    "cs": "Nelze přepnout počítač do režimu spánku."
+  },
+  "Unable to update graphics scheduling priority": {
+    "cs": "Nelze aktualizovat prioritu plánování grafiky"
+  },
+  "Unable to update the window property.": {
+    "cs": "Nelze aktualizovat vlastnost okna."
+  },
+  "Unable to write to the TPM": {
+    "cs": "Nelze zapsat data do TPM"
+  },
+  "Unavailable": {
+    "cs": "Nedostupné"
+  },
+  "Unaware": {
+    "cs": "Bez podpory DPI"
+  },
+  "Undefined": {
+    "cs": "Nedefinováno"
+  },
+  "Unset - optional": {
+    "cs": "Nenastaveno — volitelné"
+  },
+  "Updater Options": {
+    "cs": "Možnosti aktualizace"
+  },
+  "User principal name": {
+    "cs": "Hlavní název uživatele"
+  },
+  "Variable": {
+    "cs": "Proměnná"
+  },
+  "Volatile Metadata": {
+    "cs": "Nestálá metadata"
+  },
+  "Wait time": {
+    "cs": "Doba čekání"
+  },
+  "Waiting": {
+    "cs": "Čeká"
+  },
+  "Unaware (GDI scaled)": {
+    "cs": "Bez podpory DPI (škálování GDI)"
+  },
+  "Unnamed file: ": {
+    "cs": "Soubor bez názvu: "
+  },
+  "Uploaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s": {
+    "cs": "Odesláno: ~ z ~ (0%)\r\nRychlost: ~ KB/s"
+  },
+  "Uploading %s...": {
+    "cs": "Odesílání %s..."
+  },
+  "Values (one per line):": {
+    "cs": "Hodnoty (jedna na řádek):"
+  },
+  "Width: %u, Height: %u, Depth: %u, Size: %s": {
+    "cs": "Šířka: %u, výška: %u, hloubka: %u, velikost: %s"
+  },
+  "With Intel processor trace data": {
+    "cs": "Zahrnout data trasování procesoru Intel"
+  },
+  "With code segments": {
+    "cs": "Zahrnout segmenty kódu"
+  },
+  "With data segments": {
+    "cs": "Zahrnout datové segmenty"
+  },
+  "With filter triage data": {
+    "cs": "Zahrnout filtrovaná diagnostická data"
+  },
+  "With module headers": {
+    "cs": "Zahrnout hlavičky modulů"
+  },
+  "With token information": {
+    "cs": "Zahrnout informace o tokenu"
+  },
+  "the authorization for %u tools": {
+    "cs": "oprávnění pro %u nástrojů"
+  },
+  "the integrity label": {
+    "cs": "štítek integrity"
+  },
+  "the integrity level": {
+    "cs": "úroveň integrity"
+  },
+  "the selected environment variable": {
+    "cs": "vybraná proměnná prostředí"
+  },
+  "the selected privilege(s)": {
+    "cs": "vybraná oprávnění"
+  },
+  "&About": {
+    "cs": "O aplikaci(&A)"
+  },
+  "&Always on top": {
+    "cs": "Vždy navrchu(&A)"
+  },
+  "&Create live dump...": {
+    "cs": "Vytvořit živý výpis...(&C)"
+  },
+  "About": {
+    "cs": "O aplikaci"
+  },
+  "Always on top": {
+    "cs": "Vždy navrchu"
+  },
+  "Application font:": {
+    "cs": "Písmo aplikace:"
+  },
+  "Auto-scroll": {
+    "cs": "Automatické posouvání"
+  },
+  "Automatic submission": {
+    "cs": "Automatické odesílání"
+  },
+  "Child": {
+    "cs": "Podřízený"
+  },
+  "Copy &Full Name\bCtrl+Alt+C": {
+    "cs": "Kopírovat úplný název(&F)\bCtrl+Alt+C"
+  },
+  "Copy &path": {
+    "cs": "Kopírovat cestu(&p)"
+  },
+  "Copy Object &Address\bCtrl+Shift+C": {
+    "cs": "Kopírovat adresu objektu(&A)\bCtrl+Shift+C"
+  },
+  "End": {
+    "cs": "Ukončit"
+  },
+  "Entry point": {
+    "cs": "Vstupní bod"
+  },
+  "Entry point:": {
+    "cs": "Vstupní bod:"
+  },
+  "Error Reports": {
+    "cs": "Hlášení chyb"
+  },
+  "Error control": {
+    "cs": "Řízení chyb"
+  },
+  "Error control:": {
+    "cs": "Řízení chyb:"
+  },
+  "Executive": {
+    "cs": "Executive"
+  },
+  "File modified time": {
+    "cs": "Čas změny souboru"
+  },
+  "File reputation analysis": {
+    "cs": "Analýza pověsti souboru"
+  },
+  "File share access": {
+    "cs": "Sdílený přístup k souboru"
+  },
+  "Filter module paths": {
+    "cs": "Filtrovat cesty modulů"
+  },
+  "Frame address": {
+    "cs": "Adresa rámce"
+  },
+  "Go to service": {
+    "cs": "Přejít na službu"
+  },
+  "Go to service...": {
+    "cs": "Přejít na službu..."
+  },
+  "Image coherency": {
+    "cs": "Konzistence obrazu"
+  },
+  "Inbox": {
+    "cs": "Vestavěný"
+  },
+  "Keep enabled": {
+    "cs": "Ponechat povoleno"
+  },
+  "Line of business": {
+    "cs": "Podniková aplikace"
+  },
+  "Modified no-write": {
+    "cs": "Změněné bez zápisu"
+  },
+  "PCIE Bandwidth": {
+    "cs": "Propustnost PCIe"
+  },
+  "Plugin Properties": {
+    "cs": "Vlastnosti modulu"
+  },
+  "Policy app ID": {
+    "cs": "ID aplikace zásad"
+  },
+  "Pull": {
+    "cs": "Stáhnout"
+  },
+  "Query: ": {
+    "cs": "Dotaz: "
+  },
+  "Re-read": {
+    "cs": "Znovu načíst"
+  },
+  "Repair": {
+    "cs": "Opravit"
+  },
+  "Resource": {
+    "cs": "Prostředek"
+  },
+  "Resource Viewer": {
+    "cs": "Prohlížeč prostředků"
+  },
+  "Resources": {
+    "cs": "Prostředky"
+  },
+  "Save certificate...": {
+    "cs": "Uložit certifikát..."
+  },
+  "Show allocations": {
+    "cs": "Zobrazit alokace"
+  },
+  "Start key": {
+    "cs": "Klíč spuštění"
+  },
+  "Start time": {
+    "cs": "Čas spuštění"
+  },
+  "System host": {
+    "cs": "Systémový hostitel"
+  },
+  "Theme mode:": {
+    "cs": "Režim motivu:"
+  },
+  "Themes": {
+    "cs": "Motivy"
+  },
+  "UEFI Variable": {
+    "cs": "Proměnná UEFI"
+  },
+  "Unspecified": {
+    "cs": "Neurčeno"
+  },
+  "Video Decode": {
+    "cs": "Dekódování videa"
+  },
+  "Video Encode": {
+    "cs": "Kódování videa"
+  },
+  "Zero pad addresses": {
+    "cs": "Doplňovat adresy nulami"
+  },
+  "Zeroed": {
+    "cs": "Vynulované"
+  },
+  "end": {
+    "cs": "Ukončit"
+  },
+  "logon session": {
+    "cs": "Přihlašovací relace"
+  },
+  "(keyword any) 0x%I64x": {
+    "cs": "(libovolné klíčové slovo) 0x%I64x"
+  },
+  "IAT index %05x%ls": {
+    "cs": "Index IAT %05x%ls"
+  },
+  "LDR flags": {
+    "cs": "Příznaky LDR"
+  },
+  "PnP": {
+    "cs": "PnP"
+  },
+  "Update MaxMind License Key": {
+    "cs": "Aktualizovat licenční klíč MaxMind"
+  },
+  "Vendor ID": {
+    "cs": "ID výrobce"
+  },
+  "XFG Hash": {
+    "cs": "Otisk XFG"
+  },
+  "Windows list": {
+    "cs": "Seznam oken"
+  },
+  "Click Check to continue.": {
+    "cs": "Pokračujte kliknutím na „Zkontrolovat“."
+  },
+  "Click Repair to continue, or click Back if you want to review or change any settings.": {
+    "cs": "Pokračujte kliknutím na „Opravit“. Chcete-li zkontrolovat nebo změnit nastavení, klikněte na „Zpět“."
+  },
+  "Click Uninstall to continue with the uninstallation, or click Back if you want to review or change any settings.": {
+    "cs": "Pokračujte kliknutím na „Odinstalovat“. Chcete-li zkontrolovat nebo změnit nastavení, klikněte na „Zpět“."
+  },
+  "Click Update to continue with the installation, or click Back if you want to review or change any settings.": {
+    "cs": "Pokračujte kliknutím na „Aktualizovat“. Chcete-li zkontrolovat nebo změnit nastavení, klikněte na „Zpět“."
+  },
+  "Click Next to continue, or Cancel to exit uninstallation.": {
+    "cs": "Pokračujte kliknutím na „Další“. Kliknutím na „Zrušit“ ukončíte instalaci."
+  },
+  "Click Retry to download the channel again.": {
+    "cs": "Kliknutím na „Opakovat“ stáhněte kanál znovu."
+  },
+  "Click Retry to download the update again.": {
+    "cs": "Kliknutím na „Opakovat“ stáhněte aktualizaci znovu."
+  },
+  "The channel has been successfully downloaded and verified.\r\n\r\nClick Install to continue.": {
+    "cs": "Kanál byl úspěšně stažen a ověřen.\r\n\r\nPokračujte kliknutím na „Nainstalovat“."
+  },
+  "The update has been successfully downloaded and verified.\r\n\r\nClick Install to continue.": {
+    "cs": "Aktualizace byla úspěšně stažena a ověřena.\r\n\r\nPokračujte kliknutím na „Nainstalovat“."
+  },
+  "Installation Folder:\r\n\r\n%s": {
+    "cs": "Instalační složka:\r\n\r\n%s"
+  },
+  "Installation Folder:\r\n\r\nSelect \"Browse\" to continue.": {
+    "cs": "Instalační složka:\r\n\r\nPokračujte výběrem „Procházet“."
+  },
+  "To continue, click Next. If you would like to select a different folder, click Browse.": {
+    "cs": "Pokračujte kliknutím na „Další“. Chcete-li vybrat jinou složku, klikněte na „Procházet“."
+  },
+  "Unable to delete the environment variable.": {
+    "cs": "Nelze odstranit proměnnou prostředí."
+  },
+  "Unable to disable UIAccess flag.": {
+    "cs": "Nelze zakázat příznak UIAccess."
+  },
+  "System Information": {
+    "cs": "Informace o systému"
+  },
+  "%s\n\nThis sends the request off this machine to a service on the internet.": {
+    "cs": "%s\n\nPožadavek bude odeslán z tohoto počítače službě na internetu."
+  },
+  "(shared node %lu)": {
+    "cs": "(sdílený uzel %lu)"
+  },
+  "Automatically denied in ": {
+    "cs": "Automatické zamítnutí za "
+  },
+  "Average: 0.00 ms": {
+    "cs": "Průměr: 0.00 ms"
+  },
+  "Clusters per File record segment": {
+    "cs": "Clusterů na segment záznamu souboru"
+  },
+  "Confirm Parent Visibility Change": {
+    "cs": "Potvrdit změnu viditelnosti nadřazených oken"
+  },
+  "Creating Windows integration...": {
+    "cs": "Vytváření integrace s Windows..."
+  },
+  "Default IME highlight color...": {
+    "cs": "Výchozí barva zvýraznění IME..."
+  },
+  "Do not create Start Menu shortcuts": {
+    "cs": "Nevytvářet zástupce v nabídce Start"
+  },
+  "Download the latest GeoLite database?": {
+    "cs": "Stáhnout nejnovější databázi GeoLite?"
+  },
+  "Downloading release %s...": {
+    "cs": "Stahování vydání %s..."
+  },
+  "Extracting updated files...": {
+    "cs": "Rozbalování aktualizovaných souborů..."
+  },
+  "Failed to query": {
+    "cs": "Dotaz selhal"
+  },
+  "Icon click toggles visibility": {
+    "cs": "Kliknutí na ikonu přepíná viditelnost"
+  },
+  "Invalid Start Menu folder": {
+    "cs": "Neplatná složka nabídky Start"
+  },
+  "MFT mirror start": {
+    "cs": "Začátek zrcadla MFT"
+  },
+  "MFT start": {
+    "cs": "Začátek MFT"
+  },
+  "Redirection entry %lu": {
+    "cs": "Položka přesměrování %lu"
+  },
+  "Reset fail count after:": {
+    "cs": "Vynulovat počet selhání po:"
+  },
+  "Serve agent tools (MCP) for this session": {
+    "cs": "Poskytovat nástroje agenta (MCP) pro tuto relaci"
+  },
+  "Server running. Pipe: %s%s%u": {
+    "cs": "Server běží. Kanál: %s%s%u"
+  },
+  "Skip check for updates and search automatically": {
+    "cs": "Přeskočit kontrolu aktualizací a automaticky hledat"
+  },
+  "Start when I log on": {
+    "cs": "Spustit při přihlášení"
+  },
+  "String #": {
+    "cs": "Řetězec #"
+  },
+  "Task Id": {
+    "cs": "ID úlohy"
+  },
+  "Terminal Server Listener": {
+    "cs": "Naslouchací proces terminálového serveru"
+  },
+  "Time until frame rendered": {
+    "cs": "Doba do vykreslení snímku"
+  },
+  "Unsupported ACE type %u": {
+    "cs": "Nepodporovaný typ ACE %u"
+  },
+  "Valid from": {
+    "cs": "Platnost od"
+  },
+  "Valid to": {
+    "cs": "Platnost do"
+  },
+  "Window title": {
+    "cs": "Titulek okna"
+  },
+  "You will need to provide administrator permission. Click Continue to complete this operation.": {
+    "cs": "Je nutný souhlas správce. Kliknutím na „Pokračovat“ dokončete operaci."
+  },
+  "You're running a pre-release build.": {
+    "cs": "Používáte předběžné sestavení."
+  },
+  "⚙ (System Default)\n%s": {
+    "cs": "⚙ (Výchozí systémové)\n%s"
+  },
+  "in %u h": {
+    "cs": "Za %u h"
+  },
+  "in %u h %u m": {
+    "cs": "Za %u h %u min"
+  },
+  "in %u h %u m %u s": {
+    "cs": "Za %u h %u min %u s"
+  },
+  "in %u h %u s": {
+    "cs": "Za %u h %u s"
+  },
+  "in %u m": {
+    "cs": "Za %u min"
+  },
+  "in %u m %u s": {
+    "cs": "Za %u min %u s"
+  },
+  "in %u s": {
+    "cs": "Za %u s"
+  },
+  "What is shared with Hybrid-Analysis": {
+    "cs": "Co se sdílí se službou Hybrid-Analysis"
+  },
+  "Where should System Informer be installed?": {
+    "cs": "Kam nainstalovat System Informer?"
+  },
+  "Your kernel version is pending review on the development branch. Your kernel will be supported in the next build!": {
+    "cs": "Verze vašeho jádra čeká na kontrolu ve vývojové větvi. Bude podporována v příštím sestavení!"
+  },
+  "There are no capabilities to display.": {
+    "cs": "Nejsou k dispozici oprávnění k zobrazení."
+  },
+  "There are no dynamic relocations to display.": {
+    "cs": "Nejsou k dispozici dynamické relokace k zobrazení."
+  },
+  "There are no exports to display.": {
+    "cs": "Nejsou k dispozici exporty k zobrazení."
+  },
+  "There are no handles to display.": {
+    "cs": "Nejsou k dispozici popisovače k zobrazení."
+  },
+  "There are no imports to display.": {
+    "cs": "Nejsou k dispozici importy k zobrazení."
+  },
+  "There are no memory regions to display.": {
+    "cs": "Nejsou k dispozici oblasti paměti k zobrazení."
+  },
+  "There are no strings to display.": {
+    "cs": "Nejsou k dispozici řetězce k zobrazení."
+  },
+  "Organi&ze column sets...": {
+    "cs": "Spravovat sady sloupců...(&z)"
+  },
+  "Organize Column Sets": {
+    "cs": "Spravovat sady sloupců"
+  },
+  "Reset layout": {
+    "cs": "Obnovit rozložení"
+  },
+  "Restart to advanced options": {
+    "cs": "Restartovat do pokročilých možností"
+  },
+  "Restart to boot &options": {
+    "cs": "Restartovat s možnostmi spuštění(&o)"
+  },
+  "Restart to boot options": {
+    "cs": "Restartovat s možnostmi spuštění"
+  },
+  "Restart to firmware options": {
+    "cs": "Restartovat do nastavení firmwaru"
+  },
+  "Restart service after:": {
+    "cs": "Restartovat službu po:"
+  },
+  "Restart the computer after:": {
+    "cs": "Restartovat počítač po:"
+  },
+  "Set high": {
+    "cs": "Nastavit High"
+  },
+  "Set low": {
+    "cs": "Nastavit Low"
+  },
+  "Silo Create": {
+    "cs": "Vytvoření Silo"
+  },
+  "Stopping the kernel driver...": {
+    "cs": "Zastavování ovladače jádra..."
+  },
+  "System Informer has crashed :(": {
+    "cs": "System Informer havaroval :("
+  },
+  "System Informer has crashed :(\r\n\r\n%s": {
+    "cs": "System Informer havaroval :(\r\n\r\n%s"
+  },
+  "This kernel version is not yet supported. For the latest kernel support switch to the Canary update channel (Help > Check for updates > Canary > Check).": {
+    "cs": "Tato verze jádra zatím není podporována. Nejnovější podporu získáte přepnutím na kanál Canary (Nápověda > Zkontrolovat aktualizace > Canary > Zkontrolovat)."
+  },
+  "Unable to display window properties.": {
+    "cs": "Nelze zobrazit vlastnosti okna."
+  },
+  "Unable to download GeoLite database updates.": {
+    "cs": "Nelze stáhnout aktualizace databáze GeoLite."
+  },
+  "Unable to enable start as admin.": {
+    "cs": "Nelze povolit spouštění jako správce."
+  },
+  "Unable to enumerate the image resources.": {
+    "cs": "Nelze vypsat prostředky obrazu."
+  },
+  "Unable to restart the application.": {
+    "cs": "Nelze restartovat aplikaci."
+  },
+  "update and shutdown": {
+    "cs": "aktualizovat a vypnout"
+  },
+  "%s (%s ago)": {
+    "cs": "%s (před %s)"
+  },
+  "%s ago (%s)": {
+    "cs": "před %s (%s)"
+  },
+  "&Normal": {
+    "cs": "Normální(&N)"
+  },
+  "&Normal...": {
+    "cs": "Normální...(&N)"
+  },
+  "Bottom": {
+    "cs": "Dolní okraj"
+  },
+  "Core:": {
+    "cs": "Jádro:"
+  },
+  "Deviation: 0.00 ms": {
+    "cs": "Odchylka: 0.00 ms"
+  },
+  "Disk Drives": {
+    "cs": "Diskové jednotky"
+  },
+  "Normal": {
+    "cs": "Normální"
+  },
+  "Service Control Manager": {
+    "cs": "Správce řízení služeb"
+  },
+  "Thread Stacks": {
+    "cs": "Zásobníky vláken"
+  },
+  "Total WS": {
+    "cs": "Celkem WS"
+  },
+  "Font...": {
+    "cs": "Písmo..."
+  },
+  "System calls": {
+    "cs": "Systémová volání"
+  },
+  "Suspended": {
+    "cs": "Pozastaveno"
+  },
+  "Unknown": {
+    "cs": "Neznámé"
+  },
+  "unknown": {
+    "cs": "Neznámé"
+  },
+  "\nLimit: ": {
+    "cs": "\nLimit: "
+  },
+  "\nSequence: %I64u": {
+    "cs": "\nPořadí: %I64u"
+  },
+  " (Sequence number: ": {
+    "cs": " (Pořadové číslo: "
+  },
+  "Current Window Station": {
+    "cs": "Aktuální stanice oken"
+  },
+  "Desktop": {
+    "cs": "Plocha"
+  },
+  "Desktop:": {
+    "cs": "Plocha:"
+  },
+  "Desktops": {
+    "cs": "Plochy"
+  },
+  "Enable toolbar menu bar": {
+    "cs": "Povolit nabídku panelu nástrojů"
+  },
+  "Hardware": {
+    "cs": "Hardware"
+  },
+  "Layout": {
+    "cs": "Rozložení"
+  },
+  "Limit": {
+    "cs": "Limit"
+  },
+  "Object Manager": {
+    "cs": "Správce objektů"
+  },
+  "Panel layout": {
+    "cs": "Rozložení panelů"
+  },
+  "Process dump": {
+    "cs": "Výpis procesu"
+  },
+  "Rem&ote control": {
+    "cs": "Vzdálené ovládání(&o)"
+  },
+  "Remote Control": {
+    "cs": "Vzdálené ovládání"
+  },
+  "Reserved clusters": {
+    "cs": "Rezervované clustery"
+  },
+  "&Select all": {
+    "cs": "Vybrat vše(&S)"
+  },
+  "Search box": {
+    "cs": "Vyhledávací pole"
+  },
+  "Search box:": {
+    "cs": "Vyhledávací pole:"
+  },
+  "Select All": {
+    "cs": "Vybrat vše"
+  },
+  "Select all": {
+    "cs": "Vybrat vše"
+  },
+  "Signature type": {
+    "cs": "Typ podpisu"
+  },
+  "Signing level": {
+    "cs": "Úroveň podpisu"
+  },
+  "&Limited...": {
+    "cs": "Omezený...(&L)"
+  },
+  "DPI awareness": {
+    "cs": "Podpora DPI"
+  },
+  "Minimum": {
+    "cs": "Minimum"
+  },
+  "Package name": {
+    "cs": "Název balíčku"
+  },
+  "Package name:": {
+    "cs": "Název balíčku:"
+  },
+  "Plugin": {
+    "cs": "Modul"
+  },
+  "Plugins": {
+    "cs": "Moduly"
+  },
+  "RAPL Drives": {
+    "cs": "Jednotky RAPL"
+  },
+  "Recovery": {
+    "cs": "Obnovení"
+  },
+  "Status": {
+    "cs": "Stav"
+  },
+  "Status:": {
+    "cs": "Stav:"
+  },
+  "Terminated": {
+    "cs": "Ukončeno"
+  },
+  "Terminated ": {
+    "cs": "Ukončeno "
+  },
+  "Terminated:": {
+    "cs": "Ukončeno:"
+  },
+  "Server": {
+    "cs": "Server"
+  },
+  "Current toolbar buttons:": {
+    "cs": "Aktuální tlačítka panelu nástrojů:"
+  },
+  "the current user": {
+    "cs": "aktuální uživatel"
+  },
+  "Name type": {
+    "cs": "Typ názvu"
+  },
+  "%s [sequence %I64u, %s]": {
+    "cs": "%s [pořadí %I64u, %s]"
+  },
+  "A hard restart does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "cs": "Tvrdý restart neukončí systém Windows řádným způsobem a může způsobit poškození souborů nebo nestabilitu systému."
+  },
+  "A critical restart forces Windows to restart immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "cs": "Kritický restart vynutí okamžité restartování systému Windows bez řádného ukončení a může způsobit poškození souborů nebo nestabilitu systému."
+  },
+  "A hard shutdown does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "cs": "Tvrdé vypnutí neukončí systém Windows řádným způsobem a může způsobit poškození souborů nebo nestabilitu systému."
+  },
+  "A critical shutdown forces Windows to shut down immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "cs": "Kritické vypnutí vynutí okamžité vypnutí systému Windows bez řádného ukončení a může způsobit poškození souborů nebo nestabilitu systému."
+  },
+  "This operation will affect one or more system processes.": {
+    "cs": "Tato operace ovlivní jeden nebo více systémových procesů."
+  },
+  "This operation will affect one or more critical processes.": {
+    "cs": "Tato operace ovlivní jeden nebo více kritických procesů."
+  },
+  "Terminating one or more critical processes will shut down the operating system immediately.": {
+    "cs": "Ukončení jednoho nebo více kritických procesů způsobí okamžité vypnutí operačního systému."
+  },
+  "%s (process tree)": {
+    "cs": "%s (strom procesů)"
+  },
+  "Unable to set the I/O priority of %s": {
+    "cs": "Nelze nastavit prioritu vstupu/výstupu pro %s"
+  },
+  "Unable to set the priority class of %s": {
+    "cs": "Nelze nastavit třídu priority pro %s"
+  },
+  "Action in progress": {
+    "cs": "Probíhá akce"
+  },
+  "Unable to %s %s.": {
+    "cs": "Akci „%s“ nelze provést pro objekt „%s“."
+  },
+  "the selected service": {
+    "cs": "vybraná služba"
+  },
+  "the selected services": {
+    "cs": "vybrané služby"
+  },
+  "services": {
+    "cs": "služby"
+  },
+  "the selected process": {
+    "cs": "vybraný proces"
+  },
+  "the selected processes": {
+    "cs": "vybrané procesy"
+  },
+  "processes": {
+    "cs": "procesy"
+  },
+  "Completed": {
+    "cs": "Dokončeno"
+  },
+  "One or more selected items could not be processed.": {
+    "cs": "Jeden nebo více vybraných prvků se nepodařilo zpracovat."
+  },
+  "Starting a service might prevent the system from functioning properly.": {
+    "cs": "Spuštění služby může narušit správnou funkci systému."
+  },
+  "Continuing a service might prevent the system from functioning properly.": {
+    "cs": "Pokračování služby může narušit správnou funkci systému."
+  },
+  "Pausing a service might prevent the system from functioning properly.": {
+    "cs": "Pozastavení služby může narušit správnou funkci systému."
+  },
+  "Stopping a service might prevent the system from functioning properly.": {
+    "cs": "Zastavení služby může narušit správnou funkci systému."
+  },
+  "Restarting a service might prevent the system from functioning properly.": {
+    "cs": "Restartování služby může narušit správnou funkci systému."
+  },
+  "start": {
+    "cs": "Spustit"
+  },
+  "continue": {
+    "cs": "Pokračovat"
+  },
+  "pause": {
+    "cs": "Pozastavit"
+  },
+  "stop": {
+    "cs": "Zastavit"
+  },
+  "Terminating a process will cause unsaved data to be lost.": {
+    "cs": "Ukončení procesu způsobí ztrátu neuložených dat."
+  }
+}

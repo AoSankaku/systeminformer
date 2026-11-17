@@ -54,7 +54,7 @@ VOID EtUpdateBigPoolTable(
                 Context->ListViewHandle,
                 itemIndex,
                 2,
-                L"Yes"
+                PhTranslate(L"Yes")
                 );
         }
         else
@@ -63,7 +63,7 @@ VOID EtUpdateBigPoolTable(
                 Context->ListViewHandle,
                 itemIndex,
                 2,
-                L"No"
+                PhTranslate(L"No")
                 );
         }
     }

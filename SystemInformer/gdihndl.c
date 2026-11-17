@@ -127,7 +127,7 @@ PPH_STRING PhpGetGdiHandleInformation(
                 bitmapSize = (SIZE_T)bitmap.bmWidthBytes * (SIZE_T)bitmap.bmHeight;
 
                 return PhFormatString(
-                    L"Width: %u, Height: %u, Depth: %u, Size: %s",
+                    PhTranslate(L"Width: %u, Height: %u, Depth: %u, Size: %s"),
                     bitmap.bmWidth,
                     bitmap.bmHeight,
                     bitmap.bmBitsPixel,
@@ -143,7 +143,7 @@ PPH_STRING PhpGetGdiHandleInformation(
             if (GetObject(handle, sizeof(LOGBRUSH), &brush))
             {
                 return PhFormatString(
-                    L"Style: %u, Color: 0x%08x, Hatch: 0x%Ix",
+                    PhTranslate(L"Style: %u, Color: 0x%08x, Hatch: 0x%Ix"),
                     brush.lbStyle,
                     _byteswap_ulong(brush.lbColor),
                     brush.lbHatch
@@ -158,7 +158,7 @@ PPH_STRING PhpGetGdiHandleInformation(
             if (GetObject(handle, sizeof(EXTLOGPEN), &pen))
             {
                 return PhFormatString(
-                    L"Style: 0x%x, Width: %u, Color: 0x%08x",
+                    PhTranslate(L"Style: 0x%x, Width: %u, Color: 0x%08x"),
                     pen.elpPenStyle,
                     pen.elpWidth,
                     _byteswap_ulong(pen.elpColor)
@@ -173,7 +173,7 @@ PPH_STRING PhpGetGdiHandleInformation(
             if (GetObject(handle, sizeof(LOGFONT), &font))
             {
                 return PhFormatString(
-                    L"Face: %s, Height: %d",
+                    PhTranslate(L"Face: %s, Height: %d"),
                     font.lfFaceName,
                     font.lfHeight
                     );
@@ -190,7 +190,7 @@ PPH_STRING PhpGetGdiHandleInformation(
                 paletteSize = (SIZE_T)count * sizeof(PALETTEENTRY);
 
                 return PhFormatString(
-                    L"Entries: %u, Size: %s",
+                    PhTranslate(L"Entries: %u, Size: %s"),
                     (ULONG)count,
                     PhaFormatSize(paletteSize, ULONG_MAX)->Buffer
                     );
@@ -204,7 +204,7 @@ PPH_STRING PhpGetGdiHandleInformation(
             if (GetObject(handle, sizeof(LOGPEN), &pen))
             {
                 return PhFormatString(
-                    L"Style: %u, Width: %u, Color: 0x%08x",
+                    PhTranslate(L"Style: %u, Width: %u, Color: 0x%08x"),
                     pen.lopnStyle,
                     pen.lopnWidth.x,
                     _byteswap_ulong(pen.lopnColor)
@@ -221,7 +221,7 @@ PPH_STRING PhpGetGdiHandleInformation(
             if (regionSize)
             {
                 return PhFormatString(
-                    L"Size: %s",
+                    PhTranslate(L"Size: %s"),
                     PhaFormatSize(regionSize, ULONG_MAX)->Buffer
                     );
             }
@@ -269,7 +269,7 @@ PPH_STRING PhpGetGdiHandleInformation(
             }
 
             return PhFormatString(
-                L"Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s",
+                PhTranslate(L"Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s"),
                 objectType,
                 (ULONG_PTR)windowHandle,
                 technology,

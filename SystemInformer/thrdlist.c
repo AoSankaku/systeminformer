@@ -1695,7 +1695,10 @@ BOOLEAN NTAPI PhpThreadTreeNewCallback(
                 break;
             case PH_THREAD_TREELIST_COLUMN_PRIORITYSYMBOLIC:
                 {
-                    getCellText->Text = *PhGetBasePrioritySymbolicString(threadItem->BasePriority);
+                    PhInitializeStringRef(
+                        &getCellText->Text,
+                        PhTranslate(PhGetBasePrioritySymbolicString(threadItem->BasePriority)->Buffer)
+                        );
                 }
                 break;
             case PH_THREAD_TREELIST_COLUMN_SERVICE:
@@ -2016,7 +2019,7 @@ BOOLEAN NTAPI PhpThreadTreeNewCallback(
                                 PhInitFormatSR(&format[0], systemCallName->sr);
                                 PhInitFormatS(&format[1], L" (0x");
                                 PhInitFormatX(&format[2], node->LastSystemCall.SystemCallNumber);
-                                PhInitFormatS(&format[3], L") (Arg0: 0x");
+                                PhInitFormatS(&format[3], PhTranslate(L") (Arg0: 0x"));
                                 PhInitFormatI64X(&format[4], (ULONG64)node->LastSystemCall.FirstArgument);
 
                                 if (WindowsVersion < WINDOWS_8)
@@ -2042,7 +2045,7 @@ BOOLEAN NTAPI PhpThreadTreeNewCallback(
                             {
                                 PhInitFormatS(&format[0], L"0x");
                                 PhInitFormatX(&format[1], node->LastSystemCall.SystemCallNumber);
-                                PhInitFormatS(&format[2], L" (Arg0: 0x");
+                                PhInitFormatS(&format[2], PhTranslate(L" (Arg0: 0x"));
                                 PhInitFormatI64X(&format[3], (ULONG64)node->LastSystemCall.FirstArgument);
 
                                 if (WindowsVersion < WINDOWS_8)
@@ -2663,24 +2666,24 @@ PPH_STRING PhGetApartmentTypeString(
     ULONG count = 0;
 
     if (ApartmentInfo->InNeutral)
-        PhInitFormatS(&format[count++], L"NTA on ");
+        PhInitFormatS(&format[count++], PhTranslate(L"NTA on "));
 
     switch (ApartmentInfo->Type)
     {
     case PH_APARTMENT_TYPE_STA:
-        PhInitFormatS(&format[count++], L"STA");
+        PhInitFormatS(&format[count++], PhTranslate(L"STA"));
         break;
     case PH_APARTMENT_TYPE_MAIN_STA:
-        PhInitFormatS(&format[count++], L"Main STA");
+        PhInitFormatS(&format[count++], PhTranslate(L"Main STA"));
         break;
     case PH_APARTMENT_TYPE_APPLICATION_STA:
-        PhInitFormatS(&format[count++], L"ASTA");
+        PhInitFormatS(&format[count++], PhTranslate(L"ASTA"));
         break;
     case PH_APARTMENT_TYPE_MTA:
-        PhInitFormatS(&format[count++], L"MTA");
+        PhInitFormatS(&format[count++], PhTranslate(L"MTA"));
         break;
     case PH_APARTMENT_TYPE_IMPLICIT_MTA:
-        PhInitFormatS(&format[count++], L"Implicit MTA");
+        PhInitFormatS(&format[count++], PhTranslate(L"Implicit MTA"));
         break;
     default:
         assert(FALSE);

@@ -55,7 +55,7 @@ BOOLEAN EtpDiskListSectionCallback(
         {
             PH_FORMAT format[4];
 
-            PhInitFormatS(&format[0], L"Disk    R: ");
+            PhInitFormatS(&format[0], PhTranslate(L"Disk    R: "));
             PhInitFormatSize(&format[1], EtDiskReadDelta.Delta);
             format[1].Type |= FormatUsePrecision;
             format[1].Precision = 0;
@@ -198,7 +198,7 @@ BOOLEAN EtpNetworkListSectionCallback(
         {
             PH_FORMAT format[4];
 
-            PhInitFormatS(&format[0], L"Network    R: ");
+            PhInitFormatS(&format[0], PhTranslate(L"Network    R: "));
             PhInitFormatSize(&format[1], EtNetworkReceiveDelta.Delta);
             format[1].Type |= FormatUsePrecision;
             format[1].Precision = 0;

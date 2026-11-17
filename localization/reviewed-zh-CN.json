@@ -1,0 +1,4070 @@
+{
+  "\n\nRevoke grants on the Agents options page, or disconnecting the agent, undoes it.": {
+    "zh-CN": "\n\n在“代理”选项页撤销授权，或断开代理连接，即可撤销此操作。"
+  },
+  "\nBroker: %s (verified)": {
+    "zh-CN": "\n代理程序: %s (已验证)"
+  },
+  "\nClass: ": {
+    "zh-CN": "\n类: "
+  },
+  "\nClient: ": {
+    "zh-CN": "\n客户端: "
+  },
+  "\nClient: a console": {
+    "zh-CN": "\n客户端: 控制台"
+  },
+  "\nClient: not verified": {
+    "zh-CN": "\n客户端: 未验证"
+  },
+  "\nInstance: ": {
+    "zh-CN": "\n实例: "
+  },
+  "\nSigner: Trusted (": {
+    "zh-CN": "\n签名者: 受信任 ("
+  },
+  "\nSigner: not trusted": {
+    "zh-CN": "\n签名者: 不受信任"
+  },
+  "\nSigner: not verified": {
+    "zh-CN": "\n签名者: 未验证"
+  },
+  "\nStart type: %s": {
+    "zh-CN": "\n启动类型: %s"
+  },
+  "\nState: %s": {
+    "zh-CN": "\n状态: %s"
+  },
+  " (Arg0: 0x": {
+    "zh-CN": " (Arg0: 0x"
+  },
+  " (Authenticode)": {
+    "zh-CN": " (Authenticode)"
+  },
+  " (None)": {
+    "zh-CN": " (无)"
+  },
+  " (unverified)": {
+    "zh-CN": " (未验证)"
+  },
+  " (unverified) launched via ": {
+    "zh-CN": " (未验证) 启动方式: "
+  },
+  " D1 latency": {
+    "zh-CN": " D1 延迟"
+  },
+  " D2 latency": {
+    "zh-CN": " D2 延迟"
+  },
+  " D3 latency": {
+    "zh-CN": " D3 延迟"
+  },
+  " Referenced handle": {
+    "zh-CN": " 引用的句柄"
+  },
+  " String": {
+    "zh-CN": " 字符串"
+  },
+  " bytes)": {
+    "zh-CN": " 字节)"
+  },
+  " mA": {
+    "zh-CN": " mA"
+  },
+  " mV": {
+    "zh-CN": " mV"
+  },
+  " mW*s": {
+    "zh-CN": " mW*s"
+  },
+  " mtCO2e": {
+    "zh-CN": " mtCO2e"
+  },
+  " nJ": {
+    "zh-CN": " nJ"
+  },
+  " seconds.": {
+    "zh-CN": " 秒。"
+  },
+  " strings": {
+    "zh-CN": " 字符串"
+  },
+  " uJ": {
+    "zh-CN": " uJ"
+  },
+  "%\nNode ": {
+    "zh-CN": "%\n节点 "
+  },
+  "% (Node ": {
+    "zh-CN": "% (节点 "
+  },
+  "%lu bytes": {
+    "zh-CN": "%lu 字节"
+  },
+  "%lu frames, symbols loaded": {
+    "zh-CN": "%lu 个堆栈帧，已加载符号"
+  },
+  "%s\r\n\r\nSelect Close to exit setup.": {
+    "zh-CN": "%s\r\n\r\n选择“关闭”退出安装程序。"
+  },
+  "%s\r\n\r\nThe folder could not be resolved, or it points to the root of a drive.": {
+    "zh-CN": "%s\r\n\r\n无法解析此文件夹，或它指向驱动器根目录。"
+  },
+  "%s\r\n\r\nUninstalling System Informer will delete this folder and everything in it, including files that were not installed by setup. Continue?": {
+    "zh-CN": "%s\r\n\r\n卸载 System Informer 将删除此文件夹及其所有内容，包括并非由安装程序安装的文件。是否继续？"
+  },
+  "%s\r\n\r\nUninstalling removes the entire install folder. Choose a dedicated folder, for example C:\\Program Files\\SystemInformer.": {
+    "zh-CN": "%s\r\n\r\n卸载时会删除整个安装文件夹。请选择专用文件夹，例如 C:\\Program Files\\SystemInformer。"
+  },
+  "%s\r\n\r\npoints to\r\n\r\n%s\r\n\r\nSystem Informer will be installed into the target folder, and uninstalling will delete the target folder and everything in it. Continue?": {
+    "zh-CN": "%s\r\n\r\n指向\r\n\r\n%s\r\n\r\nSystem Informer 将安装到目标文件夹，卸载时会删除目标文件夹及其所有内容。是否继续？"
+  },
+  "%s (%lu entries)": {
+    "zh-CN": "%s (%lu 个条目)"
+  },
+  "%s (%s) (deterministic)": {
+    "zh-CN": "%s (%s) (确定性)"
+  },
+  "%s (0x%lx) (0x%s) (deterministic)": {
+    "zh-CN": "%s (0x%lx) (0x%s) (确定性)"
+  },
+  "%s (Forwarded)": {
+    "zh-CN": "%s (已转发)"
+  },
+  "%s (deterministic)": {
+    "zh-CN": "%s (确定性)"
+  },
+  "%s (incorrect, %s) (overlay, %s - %s)": {
+    "zh-CN": "%s (错误, %s) (覆盖数据, %s - %s)"
+  },
+  "%s Segment%s (ID %lu)": {
+    "zh-CN": "%s 段%s (ID %lu)"
+  },
+  "%s [Alias: %s]": {
+    "zh-CN": "%s [别名: %s]"
+  },
+  "%s complete.": {
+    "zh-CN": "%s 完成。"
+  },
+  "%s referred the request to %s\n": {
+    "zh-CN": "%s 将请求转交给 %s\n"
+  },
+  "%s strings found...": {
+    "zh-CN": "找到 %s 个字符串..."
+  },
+  "%u bytes": {
+    "zh-CN": "%u 字节"
+  },
+  "%u epilogues, %u bytes, %u branches (%u byte elems)": {
+    "zh-CN": "%u 个尾声，%u 字节，%u 个分支 (%u 字节元素)"
+  },
+  "C&lose": {
+    "zh-CN": "关闭(&L)"
+  },
+  "C&lose\bDel": {
+    "zh-CN": "关闭(&L)\bDel"
+  },
+  "P&roperties": {
+    "zh-CN": "属性(&R)"
+  },
+  "P&roperties\bEnter": {
+    "zh-CN": "属性(&R)\bEnter"
+  },
+  "Pa&ge priority": {
+    "zh-CN": "内存页优先级(&G)"
+  },
+  "Per&missions": {
+    "zh-CN": "权限(&M)"
+  },
+  "Prope&rties": {
+    "zh-CN": "属性(&R)"
+  },
+  "Prope&rties\bEnter": {
+    "zh-CN": "属性(&R)\bEnter"
+  },
+  "Prope&rties\bShift+Enter": {
+    "zh-CN": "属性(&R)\bShift+Enter"
+  },
+  "R&estart": {
+    "zh-CN": "重新启动(&E)"
+  },
+  "R&estart (Critical)": {
+    "zh-CN": "重新启动（关键进程）(&E)"
+  },
+  "R&estart (Native)": {
+    "zh-CN": "重新启动（原生）(&E)"
+  },
+  "Res&tart": {
+    "zh-CN": "重新启动(&T)"
+  },
+  "Res&ume": {
+    "zh-CN": "恢复(&U)"
+  },
+  "S&tatistics": {
+    "zh-CN": "统计信息(&T)"
+  },
+  "S&top": {
+    "zh-CN": "停止(&T)"
+  },
+  "T&erminate": {
+    "zh-CN": "终止(&E)"
+  },
+  "T&erminate\bDel": {
+    "zh-CN": "终止(&E)\bDel"
+  },
+  "&Above normal": {
+    "zh-CN": "高于正常(&A)"
+  },
+  "&Below normal": {
+    "zh-CN": "低于正常(&B)"
+  },
+  "&Below normal (2s)": {
+    "zh-CN": "低于正常 (2s)(&B)"
+  },
+  "&Collapse all": {
+    "zh-CN": "全部折叠(&C)"
+  },
+  "&Combine memory pages": {
+    "zh-CN": "合并内存页(&C)"
+  },
+  "&Critical": {
+    "zh-CN": "关键(&C)"
+  },
+  "&Custom...": {
+    "zh-CN": "自定义...(&C)"
+  },
+  "&Decommit": {
+    "zh-CN": "撤销内存提交(&D)"
+  },
+  "&Detach from debugger": {
+    "zh-CN": "从调试器分离(&D)"
+  },
+  "&Disable": {
+    "zh-CN": "禁用(&D)"
+  },
+  "&Disconnect": {
+    "zh-CN": "断开连接(&D)"
+  },
+  "&Empty": {
+    "zh-CN": "清空(&E)"
+  },
+  "&Empty working set...": {
+    "zh-CN": "清空工作集...(&E)"
+  },
+  "&Enable": {
+    "zh-CN": "启用(&E)"
+  },
+  "&Enable all": {
+    "zh-CN": "全部启用(&E)"
+  },
+  "&Expand all": {
+    "zh-CN": "全部展开(&E)"
+  },
+  "&Fast (0.5s)": {
+    "zh-CN": "快速 (0.5s)(&F)"
+  },
+  "&Find handles or DLLs...\bCtrl+F": {
+    "zh-CN": "查找句柄或 DLL...(&F)\bCtrl+F"
+  },
+  "&Free": {
+    "zh-CN": "释放(&F)"
+  },
+  "&Freeze": {
+    "zh-CN": "冻结(&F)"
+  },
+  "&Go to device driver": {
+    "zh-CN": "转到设备驱动程序(&G)"
+  },
+  "&Go to lower device driver": {
+    "zh-CN": "转到下层设备驱动程序(&G)"
+  },
+  "&Go to process": {
+    "zh-CN": "转到进程(&G)"
+  },
+  "&Go to process\bCtrl+Enter": {
+    "zh-CN": "转到进程(&G)\bCtrl+Enter"
+  },
+  "&Go to process\bEnter": {
+    "zh-CN": "转到进程(&G)\bEnter"
+  },
+  "&Go to process...": {
+    "zh-CN": "转到进程...(&G)"
+  },
+  "&Go to processes": {
+    "zh-CN": "转到进程(&G)"
+  },
+  "&Go to thread...": {
+    "zh-CN": "转到线程...(&G)"
+  },
+  "&Group processes by application": {
+    "zh-CN": "按应用程序分组进程(&G)"
+  },
+  "&Group services by": {
+    "zh-CN": "服务分组依据(&G)"
+  },
+  "&Hibernate": {
+    "zh-CN": "休眠(&H)"
+  },
+  "&Hide driver services": {
+    "zh-CN": "隐藏驱动程序服务(&H)"
+  },
+  "&Hide processes from other users": {
+    "zh-CN": "隐藏其他用户的进程(&H)"
+  },
+  "&Idle": {
+    "zh-CN": "空闲(&I)"
+  },
+  "&Load order group": {
+    "zh-CN": "加载顺序组(&L)"
+  },
+  "&Lock": {
+    "zh-CN": "锁定(&L)"
+  },
+  "&Logoff": {
+    "zh-CN": "注销(&L)"
+  },
+  "&Medium": {
+    "zh-CN": "中(&M)"
+  },
+  "&Miscellaneous": {
+    "zh-CN": "杂项(&M)"
+  },
+  "&None": {
+    "zh-CN": "无(&N)"
+  },
+  "&Normal (1s)": {
+    "zh-CN": "正常 (1s)(&N)"
+  },
+  "&One graph per row": {
+    "zh-CN": "每行一个图表(&O)"
+  },
+  "&Opacity": {
+    "zh-CN": "不透明度(&O)"
+  },
+  "&Opaque": {
+    "zh-CN": "不透明(&O)"
+  },
+  "&Open file location": {
+    "zh-CN": "打开文件位置(&O)"
+  },
+  "&Pagefiles": {
+    "zh-CN": "页面文件(&P)"
+  },
+  "&Pause": {
+    "zh-CN": "暂停(&P)"
+  },
+  "&Ping": {
+    "zh-CN": "Ping(&P)"
+  },
+  "&Priority class": {
+    "zh-CN": "优先级类别(&P)"
+  },
+  "&Process monitor": {
+    "zh-CN": "进程监视器(&P)"
+  },
+  ".NET assemblies": {
+    "zh-CN": ".NET 程序集"
+  },
+  ".NET performance": {
+    "zh-CN": ".NET 性能"
+  },
+  "ACPI Tables": {
+    "zh-CN": "ACPI 表"
+  },
+  "API key:": {
+    "zh-CN": "API 密钥:"
+  },
+  "Above normal": {
+    "zh-CN": "高于正常"
+  },
+  "Acquire": {
+    "zh-CN": "获取"
+  },
+  "Activation context data": {
+    "zh-CN": "激活上下文数据"
+  },
+  "Active columns...": {
+    "zh-CN": "当前列..."
+  },
+  "Active columns:": {
+    "zh-CN": "当前列:"
+  },
+  "Active processes": {
+    "zh-CN": "活动进程"
+  },
+  "Below normal": {
+    "zh-CN": "低于正常"
+  },
+  "Collapse all": {
+    "zh-CN": "全部折叠"
+  },
+  "Critical": {
+    "zh-CN": "关键"
+  },
+  "Custom": {
+    "zh-CN": "自定义"
+  },
+  "Custom...": {
+    "zh-CN": "自定义..."
+  },
+  "Disable": {
+    "zh-CN": "禁用"
+  },
+  "Disconnect": {
+    "zh-CN": "断开连接"
+  },
+  "Enable": {
+    "zh-CN": "启用"
+  },
+  "Enable all": {
+    "zh-CN": "全部启用"
+  },
+  "Expand all": {
+    "zh-CN": "全部展开"
+  },
+  "Find Handles or DLLs": {
+    "zh-CN": "查找句柄或 DLL"
+  },
+  "Free": {
+    "zh-CN": "空闲"
+  },
+  "Freeze": {
+    "zh-CN": "冻结"
+  },
+  "Go to &process...": {
+    "zh-CN": "转到进程...(&P)"
+  },
+  "Go to Process...": {
+    "zh-CN": "转到进程..."
+  },
+  "Go to Thread...": {
+    "zh-CN": "转到线程..."
+  },
+  "Go to process...": {
+    "zh-CN": "转到进程..."
+  },
+  "Go to thread...": {
+    "zh-CN": "转到线程..."
+  },
+  "Idle": {
+    "zh-CN": "空闲"
+  },
+  "Medium": {
+    "zh-CN": "中"
+  },
+  "None": {
+    "zh-CN": "无"
+  },
+  "Opaque": {
+    "zh-CN": "不透明"
+  },
+  "Open &file location": {
+    "zh-CN": "打开文件位置(&F)"
+  },
+  "Open &file location\bCtrl+Enter": {
+    "zh-CN": "打开文件位置(&F)\bCtrl+Enter"
+  },
+  "Open &file location\bEnter": {
+    "zh-CN": "打开文件位置(&F)\bEnter"
+  },
+  "Pagefiles": {
+    "zh-CN": "页面文件"
+  },
+  "Pause": {
+    "zh-CN": "暂停"
+  },
+  "Ping": {
+    "zh-CN": "Ping"
+  },
+  "Priority class": {
+    "zh-CN": "优先级类别"
+  },
+  "Process Monitor": {
+    "zh-CN": "进程监视器"
+  },
+  "disable": {
+    "zh-CN": "禁用"
+  },
+  "enable": {
+    "zh-CN": "启用"
+  },
+  "freeze": {
+    "zh-CN": "冻结"
+  },
+  "logoff": {
+    "zh-CN": "注销"
+  },
+  "&Read/Write memory": {
+    "zh-CN": "读写内存(&R)"
+  },
+  "&Read/Write memory...": {
+    "zh-CN": "读写内存...(&R)"
+  },
+  "&Registers...": {
+    "zh-CN": "寄存器...(&R)"
+  },
+  "&Removed devices": {
+    "zh-CN": "已移除的设备(&R)"
+  },
+  "&Reset sort": {
+    "zh-CN": "重置排序(&R)"
+  },
+  "&Run as...": {
+    "zh-CN": "以其他用户身份运行...(&R)"
+  },
+  "&Search thread stacks": {
+    "zh-CN": "搜索线程堆栈(&S)"
+  },
+  "&Show one graph per CPU": {
+    "zh-CN": "每个 CPU 显示一个图表(&S)"
+  },
+  "&Show/Hide System Informer": {
+    "zh-CN": "显示/隐藏 System Informer(&S)"
+  },
+  "&Slow (5s)": {
+    "zh-CN": "慢速 (5s)(&S)"
+  },
+  "&Svchost group": {
+    "zh-CN": "Svchost 组(&S)"
+  },
+  "&Thaw": {
+    "zh-CN": "解冻(&T)"
+  },
+  "&Traceroute": {
+    "zh-CN": "路由跟踪(&T)"
+  },
+  "&Tray icons": {
+    "zh-CN": "托盘图标(&T)"
+  },
+  "&Two graphs per row": {
+    "zh-CN": "每行两个图表(&T)"
+  },
+  "&Unload\bDel": {
+    "zh-CN": "卸载(&U)\bDel"
+  },
+  "&Very slow (10s)": {
+    "zh-CN": "极慢 (10s)(&V)"
+  },
+  "&Whois": {
+    "zh-CN": "Whois(&W)"
+  },
+  "&Zombie processes": {
+    "zh-CN": "僵尸进程(&Z)"
+  },
+  "Read/Write memory": {
+    "zh-CN": "读写内存"
+  },
+  "Registe&rs": {
+    "zh-CN": "寄存器(&R)"
+  },
+  "Reset sort": {
+    "zh-CN": "重置排序"
+  },
+  "Run &as...\bCtrl+Shift+R": {
+    "zh-CN": "以其他用户身份运行...(&A)\bCtrl+Shift+R"
+  },
+  "Run As": {
+    "zh-CN": "以其他用户身份运行"
+  },
+  "Thaw": {
+    "zh-CN": "解冻"
+  },
+  "Traceroute": {
+    "zh-CN": "路由跟踪"
+  },
+  "Un&load": {
+    "zh-CN": "卸载(&L)"
+  },
+  "Unload": {
+    "zh-CN": "卸载"
+  },
+  "Whois": {
+    "zh-CN": "Whois"
+  },
+  "Zombie Processes": {
+    "zh-CN": "僵尸进程"
+  },
+  ") (Arg0: 0x": {
+    "zh-CN": ") (Arg0: 0x"
+  },
+  ", ActiveConsoleId: ": {
+    "zh-CN": ", ActiveConsoleId: "
+  },
+  ", HostSilo: Yes": {
+    "zh-CN": ", HostSilo: 是"
+  },
+  ", ServerActiveConsoleId: ": {
+    "zh-CN": ", ServerActiveConsoleId: "
+  },
+  ", ServerContainerId: ": {
+    "zh-CN": ", ServerContainerId: "
+  },
+  ", ServerHostSilo: Yes": {
+    "zh-CN": ", ServerHostSilo: 是"
+  },
+  ", ServerServiceSessionId: ": {
+    "zh-CN": ", ServerServiceSessionId: "
+  },
+  ", ServerSiloIdentifier: ": {
+    "zh-CN": ", ServerSiloIdentifier: "
+  },
+  ", ServerSiloName: ": {
+    "zh-CN": ", ServerSiloName: "
+  },
+  ", ServiceSessionId: ": {
+    "zh-CN": ", ServiceSessionId: "
+  },
+  ", ShareMode: ": {
+    "zh-CN": ", ShareMode: "
+  },
+  ", SiloIdentifier: ": {
+    "zh-CN": ", SiloIdentifier: "
+  },
+  "%u zombie process(es), %u terminated process(es).": {
+    "zh-CN": "%u 个僵尸进程，%u 个已终止进程。"
+  },
+  "(Octet string of ": {
+    "zh-CN": "(八位字节串，长度为 "
+  },
+  "(Repurposed)": {
+    "zh-CN": "(已重新分配用途)"
+  },
+  ") exited with ": {
+    "zh-CN": ") 已退出，退出状态为 "
+  },
+  ") exited with 0x": {
+    "zh-CN": ") 已退出，退出状态为 0x"
+  },
+  ") started by ": {
+    "zh-CN": ") 由以下进程启动: "
+  },
+  ") was created by ": {
+    "zh-CN": ") 由以下进程创建: "
+  },
+  ") was stopped": {
+    "zh-CN": ") 已停止"
+  },
+  "); exit status ": {
+    "zh-CN": "); 退出状态 "
+  },
+  ", Base: 0x": {
+    "zh-CN": ", 基址: 0x"
+  },
+  ", Dest PID: ": {
+    "zh-CN": ", 目标 PID: "
+  },
+  ", Dest: ": {
+    "zh-CN": ", 目标: "
+  },
+  ", Kernel handle: Yes": {
+    "zh-CN": ", 内核句柄: 是"
+  },
+  ", Node ": {
+    "zh-CN": ", 节点 "
+  },
+  ", Socket ": {
+    "zh-CN": ", 插槽 "
+  },
+  ", memory-mapped": {
+    "zh-CN": ", 内存映射"
+  },
+  "0x0 (real 0x%I32x)": {
+    "zh-CN": "0x0 (实际 0x%I32x)"
+  },
+  ": line ": {
+    "zh-CN": ": 行 "
+  },
+  "; running as %s at %s integrity": {
+    "zh-CN": "; 以 %s 身份运行，完整性级别为 %s"
+  },
+  "A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.": {
+    "zh-CN": "免费、强大的多用途工具，帮助您监视系统资源、调试软件和检测恶意软件。"
+  },
+  "A newer build of System Informer is available.": {
+    "zh-CN": "有更新的 System Informer 构建版本可用。"
+  },
+  "A reboot is required to complete the uninstall.": {
+    "zh-CN": "需要重新启动才能完成卸载。"
+  },
+  "Adapter Details": {
+    "zh-CN": "适配器详细信息"
+  },
+  "Advanced": {
+    "zh-CN": "高级"
+  },
+  "Alertable": {
+    "zh-CN": "可警醒"
+  },
+  "Alias": {
+    "zh-CN": "别名"
+  },
+  "Allocation base": {
+    "zh-CN": "分配基址"
+  },
+  "Allocations (delta)": {
+    "zh-CN": "分配次数增量"
+  },
+  "Allocations (total)": {
+    "zh-CN": "分配总次数"
+  },
+  "Allocs delta": {
+    "zh-CN": "分配次数增量"
+  },
+  "Allow only one instance": {
+    "zh-CN": "仅允许一个实例"
+  },
+  "Architecture": {
+    "zh-CN": "体系结构"
+  },
+  "Attach": {
+    "zh-CN": "附加"
+  },
+  "Attach to Process": {
+    "zh-CN": "附加到进程"
+  },
+  "Attached PID": {
+    "zh-CN": "已附加 PID"
+  },
+  "Attached process": {
+    "zh-CN": "已附加的进程"
+  },
+  "Auth rights": {
+    "zh-CN": "身份验证权限"
+  },
+  "Authentication package": {
+    "zh-CN": "身份验证包"
+  },
+  "Base Address": {
+    "zh-CN": "基址"
+  },
+  "Base address": {
+    "zh-CN": "基址"
+  },
+  "Base priority (actual)": {
+    "zh-CN": "基本优先级 (实际)"
+  },
+  "Batch": {
+    "zh-CN": "批处理"
+  },
+  "Bitmap": {
+    "zh-CN": "位图"
+  },
+  "Boot Configuration Log": {
+    "zh-CN": "启动配置日志"
+  },
+  "Bring to &front": {
+    "zh-CN": "置于前台(&f)"
+  },
+  "Bring to front": {
+    "zh-CN": "置于前台"
+  },
+  "Brute force": {
+    "zh-CN": "暴力搜索"
+  },
+  "Bytes (delta)": {
+    "zh-CN": "字节增量"
+  },
+  "Bytes (total)": {
+    "zh-CN": "总字节数"
+  },
+  "Bytes delta": {
+    "zh-CN": "字节增量"
+  },
+  "Bytes per cluster": {
+    "zh-CN": "每簇字节数"
+  },
+  "Bytes per file record segment": {
+    "zh-CN": "每个文件记录段的字节数"
+  },
+  "Bytes per sector": {
+    "zh-CN": "每扇区字节数"
+  },
+  "Bytes read": {
+    "zh-CN": "读取字节数"
+  },
+  "Bytes received": {
+    "zh-CN": "接收字节数"
+  },
+  "Bytes sent": {
+    "zh-CN": "发送字节数"
+  },
+  "Bytes total": {
+    "zh-CN": "总字节数"
+  },
+  "Bytes written": {
+    "zh-CN": "写入字节数"
+  },
+  "CF Guard": {
+    "zh-CN": "CF Guard"
+  },
+  "CFG bitmap": {
+    "zh-CN": "CFG 位图"
+  },
+  "CFG bitmap...": {
+    "zh-CN": "CFG 位图..."
+  },
+  "CLR Imports": {
+    "zh-CN": "CLR 导入"
+  },
+  "CLR Table": {
+    "zh-CN": "CLR 表"
+  },
+  "CLR Tables": {
+    "zh-CN": "CLR 表"
+  },
+  "COM Access Permissions": {
+    "zh-CN": "COM 访问权限"
+  },
+  "COM Launch Permissions": {
+    "zh-CN": "COM 启动权限"
+  },
+  "COM apartment": {
+    "zh-CN": "COM 单元"
+  },
+  "COM flags": {
+    "zh-CN": "COM 标志"
+  },
+  "CPU cores": {
+    "zh-CN": "CPU 核心"
+  },
+  "CSR shared memory": {
+    "zh-CN": "CSR 共享内存"
+  },
+  "Cache Latency": {
+    "zh-CN": "缓存延迟"
+  },
+  "Cache WS": {
+    "zh-CN": "缓存工作集"
+  },
+  "Call VA": {
+    "zh-CN": "调用虚拟地址"
+  },
+  "Calls": {
+    "zh-CN": "调用次数"
+  },
+  "Cancel Setup?": {
+    "zh-CN": "取消安装？"
+  },
+  "Changelog": {
+    "zh-CN": "更新日志"
+  },
+  "Checksum": {
+    "zh-CN": "校验和"
+  },
+  "Checksum valid": {
+    "zh-CN": "校验和有效"
+  },
+  "Class": {
+    "zh-CN": "类"
+  },
+  "Class: ": {
+    "zh-CN": "类: "
+  },
+  "Clear": {
+    "zh-CN": "清除"
+  },
+  "Clear &list": {
+    "zh-CN": "清空列表(&l)"
+  },
+  "Client": {
+    "zh-CN": "客户端"
+  },
+  "Client configuration": {
+    "zh-CN": "客户端配置"
+  },
+  "Code page": {
+    "zh-CN": "代码页"
+  },
+  "Collapse": {
+    "zh-CN": "折叠"
+  },
+  "Collapse services on start": {
+    "zh-CN": "启动时折叠服务"
+  },
+  "Commandline": {
+    "zh-CN": "命令行"
+  },
+  "Comment": {
+    "zh-CN": "备注"
+  },
+  "Committed": {
+    "zh-CN": "已提交"
+  },
+  "Compartment ID": {
+    "zh-CN": "隔离舱 ID"
+  },
+  "Completing the System Informer Setup Wizard": {
+    "zh-CN": "完成 System Informer 安装向导"
+  },
+  "Compress memory pages": {
+    "zh-CN": "压缩内存页"
+  },
+  "Compressed memory: ": {
+    "zh-CN": "压缩内存: "
+  },
+  "Config": {
+    "zh-CN": "配置"
+  },
+  "Contains (case-insensitive)...": {
+    "zh-CN": "包含 (不区分大小写)..."
+  },
+  "Contention count": {
+    "zh-CN": "争用次数"
+  },
+  "Context Switches": {
+    "zh-CN": "上下文切换次数"
+  },
+  "Context switches": {
+    "zh-CN": "上下文切换次数"
+  },
+  "Context switches delta": {
+    "zh-CN": "上下文切换增量"
+  },
+  "Cores": {
+    "zh-CN": "核心数"
+  },
+  "Count": {
+    "zh-CN": "数量"
+  },
+  "Count:": {
+    "zh-CN": "数量:"
+  },
+  "Counter": {
+    "zh-CN": "计数器"
+  },
+  "Create desktop shortcut": {
+    "zh-CN": "创建桌面快捷方式"
+  },
+  "Create suspended": {
+    "zh-CN": "创建为暂停状态"
+  },
+  "Creating shortcuts...": {
+    "zh-CN": "正在创建快捷方式..."
+  },
+  "Creating uninstall files...": {
+    "zh-CN": "正在创建卸载文件..."
+  },
+  "Credits.": {
+    "zh-CN": "致谢。"
+  },
+  "Critical section": {
+    "zh-CN": "临界区"
+  },
+  "Current (delta)": {
+    "zh-CN": "当前值增量"
+  },
+  "Current (total)": {
+    "zh-CN": "当前总量"
+  },
+  "Current Power Scheme": {
+    "zh-CN": "当前电源计划"
+  },
+  "Current instances": {
+    "zh-CN": "当前实例"
+  },
+  "Customize...": {
+    "zh-CN": "自定义..."
+  },
+  "Cycles delta": {
+    "zh-CN": "周期增量"
+  },
+  "D3DKMT scheduling priority": {
+    "zh-CN": "D3DKMT 调度优先级"
+  },
+  "AddressSection: %lu, Flags: %s%s%s": {
+    "zh-CN": "地址节: %lu, 标志: %s%s%s"
+  },
+  "Affinity controls which CPUs threads are allowed to execute on.": {
+    "zh-CN": "CPU 关联性控制线程可以在哪些 CPU 上执行。"
+  },
+  "AgentTools: connection %u (%s, client %s) %s on %s%s%s: %s": {
+    "zh-CN": "AgentTools: 连接 %u (%s, 客户端 %s) %s 于 %s%s%s: %s"
+  },
+  "AgentTools: connection %u (%s, client %s) %s: %s": {
+    "zh-CN": "AgentTools: 连接 %u (%s, 客户端 %s) %s: %s"
+  },
+  "Altering the integrity label for a process may produce undesirable results, instability or data corruption.": {
+    "zh-CN": "更改进程的完整性标签可能导致意外结果、不稳定或数据损坏。"
+  },
+  "AppUserModelId:": {
+    "zh-CN": "AppUserModelId:"
+  },
+  "Append /fail=%1% to pass the fail count to the program.": {
+    "zh-CN": "追加 /fail=%1% 可将失败次数传递给程序。"
+  },
+  "Ask before allowing an agent to connect": {
+    "zh-CN": "允许代理连接前询问"
+  },
+  "Auto-hide main menu (Alt or F10 key toggle)": {
+    "zh-CN": "自动隐藏主菜单 (按 Alt 或 F10 切换)"
+  },
+  "Automatically denied in %u seconds.": {
+    "zh-CN": "将在 %u 秒后自动拒绝。"
+  },
+  "Average display latency": {
+    "zh-CN": "平均显示延迟"
+  },
+  "Base: 0x": {
+    "zh-CN": "基址: 0x"
+  },
+  "Blob base: 0x%I64x\r\nBlob length: 0x%I64x": {
+    "zh-CN": "Blob 基址: 0x%I64x\r\nBlob 长度: 0x%I64x"
+  },
+  "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)": {
+    "zh-CN": "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)"
+  },
+  "Capture Hypervisor pages": {
+    "zh-CN": "捕获 Hypervisor 内存页"
+  },
+  "Check for an updated System Informer release?": {
+    "zh-CN": "检查是否有更新的 System Informer 版本？"
+  },
+  "Checking the canary channel...": {
+    "zh-CN": "正在检查 Canary 通道..."
+  },
+  "Checking the release channel...": {
+    "zh-CN": "正在检查发布通道..."
+  },
+  "Choose a Start Menu folder for System Informer shortcuts.": {
+    "zh-CN": "为 System Informer 快捷方式选择开始菜单文件夹。"
+  },
+  "Click Finish to exit Setup.": {
+    "zh-CN": "单击“完成”退出安装程序。"
+  },
+  "Click Next to continue, or Cancel to exit setup.": {
+    "zh-CN": "单击“下一步”继续，或单击“取消”退出安装程序。"
+  },
+  "Click Retry to try again, or Cancel to exit Setup.": {
+    "zh-CN": "单击“重试”再次尝试，或单击“取消”退出安装程序。"
+  },
+  "Click close to exit setup.": {
+    "zh-CN": "单击“关闭”退出安装程序。"
+  },
+  "Click retry to try again or close to exit setup.": {
+    "zh-CN": "单击“重试”再次尝试，或单击“关闭”退出安装程序。"
+  },
+  "Closing handles may cause system instability and data corruption.": {
+    "zh-CN": "关闭句柄可能导致系统不稳定和数据损坏。"
+  },
+  "Code range %lu Native": {
+    "zh-CN": "代码范围 %lu 本机"
+  },
+  "Commit is Private Bytes: privately committed memory. It can include memory that is not currently resident in RAM, so it differs from RAM usage. Group rows show the total for the grouped processes.": {
+    "zh-CN": "提交量是私有字节数，即私有提交内存。它可能包括当前未驻留在 RAM 中的内存，因此与 RAM 使用量不同。分组行显示该组进程的总量。"
+  },
+  "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx": {
+    "zh-CN": "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx"
+  },
+  "ContainerId: ": {
+    "zh-CN": "ContainerId: "
+  },
+  "DPCs delta": {
+    "zh-CN": "DPC 次数增量"
+  },
+  "DanS signature present": {
+    "zh-CN": "存在 DanS 签名"
+  },
+  "De&bug": {
+    "zh-CN": "调试(&b)"
+  },
+  "Debu&g console": {
+    "zh-CN": "调试控制台(&g)"
+  },
+  "Debug": {
+    "zh-CN": "调试"
+  },
+  "Debug Print": {
+    "zh-CN": "调试输出"
+  },
+  "Debugger": {
+    "zh-CN": "调试器"
+  },
+  "Dedicated memory": {
+    "zh-CN": "专用内存"
+  },
+  "Dedicated memory:": {
+    "zh-CN": "专用内存:"
+  },
+  "Default token": {
+    "zh-CN": "默认令牌"
+  },
+  "Deferred procedure calls": {
+    "zh-CN": "延迟过程调用"
+  },
+  "Delegate to client uses the client's prompt. Not required never asks.": {
+    "zh-CN": "“委托给客户端”使用客户端的确认提示。“不需要”则从不询问。"
+  },
+  "Deltas": {
+    "zh-CN": "增量"
+  },
+  "Deselect all": {
+    "zh-CN": "取消全选"
+  },
+  "Desktop heap": {
+    "zh-CN": "桌面堆"
+  },
+  "Detect Unicode": {
+    "zh-CN": "检测 Unicode"
+  },
+  "Digest": {
+    "zh-CN": "摘要"
+  },
+  "Digest value": {
+    "zh-CN": "摘要值"
+  },
+  "Directories": {
+    "zh-CN": "目录"
+  },
+  "Disabled": {
+    "zh-CN": "已禁用"
+  },
+  "Disabled (modified)": {
+    "zh-CN": "已禁用 (已修改)"
+  },
+  "Disabled / Hyper-V": {
+    "zh-CN": "已禁用 / Hyper-V"
+  },
+  "Disabled Plugins": {
+    "zh-CN": "已禁用的插件"
+  },
+  "Disabled plugins (0)": {
+    "zh-CN": "已禁用的插件 (0)"
+  },
+  "Disconnected": {
+    "zh-CN": "已断开连接"
+  },
+  "Disk reads": {
+    "zh-CN": "磁盘读取"
+  },
+  "Disk writes": {
+    "zh-CN": "磁盘写入"
+  },
+  "Don't show this message again": {
+    "zh-CN": "不再显示此消息"
+  },
+  "Downloaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s": {
+    "zh-CN": "已下载: ~ / ~ (0%)\r\n速度: ~ KB/s"
+  },
+  "Downloaded: ~ of ~ (~%%)\r\nSpeed: ~/s": {
+    "zh-CN": "已下载: ~ / ~ (~%%)\r\n速度: ~/s"
+  },
+  "Driver": {
+    "zh-CN": "驱动程序"
+  },
+  "Driver Date": {
+    "zh-CN": "驱动程序日期"
+  },
+  "Driver Version": {
+    "zh-CN": "驱动程序版本"
+  },
+  "Driver WS": {
+    "zh-CN": "驱动程序工作集"
+  },
+  "Dynamic Relocations": {
+    "zh-CN": "动态重定位"
+  },
+  "ELAM Driver": {
+    "zh-CN": "ELAM 驱动程序"
+  },
+  "Elevated:": {
+    "zh-CN": "已提升权限:"
+  },
+  "Elevation": {
+    "zh-CN": "权限提升"
+  },
+  "Empty &all": {
+    "zh-CN": "全部清空(&a)"
+  },
+  "Empty &compression cache": {
+    "zh-CN": "清空压缩缓存(&c)"
+  },
+  "Empty &modified file cache": {
+    "zh-CN": "清空已修改文件缓存(&m)"
+  },
+  "Empty &modified page list": {
+    "zh-CN": "清空已修改页列表(&m)"
+  },
+  "Empty &priority 0 standby list": {
+    "zh-CN": "清空优先级 0 的待机列表(&p)"
+  },
+  "Empty &registry cache": {
+    "zh-CN": "清空注册表缓存(&r)"
+  },
+  "Empty &standby list": {
+    "zh-CN": "清空待机列表(&s)"
+  },
+  "Empty &working sets": {
+    "zh-CN": "清空工作集(&w)"
+  },
+  "Empty system &file cache": {
+    "zh-CN": "清空系统文件缓存(&f)"
+  },
+  "Emptying compression store...": {
+    "zh-CN": "正在清空压缩存储..."
+  },
+  "Emptying modified file cache...": {
+    "zh-CN": "正在清空已修改文件缓存..."
+  },
+  "Emptying modified page list...": {
+    "zh-CN": "正在清空已修改页列表..."
+  },
+  "Emptying priority 0 standby list...": {
+    "zh-CN": "正在清空优先级 0 的待机列表..."
+  },
+  "Emptying registry cache...": {
+    "zh-CN": "正在清空注册表缓存..."
+  },
+  "Emptying standby list...": {
+    "zh-CN": "正在清空待机列表..."
+  },
+  "Emptying working sets...": {
+    "zh-CN": "正在清空工作集..."
+  },
+  "Enabled": {
+    "zh-CN": "已启用"
+  },
+  "Enabled (modified)": {
+    "zh-CN": "已启用 (已修改)"
+  },
+  "Enclave base address": {
+    "zh-CN": "Enclave 基址"
+  },
+  "Enclave size": {
+    "zh-CN": "Enclave 大小"
+  },
+  "Enclave type": {
+    "zh-CN": "Enclave 类型"
+  },
+  "Entries": {
+    "zh-CN": "条目"
+  },
+  "Entries: %u, Size: %s": {
+    "zh-CN": "条目: %u, 大小: %s"
+  },
+  "Entropy": {
+    "zh-CN": "熵"
+  },
+  "Entry count": {
+    "zh-CN": "条目数"
+  },
+  "Enable AVX extensions (experimental)": {
+    "zh-CN": "启用 AVX 扩展 (实验性)"
+  },
+  "Enable FPS monitoring": {
+    "zh-CN": "启用 FPS 监控"
+  },
+  "Enable GPU monitoring": {
+    "zh-CN": "启用 GPU 监控"
+  },
+  "Enable NPU monitoring": {
+    "zh-CN": "启用 NPU 监控"
+  },
+  "Enable column header totals (experimental)": {
+    "zh-CN": "启用列标题总计 (实验性)"
+  },
+  "Enable column remaining space resize": {
+    "zh-CN": "启用列宽填充剩余空间"
+  },
+  "Enable extended TCP statistics": {
+    "zh-CN": "启用扩展 TCP 统计"
+  },
+  "Enable initialization delay": {
+    "zh-CN": "启用初始化延迟"
+  },
+  "Enable legacy properties window": {
+    "zh-CN": "启用旧版属性窗口"
+  },
+  "Enable low-latency mode (experimental)": {
+    "zh-CN": "启用低延迟模式 (实验性)"
+  },
+  "Enable monospace fonts": {
+    "zh-CN": "启用等宽字体"
+  },
+  "Enable new memory strings dialog": {
+    "zh-CN": "启用新版内存字符串对话框"
+  },
+  "Enable per-process GPU adapter statistics": {
+    "zh-CN": "启用每进程 GPU 适配器统计"
+  },
+  "Enable process monitor (experimental)": {
+    "zh-CN": "启用进程监视器 (实验性)"
+  },
+  "Enable streamer mode (disable window capture) (experimental)": {
+    "zh-CN": "启用直播模式 (禁止窗口捕获) (实验性)"
+  },
+  "Enable tray information window": {
+    "zh-CN": "启用托盘信息窗口"
+  },
+  "Enable undecorated symbols": {
+    "zh-CN": "启用去修饰符号"
+  },
+  "Enable view borders": {
+    "zh-CN": "启用视图边框"
+  },
+  "Event Pair": {
+    "zh-CN": "事件对"
+  },
+  "Examples:\nWdi*\nseclogon": {
+    "zh-CN": "示例:\nWdi*\nseclogon"
+  },
+  "Examples:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*": {
+    "zh-CN": "示例:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*"
+  },
+  "Exception dispatches": {
+    "zh-CN": "异常分派次数"
+  },
+  "Exit code": {
+    "zh-CN": "退出代码"
+  },
+  "Exit: 0x": {
+    "zh-CN": "退出状态: 0x"
+  },
+  "Exited": {
+    "zh-CN": "已退出"
+  },
+  "Expired certificate": {
+    "zh-CN": "证书已过期"
+  },
+  "Exports": {
+    "zh-CN": "导出"
+  },
+  "Face: %s, Height: %d": {
+    "zh-CN": "字体: %s, 高度: %d"
+  },
+  "Failed to uninstall the device.": {
+    "zh-CN": "无法卸载设备。"
+  },
+  "Fiber": {
+    "zh-CN": "纤程"
+  },
+  "File index": {
+    "zh-CN": "文件索引"
+  },
+  "File read bytes": {
+    "zh-CN": "文件读取字节数"
+  },
+  "File trim bytes": {
+    "zh-CN": "文件修剪字节数"
+  },
+  "File trim time": {
+    "zh-CN": "文件修剪时间"
+  },
+  "File write bytes": {
+    "zh-CN": "文件写入字节数"
+  },
+  "Filename": {
+    "zh-CN": "文件名"
+  },
+  "Filter memory": {
+    "zh-CN": "筛选内存"
+  },
+  "Filter non-writable": {
+    "zh-CN": "筛除不可写内存"
+  },
+  "Filter write-combined memory": {
+    "zh-CN": "筛选写合并内存"
+  },
+  "Firewall": {
+    "zh-CN": "防火墙"
+  },
+  "Firmware Table": {
+    "zh-CN": "固件表"
+  },
+  "Flags": {
+    "zh-CN": "标志"
+  },
+  "Flags:": {
+    "zh-CN": "标志:"
+  },
+  "Flags: %s (0x%lx)": {
+    "zh-CN": "标志: %s (0x%lx)"
+  },
+  "Form factor": {
+    "zh-CN": "外形规格"
+  },
+  "Free clusters": {
+    "zh-CN": "可用簇数"
+  },
+  "Free memory: ": {
+    "zh-CN": "可用内存: "
+  },
+  "Frees (delta)": {
+    "zh-CN": "释放次数增量"
+  },
+  "Frees (total)": {
+    "zh-CN": "总释放次数"
+  },
+  "Frees delta": {
+    "zh-CN": "释放次数增量"
+  },
+  "FsControlCode: 0x": {
+    "zh-CN": "FsControlCode: 0x"
+  },
+  "GDI shared handle table": {
+    "zh-CN": "GDI 共享句柄表"
+  },
+  "GPU %lu node %lu": {
+    "zh-CN": "GPU %lu 节点 %lu"
+  },
+  "GPU %lu node %lu (%s)": {
+    "zh-CN": "GPU %lu 节点 %lu (%s)"
+  },
+  "GPU Adapter Details": {
+    "zh-CN": "GPU 适配器详细信息"
+  },
+  "GPU Nodes": {
+    "zh-CN": "GPU 节点"
+  },
+  "GetProcAddress": {
+    "zh-CN": "GetProcAddress"
+  },
+  "Go to &upper device driver": {
+    "zh-CN": "转到上层设备驱动程序(&u)"
+  },
+  "Granted access (symbolic)": {
+    "zh-CN": "已授予的访问权限 (符号)"
+  },
+  "Guid": {
+    "zh-CN": "GUID"
+  },
+  "Guid Name": {
+    "zh-CN": "GUID 名称"
+  },
+  "Guid: ": {
+    "zh-CN": "GUID: "
+  },
+  "Handle Create (Desktop)": {
+    "zh-CN": "创建句柄 (桌面)"
+  },
+  "Handle Create (Process)": {
+    "zh-CN": "创建句柄 (进程)"
+  },
+  "Handle Create (Thread)": {
+    "zh-CN": "创建句柄 (线程)"
+  },
+  "Handle Duplicate (Desktop)": {
+    "zh-CN": "复制句柄 (桌面)"
+  },
+  "Handle Duplicate (Process)": {
+    "zh-CN": "复制句柄 (进程)"
+  },
+  "Handle Duplicate (Thread)": {
+    "zh-CN": "复制句柄 (线程)"
+  },
+  "Handle Statistics": {
+    "zh-CN": "句柄统计"
+  },
+  "Handle count": {
+    "zh-CN": "句柄数"
+  },
+  "Handle snapshots": {
+    "zh-CN": "句柄快照"
+  },
+  "Handler": {
+    "zh-CN": "处理程序"
+  },
+  "Hashes": {
+    "zh-CN": "哈希"
+  },
+  "Headers": {
+    "zh-CN": "标头"
+  },
+  "Heap Counters": {
+    "zh-CN": "堆计数器"
+  },
+  "Heap Size": {
+    "zh-CN": "堆大小"
+  },
+  "Hide &system processes": {
+    "zh-CN": "隐藏系统进程(&s)"
+  },
+  "Hide cmd": {
+    "zh-CN": "隐藏cmd"
+  },
+  "Hide default": {
+    "zh-CN": "隐藏默认项"
+  },
+  "Hide default namespace": {
+    "zh-CN": "隐藏默认命名空间"
+  },
+  "Hide default services": {
+    "zh-CN": "隐藏默认服务"
+  },
+  "Hide dynamic": {
+    "zh-CN": "隐藏动态项"
+  },
+  "Hide etw handles": {
+    "zh-CN": "隐藏ETW 句柄"
+  },
+  "Hide executable": {
+    "zh-CN": "隐藏可执行项"
+  },
+  "Hide exports with invalid RVA": {
+    "zh-CN": "隐藏RVA 无效的导出项"
+  },
+  "Hide free pages": {
+    "zh-CN": "隐藏可用内存页"
+  },
+  "Hide guard pages": {
+    "zh-CN": "隐藏保护页"
+  },
+  "Hide gui": {
+    "zh-CN": "隐藏GUI"
+  },
+  "Hide inherit handles": {
+    "zh-CN": "隐藏可继承句柄"
+  },
+  "Hide inline frames": {
+    "zh-CN": "隐藏内联堆栈帧"
+  },
+  "Hide knowndlls images": {
+    "zh-CN": "隐藏KnownDlls 映像"
+  },
+  "Hide low image coherency": {
+    "zh-CN": "隐藏低映像一致性项"
+  },
+  "Hide mapped": {
+    "zh-CN": "隐藏已映射项"
+  },
+  "Hide modified": {
+    "zh-CN": "隐藏已修改项"
+  },
+  "Hide native": {
+    "zh-CN": "隐藏本机项"
+  },
+  "Hide process": {
+    "zh-CN": "隐藏进程"
+  },
+  "Hide protected handles": {
+    "zh-CN": "隐藏受保护句柄"
+  },
+  "Hide readable": {
+    "zh-CN": "隐藏可读项"
+  },
+  "Hide reserved pages": {
+    "zh-CN": "隐藏保留内存页"
+  },
+  "Hide si&gned processes": {
+    "zh-CN": "隐藏已签名进程(&g)"
+  },
+  "Hide static": {
+    "zh-CN": "隐藏静态项"
+  },
+  "Hide suspended": {
+    "zh-CN": "隐藏已暂停项"
+  },
+  "Hide system": {
+    "zh-CN": "隐藏系统项"
+  },
+  "Hide system frames": {
+    "zh-CN": "隐藏系统堆栈帧"
+  },
+  "Hide unnamed handles": {
+    "zh-CN": "隐藏未命名句柄"
+  },
+  "Hide user": {
+    "zh-CN": "隐藏用户项"
+  },
+  "Hide user frames": {
+    "zh-CN": "隐藏用户堆栈帧"
+  },
+  "Hide verified": {
+    "zh-CN": "隐藏已验证项"
+  },
+  "Hide writable": {
+    "zh-CN": "隐藏可写项"
+  },
+  "Highlight .NET modules": {
+    "zh-CN": "突出显示.NET 模块"
+  },
+  "Highlight CFG pages": {
+    "zh-CN": "突出显示CFG 页"
+  },
+  "Highlight cmd": {
+    "zh-CN": "突出显示cmd"
+  },
+  "Highlight code": {
+    "zh-CN": "突出显示代码"
+  },
+  "Highlight default": {
+    "zh-CN": "突出显示默认项"
+  },
+  "Highlight default IME windows": {
+    "zh-CN": "突出显示默认 IME 窗口"
+  },
+  "Highlight default namespace": {
+    "zh-CN": "突出显示默认命名空间"
+  },
+  "Highlight delay execution": {
+    "zh-CN": "突出显示延迟执行项"
+  },
+  "Highlight dynamic": {
+    "zh-CN": "突出显示动态项"
+  },
+  "Highlight executable": {
+    "zh-CN": "突出显示可执行项"
+  },
+  "Highlight executable pages": {
+    "zh-CN": "突出显示可执行页"
+  },
+  "Highlight executive": {
+    "zh-CN": "突出显示Executive 项"
+  },
+  "Highlight forwarded exports": {
+    "zh-CN": "突出显示转发导出项"
+  },
+  "Highlight gui": {
+    "zh-CN": "突出显示GUI"
+  },
+  "Highlight immersive modules": {
+    "zh-CN": "突出显示沉浸式模块"
+  },
+  "Highlight inherit handles": {
+    "zh-CN": "突出显示可继承句柄"
+  },
+  "Highlight inline frames": {
+    "zh-CN": "突出显示内联堆栈帧"
+  },
+  "Highlight knowndlls images": {
+    "zh-CN": "突出显示KnownDlls 映像"
+  },
+  "Highlight low image coherency": {
+    "zh-CN": "突出显示低映像一致性项"
+  },
+  "Highlight mapped modules": {
+    "zh-CN": "突出显示映射模块"
+  },
+  "Highlight message-only windows": {
+    "zh-CN": "突出显示仅消息窗口"
+  },
+  "Highlight modified": {
+    "zh-CN": "突出显示已修改项"
+  },
+  "Highlight modified/COW pages": {
+    "zh-CN": "突出显示已修改/COW 页"
+  },
+  "Highlight native": {
+    "zh-CN": "突出显示本机项"
+  },
+  "Highlight native modules": {
+    "zh-CN": "突出显示本机模块"
+  },
+  "Highlight ordinal exports": {
+    "zh-CN": "突出显示按序号导出项"
+  },
+  "Highlight private pages": {
+    "zh-CN": "突出显示私有页"
+  },
+  "Highlight process": {
+    "zh-CN": "突出显示进程"
+  },
+  "Highlight protected handles": {
+    "zh-CN": "突出显示受保护句柄"
+  },
+  "Highlight queue": {
+    "zh-CN": "突出显示队列项"
+  },
+  "Highlight readable": {
+    "zh-CN": "突出显示可读项"
+  },
+  "Highlight relocated modules": {
+    "zh-CN": "突出显示已重定位模块"
+  },
+  "Highlight suspended": {
+    "zh-CN": "突出显示已暂停项"
+  },
+  "Highlight system": {
+    "zh-CN": "突出显示系统项"
+  },
+  "Highlight system frames": {
+    "zh-CN": "突出显示系统堆栈帧"
+  },
+  "Highlight system modules": {
+    "zh-CN": "突出显示系统模块"
+  },
+  "Highlight system pages": {
+    "zh-CN": "突出显示系统页"
+  },
+  "Highlight untrusted modules": {
+    "zh-CN": "突出显示不受信任的模块"
+  },
+  "Highlight user": {
+    "zh-CN": "突出显示用户项"
+  },
+  "Highlight user frames": {
+    "zh-CN": "突出显示用户堆栈帧"
+  },
+  "Highlight user request": {
+    "zh-CN": "突出显示用户请求项"
+  },
+  "Highlight writable": {
+    "zh-CN": "突出显示可写项"
+  },
+  "Highlight": {
+    "zh-CN": "突出显示"
+  },
+  "Highlighting": {
+    "zh-CN": "突出显示"
+  },
+  "Highlighting duration:": {
+    "zh-CN": "突出显示时长:"
+  },
+  "Home directory": {
+    "zh-CN": "主目录"
+  },
+  "Home directory drive": {
+    "zh-CN": "主目录驱动器"
+  },
+  "Hostname": {
+    "zh-CN": "主机名"
+  },
+  "Hyper-V service": {
+    "zh-CN": "Hyper-V 服务"
+  },
+  "I/O deltas": {
+    "zh-CN": "I/O 增量"
+  },
+  "I/O for the selected thread": {
+    "zh-CN": "所选线程的 I/O"
+  },
+  "I/O other bytes": {
+    "zh-CN": "I/O 其他字节数"
+  },
+  "I/O read bytes": {
+    "zh-CN": "I/O 读取字节数"
+  },
+  "I/O read+other rate": {
+    "zh-CN": "I/O 读取及其他速率"
+  },
+  "I/O total bytes": {
+    "zh-CN": "I/O 总字节数"
+  },
+  "I/O total rate": {
+    "zh-CN": "I/O 总速率"
+  },
+  "I/O write bytes": {
+    "zh-CN": "I/O 写入字节数"
+  },
+  "I/O write rate": {
+    "zh-CN": "I/O 写入速率"
+  },
+  "I/O writes delta": {
+    "zh-CN": "I/O 写入次数增量"
+  },
+  "IAT %05x reg x%u%ls%ls": {
+    "zh-CN": "IAT %05x reg x%u%ls%ls"
+  },
+  "IAT Slot": {
+    "zh-CN": "IAT 槽位"
+  },
+  "IATEntry": {
+    "zh-CN": "IAT 条目"
+  },
+  "Id": {
+    "zh-CN": "ID"
+  },
+  "Id: %lu, ChecksumType: %lu": {
+    "zh-CN": "Id: %lu, ChecksumType: %lu"
+  },
+  "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s": {
+    "zh-CN": "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s"
+  },
+  "Ignore inaccessible memory": {
+    "zh-CN": "忽略无法访问的内存"
+  },
+  "Image Load": {
+    "zh-CN": "映像加载"
+  },
+  "Image Verify": {
+    "zh-CN": "映像验证"
+  },
+  "Impersonation": {
+    "zh-CN": "模拟身份"
+  },
+  "Implicit MTA": {
+    "zh-CN": "隐式 MTA"
+  },
+  "Imports": {
+    "zh-CN": "导入"
+  },
+  "Inactive columns...": {
+    "zh-CN": "未使用的列..."
+  },
+  "Inactive columns:": {
+    "zh-CN": "未使用的列:"
+  },
+  "Include usage of collapsed processes": {
+    "zh-CN": "包括已折叠进程的用量"
+  },
+  "Index": {
+    "zh-CN": "索引"
+  },
+  "Index: ": {
+    "zh-CN": "索引: "
+  },
+  "Initialized": {
+    "zh-CN": "已初始化"
+  },
+  "Initializing System Informer kernel driver...": {
+    "zh-CN": "正在初始化 System Informer 内核驱动程序..."
+  },
+  "Initializing kernelbase symbols...": {
+    "zh-CN": "正在初始化 kernelbase 符号..."
+  },
+  "Initializing...": {
+    "zh-CN": "正在初始化..."
+  },
+  "Input": {
+    "zh-CN": "输入"
+  },
+  "Input Prompt": {
+    "zh-CN": "输入提示"
+  },
+  "Inspect native image": {
+    "zh-CN": "检查本机映像"
+  },
+  "Internal state directory:": {
+    "zh-CN": "内部状态目录:"
+  },
+  "Internal state key:": {
+    "zh-CN": "内部状态键:"
+  },
+  "Interrupts and DPCs": {
+    "zh-CN": "中断和 DPC"
+  },
+  "Interrupts delta": {
+    "zh-CN": "中断次数增量"
+  },
+  "Invalid": {
+    "zh-CN": "无效"
+  },
+  "Invalid hash": {
+    "zh-CN": "无效的哈希"
+  },
+  "Invalid install location.": {
+    "zh-CN": "无效的安装位置。"
+  },
+  "IoControlCode: 0x": {
+    "zh-CN": "IoControlCode: 0x"
+  },
+  "Issuer": {
+    "zh-CN": "颁发者"
+  },
+  "Job Object ID": {
+    "zh-CN": "作业对象 ID"
+  },
+  "Kernel time (period)": {
+    "zh-CN": "内核时间 (周期)"
+  },
+  "Key modified time": {
+    "zh-CN": "键修改时间"
+  },
+  "Known Bad": {
+    "zh-CN": "已知不安全"
+  },
+  "Known Bad (Boot Critical)": {
+    "zh-CN": "已知不安全 (启动关键)"
+  },
+  "Known Good": {
+    "zh-CN": "已知安全"
+  },
+  "KsiOsBuild: ": {
+    "zh-CN": "KsiOsBuild: "
+  },
+  "Large Pool Allocations": {
+    "zh-CN": "大型内存池分配"
+  },
+  "Last failed logon": {
+    "zh-CN": "上次失败的登录"
+  },
+  "Lazy start": {
+    "zh-CN": "延迟启动"
+  },
+  "Line number": {
+    "zh-CN": "行号"
+  },
+  "Link state": {
+    "zh-CN": "链接状态"
+  },
+  "Linklocal": {
+    "zh-CN": "链路本地"
+  },
+  "Links": {
+    "zh-CN": "链接"
+  },
+  "Live kernel dump": {
+    "zh-CN": "实时内核转储"
+  },
+  "Load config": {
+    "zh-CN": "加载配置"
+  },
+  "Load count": {
+    "zh-CN": "加载次数"
+  },
+  "Load module...": {
+    "zh-CN": "加载模块..."
+  },
+  "Load reason": {
+    "zh-CN": "加载原因"
+  },
+  "Load time": {
+    "zh-CN": "加载时间"
+  },
+  "Loading strings...": {
+    "zh-CN": "正在加载字符串..."
+  },
+  "Loading symbols...": {
+    "zh-CN": "正在加载符号..."
+  },
+  "Loading...": {
+    "zh-CN": "正在加载..."
+  },
+  "Loadlibrary": {
+    "zh-CN": "Loadlibrary"
+  },
+  "Local address": {
+    "zh-CN": "本地地址"
+  },
+  "Local address class": {
+    "zh-CN": "本地地址类别"
+  },
+  "Local address scope": {
+    "zh-CN": "本地地址范围"
+  },
+  "Local hostname": {
+    "zh-CN": "本地主机名"
+  },
+  "Local port": {
+    "zh-CN": "本地端口"
+  },
+  "Local port service": {
+    "zh-CN": "本地端口服务"
+  },
+  "Lock the toolbar": {
+    "zh-CN": "锁定工具栏"
+  },
+  "Locked WS": {
+    "zh-CN": "锁定工作集"
+  },
+  "Locks...": {
+    "zh-CN": "锁..."
+  },
+  "Log o&ff": {
+    "zh-CN": "注销(&f)"
+  },
+  "Logging": {
+    "zh-CN": "日志记录"
+  },
+  "Logoff time": {
+    "zh-CN": "注销时间"
+  },
+  "Logon type": {
+    "zh-CN": "登录类型"
+  },
+  "LongJump": {
+    "zh-CN": "LongJump"
+  },
+  "Longon script": {
+    "zh-CN": "登录脚本"
+  },
+  "Loopback": {
+    "zh-CN": "环回"
+  },
+  "Make default...": {
+    "zh-CN": "设为默认..."
+  },
+  "Mapped": {
+    "zh-CN": "已映射"
+  },
+  "Mapped IO": {
+    "zh-CN": "映射 I/O"
+  },
+  "Mapped file": {
+    "zh-CN": "映射文件"
+  },
+  "Mapped reads": {
+    "zh-CN": "映射读取"
+  },
+  "Mapped writes": {
+    "zh-CN": "映射写入"
+  },
+  "Mapped writes delta": {
+    "zh-CN": "映射写入增量"
+  },
+  "Mappings": {
+    "zh-CN": "映射"
+  },
+  "Max Tracert Hops:": {
+    "zh-CN": "最大路由跟踪跃点数:"
+  },
+  "Max instances": {
+    "zh-CN": "最大实例数"
+  },
+  "Maximum working set": {
+    "zh-CN": "最大工作集"
+  },
+  "Memory Bandwidth": {
+    "zh-CN": "内存带宽"
+  },
+  "Memory Frequency": {
+    "zh-CN": "内存频率"
+  },
+  "Memory Lists": {
+    "zh-CN": "内存列表"
+  },
+  "Memory Protection": {
+    "zh-CN": "内存保护"
+  },
+  "Memory lists": {
+    "zh-CN": "内存列表"
+  },
+  "Memory pages combined: ": {
+    "zh-CN": "已合并内存页: "
+  },
+  "Metadata disk reads": {
+    "zh-CN": "元数据磁盘读取"
+  },
+  "Metadata disk writes": {
+    "zh-CN": "元数据磁盘写入"
+  },
+  "Metadata read bytes": {
+    "zh-CN": "元数据读取字节数"
+  },
+  "Metadata reads": {
+    "zh-CN": "元数据读取"
+  },
+  "Metadata write bytes": {
+    "zh-CN": "元数据写入字节数"
+  },
+  "Metadata writes": {
+    "zh-CN": "元数据写入"
+  },
+  "Mft read bytes": {
+    "zh-CN": "MFT 读取字节数"
+  },
+  "Mft write bytes": {
+    "zh-CN": "MFT 写入字节数"
+  },
+  "Minimum working set": {
+    "zh-CN": "最小工作集"
+  },
+  "Modified pagefile": {
+    "zh-CN": "已修改的页面文件"
+  },
+  "Monospace...": {
+    "zh-CN": "等宽字体..."
+  },
+  "Multicast": {
+    "zh-CN": "组播"
+  },
+  "Multicast-Linklocal": {
+    "zh-CN": "链路本地组播"
+  },
+  "Mutant": {
+    "zh-CN": "互斥体"
+  },
+  "NPU Adapter Details": {
+    "zh-CN": "NPU 适配器详细信息"
+  },
+  "NPU Nodes": {
+    "zh-CN": "NPU 节点"
+  },
+  "NT Heap (Lookaside)": {
+    "zh-CN": "NT 堆 (Lookaside)"
+  },
+  "NTFS Reparse Points": {
+    "zh-CN": "NTFS 重解析点"
+  },
+  "Named Pipes": {
+    "zh-CN": "命名管道"
+  },
+  "Namespace": {
+    "zh-CN": "命名空间"
+  },
+  "Native image path": {
+    "zh-CN": "本机映像路径"
+  },
+  "Loading directories from image...": {
+    "zh-CN": "正在从映像加载目录..."
+  },
+  "Loading dynamic relocations from image...": {
+    "zh-CN": "正在从映像加载动态重定位..."
+  },
+  "Loading exports from image...": {
+    "zh-CN": "正在从映像加载导出项..."
+  },
+  "Loading imports from image...": {
+    "zh-CN": "正在从映像加载导入项..."
+  },
+  "Loading resources from image...": {
+    "zh-CN": "正在从映像加载资源..."
+  },
+  "Loading sections from image...": {
+    "zh-CN": "正在从映像加载节..."
+  },
+  "Loading strings from image...": {
+    "zh-CN": "正在从映像加载字符串..."
+  },
+  "Log all events to this file (leave blank to disable this feature):": {
+    "zh-CN": "将所有事件记录到此文件 (留空可禁用此功能):"
+  },
+  "Memory (Node: ": {
+    "zh-CN": "内存 (节点: "
+  },
+  "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu": {
+    "zh-CN": "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu"
+  },
+  "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s": {
+    "zh-CN": "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s"
+  },
+  "MinorFunction: 0x": {
+    "zh-CN": "MinorFunction: 0x"
+  },
+  "Network Stack": {
+    "zh-CN": "网络堆栈"
+  },
+  "New credentials": {
+    "zh-CN": "新凭据"
+  },
+  "No-Execute-Up": {
+    "zh-CN": "禁止向上执行"
+  },
+  "No-Read-Up": {
+    "zh-CN": "禁止向上读取"
+  },
+  "No-Write-Up": {
+    "zh-CN": "禁止向上写入"
+  },
+  "Nodes": {
+    "zh-CN": "节点"
+  },
+  "Non-paged allocations (delta)": {
+    "zh-CN": "非分页池分配次数增量"
+  },
+  "Non-paged allocations (total)": {
+    "zh-CN": "非分页池分配次数总量"
+  },
+  "Non-paged bytes (delta)": {
+    "zh-CN": "非分页池字节数增量"
+  },
+  "Non-paged bytes (total)": {
+    "zh-CN": "非分页池字节数总量"
+  },
+  "Non-paged current (delta)": {
+    "zh-CN": "非分页池当前值增量"
+  },
+  "Non-paged current (total)": {
+    "zh-CN": "非分页池当前值总量"
+  },
+  "Non-paged frees (delta)": {
+    "zh-CN": "非分页池释放次数增量"
+  },
+  "Non-paged frees (total)": {
+    "zh-CN": "非分页池释放次数总量"
+  },
+  "Nonpaged size": {
+    "zh-CN": "非分页大小"
+  },
+  "Ntdll handles": {
+    "zh-CN": "Ntdll 句柄"
+  },
+  "Objects": {
+    "zh-CN": "对象"
+  },
+  "Offset": {
+    "zh-CN": "偏移"
+  },
+  "Offset: ": {
+    "zh-CN": "偏移: "
+  },
+  "Only kernel thread stacks": {
+    "zh-CN": "仅内核线程堆栈"
+  },
+  "Open &containing folder": {
+    "zh-CN": "打开所在文件夹(&c)"
+  },
+  "Open &key": {
+    "zh-CN": "打开注册表键(&k)"
+  },
+  "Open &source link": {
+    "zh-CN": "打开源链接(&s)"
+  },
+  "Open key": {
+    "zh-CN": "打开注册表键"
+  },
+  "Open native file location": {
+    "zh-CN": "打开本机文件位置"
+  },
+  "OpenResult: ": {
+    "zh-CN": "OpenResult: "
+  },
+  "Ordinal/Hint": {
+    "zh-CN": "序号/提示"
+  },
+  "Other bytes": {
+    "zh-CN": "其他字节数"
+  },
+  "Other bytes delta": {
+    "zh-CN": "其他字节增量"
+  },
+  "Other bytes:": {
+    "zh-CN": "其他字节数:"
+  },
+  "Outbound quota": {
+    "zh-CN": "出站配额"
+  },
+  "Overlay": {
+    "zh-CN": "覆盖数据"
+  },
+  "Overwritten": {
+    "zh-CN": "已覆盖"
+  },
+  "Owner": {
+    "zh-CN": "所有者"
+  },
+  "Owner:": {
+    "zh-CN": "所有者:"
+  },
+  "PCR bank:": {
+    "zh-CN": "PCR 存储组:"
+  },
+  "PCR state": {
+    "zh-CN": "PCR 状态"
+  },
+  "PE Viewer": {
+    "zh-CN": "PE 查看器"
+  },
+  "PE viewer:": {
+    "zh-CN": "PE 查看器:"
+  },
+  "Package": {
+    "zh-CN": "程序包"
+  },
+  "Package:": {
+    "zh-CN": "程序包:"
+  },
+  "Package: ": {
+    "zh-CN": "程序包: "
+  },
+  "Page faults delta": {
+    "zh-CN": "缺页错误增量"
+  },
+  "Page reads delta": {
+    "zh-CN": "页面读取增量"
+  },
+  "Paged allocations (delta)": {
+    "zh-CN": "分页池分配次数增量"
+  },
+  "Paged allocations (total)": {
+    "zh-CN": "分页池分配次数总量"
+  },
+  "Paged bytes (delta)": {
+    "zh-CN": "分页池字节数增量"
+  },
+  "Paged bytes (total)": {
+    "zh-CN": "分页池字节数总量"
+  },
+  "Paged current (delta)": {
+    "zh-CN": "分页池当前值增量"
+  },
+  "Paged current (total)": {
+    "zh-CN": "分页池当前值总量"
+  },
+  "Paged frees (delta)": {
+    "zh-CN": "分页池释放次数增量"
+  },
+  "Paged frees (total)": {
+    "zh-CN": "分页池释放次数总量"
+  },
+  "Paged size": {
+    "zh-CN": "分页大小"
+  },
+  "Pagefile writes delta": {
+    "zh-CN": "页面文件写入增量"
+  },
+  "Paging": {
+    "zh-CN": "分页"
+  },
+  "Parent": {
+    "zh-CN": "父对象"
+  },
+  "Parent PID": {
+    "zh-CN": "父进程 PID"
+  },
+  "Parent base address": {
+    "zh-CN": "父对象基址"
+  },
+  "Parent console PID": {
+    "zh-CN": "父控制台 PID"
+  },
+  "Parent console:": {
+    "zh-CN": "父控制台:"
+  },
+  "Parent:": {
+    "zh-CN": "父对象:"
+  },
+  "Password last set": {
+    "zh-CN": "上次设置密码时间"
+  },
+  "Paste": {
+    "zh-CN": "粘贴"
+  },
+  "Path": {
+    "zh-CN": "路径"
+  },
+  "Peak": {
+    "zh-CN": "峰值"
+  },
+  "Peak non-paged pool": {
+    "zh-CN": "非分页池峰值"
+  },
+  "Peak paged pool": {
+    "zh-CN": "分页池峰值"
+  },
+  "Peak private bytes": {
+    "zh-CN": "私有字节峰值"
+  },
+  "Peak virtual size": {
+    "zh-CN": "虚拟大小峰值"
+  },
+  "Peak working set": {
+    "zh-CN": "工作集峰值"
+  },
+  "Pending IRP": {
+    "zh-CN": "待处理 IRP"
+  },
+  "Pending...": {
+    "zh-CN": "待处理..."
+  },
+  "Per-monitor V2": {
+    "zh-CN": "每显示器 V2"
+  },
+  "Per-monitor aware": {
+    "zh-CN": "每显示器 DPI 感知"
+  },
+  "Performance": {
+    "zh-CN": "性能"
+  },
+  "Persist tray icon layout": {
+    "zh-CN": "保存托盘图标布局"
+  },
+  "Pids": {
+    "zh-CN": "PID"
+  },
+  "Pinging X with X bytes of data:": {
+    "zh-CN": "正在 Ping X，使用 X 字节数据:"
+  },
+  "Pings lost: 0 (0%)": {
+    "zh-CN": "丢失的 Ping: 0 (0%)"
+  },
+  "Policy": {
+    "zh-CN": "策略"
+  },
+  "Pool Table": {
+    "zh-CN": "内存池表"
+  },
+  "Power Policies": {
+    "zh-CN": "电源策略"
+  },
+  "Power throttling": {
+    "zh-CN": "电源节流"
+  },
+  "Present duration": {
+    "zh-CN": "呈现持续时间"
+  },
+  "Present interval": {
+    "zh-CN": "呈现间隔"
+  },
+  "Preshutdown timeout:": {
+    "zh-CN": "预关机超时:"
+  },
+  "Preview": {
+    "zh-CN": "预览"
+  },
+  "Principal": {
+    "zh-CN": "安全主体"
+  },
+  "Priority (symbolic)": {
+    "zh-CN": "优先级 (符号)"
+  },
+  "Private": {
+    "zh-CN": "私有"
+  },
+  "Private WS": {
+    "zh-CN": "私有工作集"
+  },
+  "Private bytes delta": {
+    "zh-CN": "私有字节增量"
+  },
+  "Process Create": {
+    "zh-CN": "创建进程"
+  },
+  "Process Exit": {
+    "zh-CN": "进程退出"
+  },
+  "Process Record": {
+    "zh-CN": "进程记录"
+  },
+  "Process activation context data": {
+    "zh-CN": "进程激活上下文数据"
+  },
+  "Process handles": {
+    "zh-CN": "进程句柄"
+  },
+  "Processes in job:": {
+    "zh-CN": "作业中的进程:"
+  },
+  "Processing kernel minidump": {
+    "zh-CN": "正在处理内核小型转储"
+  },
+  "Processing live kernel dump...": {
+    "zh-CN": "正在处理实时内核转储..."
+  },
+  "Processing stack frames...": {
+    "zh-CN": "正在处理堆栈帧..."
+  },
+  "ProdID": {
+    "zh-CN": "ProdID"
+  },
+  "Program:": {
+    "zh-CN": "程序:"
+  },
+  "Property": {
+    "zh-CN": "属性"
+  },
+  "Property Editor": {
+    "zh-CN": "属性编辑器"
+  },
+  "Property Storage": {
+    "zh-CN": "属性存储"
+  },
+  "PublicKeyToken:": {
+    "zh-CN": "PublicKeyToken:"
+  },
+  "Queue delta": {
+    "zh-CN": "队列增量"
+  },
+  "Read": {
+    "zh-CN": "读取"
+  },
+  "Read bytes": {
+    "zh-CN": "读取字节数"
+  },
+  "Read bytes delta": {
+    "zh-CN": "读取字节增量"
+  },
+  "Read bytes:": {
+    "zh-CN": "读取字节数:"
+  },
+  "Read rate": {
+    "zh-CN": "读取速率"
+  },
+  "Read rate average": {
+    "zh-CN": "平均读取速率"
+  },
+  "Read/Write": {
+    "zh-CN": "读写"
+  },
+  "Read:": {
+    "zh-CN": "读取:"
+  },
+  "Reads delta": {
+    "zh-CN": "读取次数增量"
+  },
+  "Receive bytes": {
+    "zh-CN": "接收字节数"
+  },
+  "Receive bytes delta": {
+    "zh-CN": "接收字节增量"
+  },
+  "Receive bytes:": {
+    "zh-CN": "接收字节数:"
+  },
+  "Receives delta": {
+    "zh-CN": "接收次数增量"
+  },
+  "Recursion count": {
+    "zh-CN": "递归次数"
+  },
+  "Reduce working &set": {
+    "zh-CN": "减少工作集(&s)"
+  },
+  "Refresh a&utomatically\bF6": {
+    "zh-CN": "自动刷新(&u)\bF6"
+  },
+  "Refresh i&nterval": {
+    "zh-CN": "刷新间隔(&n)"
+  },
+  "Regex (case-insensitive)...": {
+    "zh-CN": "正则表达式 (不区分大小写)..."
+  },
+  "Regex...": {
+    "zh-CN": "正则表达式..."
+  },
+  "Region base": {
+    "zh-CN": "区域基址"
+  },
+  "Register": {
+    "zh-CN": "寄存器"
+  },
+  "Register %u": {
+    "zh-CN": "寄存器 %u"
+  },
+  "Registry": {
+    "zh-CN": "注册表"
+  },
+  "Registry handles": {
+    "zh-CN": "注册表句柄"
+  },
+  "Relocations": {
+    "zh-CN": "重定位"
+  },
+  "Remote clients": {
+    "zh-CN": "远程客户端"
+  },
+  "Remote hostname": {
+    "zh-CN": "远程主机名"
+  },
+  "Remote port": {
+    "zh-CN": "远程端口"
+  },
+  "Remote port service": {
+    "zh-CN": "远程端口服务"
+  },
+  "No answer in %u seconds keeps asking each time.": {
+    "zh-CN": "若 %u 秒内未作答，将继续在每次请求时询问。"
+  },
+  "Private RAM is the private working set: RAM-resident memory that is not shared. It differs from Private Bytes, which measures private committed memory whether or not it is currently in RAM. Group rows show the total for the grouped processes.": {
+    "zh-CN": "私有 RAM 是私有工作集，即驻留在 RAM 中且不共享的内存。它不同于私有字节数：后者衡量私有提交内存，无论该内存当前是否位于 RAM 中。分组行显示组内进程的总量。"
+  },
+  "RAM (WS) is the working set: memory currently resident in RAM, including private and shared pages. It differs from Private Bytes (private commit). Shared pages can appear in multiple processes, so process and group totals overlap and do not represent unique system RAM use. Group rows show the same total whether expanded or collapsed.": {
+    "zh-CN": "RAM (WS) 是工作集：当前驻留在 RAM 中的内存，包括私有页和共享页。它不同于私有字节数 (私有提交量)。共享页可能出现在多个进程中，因此进程和分组的总量存在重叠，不能代表系统中不重复的 RAM 使用量。分组行无论展开还是折叠，显示的总量都相同。"
+  },
+  "&Reset": {
+    "zh-CN": "重置(&R)"
+  },
+  "Re&set": {
+    "zh-CN": "重置(&s)"
+  },
+  "Removing previous shortcuts...": {
+    "zh-CN": "正在删除旧的快捷方式..."
+  },
+  "Rename": {
+    "zh-CN": "重命名"
+  },
+  "Reparse tag": {
+    "zh-CN": "重解析标记"
+  },
+  "Required State Failure": {
+    "zh-CN": "所需状态检查失败"
+  },
+  "Reserved Memory": {
+    "zh-CN": "保留内存"
+  },
+  "Reset": {
+    "zh-CN": "重置"
+  },
+  "Reset all to defaults": {
+    "zh-CN": "全部重置为默认值"
+  },
+  "Reset persistent layout": {
+    "zh-CN": "重置已保存的布局"
+  },
+  "Reset to defaults": {
+    "zh-CN": "重置为默认值"
+  },
+  "Resolve DNS over HTTPS (DoH)": {
+    "zh-CN": "使用 HTTPS 解析 DNS (DoH)"
+  },
+  "Resolve ghost windows to hung windows": {
+    "zh-CN": "将幽灵窗口解析为无响应窗口"
+  },
+  "Resolving symbols...": {
+    "zh-CN": "正在解析符号..."
+  },
+  "Restore default...": {
+    "zh-CN": "恢复默认值..."
+  },
+  "Revoke grants": {
+    "zh-CN": "撤销授权"
+  },
+  "Run as &package...\bCtrl+Shift+P": {
+    "zh-CN": "以程序包身份运行...(&p)\bCtrl+Shift+P"
+  },
+  "Run program": {
+    "zh-CN": "运行程序"
+  },
+  "Running": {
+    "zh-CN": "正在运行"
+  },
+  "Runtime Debug": {
+    "zh-CN": "运行时调试"
+  },
+  "S&hadow stack...": {
+    "zh-CN": "影子堆栈...(&h)"
+  },
+  "SEH Handler": {
+    "zh-CN": "SEH 处理程序"
+  },
+  "Sa&ve column set...": {
+    "zh-CN": "保存列集...(&v)"
+  },
+  "Save resource...": {
+    "zh-CN": "保存资源..."
+  },
+  "Scan memory": {
+    "zh-CN": "扫描内存"
+  },
+  "Scanning disabled": {
+    "zh-CN": "扫描已禁用"
+  },
+  "Scroll Down": {
+    "zh-CN": "向下滚动"
+  },
+  "Scroll Here": {
+    "zh-CN": "滚动到此处"
+  },
+  "Scroll Right": {
+    "zh-CN": "向右滚动"
+  },
+  "Scroll Up": {
+    "zh-CN": "向上滚动"
+  },
+  "Search Assemblies (Ctrl+K)": {
+    "zh-CN": "搜索程序集 (Ctrl+K)"
+  },
+  "Search Pool Tags (Ctrl+K)": {
+    "zh-CN": "搜索内存池标记 (Ctrl+K)"
+  },
+  "Search Processes (Ctrl+K)": {
+    "zh-CN": "搜索进程 (Ctrl+K)"
+  },
+  "Search Windows (Ctrl+K)": {
+    "zh-CN": "搜索窗口 (Ctrl+K)"
+  },
+  "Search disabled": {
+    "zh-CN": "搜索已禁用"
+  },
+  "Search driver update": {
+    "zh-CN": "搜索驱动程序更新"
+  },
+  "Searching memory strings...": {
+    "zh-CN": "正在搜索内存字符串..."
+  },
+  "Section": {
+    "zh-CN": "节"
+  },
+  "Sections": {
+    "zh-CN": "节"
+  },
+  "Sections:": {
+    "zh-CN": "节:"
+  },
+  "Secure Boot Certificates": {
+    "zh-CN": "安全启动证书"
+  },
+  "Segment Heap": {
+    "zh-CN": "段堆"
+  },
+  "Segment Heap (LFH)": {
+    "zh-CN": "段堆 (LFH)"
+  },
+  "Segment Heap (Lookaside)": {
+    "zh-CN": "段堆 (Lookaside)"
+  },
+  "Select Close to exit setup.": {
+    "zh-CN": "选择“关闭”退出安装程序。"
+  },
+  "Select Close to exit.": {
+    "zh-CN": "选择“关闭”退出。"
+  },
+  "Select a Process": {
+    "zh-CN": "选择进程"
+  },
+  "Selected private bytes: ": {
+    "zh-CN": "所选私有字节数: "
+  },
+  "Semaphore": {
+    "zh-CN": "信号量"
+  },
+  "Send bytes": {
+    "zh-CN": "发送字节数"
+  },
+  "Send bytes delta": {
+    "zh-CN": "发送字节增量"
+  },
+  "Send bytes:": {
+    "zh-CN": "发送字节数:"
+  },
+  "Sends delta": {
+    "zh-CN": "发送次数增量"
+  },
+  "Session": {
+    "zh-CN": "会话"
+  },
+  "Session ID": {
+    "zh-CN": "会话 ID"
+  },
+  "Session ID:": {
+    "zh-CN": "会话 ID:"
+  },
+  "Session Properties": {
+    "zh-CN": "会话属性"
+  },
+  "Session grants": {
+    "zh-CN": "会话授权"
+  },
+  "Session:": {
+    "zh-CN": "会话:"
+  },
+  "Setting Editor": {
+    "zh-CN": "设置编辑器"
+  },
+  "Shadow Stack": {
+    "zh-CN": "影子堆栈"
+  },
+  "Shadow stack": {
+    "zh-CN": "影子堆栈"
+  },
+  "Shadow stack...": {
+    "zh-CN": "影子堆栈..."
+  },
+  "Setup Failed": {
+    "zh-CN": "安装失败"
+  },
+  "Setup Options": {
+    "zh-CN": "安装选项"
+  },
+  "Severity": {
+    "zh-CN": "严重性"
+  },
+  "Shadow stack (thread %lu)": {
+    "zh-CN": "影子堆栈 (线程 %lu)"
+  },
+  "Shareable WS": {
+    "zh-CN": "可共享工作集"
+  },
+  "Shared WS": {
+    "zh-CN": "共享工作集"
+  },
+  "Shared commit": {
+    "zh-CN": "共享提交量"
+  },
+  "Shared memory": {
+    "zh-CN": "共享内存"
+  },
+  "Shared memory:": {
+    "zh-CN": "共享内存:"
+  },
+  "Shared state directory:": {
+    "zh-CN": "共享状态目录:"
+  },
+  "Shared state key:": {
+    "zh-CN": "共享状态键:"
+  },
+  "Shortcut Options": {
+    "zh-CN": "快捷方式选项"
+  },
+  "Show all-valid (no CFG) ranges": {
+    "zh-CN": "显示全部有效 (无 CFG) 的范围"
+  },
+  "Shu&t down": {
+    "zh-CN": "关机(&t)"
+  },
+  "Shu&t down (Critical)": {
+    "zh-CN": "关机 (关键)(&t)"
+  },
+  "Shu&t down (Native)": {
+    "zh-CN": "关机 (原生)(&t)"
+  },
+  "Silo": {
+    "zh-CN": "Silo"
+  },
+  "Silo Terminate": {
+    "zh-CN": "终止 Silo"
+  },
+  "Size all columns to fit": {
+    "zh-CN": "自动调整所有列宽"
+  },
+  "Size column to fit": {
+    "zh-CN": "自动调整列宽"
+  },
+  "Sizes in bytes": {
+    "zh-CN": "大小 (字节)"
+  },
+  "Skip .text section": {
+    "zh-CN": "跳过 .text 节"
+  },
+  "Skip high entropy sections": {
+    "zh-CN": "跳过高熵节"
+  },
+  "Skip strings with numbers": {
+    "zh-CN": "跳过含数字的字符串"
+  },
+  "Skip strings with symbols": {
+    "zh-CN": "跳过含符号的字符串"
+  },
+  "Socket": {
+    "zh-CN": "插槽"
+  },
+  "Sockets": {
+    "zh-CN": "插槽数"
+  },
+  "Sort &child processes": {
+    "zh-CN": "排序子进程(&c)"
+  },
+  "Sort &root processes": {
+    "zh-CN": "排序根进程(&r)"
+  },
+  "Stack address": {
+    "zh-CN": "堆栈地址"
+  },
+  "Stack usage": {
+    "zh-CN": "堆栈用量"
+  },
+  "Stack valid": {
+    "zh-CN": "堆栈有效"
+  },
+  "Standby": {
+    "zh-CN": "待机"
+  },
+  "Start address": {
+    "zh-CN": "起始地址"
+  },
+  "Start address (Native)": {
+    "zh-CN": "起始地址 (本机)"
+  },
+  "Start address (symbolic)": {
+    "zh-CN": "起始地址 (符号)"
+  },
+  "Start program when setup exits": {
+    "zh-CN": "安装程序退出时启动应用程序"
+  },
+  "Start t&ype": {
+    "zh-CN": "启动类型(&y)"
+  },
+  "Start type": {
+    "zh-CN": "启动类型"
+  },
+  "Start type:": {
+    "zh-CN": "启动类型:"
+  },
+  "Startup delay (seconds):": {
+    "zh-CN": "启动延迟 (秒):"
+  },
+  "State": {
+    "zh-CN": "状态"
+  },
+  "String Search": {
+    "zh-CN": "字符串搜索"
+  },
+  "String/Ordinal": {
+    "zh-CN": "字符串/序号"
+  },
+  "Strings": {
+    "zh-CN": "字符串"
+  },
+  "Strings...": {
+    "zh-CN": "字符串..."
+  },
+  "Subprocesses": {
+    "zh-CN": "子进程"
+  },
+  "Superseded": {
+    "zh-CN": "已取代"
+  },
+  "Symbol": {
+    "zh-CN": "符号"
+  },
+  "Symbol path:": {
+    "zh-CN": "符号路径:"
+  },
+  "Symbols": {
+    "zh-CN": "符号"
+  },
+  "System Informer Setup": {
+    "zh-CN": "System Informer 安装程序"
+  },
+  "System Informer Setup Wizard failed": {
+    "zh-CN": "System Informer 安装向导失败"
+  },
+  "System Informer has been uninstalled.": {
+    "zh-CN": "System Informer 已卸载。"
+  },
+  "System calls delta": {
+    "zh-CN": "系统调用增量"
+  },
+  "System file cache emptied: ": {
+    "zh-CN": "已清空系统文件缓存: "
+  },
+  "shut down": {
+    "zh-CN": "关机"
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nFirst target: %s\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "zh-CN": "System Informer: 是否允许已连接的代理%s，直到本次会话结束？\n\n首个目标: %s\n\n请求者: %s\n\n仅当这是您有意执行的操作时才确认。"
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "zh-CN": "System Informer: 是否允许已连接的代理%s，直到本次会话结束？\n\n请求者: %s\n\n仅当这是您有意执行的操作时才确认。"
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\n%s\n\nRequested by: %s\n\nThis request was made by an AI agent through System Informer. Confirm only if you intended it.": {
+    "zh-CN": "System Informer: 是否允许已连接的代理%s%s%s?\n\n%s\n\n请求者: %s\n\n此请求由 AI 代理通过 System Informer 发出。 仅当这是您有意执行的操作时才确认。"
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\nRequested by: %s\n\nThis sends the request off this machine to a service on the internet. Confirm only if you intended it.": {
+    "zh-CN": "System Informer: 是否允许已连接的代理%s%s%s?\n\n请求者: %s\n\n这会将请求从本机发送到互联网上的服务。 仅当这是您有意执行的操作时才确认。"
+  },
+  "Topology": {
+    "zh-CN": "拓扑"
+  },
+  "Total Memory": {
+    "zh-CN": "内存总量"
+  },
+  "Total bytes": {
+    "zh-CN": "总字节数"
+  },
+  "Total clusters": {
+    "zh-CN": "总簇数"
+  },
+  "Total free": {
+    "zh-CN": "可用总量"
+  },
+  "Total handles found:": {
+    "zh-CN": "找到的句柄总数:"
+  },
+  "Total rate": {
+    "zh-CN": "总速率"
+  },
+  "Total rate average": {
+    "zh-CN": "平均总速率"
+  },
+  "Total sectors": {
+    "zh-CN": "总扇区数"
+  },
+  "Transparent tray icons": {
+    "zh-CN": "透明托盘图标"
+  },
+  "Tray Icon": {
+    "zh-CN": "托盘图标"
+  },
+  "Trigger": {
+    "zh-CN": "触发器"
+  },
+  "Triggers": {
+    "zh-CN": "触发器"
+  },
+  "UIAccess:": {
+    "zh-CN": "UIAccess:"
+  },
+  "Unable to capture the thread shadow stack.": {
+    "zh-CN": "无法捕获线程影子堆栈。"
+  },
+  "Unable to change service trigger information.": {
+    "zh-CN": "无法更改服务触发器信息。"
+  },
+  "Unable to commit detours transaction.": {
+    "zh-CN": "无法提交 Detours 事务。"
+  },
+  "Unable to create the minidump": {
+    "zh-CN": "无法创建小型转储"
+  },
+  "Unable to create the minidump.": {
+    "zh-CN": "无法创建小型转储。"
+  },
+  "Unable to create the search thread": {
+    "zh-CN": "无法创建搜索线程"
+  },
+  "Unable to disconnect the session": {
+    "zh-CN": "无法断开会话连接"
+  },
+  "Unable to duplicate the token.": {
+    "zh-CN": "无法复制令牌。"
+  },
+  "Unable to enumerate process handles": {
+    "zh-CN": "无法枚举进程句柄"
+  },
+  "Unable to enumerate the CFG bitmap.": {
+    "zh-CN": "无法枚举 CFG 位图。"
+  },
+  "Unable to hibernate the computer.": {
+    "zh-CN": "无法使计算机休眠。"
+  },
+  "Unable to load the archive file": {
+    "zh-CN": "无法加载压缩文件"
+  },
+  "Unable to load the file.": {
+    "zh-CN": "无法加载文件。"
+  },
+  "Unable to load the pdb file": {
+    "zh-CN": "无法加载 PDB 文件"
+  },
+  "Unable to load the settings file.": {
+    "zh-CN": "无法加载设置文件。"
+  },
+  "Unable to load the stack.": {
+    "zh-CN": "无法加载堆栈。"
+  },
+  "Unable to locate routines.": {
+    "zh-CN": "无法找到例程。"
+  },
+  "Unable to log off the computer.": {
+    "zh-CN": "无法注销计算机。"
+  },
+  "Unable to logoff the session": {
+    "zh-CN": "无法注销会话"
+  },
+  "Unable to open the event": {
+    "zh-CN": "无法打开事件"
+  },
+  "Unable to open the semaphore": {
+    "zh-CN": "无法打开信号量"
+  },
+  "Unable to open the thread": {
+    "zh-CN": "无法打开线程"
+  },
+  "Unable to open the thread.": {
+    "zh-CN": "无法打开线程。"
+  },
+  "Unable to open the timer": {
+    "zh-CN": "无法打开计时器"
+  },
+  "Unable to open the token": {
+    "zh-CN": "无法打开令牌"
+  },
+  "Unable to open the token.": {
+    "zh-CN": "无法打开令牌。"
+  },
+  "Unable to query pagefile information.": {
+    "zh-CN": "无法查询页面文件信息。"
+  },
+  "Unable to query process affinity.": {
+    "zh-CN": "无法查询进程 CPU 关联性。"
+  },
+  "Unable to query the current affinity.": {
+    "zh-CN": "无法查询当前 CPU 关联性。"
+  },
+  "Unable to read memory": {
+    "zh-CN": "无法读取内存"
+  },
+  "Unable to read the mapped image.": {
+    "zh-CN": "无法读取映射映像。"
+  },
+  "Unable to refresh the stack.": {
+    "zh-CN": "无法刷新堆栈。"
+  },
+  "Unable to remove the reparse point.": {
+    "zh-CN": "无法移除重解析点。"
+  },
+  "Unable to save resource.": {
+    "zh-CN": "无法保存资源。"
+  },
+  "Unable to save the live kernel dump.": {
+    "zh-CN": "无法保存实时内核转储。"
+  },
+  "Unable to shutdown WSL instances.": {
+    "zh-CN": "无法关闭 WSL 实例。"
+  },
+  "Unable to terminate the job": {
+    "zh-CN": "无法终止作业"
+  },
+  "Unable to terminate the task.": {
+    "zh-CN": "无法终止任务。"
+  },
+  "Unable to unload the module": {
+    "zh-CN": "无法卸载模块"
+  },
+  "Unable to write memory": {
+    "zh-CN": "无法写入内存"
+  },
+  "Undo": {
+    "zh-CN": "撤销"
+  },
+  "Unicast": {
+    "zh-CN": "单播"
+  },
+  "Uninstall complete.": {
+    "zh-CN": "卸载完成。"
+  },
+  "Uninstall failed with an error.": {
+    "zh-CN": "卸载失败，发生错误。"
+  },
+  "Uninstall failed.": {
+    "zh-CN": "卸载失败。"
+  },
+  "Uninstalling": {
+    "zh-CN": "正在卸载"
+  },
+  "Uninstalling System Informer...": {
+    "zh-CN": "正在卸载 System Informer..."
+  },
+  "Unloaded Modules": {
+    "zh-CN": "已卸载模块"
+  },
+  "Unsigned": {
+    "zh-CN": "未签名"
+  },
+  "Untrusted": {
+    "zh-CN": "不受信任"
+  },
+  "Unwind": {
+    "zh-CN": "展开"
+  },
+  "Update and shut down": {
+    "zh-CN": "更新并关机"
+  },
+  "Uptime": {
+    "zh-CN": "运行时间"
+  },
+  "User time (period)": {
+    "zh-CN": "用户时间 (周期)"
+  },
+  "Verified signer": {
+    "zh-CN": "已验证的签名者"
+  },
+  "Thread Context": {
+    "zh-CN": "线程上下文"
+  },
+  "Thread Exit": {
+    "zh-CN": "线程退出"
+  },
+  "Thread Stack": {
+    "zh-CN": "线程堆栈"
+  },
+  "Thread Stack Scan": {
+    "zh-CN": "线程堆栈扫描"
+  },
+  "Thread local storage": {
+    "zh-CN": "线程本地存储"
+  },
+  "Thumbprint": {
+    "zh-CN": "指纹"
+  },
+  "Thumbprint (SHA1)": {
+    "zh-CN": "指纹 (SHA1)"
+  },
+  "Time Stamp": {
+    "zh-CN": "时间戳"
+  },
+  "Time stamp": {
+    "zh-CN": "时间戳"
+  },
+  "Timeout": {
+    "zh-CN": "超时"
+  },
+  "Timeout (s):": {
+    "zh-CN": "超时 (s):"
+  },
+  "Timer": {
+    "zh-CN": "计时器"
+  },
+  "Timestamp": {
+    "zh-CN": "时间戳"
+  },
+  "Toggle elevation": {
+    "zh-CN": "切换权限提升状态"
+  },
+  "Volume": {
+    "zh-CN": "卷"
+  },
+  "Volume creation time": {
+    "zh-CN": "卷创建时间"
+  },
+  "Volume file system": {
+    "zh-CN": "卷文件系统"
+  },
+  "Volume partition identifier(s)": {
+    "zh-CN": "卷分区标识符"
+  },
+  "Volume serial number": {
+    "zh-CN": "卷序列号"
+  },
+  "Volume trim bytes": {
+    "zh-CN": "卷 TRIM 字节数"
+  },
+  "Volume trim count": {
+    "zh-CN": "卷 TRIM 次数"
+  },
+  "Volume trim skipped bytes": {
+    "zh-CN": "卷 TRIM 跳过字节数"
+  },
+  "Volume trim skipped count": {
+    "zh-CN": "卷 TRIM 跳过次数"
+  },
+  "Volume trim time": {
+    "zh-CN": "卷 TRIM 时间"
+  },
+  "Volume unique identifier": {
+    "zh-CN": "卷唯一标识符"
+  },
+  "Volume version": {
+    "zh-CN": "卷版本"
+  },
+  "Volume(s)": {
+    "zh-CN": "卷"
+  },
+  "WMI Root Namespace": {
+    "zh-CN": "WMI 根命名空间"
+  },
+  "WS Watch": {
+    "zh-CN": "工作集监视"
+  },
+  "WS watch is enabled.": {
+    "zh-CN": "工作集监视已启用。"
+  },
+  "Wait Chain Traversal": {
+    "zh-CN": "等待链遍历"
+  },
+  "Waiting exclusive count": {
+    "zh-CN": "独占等待数"
+  },
+  "Waiting shared count": {
+    "zh-CN": "共享等待数"
+  },
+  "Welcome to the System Informer Setup Wizard": {
+    "zh-CN": "欢迎使用 System Informer 安装向导"
+  },
+  "Welcome to the System Informer Uninstall Wizard": {
+    "zh-CN": "欢迎使用 System Informer 卸载向导"
+  },
+  "Windows Defender Offline Scan": {
+    "zh-CN": "Windows Defender 脱机扫描"
+  },
+  "With AVX state context registers": {
+    "zh-CN": "包含 AVX 状态上下文寄存器"
+  },
+  "With full auxiliary state": {
+    "zh-CN": "包含完整辅助状态"
+  },
+  "With full memory": {
+    "zh-CN": "包含完整内存"
+  },
+  "With handle data": {
+    "zh-CN": "包含句柄数据"
+  },
+  "With indirectly referenced memory": {
+    "zh-CN": "包含间接引用的内存"
+  },
+  "With private read-write memory": {
+    "zh-CN": "包含私有读写内存"
+  },
+  "With private write-copy memory": {
+    "zh-CN": "包含私有写时复制内存"
+  },
+  "With process and thread data": {
+    "zh-CN": "包含进程和线程数据"
+  },
+  "With thread info": {
+    "zh-CN": "包含线程信息"
+  },
+  "With unloaded modules": {
+    "zh-CN": "包含已卸载模块"
+  },
+  "Without auxiliary state": {
+    "zh-CN": "不包含辅助状态"
+  },
+  "Worker Factory": {
+    "zh-CN": "工作线程工厂"
+  },
+  "Worker thread context: Unknown": {
+    "zh-CN": "工作线程上下文: 未知"
+  },
+  "Worker thread start: Unknown": {
+    "zh-CN": "工作线程起始地址: 未知"
+  },
+  "Write": {
+    "zh-CN": "写入"
+  },
+  "Write bytes": {
+    "zh-CN": "写入字节数"
+  },
+  "Write bytes delta": {
+    "zh-CN": "写入字节增量"
+  },
+  "Write bytes:": {
+    "zh-CN": "写入字节数:"
+  },
+  "Write rate": {
+    "zh-CN": "写入速率"
+  },
+  "Write rate average": {
+    "zh-CN": "平均写入速率"
+  },
+  "Write:": {
+    "zh-CN": "写入:"
+  },
+  "Writes": {
+    "zh-CN": "写入次数"
+  },
+  "Writes delta": {
+    "zh-CN": "写入次数增量"
+  },
+  "XOR key": {
+    "zh-CN": "XOR 密钥"
+  },
+  "critical handle(s)": {
+    "zh-CN": "关键句柄"
+  },
+  "critical process handle(s)": {
+    "zh-CN": "关键进程的句柄"
+  },
+  "critical status on the thread": {
+    "zh-CN": "线程的关键状态"
+  },
+  "milliseconds": {
+    "zh-CN": "毫秒"
+  },
+  "process memory": {
+    "zh-CN": "进程内存"
+  },
+  "the job": {
+    "zh-CN": "作业对象"
+  },
+  "the repase point": {
+    "zh-CN": "重解析点"
+  },
+  "the selected handle": {
+    "zh-CN": "所选句柄"
+  },
+  "the selected handles": {
+    "zh-CN": "所选句柄"
+  },
+  "the window property": {
+    "zh-CN": "窗口属性"
+  },
+  "write": {
+    "zh-CN": "写入"
+  },
+  ".NET Core %lu.%lu.%lu.%lu": {
+    "zh-CN": ".NET Core %lu.%lu.%lu.%lu"
+  },
+  ".NET Framework %lu.%lu.%lu.%lu": {
+    "zh-CN": ".NET Framework %lu.%lu.%lu.%lu"
+  },
+  "Add privilege": {
+    "zh-CN": "添加特权"
+  },
+  "CFG export suppression": {
+    "zh-CN": "CFG 导出抑制"
+  },
+  "CPU history": {
+    "zh-CN": "CPU 使用历史"
+  },
+  "Characteristics": {
+    "zh-CN": "特征"
+  },
+  "Column Set Name": {
+    "zh-CN": "列集名称"
+  },
+  "Connect to session": {
+    "zh-CN": "连接到会话"
+  },
+  "Country": {
+    "zh-CN": "国家/地区"
+  },
+  "Desktop Windows": {
+    "zh-CN": "桌面窗口"
+  },
+  "Display windows for the following desktop:": {
+    "zh-CN": "显示以下桌面的窗口:"
+  },
+  "Edit entry": {
+    "zh-CN": "编辑条目"
+  },
+  "Edit the value:": {
+    "zh-CN": "编辑值:"
+  },
+  "Enter a custom integrity level:": {
+    "zh-CN": "输入自定义完整性级别:"
+  },
+  "Enter a name for this column set:": {
+    "zh-CN": "输入此列集的名称:"
+  },
+  "Enter an address:": {
+    "zh-CN": "输入地址:"
+  },
+  "Enter an offset:": {
+    "zh-CN": "输入偏移:"
+  },
+  "Enter new Window DPI:": {
+    "zh-CN": "输入新的窗口 DPI:"
+  },
+  "Enter the filter pattern:": {
+    "zh-CN": "输入筛选模式:"
+  },
+  "Enter the new value:": {
+    "zh-CN": "输入新值:"
+  },
+  "Forwarded name": {
+    "zh-CN": "转发名称"
+  },
+  "Go to Offset": {
+    "zh-CN": "转到偏移"
+  },
+  "Hint": {
+    "zh-CN": "提示"
+  },
+  "I/O history": {
+    "zh-CN": "I/O 历史"
+  },
+  "Integrity Level": {
+    "zh-CN": "完整性级别"
+  },
+  "New entry": {
+    "zh-CN": "新建条目"
+  },
+  "Ordinal": {
+    "zh-CN": "序号"
+  },
+  "Ordinal name": {
+    "zh-CN": "序号名称"
+  },
+  "Ping the Hostname or IP Address": {
+    "zh-CN": "Ping 主机名或 IP 地址"
+  },
+  "Private bytes history": {
+    "zh-CN": "私有字节历史"
+  },
+  "RAW (end)": {
+    "zh-CN": "RAW (结束)"
+  },
+  "RAW (size)": {
+    "zh-CN": "RAW (大小)"
+  },
+  "RAW (start)": {
+    "zh-CN": "RAW (起始)"
+  },
+  "RVA (size)": {
+    "zh-CN": "RVA (大小)"
+  },
+  "Read/Write Address": {
+    "zh-CN": "读写地址"
+  },
+  "Select a privilege to add:": {
+    "zh-CN": "选择要添加的特权:"
+  },
+  "Slack space": {
+    "zh-CN": "松弛空间"
+  },
+  "String": {
+    "zh-CN": "字符串"
+  },
+  "Symbol name": {
+    "zh-CN": "符号名称"
+  },
+  "System Idle Process": {
+    "zh-CN": "系统空闲进程"
+  },
+  "Timeline": {
+    "zh-CN": "时间线"
+  },
+  "Tracert the Hostname or IP Address": {
+    "zh-CN": "跟踪主机名或 IP 地址的路由"
+  },
+  "Undecorated name": {
+    "zh-CN": "未修饰名称"
+  },
+  "Whois the Hostname or IP Address": {
+    "zh-CN": "查询主机名或 IP 地址的 Whois 信息"
+  },
+  "You can use an IPv4 or IPv6 address as the target or a fully qualified domain name (FQDN) or a website URL as the target.": {
+    "zh-CN": "目标可以是 IPv4 或 IPv6 地址、完全限定域名 (FQDN) 或网站 URL。"
+  },
+  "Thanks to:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Contributors</a> - thank you for your additions!\n    Donors - thank you for your support!\n\nSystem Informer uses the following components:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> by Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> by Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> by Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> by Michael Clark\n    MD5 code by Jouni Malinen\n    SHA1 code by Filip Navara, based on code by Steve Reid\n": {
+    "zh-CN": "感谢:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">贡献者</a> - 感谢您的贡献！\n    捐赠者 - 感谢您的支持！\n\nSystem Informer 使用以下组件:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> 作者: Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> 作者: Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> 作者: Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> 作者: Michael Clark\n    MD5 作者: Jouni Malinen\n    SHA1 代码由 Filip Navara 编写，基于 Steve Reid 的代码\n"
+  },
+  "Possible values:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nModifiers:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n": {
+    "zh-CN": "可用值:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\n修饰符:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n"
+  },
+  "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s": {
+    "zh-CN": "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s"
+  },
+  "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu": {
+    "zh-CN": "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu"
+  },
+  "accept: application/json": {
+    "zh-CN": "accept: application/json"
+  },
+  "Winsider Seminars & Solutions Inc.": {
+    "zh-CN": "Winsider Seminars & Solutions Inc."
+  },
+  "Copyright (c) Winsider Seminars && Solutions, Inc.": {
+    "zh-CN": "版权 (c) Winsider Seminars && Solutions, Inc."
+  },
+  "Enter a full path, for example C:\\Program Files\\SystemInformer.": {
+    "zh-CN": "输入完整路径，例如 C:\\Program Files\\SystemInformer。"
+  },
+  "False": {
+    "zh-CN": "假"
+  },
+  "Hide when minimized": {
+    "zh-CN": "最小化时隐藏"
+  },
+  "No.": {
+    "zh-CN": "序号"
+  },
+  "Release": {
+    "zh-CN": "发行版"
+  },
+  "Resuming a process tree will cause the process and its descendants to be resumed.": {
+    "zh-CN": "恢复进程树将恢复该进程及其所有后代进程。"
+  },
+  "Setup has finished installing System Informer on your computer. The application may be launched by selecting the installed shortcuts.": {
+    "zh-CN": "安装程序已在您的计算机上安装 System Informer。可以通过已创建的快捷方式启动应用程序。"
+  },
+  "Setup is currently in progress. Cancelling now may leave System Informer partially installed or updated.\r\n\r\nAre you sure you want to cancel?": {
+    "zh-CN": "安装正在进行。现在取消可能导致 System Informer 仅完成部分安装或更新。\r\n\r\n确定要取消吗？"
+  },
+  "Terminated due to job limits": {
+    "zh-CN": "因作业限制而终止"
+  },
+  "Terminating a job will terminate all processes assigned to it.": {
+    "zh-CN": "终止作业将终止分配给它的所有进程。"
+  },
+  "The repase point will be permanently deleted.": {
+    "zh-CN": "重解析点将被永久删除。"
+  },
+  "True": {
+    "zh-CN": "真"
+  },
+  "Working set watch allows you to monitor page faults that occur in a process. You must enable WS watch for the process to start the monitoring. Once WS watch is enabled, it cannot be disabled.": {
+    "zh-CN": "工作集监视可监控进程中发生的缺页错误。必须为该进程启用工作集监视才能开始监控。工作集监视一经启用便无法禁用。"
+  },
+  "algorithm %lu, %lu byte signature": {
+    "zh-CN": "算法 %lu, %lu 字节签名"
+  },
+  "algorithm %lu, RSA %lu-bit (exponent %lu bytes, modulus %lu bytes)": {
+    "zh-CN": "算法 %lu, RSA %lu 位 (指数 %lu 字节，模数 %lu 字节)"
+  },
+  "false": {
+    "zh-CN": "假"
+  },
+  "true": {
+    "zh-CN": "真"
+  },
+  "•  SHA-256 hashes of scanned images, for reputation lookup": {
+    "zh-CN": "•  已扫描映像的 SHA-256 哈希，用于信誉查询"
+  },
+  "🪟 WinDbg (Preview)\n%s": {
+    "zh-CN": "🪟 WinDbg (预览版)\n%s"
+  },
+  "%u h %u m %u s ago": {
+    "zh-CN": "%u h %u m %u s 前"
+  },
+  "%u h %u m ago": {
+    "zh-CN": "%u h %u m 前"
+  },
+  "%u h %u s ago": {
+    "zh-CN": "%u h %u s 前"
+  },
+  "%u h ago": {
+    "zh-CN": "%u h 前"
+  },
+  "%u m %u s ago": {
+    "zh-CN": "%u m %u s 前"
+  },
+  "%u m ago": {
+    "zh-CN": "%u m 前"
+  },
+  "%u s ago": {
+    "zh-CN": "%u s 前"
+  },
+  "ProdID SHA-256 (PE Viewer)": {
+    "zh-CN": "ProdID SHA-256 (PE 查看器)"
+  },
+  "ProdID count SHA-256 (PE Viewer)": {
+    "zh-CN": "ProdID 计数 SHA-256 (PE 查看器)"
+  },
+  "ProdID version SHA-256 (PE Viewer)": {
+    "zh-CN": "ProdID 版本 SHA-256 (PE 查看器)"
+  },
+  "ProdID version count SHA-256 (PE Viewer)": {
+    "zh-CN": "ProdID 版本 计数 SHA-256 (PE 查看器)"
+  },
+  "Rich header MD5 (deobfuscated)": {
+    "zh-CN": "Rich 标头 MD5 (已去混淆)"
+  },
+  "Rich header MD5 (obfuscated)": {
+    "zh-CN": "Rich 标头 MD5 (已混淆)"
+  },
+  "Rich header SHA-1 (deobfuscated)": {
+    "zh-CN": "Rich 标头 SHA-1 (已去混淆)"
+  },
+  "Rich header SHA-1 (obfuscated)": {
+    "zh-CN": "Rich 标头 SHA-1 (已混淆)"
+  },
+  "Sorted ProdID SHA-256 (PE Viewer)": {
+    "zh-CN": "已排序 ProdID SHA-256 (PE 查看器)"
+  },
+  "Sorted ProdID count SHA-256 (PE Viewer)": {
+    "zh-CN": "已排序 ProdID 计数 SHA-256 (PE 查看器)"
+  },
+  "Sorted ProdID version SHA-256 (PE Viewer)": {
+    "zh-CN": "已排序 ProdID 版本 SHA-256 (PE 查看器)"
+  },
+  "Sorted ProdID version count SHA-256 (PE Viewer)": {
+    "zh-CN": "已排序 ProdID 版本 计数 SHA-256 (PE 查看器)"
+  },
+  "Combining memory pages...": {
+    "zh-CN": "结合内存页面..."
+  },
+  "Eco mode for this process": {
+    "zh-CN": "此进程的Eco模式"
+  },
+  "Eco mode will lower process priority and improve power efficiency but may cause instability in some processes.": {
+    "zh-CN": "生态模式将降低进程优先,提高电力效率,但在某些进程中可能会导致不稳定。."
+  },
+  "Enable Services submenu for processes": {
+    "zh-CN": "启用进程的服务子菜单"
+  },
+  "Enabling or disabling virtualization for a process may alter its functionality and produce undesirable effects.": {
+    "zh-CN": "允许或阻止一个进程的虚拟化可能会改变其功能,并产生不必要的效果。."
+  },
+  "Executing memory command...": {
+    "zh-CN": "执行内存命令..."
+  },
+  "Executing memory commands...": {
+    "zh-CN": "执行内存命令..."
+  },
+  "Failed to get process start key.": {
+    "zh-CN": "未能找到进程开始密钥."
+  },
+  "Group processes by application (show group totals)": {
+    "zh-CN": "按应用程序进行集体进程(显示集体总数)"
+  },
+  "Highlight alert by thread ID": {
+    "zh-CN": "按线程 ID 突出显示警报"
+  },
+  "Icon processes:": {
+    "zh-CN": "偶像进程:"
+  },
+  "If the process ends, the operating system will shut down immediately.": {
+    "zh-CN": "如果这个进程结束,操作系统将立即关闭。."
+  },
+  "Image base: 0x%I64x\r\nImage length: 0x%I64x\r\nLink-time address: 0x%I64x\r\nDevice path length: %I64u bytes": {
+    "zh-CN": "映像基址: 0x%I64x\r\n图像长度: 0x%I64x\r\n链接时间地址: 0x%I64x\r\n设备路长: %I64u 字节"
+  },
+  "Non-existent process (": {
+    "zh-CN": "不存在的进程 ("
+  },
+  "Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "zh-CN": "注意：设置实时优先级时，用户必须拥有 SeIncreaseBasePriorityPrivilege 特权，或进程必须以管理员身份运行。"
+  },
+  "Processes highlighted red are hidden while those highlighted grey have terminated.": {
+    "zh-CN": "突出红色的进程隐藏,而突出灰色的进程结束了。."
+  },
+  "Processing memory regions": {
+    "zh-CN": "处理内存区域"
+  },
+  "Processing thread ": {
+    "zh-CN": "处理 线程 "
+  },
+  "Removing privileges may reduce the functionality of the process, and is permanent for the lifetime of the process.": {
+    "zh-CN": "删除特权可能会减少进程的功能性,并且持续到进程的寿命。."
+  },
+  "Removing this flag may reduce the functionality of the process provided it is an accessibility application.": {
+    "zh-CN": "删除此旗帜可能会减少进程的功能性,只要它是一个可访问性应用程序."
+  },
+  "Select a process from the list below.": {
+    "zh-CN": "从下面的列表中选择一个进程."
+  },
+  "Select a system debugger to use for this process:": {
+    "zh-CN": "选择一个系统解体器用于此进程:"
+  },
+  "Select the default process page priority.": {
+    "zh-CN": "选择默认进程页面优先."
+  },
+  "Select the default process priority.": {
+    "zh-CN": "选择默认进程优先."
+  },
+  "Select the process activity moderation throttling state.": {
+    "zh-CN": "选择进程活动调节的节流状态。"
+  },
+  "Selected private bytes: N/A": {
+    "zh-CN": "所选私有字节数: N/A"
+  },
+  "Show &details for all processes": {
+    "zh-CN": "显示所有进程的详细信息(&d)"
+  },
+  "Show commit charge instead of physical memory in summary view": {
+    "zh-CN": "在摘要视图中显示提交量而非物理内存"
+  },
+  "Some programs may restrict access or ban your account when editing the environment variable(s) of the process.": {
+    "zh-CN": "某些程序可能会在编辑进程的环境变量(变量)时限制或禁止您的帐户访问。."
+  },
+  "Some programs may restrict access or ban your account when editing the memory of the process.": {
+    "zh-CN": "某些程序可能会在编辑进程内存时限制或禁止您的帐户访问。."
+  },
+  "Some programs may restrict access or ban your account when loading modules into the process.": {
+    "zh-CN": "某些程序可能会限制或禁止您的帐户访问,当您将模块上传到该进程时."
+  },
+  "Suspending a process tree will cause the process and its descendants to be suspended.": {
+    "zh-CN": "暂停一个进程树会导致进程和其后代被暂停."
+  },
+  "System Informer has partnered with Hybrid-Analysis to provide automatic reputation analysis for processes, loaded modules, and services.": {
+    "zh-CN": "System Informer 与合作的 Hybrid-Analysis 为进程、充电模块和服务提供自动声誉分析."
+  },
+  "T&erminated processes": {
+    "zh-CN": "终止的进程(&e)"
+  },
+  "Terminating a Zombie process may cause the system to become unstable or crash.": {
+    "zh-CN": "终止一个僵尸进程可能会导致系统变得不稳定或崩溃."
+  },
+  "Terminating a process tree will cause the process and its descendants to be terminated.": {
+    "zh-CN": "终止一个进程树会导致进程和其后代终止。."
+  },
+  "The IO priority will be applied by Windows even when System Informer isn't currently running. Note: High IO priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "zh-CN": "即使 System Informer 当前未运行，Windows 也会应用IO 优先级。 注意：设置高 I/O 优先级时，用户必须拥有 SeIncreaseBasePriorityPrivilege 特权，或进程必须以管理员身份运行。"
+  },
+  "The process ": {
+    "zh-CN": "这个进程 "
+  },
+  "The process continues to run instead of being suspended or terminated by process lifetime management (PLM).": {
+    "zh-CN": "进程继续运行而不是由进程终身管理暂停或终止 (PLM)."
+  },
+  "The process does not exist.": {
+    "zh-CN": "这个进程不存在."
+  },
+  "The process is in a job, but opening one has no user-mode route: it comes from the System Informer driver, which is not available to this instance (access level: %s).": {
+    "zh-CN": "此进程属于一个作业，但用户模式没有打开该作业的途径：需要通过 System Informer 驱动程序，而当前实例无法使用该驱动程序 (访问级别: %s)。"
+  },
+  "The process priority will be applied by Windows even when System Informer isn't currently running. Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "zh-CN": "即使 System Informer 当前未运行，Windows 也会应用进程优先级。 注意：设置实时优先级时，用户必须拥有 SeIncreaseBasePriorityPrivilege 特权，或进程必须以管理员身份运行。"
+  },
+  "The process will be restarted with the same command line, working directory and privileges.": {
+    "zh-CN": "该进程将以相同的命令线、工作目录和特权重新启动。."
+  },
+  "There are no threads to display.": {
+    "zh-CN": "没有线程显示."
+  },
+  "Thread Create": {
+    "zh-CN": "创建 线程"
+  },
+  "Thread Execute": {
+    "zh-CN": "线程 执行"
+  },
+  "Total memory saved: ": {
+    "zh-CN": "全部内存保存: "
+  },
+  "Unable to add the process to the job": {
+    "zh-CN": "无法将进程添加到工作中"
+  },
+  "Unable to change memory protection": {
+    "zh-CN": "无法改变内存保护"
+  },
+  "Unable to change memory protection.": {
+    "zh-CN": "无法改变内存保护."
+  },
+  "Unable to change the thread critical status.": {
+    "zh-CN": "无法更改线程的关键状态。"
+  },
+  "Unable to clone the process": {
+    "zh-CN": "无法克隆这个进程"
+  },
+  "Unable to create a process structure for the selected process.": {
+    "zh-CN": "无法为所选择的进程创建一个进程结构."
+  },
+  "Unable to edit memory": {
+    "zh-CN": "无法编辑内存"
+  },
+  "Unable to empty the memory list.": {
+    "zh-CN": "无法空白内存列表."
+  },
+  "Unable to enumerate processes": {
+    "zh-CN": "无法列出进程"
+  },
+  "Unable to open the process": {
+    "zh-CN": "无法开启进程"
+  },
+  "Unable to open the process.": {
+    "zh-CN": "无法开启进程."
+  },
+  "Unable to query memory information:\n%s": {
+    "zh-CN": "无法查询内存信息:\n%s"
+  },
+  "Unable to query process boost.": {
+    "zh-CN": "无法查询进程增强."
+  },
+  "Unable to query process efficiency mode.": {
+    "zh-CN": "无法查询进程效率模式."
+  },
+  "Unable to query the process.": {
+    "zh-CN": "无法查询进程."
+  },
+  "Unable to query the thread context.": {
+    "zh-CN": "无法查询 线程 背景."
+  },
+  "Unable to terminate the process": {
+    "zh-CN": "无法结束这个进程"
+  },
+  "Unknown process": {
+    "zh-CN": "未知的进程"
+  },
+  "With full memory info": {
+    "zh-CN": "完整的内存信息"
+  },
+  "You can configure processes for which notifications are displayed. Wildcards can be used, and ordering is considered.": {
+    "zh-CN": "您可以设置通知显示的进程. Wildcards 可使用,订单可考虑."
+  },
+  "an unknown process": {
+    "zh-CN": "一个未知的进程"
+  },
+  "critical status on the process": {
+    "zh-CN": "进程中的关键状态"
+  },
+  "the memory region": {
+    "zh-CN": "内存区"
+  },
+  "the selected process(es)": {
+    "zh-CN": "选择的进程(es))"
+  },
+  "virtualization for the process": {
+    "zh-CN": "虚拟化进程"
+  },
+  "A license key and account number are required to download GeoLite database updates and either the key or number are not configured.\n\nGeoLite license keys and accounts are free. If you're unsure how to create keys then please review the documentation here: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nOnce you've created the key you can copy/paste the text into the Options window > NetworkTools settings and System Informer can start downloading GeoLite database updates.\n\nSpecial thanks to MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) for continuing free GeoLite services <3": {
+    "zh-CN": "下载 GeoLite 数据库更新需要许可证密钥和账户编号，目前其中一项尚未配置。\n\nGeoLite 许可证密钥和账户是免费的。如果您不确定如何创建密钥，请参阅此文档: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\n创建密钥后，将其文本复制粘贴到“选项”窗口 > NetworkTools 设置中，System Informer 即可开始下载 GeoLite 数据库更新。\n\n特别感谢 MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) 持续提供免费的 GeoLite 服务 <3"
+  },
+  "Later requests to %s are confirmed by the connected client instead of by System Informer, which cannot check how the client presents them.": {
+    "zh-CN": "后续的 %s 请求将由已连接的客户端确认，而非由 System Informer 确认；System Informer 无法检查客户端如何展示这些请求。"
+  },
+  "Unable to query handle information:\n%s": {
+    "zh-CN": "无法查询句柄信息:\n%s"
+  },
+  "The selected installation directory already contains files and data. If you continue this directory and files will be deleted.\r\n\r\nDo you want to change the directory?": {
+    "zh-CN": "所选安装目录中已有文件和数据。如果继续，此目录及其中的文件将被删除。\r\n\r\n是否更改目录？"
+  },
+  "This will install System Informer on your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "zh-CN": "这将在您的计算机上安装 System Informer。 System Informer 帮助您监视系统资源、调试软件并检测恶意软件。"
+  },
+  "This will uninstall System Informer from your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "zh-CN": "这将从您的计算机上卸载 System Informer。 System Informer 帮助您监视系统资源、调试软件并检测恶意软件。"
+  },
+  "Unable to retrieve unload event trace information.": {
+    "zh-CN": "无法获取模块卸载事件跟踪信息。"
+  },
+  "change the execution required state": {
+    "zh-CN": "更改执行需求状态"
+  },
+  "•  Files unknown to Hybrid-Analysis are uploaded for full analysis": {
+    "zh-CN": "•  Hybrid-Analysis 尚未收录的文件将被上传以进行完整分析"
+  },
+  "Connected agents": {
+    "zh-CN": "连接代理"
+  },
+  "Connected agents will be able to use it without anyone being asked.": {
+    "zh-CN": "连接的代理将能够使用它,没有任何人被要求."
+  },
+  "No agents connected.": {
+    "zh-CN": "没有连接的代理."
+  },
+  "an MCP client that did not identify itself": {
+    "zh-CN": "未提供身份信息的 MCP 客户端"
+  },
+  "an unidentified client": {
+    "zh-CN": "未识别身份的客户端"
+  },
+  "Activity moderation": {
+    "zh-CN": "活动调节"
+  },
+  "Enable cycle-based CPU usage": {
+    "zh-CN": "启用基于周期的 CPU 使用率"
+  },
+  "Enable fixed graph scaling (experimental)": {
+    "zh-CN": "启用固定图表比例 (实验性)"
+  },
+  "Enable persistent layout": {
+    "zh-CN": "启用持久保存布局"
+  },
+  "Enable start as admin (experimental)": {
+    "zh-CN": "启用以管理员身份启动 (实验性)"
+  },
+  "File reads": {
+    "zh-CN": "文件读取次数"
+  },
+  "File trim count": {
+    "zh-CN": "文件 TRIM 次数"
+  },
+  "File writes": {
+    "zh-CN": "文件写入次数"
+  },
+  "Hash check failed. Click Retry to download the channel again.": {
+    "zh-CN": "哈希校验失败。单击“重试”重新下载通道。"
+  },
+  "I/O reads": {
+    "zh-CN": "I/O 读取次数"
+  },
+  "I/O writes": {
+    "zh-CN": "I/O 写入次数"
+  },
+  "Once lowered, the integrity level of the token cannot be raised again.": {
+    "zh-CN": "令牌的完整性级别一旦降低，在该令牌上就无法再次提高。"
+  },
+  "Read/Write &address...": {
+    "zh-CN": "读写地址...(&a)"
+  },
+  "Reads": {
+    "zh-CN": "读取次数"
+  },
+  "Signature check failed. Click Retry to download the channel again.": {
+    "zh-CN": "签名校验失败。单击“重试”重新下载通道。"
+  },
+  "Time &critical": {
+    "zh-CN": "时间关键(&c)"
+  },
+  "Time critical": {
+    "zh-CN": "时间关键"
+  },
+  "The page priority will be applied by Windows even when System Informer isn't currently running.": {
+    "zh-CN": "即使 System Informer 当前未运行，Windows 也会应用内存页优先级。"
+  },
+  "Disk    R: ": {
+    "zh-CN": "磁盘    R: "
+  },
+  "Disposition: ": {
+    "zh-CN": "处置结果: "
+  },
+  "Disposition: Created": {
+    "zh-CN": "处置结果: 已创建"
+  },
+  "Disposition: Opened": {
+    "zh-CN": "处置结果: 已打开"
+  },
+  "Extended character set": {
+    "zh-CN": "扩展字符集"
+  },
+  "Failed logon attempts since": {
+    "zh-CN": "此时间以来的失败登录次数"
+  },
+  "Flush heaps": {
+    "zh-CN": "刷新堆"
+  },
+  "OpFlags: 0x": {
+    "zh-CN": "OpFlags: 0x"
+  },
+  "Ready to switch to the canary channel?": {
+    "zh-CN": "准备切换到 Canary 通道？"
+  },
+  "Ready to switch to the release channel?": {
+    "zh-CN": "准备切换到正式版通道？"
+  },
+  "Stack parameter #1": {
+    "zh-CN": "堆栈参数 #1"
+  },
+  "Stack parameter #2": {
+    "zh-CN": "堆栈参数 #2"
+  },
+  "Stack parameter #3": {
+    "zh-CN": "堆栈参数 #3"
+  },
+  "Stack parameter #4": {
+    "zh-CN": "堆栈参数 #4"
+  },
+  "Time per frame": {
+    "zh-CN": "每帧时间"
+  },
+  "Unable to preview CLR table rows because CLR metadata is unavailable.": {
+    "zh-CN": "无法预览 CLR 表行，因为 CLR 元数据不可用。"
+  },
+  "- Process Hacker was renamed System Informer.\n- Process Hacker does not support Windows 10 or 11.\n- Process Hacker will not be updated.\n- Process Hacker will not be uninstalled.\n\nThis update will now install System Informer.\n\nPlease remember to uninstall Process Hacker. Thanks <3": {
+    "zh-CN": "- Process Hacker 已更名为 System Informer。\n- Process Hacker 不支持 Windows 10 或 11。\n- Process Hacker 将不再更新。\n- Process Hacker 不会被自动卸载。\n\n此次更新将安装 System Informer。\n\n请记得卸载 Process Hacker。谢谢 <3"
+  },
+  "Line %lu": {
+    "zh-CN": "行 %lu"
+  },
+  "Note: FPS monitoring requires either administrative privileges or the current user a member of the \"Performance Log Users\" group.": {
+    "zh-CN": "注意：FPS 监控需要管理员权限，或当前用户属于“Performance Log Users”组。"
+  },
+  "Setting handle attributes requires a connection to the kernel driver.": {
+    "zh-CN": "设置句柄属性需要连接到内核驱动程序。"
+  },
+  "Windows list": {
+    "zh-CN": "窗口列表"
+  },
+  "A hard restart does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "zh-CN": "硬重启不会按正常流程关闭 Windows，可能导致文件损坏或系统不稳定。"
+  },
+  "A critical restart forces Windows to restart immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "zh-CN": "紧急重启会跳过正常关机流程，立即强制重启 Windows，可能导致文件损坏或系统不稳定。"
+  },
+  "A hard shutdown does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "zh-CN": "硬关机不会按正常流程关闭 Windows，可能导致文件损坏或系统不稳定。"
+  },
+  "A critical shutdown forces Windows to shut down immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "zh-CN": "紧急关机会跳过正常关机流程，立即强制关闭 Windows，可能导致文件损坏或系统不稳定。"
+  },
+  "This operation will affect one or more system processes.": {
+    "zh-CN": "此操作将影响一个或多个系统进程。"
+  },
+  "This operation will affect one or more critical processes.": {
+    "zh-CN": "此操作将影响一个或多个关键进程。"
+  },
+  "Terminating one or more critical processes will shut down the operating system immediately.": {
+    "zh-CN": "终止一个或多个关键进程将导致操作系统立即关闭。"
+  },
+  "%s (process tree)": {
+    "zh-CN": "%s（进程树）"
+  },
+  "Unable to set the I/O priority of %s": {
+    "zh-CN": "无法设置 %s 的 I/O 优先级"
+  },
+  "Unable to set the priority class of %s": {
+    "zh-CN": "无法设置 %s 的优先级类别"
+  },
+  "Action in progress": {
+    "zh-CN": "正在执行操作"
+  },
+  "Unable to %s %s.": {
+    "zh-CN": "无法执行此操作（%s / %s）。"
+  },
+  "the selected service": {
+    "zh-CN": "所选服务"
+  },
+  "the selected services": {
+    "zh-CN": "所选服务"
+  },
+  "services": {
+    "zh-CN": "服务"
+  },
+  "the selected process": {
+    "zh-CN": "所选进程"
+  },
+  "the selected processes": {
+    "zh-CN": "所选进程"
+  },
+  "processes": {
+    "zh-CN": "进程"
+  },
+  "Completed": {
+    "zh-CN": "已完成"
+  },
+  "One or more selected items could not be processed.": {
+    "zh-CN": "无法处理一个或多个所选项目。"
+  },
+  "Starting a service might prevent the system from functioning properly.": {
+    "zh-CN": "启动服务可能导致系统无法正常运行。"
+  },
+  "Continuing a service might prevent the system from functioning properly.": {
+    "zh-CN": "继续运行服务可能导致系统无法正常运行。"
+  },
+  "Pausing a service might prevent the system from functioning properly.": {
+    "zh-CN": "暂停服务可能导致系统无法正常运行。"
+  },
+  "Stopping a service might prevent the system from functioning properly.": {
+    "zh-CN": "停止服务可能导致系统无法正常运行。"
+  },
+  "Restarting a service might prevent the system from functioning properly.": {
+    "zh-CN": "重启服务可能导致系统无法正常运行。"
+  },
+  "start": {
+    "zh-CN": "启动"
+  },
+  "continue": {
+    "zh-CN": "继续运行"
+  },
+  "pause": {
+    "zh-CN": "暂停"
+  },
+  "stop": {
+    "zh-CN": "停止"
+  },
+  "Terminating a process will cause unsaved data to be lost.": {
+    "zh-CN": "终止进程将导致未保存的数据丢失。"
+  }
+}

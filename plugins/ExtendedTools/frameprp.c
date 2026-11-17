@@ -174,7 +174,7 @@ BOOLEAN FramesPropGraphMessageCallback(
                     PH_FORMAT format[2];
 
                     PhInitFormatF(&format[0], context->Block->FramesPerSecond, 2);
-                    PhInitFormatS(&format[1], L" FPS");
+                    PhInitFormatS(&format[1], PhTranslate(L" FPS"));
 
                     PhMoveReference(&context->FramesPerSecondGraphState.Text, PhFormat(format, RTL_NUMBER_OF(format), 0));
 
@@ -236,7 +236,7 @@ BOOLEAN FramesPropGraphMessageCallback(
                     PH_FORMAT format[2];
 
                     PhInitFormatF(&format[0], context->Block->FramesLatency, 2);
-                    PhInitFormatS(&format[1], L" ms");
+                    PhInitFormatS(&format[1], PhTranslate(L" ms"));
 
                     PhMoveReference(&context->FramesLatencyGraphState.Text, PhFormat(format, RTL_NUMBER_OF(format), 0));
 
@@ -298,7 +298,7 @@ BOOLEAN FramesPropGraphMessageCallback(
                     PH_FORMAT format[2];
 
                     PhInitFormatF(&format[0], context->Block->FramesMsBetweenPresents, 2);
-                    PhInitFormatS(&format[1], L" ms");
+                    PhInitFormatS(&format[1], PhTranslate(L" ms"));
 
                     PhMoveReference(&context->PresentIntervalGraphState.Text, PhFormat(format, RTL_NUMBER_OF(format), 0));
 
@@ -360,7 +360,7 @@ BOOLEAN FramesPropGraphMessageCallback(
                     PH_FORMAT format[2];
 
                     PhInitFormatF(&format[0], context->Block->FramesMsInPresentApi, 2);
-                    PhInitFormatS(&format[1], L" ms");
+                    PhInitFormatS(&format[1], PhTranslate(L" ms"));
 
                     PhMoveReference(&context->PresentDurationGraphState.Text, PhFormat(format, RTL_NUMBER_OF(format), 0));
 
@@ -422,7 +422,7 @@ BOOLEAN FramesPropGraphMessageCallback(
                     PH_FORMAT format[2];
 
                     PhInitFormatF(&format[0], context->Block->FramesMsUntilRenderComplete, 2);
-                    PhInitFormatS(&format[1], L" ms");
+                    PhInitFormatS(&format[1], PhTranslate(L" ms"));
 
                     PhMoveReference(&context->FramesRenderTimeGraphState.Text, PhFormat(format, RTL_NUMBER_OF(format), 0));
 
@@ -484,7 +484,7 @@ BOOLEAN FramesPropGraphMessageCallback(
                     PH_FORMAT format[2];
 
                     PhInitFormatF(&format[0], context->Block->FramesMsUntilDisplayed, 2);
-                    PhInitFormatS(&format[1], L" ms");
+                    PhInitFormatS(&format[1], PhTranslate(L" ms"));
 
                     PhMoveReference(&context->FramesDisplayTimeGraphState.Text, PhFormat(format, RTL_NUMBER_OF(format), 0));
 
@@ -546,7 +546,7 @@ BOOLEAN FramesPropGraphMessageCallback(
                     PH_FORMAT format[2];
 
                     PhInitFormatF(&format[0], context->Block->FramesDisplayLatency, 2);
-                    PhInitFormatS(&format[1], L" ms");
+                    PhInitFormatS(&format[1], PhTranslate(L" ms"));
 
                     PhMoveReference(&context->FramesDisplayLatencyGraphState.Text, PhFormat(format, RTL_NUMBER_OF(format), 0));
 
@@ -583,7 +583,7 @@ BOOLEAN FramesPropGraphMessageCallback(
                         value = PhGetItemCircularBuffer_FLOAT(&context->Block->FramesPerSecondHistory, getTooltipText->Index);
 
                         PhInitFormatF(&format[0], value, 2);
-                        PhInitFormatS(&format[1], L" FPS\n");
+                        PhInitFormatS(&format[1], PhTranslate(L" FPS\n"));
                         PhInitFormatSR(&format[2], PH_AUTO_T(PH_STRING, PhGetStatisticsTimeString(NULL, getTooltipText->Index))->sr);
 
                         PhMoveReference(&context->FramesPerSecondGraphState.TooltipText, PhFormat(format, RTL_NUMBER_OF(format), 0));
@@ -601,7 +601,7 @@ BOOLEAN FramesPropGraphMessageCallback(
                         value = PhGetItemCircularBuffer_FLOAT(&context->Block->FramesLatencyHistory, getTooltipText->Index);
 
                         PhInitFormatF(&format[0], value, 2);
-                        PhInitFormatS(&format[1], L" ms\n");
+                        PhInitFormatS(&format[1], PhTranslate(L" ms\n"));
                         PhInitFormatSR(&format[2], PH_AUTO_T(PH_STRING, PhGetStatisticsTimeString(NULL, getTooltipText->Index))->sr);
 
                         PhMoveReference(&context->FramesLatencyGraphState.TooltipText, PhFormat(format, RTL_NUMBER_OF(format), 0));
@@ -619,7 +619,7 @@ BOOLEAN FramesPropGraphMessageCallback(
                         value = PhGetItemCircularBuffer_FLOAT(&context->Block->FramesMsBetweenPresentsHistory, getTooltipText->Index);
 
                         PhInitFormatF(&format[0], value, 2);
-                        PhInitFormatS(&format[1], L" ms\n");
+                        PhInitFormatS(&format[1], PhTranslate(L" ms\n"));
                         PhInitFormatSR(&format[2], PH_AUTO_T(PH_STRING, PhGetStatisticsTimeString(NULL, getTooltipText->Index))->sr);
 
                         PhMoveReference(&context->PresentIntervalGraphState.TooltipText, PhFormat(format, RTL_NUMBER_OF(format), 0));
@@ -637,7 +637,7 @@ BOOLEAN FramesPropGraphMessageCallback(
                         value = PhGetItemCircularBuffer_FLOAT(&context->Block->FramesMsInPresentApiHistory, getTooltipText->Index);
 
                         PhInitFormatF(&format[0], value, 2);
-                        PhInitFormatS(&format[1], L" ms\n");
+                        PhInitFormatS(&format[1], PhTranslate(L" ms\n"));
                         PhInitFormatSR(&format[2], PH_AUTO_T(PH_STRING, PhGetStatisticsTimeString(NULL, getTooltipText->Index))->sr);
 
                         PhMoveReference(&context->PresentDurationGraphState.TooltipText, PhFormat(format, RTL_NUMBER_OF(format), 0));
@@ -655,7 +655,7 @@ BOOLEAN FramesPropGraphMessageCallback(
                         value = PhGetItemCircularBuffer_FLOAT(&context->Block->FramesMsUntilRenderCompleteHistory, getTooltipText->Index);
 
                         PhInitFormatF(&format[0], value, 2);
-                        PhInitFormatS(&format[1], L" ms\n");
+                        PhInitFormatS(&format[1], PhTranslate(L" ms\n"));
                         PhInitFormatSR(&format[2], PH_AUTO_T(PH_STRING, PhGetStatisticsTimeString(NULL, getTooltipText->Index))->sr);
 
                         PhMoveReference(&context->FramesRenderTimeGraphState.TooltipText, PhFormat(format, RTL_NUMBER_OF(format), 0));
@@ -673,7 +673,7 @@ BOOLEAN FramesPropGraphMessageCallback(
                         value = PhGetItemCircularBuffer_FLOAT(&context->Block->FramesMsUntilDisplayedHistory, getTooltipText->Index);
 
                         PhInitFormatF(&format[0], value, 2);
-                        PhInitFormatS(&format[1], L" ms\n");
+                        PhInitFormatS(&format[1], PhTranslate(L" ms\n"));
                         PhInitFormatSR(&format[2], PH_AUTO_T(PH_STRING, PhGetStatisticsTimeString(NULL, getTooltipText->Index))->sr);
 
                         PhMoveReference(&context->FramesDisplayTimeGraphState.TooltipText, PhFormat(format, RTL_NUMBER_OF(format), 0));
@@ -691,7 +691,7 @@ BOOLEAN FramesPropGraphMessageCallback(
                         value = PhGetItemCircularBuffer_FLOAT(&context->Block->FramesDisplayLatencyHistory, getTooltipText->Index);
 
                         PhInitFormatF(&format[0], value, 2);
-                        PhInitFormatS(&format[1], L" ms\n");
+                        PhInitFormatS(&format[1], PhTranslate(L" ms\n"));
                         PhInitFormatSR(&format[2], PH_AUTO_T(PH_STRING, PhGetStatisticsTimeString(NULL, getTooltipText->Index))->sr);
 
                         PhMoveReference(&context->FramesDisplayLatencyGraphState.TooltipText, PhFormat(format, RTL_NUMBER_OF(format), 0));
@@ -1104,7 +1104,7 @@ VOID FramesPropUpdatePanel(
     runtime = EtRuntimeToString(Context->Block->FramesRuntime);
     presentMode = EtPresentModeToString(Context->Block->FramesPresentMode);
 
-    PhInitFormatS(&format[0], L"FPS: ");
+    PhInitFormatS(&format[0], PhTranslate(L"FPS: "));
     PhInitFormatS(&format[1], presentMode);
     PhInitFormatS(&format[2], L" (");
     PhInitFormatS(&format[3], runtime);

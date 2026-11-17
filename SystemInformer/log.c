@@ -414,11 +414,11 @@ PPH_STRING PhFormatLogEntry(
             PhInitFormatSR(&format[0], Entry->Process.Name->sr);
             PhInitFormatS(&format[1], L" (");
             PhInitFormatU(&format[2], HandleToUlong(Entry->Process.ProcessId));
-            PhInitFormatS(&format[3], L") started by ");
+            PhInitFormatS(&format[3], PhTranslate(L") started by "));
             if (Entry->Process.ParentName)
                 PhInitFormatSR(&format[4], Entry->Process.ParentName->sr);
             else
-                PhInitFormatS(&format[4], L"Unknown process");
+                PhInitFormatS(&format[4], PhTranslate(L"Unknown process"));
             PhInitFormatS(&format[5], L" (");
             PhInitFormatU(&format[6], HandleToUlong(Entry->Process.ParentProcessId));
             PhInitFormatC(&format[7], L')');
@@ -441,7 +441,7 @@ PPH_STRING PhFormatLogEntry(
             PhInitFormatSR(&format[0], Entry->Process.Name->sr);
             PhInitFormatS(&format[1], L" (");
             PhInitFormatU(&format[2], HandleToUlong(Entry->Process.ProcessId));
-            PhInitFormatS(&format[3], L"); exit status ");
+            PhInitFormatS(&format[3], PhTranslate(L"); exit status "));
             PhInitFormatX(&format[4], Entry->Process.ExitStatus);
 
             //return PhFormatString(

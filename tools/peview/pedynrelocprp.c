@@ -66,8 +66,6 @@ typedef struct _PV_PE_DYNRELOC_CONTEXT
     BOOLEAN Cancel;
 } PV_PE_DYNRELOC_CONTEXT, *PPV_PE_DYNRELOC_CONTEXT;
 
-static PH_STRINGREF LoadingDynRelocText = PH_STRINGREF_INIT(L"Loading dynamic relocations from image...");
-static PH_STRINGREF EmptyDynRelocText = PH_STRINGREF_INIT(L"There are no dynamic relocations to display.");
 
 typedef struct _PV_DYNRELOC_OVERRIDE_GROUP
 {
@@ -264,11 +262,11 @@ PPH_STRING PvDynRelocEntryInfoString(
         }
     case IMAGE_DYNAMIC_RELOCATION_GUARD_RF_PROLOGUE:
         *TypeName = L"RF_PROLOGUE";
-        return PhFormatString(L"%u bytes", Entry->RFPrologue.PrologueByteCount);
+        return PhFormatString(PhTranslate(L"%u bytes"), Entry->RFPrologue.PrologueByteCount);
     case IMAGE_DYNAMIC_RELOCATION_GUARD_RF_EPILOGUE:
         *TypeName = L"RF_EPILOGUE";
         return PhFormatString(
-            L"%u epilogues, %u bytes, %u branches (%u byte elems)",
+            PhTranslate(L"%u epilogues, %u bytes, %u branches (%u byte elems)"),
             Entry->RFEpilogue.EpilogueCount,
             Entry->RFEpilogue.EpilogueByteCount,
             Entry->RFEpilogue.BranchDescriptorCount,
@@ -277,14 +275,14 @@ PPH_STRING PvDynRelocEntryInfoString(
     case IMAGE_DYNAMIC_RELOCATION_GUARD_IMPORT_CONTROL_TRANSFER:
         *TypeName = L"IMPORT";
         return PhFormatString(
-            L"IAT index %05x%ls",
+            PhTranslate(L"IAT index %05x%ls"),
             Entry->ImportControl.Record.IATIndex,
             Entry->ImportControl.Record.IndirectCall ? L" call" : L" branch"
             );
     case IMAGE_DYNAMIC_RELOCATION_ARM64_KERNEL_IMPORT_CALL_TRANSFER:
         *TypeName = L"ARM64_IMPORT";
         return PhFormatString(
-            L"IAT %05x reg x%u%ls%ls",
+            PhTranslate(L"IAT %05x reg x%u%ls%ls"),
             Entry->ARM64ImportControl.Record.IATIndex,
             Entry->ARM64ImportControl.Record.RegisterIndex,
             Entry->ARM64ImportControl.Record.IndirectCall ? L" BLR" : L" BR",
@@ -300,7 +298,7 @@ PPH_STRING PvDynRelocEntryInfoString(
             );
     case IMAGE_DYNAMIC_RELOCATION_GUARD_SWITCHTABLE_BRANCH:
         *TypeName = L"BRANCH";
-        return PhFormatString(L"Register %u", Entry->SwitchBranch.Record.RegisterNumber);
+        return PhFormatString(PhTranslate(L"Register %u"), Entry->SwitchBranch.Record.RegisterNumber);
     default:
         // Entries with no dedicated DVRT symbol carry an ordinary base-relocation record; name it
         // from the record type as the flat list did (this should only be ABS in practice, but the
@@ -432,7 +430,7 @@ PPH_STRING PvDynRelocFeatureString(
     {
         ULONG capability = Feature & ~0x80000000ul;
         PPH_STRING inner = PvDynRelocFeatureString(capability);
-        PPH_STRING result = PhFormatString(L"OS special function: %ls", inner->Buffer);
+        PPH_STRING result = PhFormatString(PhTranslate(L"OS special function: %ls"), inner->Buffer);
 
         PhDereferenceObject(inner);
         return result;
@@ -628,7 +626,7 @@ PPH_STRING PvDynRelocFeatureString(
     // A number inside a namespace that this switch does not name: either a capability added after the
     // SDK header this build was compiled against, or one deliberately left to the caller's signature
     // fusion. Show the raw value in hex so it can be matched against overridecapabilities.h.
-    return PhFormatString(L"feature 0x%lx", Feature);
+    return PhFormatString(PhTranslate(L"feature 0x%lx"), Feature);
 }
 
 // CPU-signature field ranges. Each is a base capability plus the field value, so a run of
@@ -871,7 +869,7 @@ VOID PvDynRelocAddBddOutcomes(
         if (Expanded[Index])
         {
             PvAddDynRelocNode(Context, ParentNode, NULL, NULL,
-                PhFormatString(L"(shared node %lu)", Index));
+                PhFormatString(PhTranslate(L"(shared node %lu)"), Index));
             return;
         }
 
@@ -882,7 +880,7 @@ VOID PvDynRelocAddBddOutcomes(
 
         if (alwaysAbsent)
         {
-            guard = PhFormatString(L"%ls (always absent)", condition->Buffer);
+            guard = PhFormatString(PhTranslate(L"%ls (always absent)"), condition->Buffer);
             PhDereferenceObject(condition);
         }
         else
@@ -1015,7 +1013,7 @@ VOID PvEnumerateDynamicRelocationEntries(
                         NULL,
                         PH_AUTO_T(PH_STRING, PhFormatString(L"0x%lx", entry->FuncOverride.OriginalRva))->Buffer,
                         L"FUNCTION",
-                        PhFormatString(L"original 0x%lx", entry->FuncOverride.OriginalRva)
+                        PhFormatString(PhTranslate(L"original 0x%lx"), entry->FuncOverride.OriginalRva)
                         );
 
                     PvDynRelocSetRvaColumns(group->RootNode, entry->FuncOverride.OriginalRva);
@@ -1058,7 +1056,7 @@ VOID PvEnumerateDynamicRelocationEntries(
             sitesNode = PvAddDynRelocNode(
                 Context,
                 group->RootNode,
-                PH_AUTO_T(PH_STRING, PhFormatString(L"Patch sites (%lu)", group->Sites->Count))->Buffer,
+                PH_AUTO_T(PH_STRING, PhFormatString(PhTranslate(L"Patch sites (%lu)"), group->Sites->Count))->Buffer,
                 NULL,
                 NULL
                 );
@@ -1086,7 +1084,7 @@ VOID PvEnumerateDynamicRelocationEntries(
                     sitesNode,
                     PH_AUTO_T(PH_STRING, PhFormatString(L"0x%lx", site->FuncOverride.BlockRva + site->FuncOverride.Record.Offset))->Buffer,
                     PvDynRelocOverrideTypeName(site->FuncOverride.Record.Type),
-                    patchWidth ? PhFormatString(L"%lu bytes", patchWidth) : NULL
+                    patchWidth ? PhFormatString(PhTranslate(L"%lu bytes"), patchWidth) : NULL
                     );
 
                 PvDynRelocSetEntryColumns(siteNode, site);
@@ -1104,7 +1102,7 @@ VOID PvEnumerateDynamicRelocationEntries(
                 ULONG outcomeCount = PvDynRelocAddOverrideDecisionTree(Context, treeNode, group->Representative);
 
                 // Label the group node with the outcome count, mirroring "Patch sites (N)".
-                treeNode->Rva = PhFormatString(L"Outcomes (%lu)", outcomeCount);
+                treeNode->Rva = PhFormatString(PhTranslate(L"Outcomes (%lu)"), outcomeCount);
             }
         }
 
@@ -1554,7 +1552,9 @@ INT_PTR CALLBACK PvpPeDynamicRelocationDlgProc(
             PhAddLayoutItem(&context->LayoutManager, context->SearchHandle, NULL, PH_ANCHOR_TOP | PH_ANCHOR_RIGHT);
             PhAddLayoutItem(&context->LayoutManager, context->TreeNewHandle, NULL, PH_ANCHOR_ALL);
 
-            TreeNew_SetEmptyText(context->TreeNewHandle, &LoadingDynRelocText, 0);
+            PH_STRINGREF loadingText;
+            PhInitializeStringRef(&loadingText, PhTranslate(L"Loading dynamic relocations from image..."));
+            TreeNew_SetEmptyText(context->TreeNewHandle, &loadingText, 0);
 
             // Loading must be set before the worker starts: it is what keeps UI-thread readers off
             // NodeList/NodeRootList while the worker appends to them.
@@ -1564,7 +1564,9 @@ INT_PTR CALLBACK PvpPeDynamicRelocationDlgProc(
             {
                 context->ThreadHandle = NULL;
                 context->Loading = FALSE;
-                TreeNew_SetEmptyText(context->TreeNewHandle, &EmptyDynRelocText, 0);
+                PH_STRINGREF emptyText;
+                PhInitializeStringRef(&emptyText, PhTranslate(L"There are no dynamic relocations to display."));
+                TreeNew_SetEmptyText(context->TreeNewHandle, &emptyText, 0);
             }
 
             PhInitializeWindowTheme(hwndDlg, PhEnableThemeSupport);
@@ -1617,7 +1619,9 @@ INT_PTR CALLBACK PvpPeDynamicRelocationDlgProc(
 
             TreeNew_SetRedraw(context->TreeNewHandle, TRUE);
 
-            TreeNew_SetEmptyText(context->TreeNewHandle, &EmptyDynRelocText, 0);
+            PH_STRINGREF emptyText;
+            PhInitializeStringRef(&emptyText, PhTranslate(L"There are no dynamic relocations to display."));
+            TreeNew_SetEmptyText(context->TreeNewHandle, &emptyText, 0);
         }
         break;
     case WM_DPICHANGED:

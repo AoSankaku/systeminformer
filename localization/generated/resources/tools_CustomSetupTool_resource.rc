@@ -1,0 +1,2721 @@
+﻿// Generated localized templates. Original non-text resources are retained by the including file.
+
+// ja
+LANGUAGE 0x11, 0x01
+IDD_WELCOME DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer セットアップ"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,24,20,157,212
+    LTEXT           "System Informer セットアップ ウィザードへようこそ",IDC_TITLE,166,4,280,34
+    LTEXT           "System Informer をコンピューターにインストールします。システムリソースの監視、ソフトウェアのデバッグ、マルウェアの検出に役立ちます。",IDC_STATIC,166,55,269,30
+    LTEXT           "続行する前に、ほかのアプリケーションをすべて終了することをお勧めします。",IDC_STATIC,166,94,269,18
+    LTEXT           "続行するには［次へ］、終了するには［キャンセル］をクリックしてください。",IDC_STATIC,166,126,269,14
+    LTEXT           "言語:",IDC_LANGUAGELABEL,166,154,269,10
+    COMBOBOX        IDC_LANGUAGE,166,168,269,110,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_UNINSTALL_WELCOME DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer アンインストール"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,24,20,157,212
+    LTEXT           "System Informer アンインストール ウィザードへようこそ",IDC_TITLE,166,4,280,34
+    LTEXT           "System Informer をコンピューターからアンインストールします。システムリソースの監視、ソフトウェアのデバッグ、マルウェアの検出に役立つアプリケーションです。",IDC_STATIC,166,55,269,30
+    LTEXT           "続行する前に、ほかのアプリケーションをすべて終了することをお勧めします。",IDC_STATIC,166,94,269,18
+    LTEXT           "続行するには［次へ］、終了するには［キャンセル］をクリックしてください。",IDC_STATIC,166,126,269,14
+END
+
+IDD_CONFIG DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "セットアップのオプション"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "インストール先の選択",IDC_TITLE,17,0,379,10
+    LTEXT           "System Informer のインストール先を指定してください。",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "次のフォルダーに System Informer をインストールします。",IDC_STATIC,28,40,401,10
+    LTEXT           "続行するには［次へ］をクリックしてください。別のフォルダーを選ぶには［参照］をクリックしてください。",IDC_STATIC,28,64,401,10
+    EDITTEXT        IDC_PATH,28,78,337,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "参照...",IDC_BROWSE,374,77,55,16
+END
+
+IDD_SHORTCUTS DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "ショートカットのオプション"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "スタートメニューフォルダーの選択",IDC_TITLE,17,0,379,10
+    LTEXT           "System Informer のショートカットを作成するスタートメニューフォルダーを選んでください。",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "既存のスタートメニューフォルダーを選ぶか、新しいフォルダー名を入力してください。",IDC_STATIC,28,40,401,18
+    EDITTEXT        IDC_STARTMENUFOLDER,28,65,401,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    LISTBOX         IDC_STARTMENUFOLDERLIST,28,83,401,91,LBS_NOTIFY | LBS_SORT | WS_VSCROLL | WS_TABSTOP,WS_EX_CLIENTEDGE
+    CONTROL         "スタートメニューにショートカットを作成しない",IDC_NOSTARTMENUSHORTCUTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,28,181,224,12
+    CONTROL         "デスクトップにショートカットを作成する",IDC_DESKTOPSHORTCUT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,28,200,202,12
+END
+
+IDD_INSTALL DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "インストール中"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "インストール中",IDC_TITLE,17,0,379,10
+    LTEXT           "System Informer をインストールしています。しばらくお待ちください。",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "状態:",IDC_STATIC,28,40,401,10
+    LTEXT           "",IDC_STATUS,28,52,401,10
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_MARQUEE,28,70,401,13
+END
+
+IDD_COMPLETED DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "インストール完了"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,24,20,157,212
+    LTEXT           "System Informer セットアップ ウィザードの完了",IDC_TITLE,166,4,280,34
+    LTEXT           "System Informer のインストールが完了しました。作成されたショートカットからアプリケーションを起動できます。",IDC_STATIC,166,55,269,30
+    LTEXT           "［完了］をクリックしてセットアップを終了してください。",IDC_STATIC,166,88,269,14
+    CONTROL         "System Informer を起動する",IDC_STARTAPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,166,112,269,12
+END
+
+IDD_ERROR DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "セットアップ失敗"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,24,20,17,13
+    LTEXT           "System Informer のセットアップに失敗しました",IDC_TITLE,166,4,280,34
+    LTEXT           "セットアップは操作を完了できませんでした。",IDC_STATIC,166,55,269,14
+    LTEXT           "",IDC_STATUS,166,78,269,42
+    LTEXT           "再試行するには［再試行］、終了するには［キャンセル］をクリックしてください。",IDC_STATIC,166,130,269,14
+END
+
+IDD_UNINSTALL DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "アンインストール"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "アンインストールの準備完了",IDC_TITLE,17,0,379,10
+    LTEXT           "System Informer をコンピューターから削除する準備ができました。",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "［アンインストール］をクリックして削除を開始してください。設定を確認・変更するには［戻る］をクリックしてください。",IDC_STATIC,28,40,401,18
+    CONTROL         "アプリケーションの設定を削除する",IDC_REMOVESETTINGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,28,70,401,12
+END
+
+IDD_UPDATE DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "更新"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "更新の準備完了",IDC_TITLE,17,0,379,10
+    LTEXT           "System Informer を更新する準備ができました。",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "［更新］をクリックしてインストールを続行してください。設定を確認または変更する場合は［戻る］をクリックしてください。",IDC_STATIC,28,40,401,18
+END
+
+IDD_REPAIR DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "修復"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "修復の準備完了",IDC_TITLE,17,0,379,10
+    LTEXT           "System Informer を修復する準備ができました。",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "［修復］をクリックして続行してください。設定を確認または変更する場合は［戻る］をクリックしてください。",IDC_STATIC,28,40,401,18
+END
+
+
+// zh-CN
+LANGUAGE 0x04, 0x02
+IDD_WELCOME DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer 安装程序"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,24,20,157,212
+    LTEXT           "欢迎使用 System Informer 安装向导",IDC_TITLE,166,4,280,34
+    LTEXT           "这将在您的计算机上安装 System Informer。 System Informer 帮助您监视系统资源、调试软件并检测恶意软件。",IDC_STATIC,166,55,269,30
+    LTEXT           "建议您在继续之前关闭所有其他应用程序。.",IDC_STATIC,166,94,269,18
+    LTEXT           "单击“下一步”继续，或单击“取消”退出安装程序。",IDC_STATIC,166,126,269,14
+    LTEXT           "语言:",IDC_LANGUAGELABEL,166,154,269,10
+    COMBOBOX        IDC_LANGUAGE,166,168,269,110,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_UNINSTALL_WELCOME DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer 卸载"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,24,20,157,212
+    LTEXT           "欢迎使用 System Informer 卸载向导",IDC_TITLE,166,4,280,34
+    LTEXT           "这将从您的计算机上卸载 System Informer。 System Informer 帮助您监视系统资源、调试软件并检测恶意软件。",IDC_STATIC,166,55,269,30
+    LTEXT           "建议您在继续之前关闭所有其他应用程序。.",IDC_STATIC,166,94,269,18
+    LTEXT           "点击下一个继续,或取消以退出拆卸.",IDC_STATIC,166,126,269,14
+END
+
+IDD_CONFIG DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "安装选项"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "选择目的地位置",IDC_TITLE,17,0,379,10
+    LTEXT           "应该在哪里 System Informer 安装?",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "设置将安装 System Informer 在下面的文件夹中.",IDC_STATIC,28,40,401,10
+    LTEXT           "要继续,点击下一个. 如果您想选择另一个文件夹,点击浏览.",IDC_STATIC,28,64,401,10
+    EDITTEXT        IDC_PATH,28,78,337,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "浏览...",IDC_BROWSE,374,77,55,16
+END
+
+IDD_SHORTCUTS DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "快捷方式选项"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "选择 Start Menu 文件夹",IDC_TITLE,17,0,379,10
+    LTEXT           "为 System Informer 快捷方式选择开始菜单文件夹。",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "选择现有启动菜单文件夹或输入一个名称创建一个新的文件夹.",IDC_STATIC,28,40,401,18
+    EDITTEXT        IDC_STARTMENUFOLDER,28,65,401,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    LISTBOX         IDC_STARTMENUFOLDERLIST,28,83,401,91,LBS_NOTIFY | LBS_SORT | WS_VSCROLL | WS_TABSTOP,WS_EX_CLIENTEDGE
+    CONTROL         "不要创建“开始菜单”缩写",IDC_NOSTARTMENUSHORTCUTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,28,181,224,12
+    CONTROL         "创建桌面快捷方式",IDC_DESKTOPSHORTCUT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,28,200,202,12
+END
+
+IDD_INSTALL DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "安装"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "安装",IDC_TITLE,17,0,379,10
+    LTEXT           "请等到设置安装 System Informer 在你的计算机上.",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "状态:",IDC_STATIC,28,40,401,10
+    LTEXT           "",IDC_STATUS,28,52,401,10
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_MARQUEE,28,70,401,13
+END
+
+IDD_COMPLETED DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "安装完整"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,24,20,157,212
+    LTEXT           "完成 System Informer 安装向导",IDC_TITLE,166,4,280,34
+    LTEXT           "安装程序已在您的计算机上安装 System Informer。可以通过已创建的快捷方式启动应用程序。",IDC_STATIC,166,55,269,30
+    LTEXT           "单击“完成”退出安装程序。",IDC_STATIC,166,88,269,14
+    CONTROL         "启动 System Informer",IDC_STARTAPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,166,112,269,12
+END
+
+IDD_ERROR DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "安装失败"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,24,20,17,13
+    LTEXT           "System Informer 安装向导失败",IDC_TITLE,166,4,280,34
+    LTEXT           "安装无法完成操作.",IDC_STATIC,166,55,269,14
+    LTEXT           "",IDC_STATUS,166,78,269,42
+    LTEXT           "单击“重试”再次尝试，或单击“取消”退出安装程序。",IDC_STATIC,166,130,269,14
+END
+
+IDD_UNINSTALL DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "卸载"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "准备好拆除",IDC_TITLE,17,0,379,10
+    LTEXT           "安装已准备好删除 System Informer 从你的计算机.",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "点击解除以继续解除,或者点击返回,如果您想查看或更改任何设置.",IDC_STATIC,28,40,401,18
+    CONTROL         "删除应用程序设置",IDC_REMOVESETTINGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,28,70,401,12
+END
+
+IDD_UPDATE DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "更新"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "准备更新",IDC_TITLE,17,0,379,10
+    LTEXT           "安装准备更新 System Informer 在你的计算机上.",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "点击更新以继续安装,或者点击返回,如果您想查看或更改任何设置.",IDC_STATIC,28,40,401,18
+END
+
+IDD_REPAIR DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "修复"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "准备好修理",IDC_TITLE,17,0,379,10
+    LTEXT           "安装已准备好修复 System Informer 在你的计算机上.",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "点击修复以继续,或者点击返回,如果您想查看或更改任何设置.",IDC_STATIC,28,40,401,18
+END
+
+
+// zh-TW
+LANGUAGE 0x04, 0x01
+IDD_WELCOME DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer 安裝程式"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,24,20,157,212
+    LTEXT           "歡迎使用 System Informer 安裝精靈",IDC_TITLE,166,4,280,34
+    LTEXT           "這將在您的電腦上安裝 System Informer。 System Informer 可協助您監視系統資源、偵錯軟體及偵測惡意軟體。",IDC_STATIC,166,55,269,30
+    LTEXT           "建議您在繼續之前關閉所有其他應用程式。.",IDC_STATIC,166,94,269,18
+    LTEXT           "按一下「下一步」繼續，或按一下「取消」結束安裝程式。",IDC_STATIC,166,126,269,14
+    LTEXT           "語言:",IDC_LANGUAGELABEL,166,154,269,10
+    COMBOBOX        IDC_LANGUAGE,166,168,269,110,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_UNINSTALL_WELCOME DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer 解除安裝"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,24,20,157,212
+    LTEXT           "歡迎使用 System Informer 解除安裝精靈",IDC_TITLE,166,4,280,34
+    LTEXT           "這將從您的電腦解除安裝 System Informer。 System Informer 可協助您監視系統資源、偵錯軟體及偵測惡意軟體。",IDC_STATIC,166,55,269,30
+    LTEXT           "建議您在繼續之前關閉所有其他應用程式。.",IDC_STATIC,166,94,269,18
+    LTEXT           "點選下一個繼續,或取消以退出拆卸.",IDC_STATIC,166,126,269,14
+END
+
+IDD_CONFIG DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "安裝選項"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "選擇目的地位置",IDC_TITLE,17,0,379,10
+    LTEXT           "應該在哪裡 System Informer 安裝?",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "設定將安裝 System Informer 在下面的資料夾中.",IDC_STATIC,28,40,401,10
+    LTEXT           "要繼續,點選下一個. 如果您想選擇另一個資料夾,點選瀏覽.",IDC_STATIC,28,64,401,10
+    EDITTEXT        IDC_PATH,28,78,337,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "瀏覽...",IDC_BROWSE,374,77,55,16
+END
+
+IDD_SHORTCUTS DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "捷徑選項"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "選擇 Start Menu 資料夾",IDC_TITLE,17,0,379,10
+    LTEXT           "為 System Informer 捷徑選擇開始功能表資料夾。",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "選擇現有啟動選單資料夾或輸入一個名稱建立一個新的資料夾.",IDC_STATIC,28,40,401,18
+    EDITTEXT        IDC_STARTMENUFOLDER,28,65,401,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    LISTBOX         IDC_STARTMENUFOLDERLIST,28,83,401,91,LBS_NOTIFY | LBS_SORT | WS_VSCROLL | WS_TABSTOP,WS_EX_CLIENTEDGE
+    CONTROL         "不要建立“開始選單”縮寫",IDC_NOSTARTMENUSHORTCUTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,28,181,224,12
+    CONTROL         "建立桌面捷徑",IDC_DESKTOPSHORTCUT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,28,200,202,12
+END
+
+IDD_INSTALL DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "安裝"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "安裝",IDC_TITLE,17,0,379,10
+    LTEXT           "請等到設定安裝 System Informer 在你的計算機上.",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "狀態:",IDC_STATIC,28,40,401,10
+    LTEXT           "",IDC_STATUS,28,52,401,10
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_MARQUEE,28,70,401,13
+END
+
+IDD_COMPLETED DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "安裝完整"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,24,20,157,212
+    LTEXT           "完成 System Informer 安裝精靈",IDC_TITLE,166,4,280,34
+    LTEXT           "安裝程式已在您的電腦上安裝 System Informer。您可以透過已安裝的捷徑啟動程式。",IDC_STATIC,166,55,269,30
+    LTEXT           "按一下「完成」結束安裝程式。",IDC_STATIC,166,88,269,14
+    CONTROL         "啟動 System Informer",IDC_STARTAPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,166,112,269,12
+END
+
+IDD_ERROR DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "安裝失敗"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,24,20,17,13
+    LTEXT           "System Informer 安裝精靈失敗",IDC_TITLE,166,4,280,34
+    LTEXT           "安裝無法完成操作.",IDC_STATIC,166,55,269,14
+    LTEXT           "",IDC_STATUS,166,78,269,42
+    LTEXT           "按一下「重試」再試一次，或按一下「取消」結束安裝程式。",IDC_STATIC,166,130,269,14
+END
+
+IDD_UNINSTALL DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "解除安裝"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "準備好拆除",IDC_TITLE,17,0,379,10
+    LTEXT           "安裝已準備好刪除 System Informer 從你的計算機.",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "點選解除以繼續解除,或者點選返回,如果您想檢視或更改任何設定.",IDC_STATIC,28,40,401,18
+    CONTROL         "刪除應用程式設定",IDC_REMOVESETTINGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,28,70,401,12
+END
+
+IDD_UPDATE DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "更新"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "準備更新",IDC_TITLE,17,0,379,10
+    LTEXT           "安裝準備更新 System Informer 在你的計算機上.",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "點選更新以繼續安裝,或者點選返回,如果您想檢視或更改任何設定.",IDC_STATIC,28,40,401,18
+END
+
+IDD_REPAIR DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "修復"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "準備好修理",IDC_TITLE,17,0,379,10
+    LTEXT           "安裝已準備好修復 System Informer 在你的計算機上.",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "點選修復以繼續,或者點選返回,如果您想檢視或更改任何設定.",IDC_STATIC,28,40,401,18
+END
+
+
+// zh-HK
+LANGUAGE 0x04, 0x03
+IDD_WELCOME DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer 安裝程式"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,24,20,157,212
+    LTEXT           "歡迎使用 System Informer 安裝精靈",IDC_TITLE,166,4,280,34
+    LTEXT           "這將在您的電腦上安裝 System Informer。 System Informer 可協助您監察系統資源、偵錯軟件及偵測惡意軟件。",IDC_STATIC,166,55,269,30
+    LTEXT           "建議您在繼續之前關閉所有其他應用程序。.",IDC_STATIC,166,94,269,18
+    LTEXT           "按一下「下一步」繼續，或按一下「取消」結束安裝程式。",IDC_STATIC,166,126,269,14
+    LTEXT           "語言:",IDC_LANGUAGELABEL,166,154,269,10
+    COMBOBOX        IDC_LANGUAGE,166,168,269,110,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_UNINSTALL_WELCOME DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer 卸載"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,24,20,157,212
+    LTEXT           "歡迎使用 System Informer 解除安裝精靈",IDC_TITLE,166,4,280,34
+    LTEXT           "這將從您的電腦解除安裝 System Informer。 System Informer 可協助您監察系統資源、偵錯軟件及偵測惡意軟件。",IDC_STATIC,166,55,269,30
+    LTEXT           "建議您在繼續之前關閉所有其他應用程序。.",IDC_STATIC,166,94,269,18
+    LTEXT           "點擊下一個繼續,或取消以退出拆卸.",IDC_STATIC,166,126,269,14
+END
+
+IDD_CONFIG DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "安裝選項"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "選擇目的地位置",IDC_TITLE,17,0,379,10
+    LTEXT           "應該在哪裏 System Informer 安裝?",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "設置將安裝 System Informer 在下面的文件夾中.",IDC_STATIC,28,40,401,10
+    LTEXT           "要繼續,點擊下一個. 如果您想選擇另一個文件夾,點擊瀏覽.",IDC_STATIC,28,64,401,10
+    EDITTEXT        IDC_PATH,28,78,337,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "瀏覽...",IDC_BROWSE,374,77,55,16
+END
+
+IDD_SHORTCUTS DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "捷徑選項"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "選擇 Start Menu 文件夾",IDC_TITLE,17,0,379,10
+    LTEXT           "為 System Informer 捷徑選擇開始功能表資料夾。",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "選擇現有啓動菜單文件夾或輸入一個名稱創建一個新的文件夾.",IDC_STATIC,28,40,401,18
+    EDITTEXT        IDC_STARTMENUFOLDER,28,65,401,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    LISTBOX         IDC_STARTMENUFOLDERLIST,28,83,401,91,LBS_NOTIFY | LBS_SORT | WS_VSCROLL | WS_TABSTOP,WS_EX_CLIENTEDGE
+    CONTROL         "不要創建“開始菜單”縮寫",IDC_NOSTARTMENUSHORTCUTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,28,181,224,12
+    CONTROL         "建立桌面捷徑",IDC_DESKTOPSHORTCUT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,28,200,202,12
+END
+
+IDD_INSTALL DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "安裝"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "安裝",IDC_TITLE,17,0,379,10
+    LTEXT           "請等到設置安裝 System Informer 在你的計算機上.",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "狀態:",IDC_STATIC,28,40,401,10
+    LTEXT           "",IDC_STATUS,28,52,401,10
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_MARQUEE,28,70,401,13
+END
+
+IDD_COMPLETED DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "安裝完整"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,24,20,157,212
+    LTEXT           "完成 System Informer 安裝精靈",IDC_TITLE,166,4,280,34
+    LTEXT           "安裝程式已在您的電腦上安裝 System Informer。您可以透過已安裝的捷徑啟動程式。",IDC_STATIC,166,55,269,30
+    LTEXT           "按一下「完成」結束安裝程式。",IDC_STATIC,166,88,269,14
+    CONTROL         "啓動 System Informer",IDC_STARTAPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,166,112,269,12
+END
+
+IDD_ERROR DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "安裝失敗"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,24,20,17,13
+    LTEXT           "System Informer 安裝精靈失敗",IDC_TITLE,166,4,280,34
+    LTEXT           "安裝無法完成操作.",IDC_STATIC,166,55,269,14
+    LTEXT           "",IDC_STATUS,166,78,269,42
+    LTEXT           "按一下「重試」再試一次，或按一下「取消」結束安裝程式。",IDC_STATIC,166,130,269,14
+END
+
+IDD_UNINSTALL DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "解除安裝"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "準備好拆除",IDC_TITLE,17,0,379,10
+    LTEXT           "安裝已準備好刪除 System Informer 從你的計算機.",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "點擊解除以繼續解除,或者點擊返回,如果您想查看或更改任何設置.",IDC_STATIC,28,40,401,18
+    CONTROL         "刪除應用程序設置",IDC_REMOVESETTINGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,28,70,401,12
+END
+
+IDD_UPDATE DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "更新"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "準備更新",IDC_TITLE,17,0,379,10
+    LTEXT           "安裝準備更新 System Informer 在你的計算機上.",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "點擊更新以繼續安裝,或者點擊返回,如果您想查看或更改任何設置.",IDC_STATIC,28,40,401,18
+END
+
+IDD_REPAIR DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "修復"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "準備好修理",IDC_TITLE,17,0,379,10
+    LTEXT           "安裝已準備好修復 System Informer 在你的計算機上.",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "點擊修復以繼續,或者點擊返回,如果您想查看或更改任何設置.",IDC_STATIC,28,40,401,18
+END
+
+
+// hi
+LANGUAGE 0x39, 0x01
+IDD_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer सेटअप"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "System Informer सेटअप विज़ार्ड में आपका स्वागत है",IDC_TITLE,192,4,325,34
+    LTEXT           "System Informer आपके कंप्यूटर पर स्थापित होगा। System Informer सिस्टम संसाधनों की निगरानी, सॉफ्टवेयर डिबगिंग और मैलवेयर पहचान में सहायता करता है।",IDC_STATIC,192,55,312,30
+    LTEXT           "यह सलाह दी जाती है कि आप आगे बढ़ने से पहले सभी अन्य अनुप्रयोगों को बंद करें.",IDC_STATIC,192,94,312,18
+    LTEXT           "जारी रखने के लिए «अगला» क्लिक करें। सेटअप से बाहर निकलने के लिए «रद्द करें» क्लिक करें।",IDC_STATIC,192,126,312,14
+    LTEXT           "भाषा:",IDC_LANGUAGELABEL,192,154,312,10
+    COMBOBOX        IDC_LANGUAGE,192,168,312,110,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_UNINSTALL_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer अनइंस्टॉल करें"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "System Informer अनइंस्टॉल विज़ार्ड में आपका स्वागत है",IDC_TITLE,192,4,325,34
+    LTEXT           "System Informer आपके कंप्यूटर से अनइंस्टॉल होगा। System Informer सिस्टम संसाधनों की निगरानी, सॉफ्टवेयर डिबगिंग और मैलवेयर पहचान में सहायता करता है।",IDC_STATIC,192,55,312,30
+    LTEXT           "यह सलाह दी जाती है कि आप आगे बढ़ने से पहले सभी अन्य अनुप्रयोगों को बंद करें.",IDC_STATIC,192,94,312,18
+    LTEXT           "जारी रखने के लिए «अगला» क्लिक करें। सेटअप से बाहर निकलने के लिए «रद्द करें» क्लिक करें।",IDC_STATIC,192,126,312,14
+END
+
+IDD_CONFIG DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "सेटअप विकल्प"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "लक्ष्य स्थान चुनें",IDC_TITLE,20,0,439,10
+    LTEXT           "System Informer कहाँ स्थापित करें?",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "सेटअप स्थापित करेगा System Informer निम्नलिखित फ़ोल्डर में.",IDC_STATIC,32,40,465,10
+    LTEXT           "जारी रखने के लिए «अगला» क्लिक करें। दूसरा फ़ोल्डर चुनने के लिए «ब्राउज़ करें» क्लिक करें।",IDC_STATIC,32,64,465,10
+    EDITTEXT        IDC_PATH,32,78,391,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "ब्राउज़ करें...",IDC_BROWSE,434,77,64,16
+END
+
+IDD_SHORTCUTS DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Shortcut विकल्प"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Start Menu फ़ोल्डर का चयन करें",IDC_TITLE,20,0,439,10
+    LTEXT           "प्रारंभ मेनू फ़ोल्डर का चयन करें System Informer कटौती.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "एक मौजूदा प्रारंभ मेनू फ़ोल्डर का चयन करें या एक नया फ़ोल्डर बनाने के लिए एक नाम दर्ज करें.",IDC_STATIC,32,40,465,18
+    EDITTEXT        IDC_STARTMENUFOLDER,32,65,465,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    LISTBOX         IDC_STARTMENUFOLDERLIST,32,83,465,91,LBS_NOTIFY | LBS_SORT | WS_VSCROLL | WS_TABSTOP,WS_EX_CLIENTEDGE
+    CONTROL         "प्रारंभ मेनू शॉर्टकट न बनाएँ",IDC_NOSTARTMENUSHORTCUTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,181,260,12
+    CONTROL         "डेस्कटॉप शॉर्टकट बनाएँ",IDC_DESKTOPSHORTCUT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,200,234,12
+END
+
+IDD_INSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "स्थापित"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "स्थापित",IDC_TITLE,20,0,439,10
+    LTEXT           "कृपया इंतजार करें जब सेटअप स्थापित हो जाता है System Informer अपने कंप्यूटर पर.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "स्थिति:",IDC_STATIC,32,40,465,10
+    LTEXT           "",IDC_STATUS,32,52,465,10
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_MARQUEE,32,70,465,13
+END
+
+IDD_COMPLETED DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "पूरी स्थापना"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "पूरा करने के लिए System Informer जादूगर सेटअप",IDC_TITLE,192,4,325,34
+    LTEXT           "System Informer स्थापित हो गया है। बनाए गए शॉर्टकट से अनुप्रयोग चला सकते हैं।",IDC_STATIC,192,55,312,30
+    LTEXT           "सेटअप से बाहर निकलने के लिए «समाप्त» क्लिक करें।",IDC_STATIC,192,88,312,14
+    CONTROL         "शुरू करें System Informer",IDC_STARTAPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,192,112,312,12
+END
+
+IDD_ERROR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "सेटअप असफल"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,20,13
+    LTEXT           "System Informer सेटअप विज़ार्ड विफल",IDC_TITLE,192,4,325,34
+    LTEXT           "ऑपरेशन को पूरा करने में असमर्थ था।.",IDC_STATIC,192,55,312,14
+    LTEXT           "",IDC_STATUS,192,78,312,42
+    LTEXT           "फिर कोशिश करने के लिए «फिर प्रयास करें» क्लिक करें। सेटअप से बाहर निकलने के लिए «रद्द करें» क्लिक करें।",IDC_STATIC,192,130,312,14
+END
+
+IDD_UNINSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "अनइंस्टॉल करें"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "हटाने के लिए तैयार",IDC_TITLE,20,0,439,10
+    LTEXT           "सेटअप हटाने के लिए तैयार है System Informer अपने कंप्यूटर से.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "जारी रखने के लिए «अनइंस्टॉल करें» क्लिक करें। सेटिंग देखने या बदलने के लिए «पीछे» क्लिक करें।",IDC_STATIC,32,40,465,18
+    CONTROL         "अनुप्रयोग सेटिंग्स हटाएँ",IDC_REMOVESETTINGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,70,465,12
+END
+
+IDD_UPDATE DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "अपडेट"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "अपडेट करने के लिए तैयार",IDC_TITLE,20,0,439,10
+    LTEXT           "Update के लिए तैयार है System Informer अपने कंप्यूटर पर.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "जारी रखने के लिए «अपडेट» क्लिक करें। सेटिंग देखने या बदलने के लिए «पीछे» क्लिक करें।",IDC_STATIC,32,40,465,18
+END
+
+IDD_REPAIR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "सुधारें"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "मरम्मत के लिए तैयार",IDC_TITLE,20,0,439,10
+    LTEXT           "डिवाइस मरम्मत के लिए तैयार है System Informer अपने कंप्यूटर पर.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "जारी रखने के लिए «सुधारें» क्लिक करें। सेटिंग देखने या बदलने के लिए «पीछे» क्लिक करें।",IDC_STATIC,32,40,465,18
+END
+
+
+// es
+LANGUAGE 0x0a, 0x03
+IDD_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Instalación de System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Bienvenido al asistente de instalación de System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "Se instalará System Informer en su equipo. System Informer le ayuda a supervisar los recursos del sistema, depurar software y detectar malware.",IDC_STATIC,192,55,312,30
+    LTEXT           "Se recomienda cerrar todas las otras aplicaciones antes de continuar.",IDC_STATIC,192,94,312,18
+    LTEXT           "Haga clic en Siguiente para continuar o en Cancelar para salir del instalador.",IDC_STATIC,192,126,312,14
+    LTEXT           "Idioma:",IDC_LANGUAGELABEL,192,154,312,10
+    COMBOBOX        IDC_LANGUAGE,192,168,312,110,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_UNINSTALL_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer Desinstalar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Bienvenido al asistente de desinstalación de System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "Se desinstalará System Informer de su equipo. System Informer le ayuda a supervisar los recursos del sistema, depurar software y detectar malware.",IDC_STATIC,192,55,312,30
+    LTEXT           "Se recomienda cerrar todas las otras aplicaciones antes de continuar.",IDC_STATIC,192,94,312,18
+    LTEXT           "Haga clic en Siguiente para continuar o en Cancelar para salir de la desinstalación.",IDC_STATIC,192,126,312,14
+END
+
+IDD_CONFIG DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Opciones de configuración"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Seleccione la ubicación de destino",IDC_TITLE,20,0,439,10
+    LTEXT           "Dónde debe System Informer Se instalará?",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "El instalador instalará System Informer en la siguiente carpeta.",IDC_STATIC,32,40,465,10
+    LTEXT           "Para continuar, haga clic en Siguiente. Si desea elegir otra carpeta, haga clic en Examinar.",IDC_STATIC,32,64,465,10
+    EDITTEXT        IDC_PATH,32,78,391,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "Examinar...",IDC_BROWSE,434,77,64,16
+END
+
+IDD_SHORTCUTS DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Opciones de accesos directos"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Elegir carpeta del menú Inicio",IDC_TITLE,20,0,439,10
+    LTEXT           "Elija una carpeta del menú Inicio para los accesos directos de System Informer.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Seleccione una carpeta de menú de inicio existente o introduzca un nombre para crear una nueva carpeta.",IDC_STATIC,32,40,465,18
+    EDITTEXT        IDC_STARTMENUFOLDER,32,65,465,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    LISTBOX         IDC_STARTMENUFOLDERLIST,32,83,465,91,LBS_NOTIFY | LBS_SORT | WS_VSCROLL | WS_TABSTOP,WS_EX_CLIENTEDGE
+    CONTROL         "No crear accesos directos en el menú Inicio",IDC_NOSTARTMENUSHORTCUTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,181,260,12
+    CONTROL         "Crear acceso directo en el escritorio",IDC_DESKTOPSHORTCUT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,200,234,12
+END
+
+IDD_INSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Instalación"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Instalación",IDC_TITLE,20,0,439,10
+    LTEXT           "Por favor, espere hasta que se instale System Informer En tu ordenador.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Estatuto:",IDC_STATIC,32,40,465,10
+    LTEXT           "",IDC_STATUS,32,52,465,10
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_MARQUEE,32,70,465,13
+END
+
+IDD_COMPLETED DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Instalación completa"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Finalización del asistente de instalación de System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "La instalación de System Informer en su equipo ha finalizado. Puede iniciar la aplicación mediante los accesos directos instalados.",IDC_STATIC,192,55,312,30
+    LTEXT           "Haga clic en Finalizar para salir del instalador.",IDC_STATIC,192,88,312,14
+    CONTROL         "Iniciar System Informer",IDC_STARTAPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,192,112,312,12
+END
+
+IDD_ERROR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "La configuración fracasó"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,20,13
+    LTEXT           "El asistente de instalación de System Informer ha fallado",IDC_TITLE,192,4,325,34
+    LTEXT           "La instalación no pudo completar la operación.",IDC_STATIC,192,55,312,14
+    LTEXT           "",IDC_STATUS,192,78,312,42
+    LTEXT           "Haga clic en Reintentar para intentarlo de nuevo o en Cancelar para salir del instalador.",IDC_STATIC,192,130,312,14
+END
+
+IDD_UNINSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Desinstalar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Preparado para desinstalar",IDC_TITLE,20,0,439,10
+    LTEXT           "La configuración está listo para eliminar System Informer De tu ordenador.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Haz clic en Desinstalar para continuar con la desinstalación, o haga clic en Volver si desea revisar o cambiar cualquier configuración.",IDC_STATIC,32,40,465,18
+    CONTROL         "Eliminar configuración de la aplicación",IDC_REMOVESETTINGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,70,465,12
+END
+
+IDD_UPDATE DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Actualización"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Preparado para actualizar",IDC_TITLE,20,0,439,10
+    LTEXT           "La configuración está listo para actualizar System Informer En tu ordenador.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Haz clic en Actualización para continuar con la instalación, o haga clic en Volver si desea revisar o cambiar cualquier configuración.",IDC_STATIC,32,40,465,18
+END
+
+IDD_REPAIR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Reparación"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Preparado para reparar",IDC_TITLE,20,0,439,10
+    LTEXT           "La instalación está listo para la reparación System Informer En tu ordenador.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Haz clic en Reparar para continuar, o haga clic en Volver si desea revisar o cambiar cualquier configuración.",IDC_STATIC,32,40,465,18
+END
+
+
+// fr
+LANGUAGE 0x0c, 0x01
+IDD_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Installation de System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Bienvenue dans l’assistant d’installation de System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "Ceci installera System Informer sur votre ordinateur. System Informer vous aide à surveiller les ressources du système, à déboguer les logiciels et à détecter les logiciels malveillants.",IDC_STATIC,192,55,312,30
+    LTEXT           "Il est recommandé de fermer toutes les autres applications avant de continuer.",IDC_STATIC,192,94,312,18
+    LTEXT           "Cliquez sur Suivant pour continuer, ou Annuler pour sortir de la configuration.",IDC_STATIC,192,126,312,14
+    LTEXT           "Langue:",IDC_LANGUAGELABEL,192,154,312,10
+    COMBOBOX        IDC_LANGUAGE,192,168,312,110,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_UNINSTALL_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer Désinstaller"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Bienvenue dans l’assistant de désinstallation de System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "Ceci désinstallera System Informer de votre ordinateur. System Informer vous aide à surveiller les ressources du système, à déboguer les logiciels et à détecter les logiciels malveillants.",IDC_STATIC,192,55,312,30
+    LTEXT           "Il est recommandé de fermer toutes les autres applications avant de continuer.",IDC_STATIC,192,94,312,18
+    LTEXT           "Cliquez sur Suivant pour continuer, ou Annuler pour sortir de la désinstallation.",IDC_STATIC,192,126,312,14
+END
+
+IDD_CONFIG DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Options de configuration"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Sélectionner la destination",IDC_TITLE,20,0,439,10
+    LTEXT           "Où doit être System Informer être installé?",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Le programme d’installation installera System Informer dans le dossier suivant.",IDC_STATIC,32,40,465,10
+    LTEXT           "Pour continuer, cliquez sur Suivant. Pour sélectionner un autre dossier, cliquez sur Parcourir.",IDC_STATIC,32,64,465,10
+    EDITTEXT        IDC_PATH,32,78,391,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "Parcourir...",IDC_BROWSE,434,77,64,16
+END
+
+IDD_SHORTCUTS DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Options des raccourcis"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Choisir le dossier du menu Démarrer",IDC_TITLE,20,0,439,10
+    LTEXT           "Choisissez un dossier du menu Démarrer pour les raccourcis de System Informer.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Sélectionnez un dossier de menu Démarrer existant ou entrez un nom pour créer un nouveau dossier.",IDC_STATIC,32,40,465,18
+    EDITTEXT        IDC_STARTMENUFOLDER,32,65,465,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    LISTBOX         IDC_STARTMENUFOLDERLIST,32,83,465,91,LBS_NOTIFY | LBS_SORT | WS_VSCROLL | WS_TABSTOP,WS_EX_CLIENTEDGE
+    CONTROL         "Ne pas créer de raccourcis dans le menu Démarrer",IDC_NOSTARTMENUSHORTCUTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,181,260,12
+    CONTROL         "Créer un raccourci sur le bureau",IDC_DESKTOPSHORTCUT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,200,234,12
+END
+
+IDD_INSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Installation"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Installation",IDC_TITLE,20,0,439,10
+    LTEXT           "S'il vous plaît attendre l'installation System Informer sur votre ordinateur.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Le statut:",IDC_STATIC,32,40,465,10
+    LTEXT           "",IDC_STATUS,32,52,465,10
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_MARQUEE,32,70,465,13
+END
+
+IDD_COMPLETED DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Installation complète"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Fin de l’assistant d’installation de System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "L’installation de System Informer sur votre ordinateur est terminée. Vous pouvez lancer l’application à l’aide des raccourcis installés.",IDC_STATIC,192,55,312,30
+    LTEXT           "Cliquez sur Terminer pour quitter le programme d’installation.",IDC_STATIC,192,88,312,14
+    CONTROL         "Démarrer System Informer",IDC_STARTAPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,192,112,312,12
+END
+
+IDD_ERROR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Installation échouée"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,20,13
+    LTEXT           "L’assistant d’installation de System Informer a échoué",IDC_TITLE,192,4,325,34
+    LTEXT           "L'installation n'a pas pu compléter l'opération.",IDC_STATIC,192,55,312,14
+    LTEXT           "",IDC_STATUS,192,78,312,42
+    LTEXT           "Cliquez sur Réessayer pour réessayer ou sur Annuler pour quitter l’installation.",IDC_STATIC,192,130,312,14
+END
+
+IDD_UNINSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Désinstaller"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Prêt à désinstaller",IDC_TITLE,20,0,439,10
+    LTEXT           "La configuration est prête à être supprimée System Informer De votre ordinateur.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Cliquez sur Désinstaller pour continuer avec la désinstallation, ou cliquez sur Retour si vous voulez réviser ou modifier les paramètres.",IDC_STATIC,32,40,465,18
+    CONTROL         "Supprimer les paramètres d’application",IDC_REMOVESETTINGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,70,465,12
+END
+
+IDD_UPDATE DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Mise à jour"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Prêt à mettre à jour",IDC_TITLE,20,0,439,10
+    LTEXT           "La mise à jour est prête System Informer sur votre ordinateur.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Cliquez sur Mise à jour pour continuer avec l’installation, ou cliquez sur Retour si vous voulez réviser ou modifier les paramètres.",IDC_STATIC,32,40,465,18
+END
+
+IDD_REPAIR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Réparation"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Prêt à réparer",IDC_TITLE,20,0,439,10
+    LTEXT           "La configuration est prête à la réparation System Informer sur votre ordinateur.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Cliquez sur Reparer pour continuer, ou cliquez sur Retour si vous voulez réviser ou modifier les paramètres.",IDC_STATIC,32,40,465,18
+END
+
+
+// de
+LANGUAGE 0x07, 0x01
+IDD_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer Die Setup"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Willkommen beim System Informer-Installationsassistenten",IDC_TITLE,192,4,325,34
+    LTEXT           "Dadurch wird System Informer auf Ihrem Computer installiert. System Informer hilft Ihnen, Systemressourcen zu überwachen, Software zu debuggen und Schadsoftware zu erkennen.",IDC_STATIC,192,55,312,30
+    LTEXT           "Es wird empfohlen, dass Sie alle anderen Anwendungen schließen, bevor Sie fortfahren.",IDC_STATIC,192,94,312,18
+    LTEXT           "Klicken Sie auf Weiter, um fortzufahren, oder auf Abbrechen, um die Installation zu beenden.",IDC_STATIC,192,126,312,14
+    LTEXT           "Sprache:",IDC_LANGUAGELABEL,192,154,312,10
+    COMBOBOX        IDC_LANGUAGE,192,168,312,110,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_UNINSTALL_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer Deinstallieren"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Willkommen beim System Informer-Deinstallationsassistenten",IDC_TITLE,192,4,325,34
+    LTEXT           "Dadurch wird System Informer von Ihrem Computer deinstalliert. System Informer hilft Ihnen, Systemressourcen zu überwachen, Software zu debuggen und Schadsoftware zu erkennen.",IDC_STATIC,192,55,312,30
+    LTEXT           "Es wird empfohlen, dass Sie alle anderen Anwendungen schließen, bevor Sie fortfahren.",IDC_STATIC,192,94,312,18
+    LTEXT           "Klicken Sie auf Weiter, um fortzufahren, oder auf Abbrechen, um die Deinstallation zu beenden.",IDC_STATIC,192,126,312,14
+END
+
+IDD_CONFIG DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Setup Optionen"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Wählen Sie Destination Location",IDC_TITLE,20,0,439,10
+    LTEXT           "Wo sollte System Informer installiert werden?",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Das Installationsprogramm installiert System Informer im folgenden Ordner.",IDC_STATIC,32,40,465,10
+    LTEXT           "Klicken Sie zum Fortfahren auf Weiter. Klicken Sie auf Durchsuchen, um einen anderen Ordner zu wählen.",IDC_STATIC,32,64,465,10
+    EDITTEXT        IDC_PATH,32,78,391,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "Durchsuchen...",IDC_BROWSE,434,77,64,16
+END
+
+IDD_SHORTCUTS DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Verknüpfungsoptionen"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Startmenüordner auswählen",IDC_TITLE,20,0,439,10
+    LTEXT           "Wählen Sie einen Startmenüordner für die Verknüpfungen zu System Informer.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Wählen Sie eine bestehende Start-Menü-Folde aus oder geben Sie ein Name ein, um eine neue Folde zu erstellen.",IDC_STATIC,32,40,465,18
+    EDITTEXT        IDC_STARTMENUFOLDER,32,65,465,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    LISTBOX         IDC_STARTMENUFOLDERLIST,32,83,465,91,LBS_NOTIFY | LBS_SORT | WS_VSCROLL | WS_TABSTOP,WS_EX_CLIENTEDGE
+    CONTROL         "Keine Startmenüverknüpfungen erstellen",IDC_NOSTARTMENUSHORTCUTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,181,260,12
+    CONTROL         "Desktopverknüpfung erstellen",IDC_DESKTOPSHORTCUT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,200,234,12
+END
+
+IDD_INSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Installation"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Installation",IDC_TITLE,20,0,439,10
+    LTEXT           "Bitte warten, bis Setup installiert ist System Informer auf Ihrem Computer.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Der Status:",IDC_STATIC,32,40,465,10
+    LTEXT           "",IDC_STATUS,32,52,465,10
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_MARQUEE,32,70,465,13
+END
+
+IDD_COMPLETED DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Installation vollständig"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Abschluss des System Informer-Installationsassistenten",IDC_TITLE,192,4,325,34
+    LTEXT           "System Informer wurde auf Ihrem Computer installiert. Sie können die Anwendung über die installierten Verknüpfungen starten.",IDC_STATIC,192,55,312,30
+    LTEXT           "Klicken Sie auf Fertigstellen, um das Installationsprogramm zu beenden.",IDC_STATIC,192,88,312,14
+    CONTROL         "Starten System Informer",IDC_STARTAPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,192,112,312,12
+END
+
+IDD_ERROR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Setup versagt"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,20,13
+    LTEXT           "Der System Informer-Installationsassistent ist fehlgeschlagen",IDC_TITLE,192,4,325,34
+    LTEXT           "Die Installation war nicht in der Lage, die Operation zu beenden.",IDC_STATIC,192,55,312,14
+    LTEXT           "",IDC_STATUS,192,78,312,42
+    LTEXT           "Klicken Sie auf Wiederholen, um es erneut zu versuchen, oder auf Abbrechen, um das Installationsprogramm zu beenden.",IDC_STATIC,192,130,312,14
+END
+
+IDD_UNINSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Deinstallieren"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Bereit zum Entfernen",IDC_TITLE,20,0,439,10
+    LTEXT           "Setup ist bereit zu entfernen System Informer Von Ihrem Computer.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Klicken Sie auf Entfernen, um mit der Entfernung fortzusetzen, oder klicken Sie auf Rückkehr, wenn Sie eine Überprüfung oder Änderung der Einstellungen.",IDC_STATIC,32,40,465,18
+    CONTROL         "Entfernen von Anwendungsinstellungen",IDC_REMOVESETTINGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,70,465,12
+END
+
+IDD_UPDATE DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Aktualisierung"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Bereit zum Update",IDC_TITLE,20,0,439,10
+    LTEXT           "Setup bereit für Aktualisierung System Informer auf Ihrem Computer.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Klicken Sie auf Update, um mit der Installation fortzusetzen, oder klicken Sie auf Back, wenn Sie jede Einstellung überprüfen oder ändern möchten.",IDC_STATIC,32,40,465,18
+END
+
+IDD_REPAIR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Reparatur"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "bereit zu reparieren",IDC_TITLE,20,0,439,10
+    LTEXT           "Setup ist bereit für Reparatur System Informer auf Ihrem Computer.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Klicken Sie auf Reparatur, um fortzusetzen, oder klicken Sie auf Rückkehr, wenn Sie eine Einstellung überprüfen oder ändern möchten.",IDC_STATIC,32,40,465,18
+END
+
+
+// pt-BR
+LANGUAGE 0x16, 0x01
+IDD_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer Instalação"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Bem-vindo ao assistente de instalação do System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "O System Informer será instalado no computador. O System Informer ajuda a monitorar recursos do sistema, depurar software e detectar malware.",IDC_STATIC,192,55,312,30
+    LTEXT           "Recomenda-se fechar todas as outras aplicações antes de continuar.",IDC_STATIC,192,94,312,18
+    LTEXT           "Clique em Próximo para continuar, ou cancelar para sair de configuração.",IDC_STATIC,192,126,312,14
+    LTEXT           "Idioma:",IDC_LANGUAGELABEL,192,154,312,10
+    COMBOBOX        IDC_LANGUAGE,192,168,312,110,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_UNINSTALL_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer Desinstalar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Bem-vindo ao assistente de desinstalação do System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "O System Informer será desinstalado do computador. O System Informer ajuda a monitorar recursos do sistema, depurar software e detectar malware.",IDC_STATIC,192,55,312,30
+    LTEXT           "Recomenda-se fechar todas as outras aplicações antes de continuar.",IDC_STATIC,192,94,312,18
+    LTEXT           "Clique em Seguinte para continuar, ou Cancelar para sair de desinstalação.",IDC_STATIC,192,126,312,14
+END
+
+IDD_CONFIG DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Opções de configuração"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Escolha localização de destino",IDC_TITLE,20,0,439,10
+    LTEXT           "Onde deveria System Informer Seja instalado?",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "O instalador instalará o System Informer na pasta a seguir.",IDC_STATIC,32,40,465,10
+    LTEXT           "Para continuar, clique em Próximo.Se você quiser selecionar uma pasta diferente, clique em Navegar.",IDC_STATIC,32,64,465,10
+    EDITTEXT        IDC_PATH,32,78,391,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "Procurar...",IDC_BROWSE,434,77,64,16
+END
+
+IDD_SHORTCUTS DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Opções de atalhos"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Escolher pasta do menu Iniciar",IDC_TITLE,20,0,439,10
+    LTEXT           "Escolha uma pasta do menu Iniciar para os atalhos do System Informer.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Selecione uma pasta existente do menu Iniciar ou entre um nome para criar uma nova pasta.",IDC_STATIC,32,40,465,18
+    EDITTEXT        IDC_STARTMENUFOLDER,32,65,465,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    LISTBOX         IDC_STARTMENUFOLDERLIST,32,83,465,91,LBS_NOTIFY | LBS_SORT | WS_VSCROLL | WS_TABSTOP,WS_EX_CLIENTEDGE
+    CONTROL         "Não criar atalhos no menu Iniciar",IDC_NOSTARTMENUSHORTCUTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,181,260,12
+    CONTROL         "Criar atalho na área de trabalho",IDC_DESKTOPSHORTCUT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,200,234,12
+END
+
+IDD_INSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Instalação"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Instalação",IDC_TITLE,20,0,439,10
+    LTEXT           "Por favor, espere até a instalação System Informer em seu computador.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Estatuto:",IDC_STATIC,32,40,465,10
+    LTEXT           "",IDC_STATUS,32,52,465,10
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_MARQUEE,32,70,465,13
+END
+
+IDD_COMPLETED DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Instalação completa"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Concluindo o assistente de instalação do System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "A instalação do System Informer no computador foi concluída. O aplicativo pode ser iniciado pelos atalhos instalados.",IDC_STATIC,192,55,312,30
+    LTEXT           "Clique em Concluir para sair do instalador.",IDC_STATIC,192,88,312,14
+    CONTROL         "Iniciar System Informer",IDC_STARTAPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,192,112,312,12
+END
+
+IDD_ERROR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Instalação falhou"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,20,13
+    LTEXT           "O assistente de instalação do System Informer falhou",IDC_TITLE,192,4,325,34
+    LTEXT           "A instalação não conseguiu concluir a operação.",IDC_STATIC,192,55,312,14
+    LTEXT           "",IDC_STATUS,192,78,312,42
+    LTEXT           "Clique em Tentar novamente para tentar de novo ou em Cancelar para sair do instalador.",IDC_STATIC,192,130,312,14
+END
+
+IDD_UNINSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Desinstalar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Pronto para desinstalar",IDC_TITLE,20,0,439,10
+    LTEXT           "A instalação está pronta para remover System Informer De seu computador.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Clique em Desinstalar para continuar com a desinstalação, ou clique em Voltar se você quiser revisar ou alterar qualquer configuração.",IDC_STATIC,32,40,465,18
+    CONTROL         "Remover configurações de aplicação",IDC_REMOVESETTINGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,70,465,12
+END
+
+IDD_UPDATE DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Atualização"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Pronto para atualizar",IDC_TITLE,20,0,439,10
+    LTEXT           "A instalação está pronta para atualização System Informer em seu computador.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Clique em Atualizar para continuar com a instalação ou clique em Voltar se você quiser revisar ou alterar qualquer configuração.",IDC_STATIC,32,40,465,18
+END
+
+IDD_REPAIR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Reparação"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Pronto para reparar",IDC_TITLE,20,0,439,10
+    LTEXT           "A instalação está pronta para a reparação System Informer em seu computador.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Clique em Reparação para continuar, ou clique em Voltar se você quiser revisar ou alterar qualquer configuração.",IDC_STATIC,32,40,465,18
+END
+
+
+// pt-PT
+LANGUAGE 0x16, 0x02
+IDD_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer Instalação"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Bem-vindo ao assistente de instalação do System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "O System Informer será instalado no computador. O System Informer ajuda a monitorizar recursos do sistema, depurar software e detetar malware.",IDC_STATIC,192,55,312,30
+    LTEXT           "Recomenda-se fechar todas as outras aplicações antes de continuar.",IDC_STATIC,192,94,312,18
+    LTEXT           "Clique em Próximo para continuar, ou cancelar para sair de configuração.",IDC_STATIC,192,126,312,14
+    LTEXT           "Idioma:",IDC_LANGUAGELABEL,192,154,312,10
+    COMBOBOX        IDC_LANGUAGE,192,168,312,110,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_UNINSTALL_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer Desinstalar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Bem-vindo ao assistente de desinstalação do System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "O System Informer será desinstalado do computador. O System Informer ajuda a monitorizar recursos do sistema, depurar software e detetar malware.",IDC_STATIC,192,55,312,30
+    LTEXT           "Recomenda-se fechar todas as outras aplicações antes de continuar.",IDC_STATIC,192,94,312,18
+    LTEXT           "Clique em Seguinte para continuar, ou Cancelar para sair de desinstalação.",IDC_STATIC,192,126,312,14
+END
+
+IDD_CONFIG DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Opções de configuração"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Escolha localização de destino",IDC_TITLE,20,0,439,10
+    LTEXT           "Onde deveria System Informer Seja instalado?",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "O instalador irá instalar o System Informer na pasta seguinte.",IDC_STATIC,32,40,465,10
+    LTEXT           "Para continuar, clique em Próximo.Se você quiser selecionar uma pasta diferente, clique em Navegar.",IDC_STATIC,32,64,465,10
+    EDITTEXT        IDC_PATH,32,78,391,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "Procurar...",IDC_BROWSE,434,77,64,16
+END
+
+IDD_SHORTCUTS DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Opções de atalhos"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Escolher pasta do menu Iniciar",IDC_TITLE,20,0,439,10
+    LTEXT           "Escolha uma pasta do menu Iniciar para os atalhos do System Informer.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Selecione uma pasta existente do menu Iniciar ou entre um nome para criar uma nova pasta.",IDC_STATIC,32,40,465,18
+    EDITTEXT        IDC_STARTMENUFOLDER,32,65,465,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    LISTBOX         IDC_STARTMENUFOLDERLIST,32,83,465,91,LBS_NOTIFY | LBS_SORT | WS_VSCROLL | WS_TABSTOP,WS_EX_CLIENTEDGE
+    CONTROL         "Não criar atalhos no menu Iniciar",IDC_NOSTARTMENUSHORTCUTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,181,260,12
+    CONTROL         "Criar atalho no ambiente de trabalho",IDC_DESKTOPSHORTCUT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,200,234,12
+END
+
+IDD_INSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Instalação"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Instalação",IDC_TITLE,20,0,439,10
+    LTEXT           "Por favor, espere até a instalação System Informer em seu computador.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Estatuto:",IDC_STATIC,32,40,465,10
+    LTEXT           "",IDC_STATUS,32,52,465,10
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_MARQUEE,32,70,465,13
+END
+
+IDD_COMPLETED DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Instalação completa"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "A concluir o assistente de instalação do System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "A instalação do System Informer no computador foi concluída. Pode iniciar a aplicação através dos atalhos instalados.",IDC_STATIC,192,55,312,30
+    LTEXT           "Clique em Concluir para sair do instalador.",IDC_STATIC,192,88,312,14
+    CONTROL         "Iniciar System Informer",IDC_STARTAPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,192,112,312,12
+END
+
+IDD_ERROR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Instalação falhou"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,20,13
+    LTEXT           "O assistente de instalação do System Informer falhou",IDC_TITLE,192,4,325,34
+    LTEXT           "A instalação não conseguiu concluir a operação.",IDC_STATIC,192,55,312,14
+    LTEXT           "",IDC_STATUS,192,78,312,42
+    LTEXT           "Clique em Tentar novamente para voltar a tentar ou em Cancelar para sair do instalador.",IDC_STATIC,192,130,312,14
+END
+
+IDD_UNINSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Desinstalar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Pronto para desinstalar",IDC_TITLE,20,0,439,10
+    LTEXT           "A instalação está pronta para remover System Informer De seu computador.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Clique em Desinstalar para continuar com a desinstalação, ou clique em Voltar se você quiser revisar ou alterar qualquer configuração.",IDC_STATIC,32,40,465,18
+    CONTROL         "Remover configurações de aplicação",IDC_REMOVESETTINGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,70,465,12
+END
+
+IDD_UPDATE DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Atualização"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Pronto para atualizar",IDC_TITLE,20,0,439,10
+    LTEXT           "A instalação está pronta para atualização System Informer em seu computador.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Clique em Atualizar para continuar com a instalação ou clique em Voltar se você quiser revisar ou alterar qualquer configuração.",IDC_STATIC,32,40,465,18
+END
+
+IDD_REPAIR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Reparação"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Pronto para reparar",IDC_TITLE,20,0,439,10
+    LTEXT           "A instalação está pronta para a reparação System Informer em seu computador.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Clique em Reparação para continuar, ou clique em Voltar se você quiser revisar ou alterar qualquer configuração.",IDC_STATIC,32,40,465,18
+END
+
+
+// ru
+LANGUAGE 0x19, 0x01
+IDD_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer Настройка"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Вас приветствует мастер установки System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "System Informer будет установлен на ваш компьютер. System Informer помогает наблюдать за ресурсами системы, отлаживать программы и обнаруживать вредоносное ПО.",IDC_STATIC,192,55,312,30
+    LTEXT           "Рекомендуется закрыть все другие приложения, прежде чем продолжать.",IDC_STATIC,192,94,312,18
+    LTEXT           "Нажмите «Далее», чтобы продолжить. Нажмите «Отмена», чтобы выйти из программы установки.",IDC_STATIC,192,126,312,14
+    LTEXT           "Язык:",IDC_LANGUAGELABEL,192,154,312,10
+    COMBOBOX        IDC_LANGUAGE,192,168,312,110,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_UNINSTALL_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer Удалить"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Вас приветствует мастер удаления System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "System Informer будет удалён с вашего компьютера. System Informer помогает наблюдать за ресурсами системы, отлаживать программы и обнаруживать вредоносное ПО.",IDC_STATIC,192,55,312,30
+    LTEXT           "Рекомендуется закрыть все другие приложения, прежде чем продолжать.",IDC_STATIC,192,94,312,18
+    LTEXT           "Нажмите «Далее», чтобы продолжить. Нажмите «Отмена», чтобы выйти из программы установки.",IDC_STATIC,192,126,312,14
+END
+
+IDD_CONFIG DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Опции установки"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Выберите место назначения",IDC_TITLE,20,0,439,10
+    LTEXT           "Куда установить System Informer?",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Настройка будет установлена System Informer В следующий папку.",IDC_STATIC,32,40,465,10
+    LTEXT           "Нажмите «Далее», чтобы продолжить. Для выбора другой папки нажмите «Обзор».",IDC_STATIC,32,64,465,10
+    EDITTEXT        IDC_PATH,32,78,391,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "Обзор...",IDC_BROWSE,434,77,64,16
+END
+
+IDD_SHORTCUTS DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Опции Shortcut"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Выберите Start Menu",IDC_TITLE,20,0,439,10
+    LTEXT           "Выберите папку Start Menu для System Informer Коротко.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Выберите существующую папку Start Menu или введите имя для создания новой папки.",IDC_STATIC,32,40,465,18
+    EDITTEXT        IDC_STARTMENUFOLDER,32,65,465,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    LISTBOX         IDC_STARTMENUFOLDERLIST,32,83,465,91,LBS_NOTIFY | LBS_SORT | WS_VSCROLL | WS_TABSTOP,WS_EX_CLIENTEDGE
+    CONTROL         "Не создавать ярлыки в меню «Пуск»",IDC_NOSTARTMENUSHORTCUTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,181,260,12
+    CONTROL         "Создать ярлык на рабочем столе",IDC_DESKTOPSHORTCUT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,200,234,12
+END
+
+IDD_INSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Инсталляция"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Инсталляция",IDC_TITLE,20,0,439,10
+    LTEXT           "Пожалуйста, подождите, пока установка System Informer На вашем компьютере.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Состояние:",IDC_STATIC,32,40,465,10
+    LTEXT           "",IDC_STATUS,32,52,465,10
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_MARQUEE,32,70,465,13
+END
+
+IDD_COMPLETED DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Полная установка"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Завершив System Informer Настройка волшебника",IDC_TITLE,192,4,325,34
+    LTEXT           "Установка System Informer завершена. Для запуска приложения используйте созданные ярлыки.",IDC_STATIC,192,55,312,30
+    LTEXT           "Нажмите «Готово», чтобы выйти из программы установки.",IDC_STATIC,192,88,312,14
+    CONTROL         "Запустить System Informer",IDC_STARTAPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,192,112,312,12
+END
+
+IDD_ERROR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Устройство провалилось"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,20,13
+    LTEXT           "Ошибка мастера установки System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "Устройство не смогло завершить операцию.",IDC_STATIC,192,55,312,14
+    LTEXT           "",IDC_STATUS,192,78,312,42
+    LTEXT           "Для повторной попытки нажмите «Повторить». Нажмите «Отмена», чтобы выйти из программы установки.",IDC_STATIC,192,130,312,14
+END
+
+IDD_UNINSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Удалить"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Готов к отключению",IDC_TITLE,20,0,439,10
+    LTEXT           "Настройка готова к удалению System Informer Из вашего компьютера.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Нажмите «Удалить», чтобы продолжить. Для просмотра или изменения параметров нажмите «Назад».",IDC_STATIC,32,40,465,18
+    CONTROL         "Удаление настройки приложений",IDC_REMOVESETTINGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,70,465,12
+END
+
+IDD_UPDATE DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Актуализация"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Готов к обновлению",IDC_TITLE,20,0,439,10
+    LTEXT           "Настройка готова к обновлению System Informer На вашем компьютере.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Нажмите «Обновить», чтобы продолжить. Для просмотра или изменения параметров нажмите «Назад».",IDC_STATIC,32,40,465,18
+END
+
+IDD_REPAIR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Восстановить"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Готов поправить",IDC_TITLE,20,0,439,10
+    LTEXT           "Настройка готова к ремонту System Informer На вашем компьютере.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Нажмите «Восстановить», чтобы продолжить. Для просмотра или изменения параметров нажмите «Назад».",IDC_STATIC,32,40,465,18
+END
+
+
+// ar
+LANGUAGE 0x01, 0x01
+IDD_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "System Informer إعدادات"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "مرحبًا بك في معالج تثبيت System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "سيُثبّت System Informer على الكمبيوتر. يساعد System Informer على مراقبة موارد النظام وتصحيح أخطاء البرامج واكتشاف البرمجيات الضارة.",IDC_STATIC,192,55,312,30
+    LTEXT           "يُنصح بإغلاق جميع التطبيقات الأخرى قبل الاستمرار.",IDC_STATIC,192,94,312,18
+    LTEXT           "انقر على «التالي» للمتابعة. انقر على «إلغاء» للخروج من برنامج التثبيت.",IDC_STATIC,192,126,312,14
+    LTEXT           "اللغة:",IDC_LANGUAGELABEL,192,154,312,10
+    COMBOBOX        IDC_LANGUAGE,192,168,312,110,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_UNINSTALL_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "System Informer إلغاء التثبيت"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "مرحبًا بك في معالج إزالة تثبيت System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "ستتم إزالة تثبيت System Informer من الكمبيوتر. يساعد System Informer على مراقبة موارد النظام وتصحيح أخطاء البرامج واكتشاف البرمجيات الضارة.",IDC_STATIC,192,55,312,30
+    LTEXT           "يُنصح بإغلاق جميع التطبيقات الأخرى قبل الاستمرار.",IDC_STATIC,192,94,312,18
+    LTEXT           "انقر على «التالي» للمتابعة. انقر على «إلغاء» للخروج من برنامج التثبيت.",IDC_STATIC,192,126,312,14
+END
+
+IDD_CONFIG DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "إعداد الخيارات"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "اختيار موقع الوجهة",IDC_TITLE,20,0,439,10
+    LTEXT           "أين تريد تثبيت System Informer؟",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "سيتم تثبيت System Informer في المجلد التالي.",IDC_STATIC,32,40,465,10
+    LTEXT           "انقر على «التالي» للمتابعة. لاختيار مجلد آخر، انقر على «استعراض».",IDC_STATIC,32,64,465,10
+    EDITTEXT        IDC_PATH,32,78,391,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "استعراض...",IDC_BROWSE,434,77,64,16
+END
+
+IDD_SHORTCUTS DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "خيارات القصير"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "اختر Start Menu Folder",IDC_TITLE,20,0,439,10
+    LTEXT           "اختر مجلد القائمة البدء System Informer قصيرة.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "اختر مجلد القائمة البدء الحالي أو أدخل اسمًا لإنشاء مجلد جديد.",IDC_STATIC,32,40,465,18
+    EDITTEXT        IDC_STARTMENUFOLDER,32,65,465,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    LISTBOX         IDC_STARTMENUFOLDERLIST,32,83,465,91,LBS_NOTIFY | LBS_SORT | WS_VSCROLL | WS_TABSTOP,WS_EX_CLIENTEDGE
+    CONTROL         "عدم إنشاء اختصارات في قائمة ابدأ",IDC_NOSTARTMENUSHORTCUTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,181,260,12
+    CONTROL         "إنشاء اختصار على سطح المكتب",IDC_DESKTOPSHORTCUT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,200,234,12
+END
+
+IDD_INSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "تثبيت"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "تثبيت",IDC_TITLE,20,0,439,10
+    LTEXT           "يرجى الانتظار حتى يتم تثبيت System Informer على جهازك.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "الحالة:",IDC_STATIC,32,40,465,10
+    LTEXT           "",IDC_STATUS,32,52,465,10
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_MARQUEE,32,70,465,13
+END
+
+IDD_COMPLETED DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "التثبيت الكامل"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "إكمالها System Informer إعداد الساحر",IDC_TITLE,192,4,325,34
+    LTEXT           "اكتمل تثبيت System Informer. يمكن تشغيل التطبيق باستخدام الاختصارات التي أُنشئت.",IDC_STATIC,192,55,312,30
+    LTEXT           "انقر على «إنهاء» للخروج من برنامج التثبيت.",IDC_STATIC,192,88,312,14
+    CONTROL         "بدء System Informer",IDC_STARTAPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,192,112,312,12
+END
+
+IDD_ERROR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "إعدادات فاشلة"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,20,13
+    LTEXT           "فشل معالج تثبيت System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "لم تتمكن إعدادات العملية من الانتهاء.",IDC_STATIC,192,55,312,14
+    LTEXT           "",IDC_STATUS,192,78,312,42
+    LTEXT           "للمحاولة مجددًا، انقر على «إعادة المحاولة». انقر على «إلغاء» للخروج من برنامج التثبيت.",IDC_STATIC,192,130,312,14
+END
+
+IDD_UNINSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "إلغاء التثبيت"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "جاهز لإزالة",IDC_TITLE,20,0,439,10
+    LTEXT           "إعداد جاهز لإزالة System Informer من جهازك.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "انقر على «إلغاء التثبيت» للمتابعة. لمراجعة الإعدادات أو تغييرها، انقر على «السابق».",IDC_STATIC,32,40,465,18
+    CONTROL         "إزالة إعدادات التطبيق",IDC_REMOVESETTINGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,70,465,12
+END
+
+IDD_UPDATE DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "تحديث"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "جاهز لتحديث",IDC_TITLE,20,0,439,10
+    LTEXT           "إعدادات جاهزة للتحديث System Informer على جهازك.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "انقر على «تحديث» للمتابعة. لمراجعة الإعدادات أو تغييرها، انقر على «السابق».",IDC_STATIC,32,40,465,18
+END
+
+IDD_REPAIR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "إصلاح"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "جاهز لإصلاح",IDC_TITLE,20,0,439,10
+    LTEXT           "إعدادات جاهزة لإصلاح System Informer على جهازك.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "انقر على «إصلاح» للمتابعة. لمراجعة الإعدادات أو تغييرها، انقر على «السابق».",IDC_STATIC,32,40,465,18
+END
+
+
+// id
+LANGUAGE 0x21, 0x01
+IDD_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Penyiapan System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Selamat datang di wisaya penyiapan System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "Ini akan memasang System Informer di komputer Anda. System Informer membantu Anda memantau sumber daya sistem, melakukan debug perangkat lunak, dan mendeteksi malware.",IDC_STATIC,192,55,312,30
+    LTEXT           "Anda disarankan untuk menutup semua aplikasi lainnya sebelum melanjutkan.",IDC_STATIC,192,94,312,18
+    LTEXT           "Klik Next untuk melanjutkan, atau Batalkan untuk keluar setup.",IDC_STATIC,192,126,312,14
+    LTEXT           "Bahasa:",IDC_LANGUAGELABEL,192,154,312,10
+    COMBOBOX        IDC_LANGUAGE,192,168,312,110,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_UNINSTALL_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer Hapus instalasi"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Selamat datang di wisaya penghapusan instalasi System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "Ini akan menghapus instalasi System Informer dari komputer Anda. System Informer membantu Anda memantau sumber daya sistem, melakukan debug perangkat lunak, dan mendeteksi malware.",IDC_STATIC,192,55,312,30
+    LTEXT           "Anda disarankan untuk menutup semua aplikasi lainnya sebelum melanjutkan.",IDC_STATIC,192,94,312,18
+    LTEXT           "Klik Next untuk melanjutkan, atau Batalkan untuk keluar penghapusan.",IDC_STATIC,192,126,312,14
+END
+
+IDD_CONFIG DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Opsi Setup"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Pilih Lokasi Destinasi",IDC_TITLE,20,0,439,10
+    LTEXT           "Di mana harus System Informer menjadi terinstal?",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Setup akan dipasang System Informer Dalam folder berikut.",IDC_STATIC,32,40,465,10
+    LTEXT           "Untuk melanjutkan, klik Next.Jika Anda ingin memilih folder yang berbeda, klik Browse.",IDC_STATIC,32,64,465,10
+    EDITTEXT        IDC_PATH,32,78,391,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "Telusuri...",IDC_BROWSE,434,77,64,16
+END
+
+IDD_SHORTCUTS DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Opsi pintasan"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Pilih Start Menu Folder",IDC_TITLE,20,0,439,10
+    LTEXT           "Pilih folder Menu Mulai untuk pintasan System Informer.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Pilih folder Start Menu yang ada atau masukkan nama untuk membuat folder baru.",IDC_STATIC,32,40,465,18
+    EDITTEXT        IDC_STARTMENUFOLDER,32,65,465,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    LISTBOX         IDC_STARTMENUFOLDERLIST,32,83,465,91,LBS_NOTIFY | LBS_SORT | WS_VSCROLL | WS_TABSTOP,WS_EX_CLIENTEDGE
+    CONTROL         "Jangan membuat Start Menu singkatan",IDC_NOSTARTMENUSHORTCUTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,181,260,12
+    CONTROL         "Membuat desktop shortcut",IDC_DESKTOPSHORTCUT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,200,234,12
+END
+
+IDD_INSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Instalasi"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Instalasi",IDC_TITLE,20,0,439,10
+    LTEXT           "Silahkan tunggu setup install System Informer pada komputer Anda.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Status yang:",IDC_STATIC,32,40,465,10
+    LTEXT           "",IDC_STATUS,32,52,465,10
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_MARQUEE,32,70,465,13
+END
+
+IDD_COMPLETED DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Instalasi lengkap"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Menyelesaikan wisaya penyiapan System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "Penyiapan selesai memasang System Informer di komputer Anda. Aplikasi dapat dijalankan melalui pintasan yang dipasang.",IDC_STATIC,192,55,312,30
+    LTEXT           "Klik selesai untuk keluar setup.",IDC_STATIC,192,88,312,14
+    CONTROL         "Mulai System Informer",IDC_STARTAPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,192,112,312,12
+END
+
+IDD_ERROR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Setup gagal"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,20,13
+    LTEXT           "Wisaya penyiapan System Informer gagal",IDC_TITLE,192,4,325,34
+    LTEXT           "Setup tidak dapat menyelesaikan operasi.",IDC_STATIC,192,55,312,14
+    LTEXT           "",IDC_STATUS,192,78,312,42
+    LTEXT           "Klik Retry untuk mencoba lagi, atau Batalkan untuk keluar Setup.",IDC_STATIC,192,130,312,14
+END
+
+IDD_UNINSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Hapus instalasi"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Siap untuk menghapus",IDC_TITLE,20,0,439,10
+    LTEXT           "Setup siap untuk dihapus System Informer dari komputer Anda.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Klik Uninstall untuk melanjutkan dengan deinstall, atau klik Kembali jika Anda ingin meninjau atau mengubah pengaturan apa pun.",IDC_STATIC,32,40,465,18
+    CONTROL         "Menghapus pengaturan aplikasi",IDC_REMOVESETTINGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,70,465,12
+END
+
+IDD_UPDATE DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Untuk update"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Bersedia untuk Update",IDC_TITLE,20,0,439,10
+    LTEXT           "Setup siap untuk update System Informer pada komputer Anda.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Klik Update untuk melanjutkan dengan instalasi, atau klik Kembali jika Anda ingin meninjau atau mengubah pengaturan apa pun.",IDC_STATIC,32,40,465,18
+END
+
+IDD_REPAIR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Perbaikan"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Siap untuk memperbaiki",IDC_TITLE,20,0,439,10
+    LTEXT           "Setup siap untuk diperbaiki System Informer pada komputer Anda.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Klik Perbaikan untuk melanjutkan, atau klik Kembali jika Anda ingin meninjau atau mengubah pengaturan.",IDC_STATIC,32,40,465,18
+END
+
+
+// ko
+LANGUAGE 0x12, 0x01
+IDD_WELCOME DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer 설치 프로그램"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,24,20,157,212
+    LTEXT           "System Informer 설치 마법사에 오신 것을 환영합니다",IDC_TITLE,166,4,280,34
+    LTEXT           "컴퓨터에 System Informer를 설치합니다. System Informer는 시스템 리소스 모니터링, 소프트웨어 디버깅 및 맬웨어 탐지를 도와줍니다.",IDC_STATIC,166,55,269,30
+    LTEXT           "계속하기 전에 다른 모든 응용 프로그램을 닫는 것이 좋습니다.",IDC_STATIC,166,94,269,18
+    LTEXT           "다음을 클릭하여 계속하거나 취소를 클릭하여 설치 프로그램을 종료하세요.",IDC_STATIC,166,126,269,14
+    LTEXT           "언어:",IDC_LANGUAGELABEL,166,154,269,10
+    COMBOBOX        IDC_LANGUAGE,166,168,269,110,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_UNINSTALL_WELCOME DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer 제거"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,24,20,157,212
+    LTEXT           "System Informer 제거 마법사에 오신 것을 환영합니다",IDC_TITLE,166,4,280,34
+    LTEXT           "컴퓨터에서 System Informer를 제거합니다. System Informer는 시스템 리소스 모니터링, 소프트웨어 디버깅 및 맬웨어 탐지를 도와줍니다.",IDC_STATIC,166,55,269,30
+    LTEXT           "계속하기 전에 다른 모든 응용 프로그램을 닫는 것이 좋습니다.",IDC_STATIC,166,94,269,18
+    LTEXT           "계속하기 위해 다음을 클릭하거나, 제거를 취소.",IDC_STATIC,166,126,269,14
+END
+
+IDD_CONFIG DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "설치 옵션"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "목적지 위치 선택",IDC_TITLE,17,0,379,10
+    LTEXT           "어디에 있어야 System Informer 설치되어야 합니다?",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "설치할 것 이다 System Informer 다음 폴더에 들어가기.",IDC_STATIC,28,40,401,10
+    LTEXT           "계속하려면 다음을 클릭합니다.다른 폴더를 선택하려면 Browse를 클릭합니다.",IDC_STATIC,28,64,401,10
+    EDITTEXT        IDC_PATH,28,78,337,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "찾아보기...",IDC_BROWSE,374,77,55,16
+END
+
+IDD_SHORTCUTS DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "바로 가기 옵션"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "시작 메뉴 폴더 선택",IDC_TITLE,17,0,379,10
+    LTEXT           "System Informer 바로 가기의 시작 메뉴 폴더를 선택하세요.",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "기존 시작 메뉴 폴더를 선택하거나 이름을 입력하여 새 폴더를 만들 수 있습니다.",IDC_STATIC,28,40,401,18
+    EDITTEXT        IDC_STARTMENUFOLDER,28,65,401,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    LISTBOX         IDC_STARTMENUFOLDERLIST,28,83,401,91,LBS_NOTIFY | LBS_SORT | WS_VSCROLL | WS_TABSTOP,WS_EX_CLIENTEDGE
+    CONTROL         "시작 메뉴 단축을 만들지 마십시오",IDC_NOSTARTMENUSHORTCUTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,28,181,224,12
+    CONTROL         "바탕 화면 바로 가기 만들기",IDC_DESKTOPSHORTCUT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,28,200,202,12
+END
+
+IDD_INSTALL DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "설치"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "설치",IDC_TITLE,17,0,379,10
+    LTEXT           "설치할 때까지 기다려주세요 System Informer 당신의 컴퓨터에.",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "상태:",IDC_STATIC,28,40,401,10
+    LTEXT           "",IDC_STATUS,28,52,401,10
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_MARQUEE,28,70,401,13
+END
+
+IDD_COMPLETED DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "설치 완성"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,24,20,157,212
+    LTEXT           "System Informer 설치 마법사 완료",IDC_TITLE,166,4,280,34
+    LTEXT           "컴퓨터에 System Informer 설치가 완료되었습니다. 설치된 바로 가기를 선택하여 응용 프로그램을 실행할 수 있습니다.",IDC_STATIC,166,55,269,30
+    LTEXT           "마침을 클릭하여 설치 프로그램을 종료하세요.",IDC_STATIC,166,88,269,14
+    CONTROL         "시작 System Informer",IDC_STARTAPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,166,112,269,12
+END
+
+IDD_ERROR DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "설치 실패"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,24,20,17,13
+    LTEXT           "System Informer 설치 마법사 실패",IDC_TITLE,166,4,280,34
+    LTEXT           "설치가 작업을 완료할 수 없었다.",IDC_STATIC,166,55,269,14
+    LTEXT           "",IDC_STATUS,166,78,269,42
+    LTEXT           "다시 시도를 클릭하여 다시 시도하거나 취소를 클릭하여 설치 프로그램을 종료하세요.",IDC_STATIC,166,130,269,14
+END
+
+IDD_UNINSTALL DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "제거"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "삭제할 준비가 되었습니다",IDC_TITLE,17,0,379,10
+    LTEXT           "설치가 삭제할 준비가 되어 있습니다 System Informer 당신의 컴퓨터.",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "제거를 클릭하여 제거를 계속하거나 다시 클릭하여 설정을 검토하거나 변경하려면.",IDC_STATIC,28,40,401,18
+    CONTROL         "응용 프로그램 설정 제거",IDC_REMOVESETTINGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,28,70,401,12
+END
+
+IDD_UPDATE DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "업데이트"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "업데이트 준비",IDC_TITLE,17,0,379,10
+    LTEXT           "업데이트 준비가 되었습니다 System Informer 당신의 컴퓨터에.",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "업데이트를 클릭하여 설치를 계속하려면, 또는 다시 클릭 하려면 어떤 설정을 검토 하거나 변경 하려면.",IDC_STATIC,28,40,401,18
+END
+
+IDD_REPAIR DIALOGEX 0, 0, 457, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "수리"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "수리할 준비",IDC_TITLE,17,0,379,10
+    LTEXT           "세트는 수리 준비가 되어 있습니다 System Informer 당신의 컴퓨터에.",IDC_SUBTITLE,28,11,379,10
+    ICON            IDI_ICON,IDC_PAGEICON,423,0,22,20
+    LTEXT           "계속하기 위해 수리를 클릭하거나, 어떤 설정을 검토하거나 변경하려면 반환을 클릭합니다.",IDC_STATIC,28,40,401,18
+END
+
+
+// vi
+LANGUAGE 0x2a, 0x01
+IDD_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Trình cài đặt System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Chào mừng đến với trình hướng dẫn cài đặt System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "Thao tác này sẽ cài đặt System Informer trên máy tính của bạn. System Informer giúp bạn giám sát tài nguyên hệ thống, gỡ lỗi phần mềm và phát hiện phần mềm độc hại.",IDC_STATIC,192,55,312,30
+    LTEXT           "Bạn nên đóng tất cả các ứng dụng khác trước khi tiếp tục.",IDC_STATIC,192,94,312,18
+    LTEXT           "Nhấp Tiếp để tiếp tục hoặc Hủy để thoát trình cài đặt.",IDC_STATIC,192,126,312,14
+    LTEXT           "Ngôn ngữ:",IDC_LANGUAGELABEL,192,154,312,10
+    COMBOBOX        IDC_LANGUAGE,192,168,312,110,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_UNINSTALL_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer Gỡ cài đặt"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Chào mừng đến với trình hướng dẫn gỡ cài đặt System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "Thao tác này sẽ gỡ cài đặt System Informer khỏi máy tính của bạn. System Informer giúp bạn giám sát tài nguyên hệ thống, gỡ lỗi phần mềm và phát hiện phần mềm độc hại.",IDC_STATIC,192,55,312,30
+    LTEXT           "Bạn nên đóng tất cả các ứng dụng khác trước khi tiếp tục.",IDC_STATIC,192,94,312,18
+    LTEXT           "Click Next để tiếp tục, hoặc Hủy để thoát ra vô cài đặt.",IDC_STATIC,192,126,312,14
+END
+
+IDD_CONFIG DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Cài đặt Options"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Chọn vị trí định vị",IDC_TITLE,20,0,439,10
+    LTEXT           "Nơi nên System Informer được cài đặt?",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Setup sẽ cài đặt System Informer vào thư mục sau.",IDC_STATIC,32,40,465,10
+    LTEXT           "Để tiếp tục, bấm tiếp theo. nếu bạn muốn chọn một thư mục khác, bấm xem.",IDC_STATIC,32,64,465,10
+    EDITTEXT        IDC_PATH,32,78,391,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "Duyệt...",IDC_BROWSE,434,77,64,16
+END
+
+IDD_SHORTCUTS DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Lựa chọn Shortcut"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Chọn Start Menu Folder",IDC_TITLE,20,0,439,10
+    LTEXT           "Chọn thư mục trình đơn Bắt đầu cho lối tắt System Informer.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Chọn một thư mục Start Menu hiện có hoặc nhập một tên để tạo thư mục mới.",IDC_STATIC,32,40,465,18
+    EDITTEXT        IDC_STARTMENUFOLDER,32,65,465,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    LISTBOX         IDC_STARTMENUFOLDERLIST,32,83,465,91,LBS_NOTIFY | LBS_SORT | WS_VSCROLL | WS_TABSTOP,WS_EX_CLIENTEDGE
+    CONTROL         "Đừng tạo Start Menu shortcuts",IDC_NOSTARTMENUSHORTCUTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,181,260,12
+    CONTROL         "Tạo shortcut desktop",IDC_DESKTOPSHORTCUT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,200,234,12
+END
+
+IDD_INSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "cài đặt"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "cài đặt",IDC_TITLE,20,0,439,10
+    LTEXT           "Vui lòng đợi cho đến khi cài đặt System Informer trên máy tính của bạn.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Tình trạng:",IDC_STATIC,32,40,465,10
+    LTEXT           "",IDC_STATUS,32,52,465,10
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_MARQUEE,32,70,465,13
+END
+
+IDD_COMPLETED DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Cài đặt hoàn chỉnh"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Hoàn tất trình hướng dẫn cài đặt System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "Setup đã hoàn thành cài đặt System Informer trên máy tính của bạn. ứng dụng có thể được khởi động bằng cách chọn các shortcuts được cài đặt.",IDC_STATIC,192,55,312,30
+    LTEXT           "Nhấp Hoàn tất để thoát trình cài đặt.",IDC_STATIC,192,88,312,14
+    CONTROL         "Bắt đầu System Informer",IDC_STARTAPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,192,112,312,12
+END
+
+IDD_ERROR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Setup thất bại"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,20,13
+    LTEXT           "Trình hướng dẫn cài đặt System Informer thất bại",IDC_TITLE,192,4,325,34
+    LTEXT           "Cài đặt không thể hoàn thành hoạt động.",IDC_STATIC,192,55,312,14
+    LTEXT           "",IDC_STATUS,192,78,312,42
+    LTEXT           "Nhấp Thử lại để thử lại hoặc Hủy để thoát trình cài đặt.",IDC_STATIC,192,130,312,14
+END
+
+IDD_UNINSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Gỡ cài đặt"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Chuẩn bị xóa",IDC_TITLE,20,0,439,10
+    LTEXT           "Setup đã sẵn sàng để xóa System Informer từ máy tính của bạn.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Bấm Tắt cài đặt để tiếp tục với việc tắt cài đặt, hoặc bấm Back nếu bạn muốn xem xét hoặc thay đổi bất kỳ cài đặt.",IDC_STATIC,32,40,465,18
+    CONTROL         "Xóa cài đặt ứng dụng",IDC_REMOVESETTINGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,70,465,12
+END
+
+IDD_UPDATE DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Cập nhật"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Chuẩn bị cập nhật",IDC_TITLE,20,0,439,10
+    LTEXT           "Setup sẵn sàng để cập nhật System Informer trên máy tính của bạn.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Bấm Cập Nhật để tiếp tục với cài đặt, hoặc bấm Lại nếu bạn muốn xem xét hoặc thay đổi bất kỳ cài đặt nào.",IDC_STATIC,32,40,465,18
+END
+
+IDD_REPAIR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "sửa chữa"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "sẵn sàng sửa chữa",IDC_TITLE,20,0,439,10
+    LTEXT           "Setup đã sẵn sàng sửa chữa System Informer trên máy tính của bạn.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Bấm sửa để tiếp tục, hoặc bấm trở lại nếu bạn muốn xem xét hoặc thay đổi bất kỳ cài đặt nào.",IDC_STATIC,32,40,465,18
+END
+
+
+// tr
+LANGUAGE 0x1f, 0x01
+IDD_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer Yükleme"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "System Informer Kurulum Sihirbazı'na hoş geldiniz",IDC_TITLE,192,4,325,34
+    LTEXT           "System Informer bilgisayarınıza yüklenecek. System Informer; sistem kaynaklarını izlemenize, yazılımda hata ayıklamanıza ve kötü amaçlı yazılımları tespit etmenize yardımcı olur.",IDC_STATIC,192,55,312,30
+    LTEXT           "Başka tüm uygulamaları kapatmanız önerilir.",IDC_STATIC,192,94,312,18
+    LTEXT           "Devam etmek için İleri seçeneğine tıklayın. Kurulumdan çıkmak için İptal seçeneğine tıklayın.",IDC_STATIC,192,126,312,14
+    LTEXT           "Dil:",IDC_LANGUAGELABEL,192,154,312,10
+    COMBOBOX        IDC_LANGUAGE,192,168,312,110,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_UNINSTALL_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer Kaldır"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "System Informer Kaldırma Sihirbazı'na hoş geldiniz",IDC_TITLE,192,4,325,34
+    LTEXT           "System Informer bilgisayarınızdan kaldırılacak. System Informer; sistem kaynaklarını izlemenize, yazılımda hata ayıklamanıza ve kötü amaçlı yazılımları tespit etmenize yardımcı olur.",IDC_STATIC,192,55,312,30
+    LTEXT           "Başka tüm uygulamaları kapatmanız önerilir.",IDC_STATIC,192,94,312,18
+    LTEXT           "Devam etmek için İleri seçeneğine tıklayın. Kurulumdan çıkmak için İptal seçeneğine tıklayın.",IDC_STATIC,192,126,312,14
+END
+
+IDD_CONFIG DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Setup Seçenekleri"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Destinasyon seçeneği",IDC_TITLE,20,0,439,10
+    LTEXT           "System Informer nereye yüklensin?",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Yükleme yapılacaktır System Informer Aşağıdaki klasörde.",IDC_STATIC,32,40,465,10
+    LTEXT           "Devam etmek için İleri'ye tıklayın. Farklı bir klasör seçmek için Gözat'a tıklayın.",IDC_STATIC,32,64,465,10
+    EDITTEXT        IDC_PATH,32,78,391,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "Gözat...",IDC_BROWSE,434,77,64,16
+END
+
+IDD_SHORTCUTS DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Shortcut seçenekleri"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Başlangıç Menüsü Folder seçin",IDC_TITLE,20,0,439,10
+    LTEXT           "Başlangıç menüsü klasörünü seçin System Informer kısaltma.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Mevcut bir Başlat Menüsü klasörünü seçin veya yeni bir klasör oluşturmak için bir isim girin.",IDC_STATIC,32,40,465,18
+    EDITTEXT        IDC_STARTMENUFOLDER,32,65,465,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    LISTBOX         IDC_STARTMENUFOLDERLIST,32,83,465,91,LBS_NOTIFY | LBS_SORT | WS_VSCROLL | WS_TABSTOP,WS_EX_CLIENTEDGE
+    CONTROL         "Başlat menüsü kısayolları oluşturma",IDC_NOSTARTMENUSHORTCUTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,181,260,12
+    CONTROL         "Masaüstü kısayolu oluştur",IDC_DESKTOPSHORTCUT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,200,234,12
+END
+
+IDD_INSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Yükleme"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Yükleme",IDC_TITLE,20,0,439,10
+    LTEXT           "Lütfen Setup yüklemeye kadar bekleyin System Informer Bilgisayarınızda.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Durum:",IDC_STATIC,32,40,465,10
+    LTEXT           "",IDC_STATUS,32,52,465,10
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_MARQUEE,32,70,465,13
+END
+
+IDD_COMPLETED DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Yükleme Tamam"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "tamamlamak için System Informer Sihirbazı Kurmak",IDC_TITLE,192,4,325,34
+    LTEXT           "System Informer kurulumu tamamlandı. Uygulamayı oluşturulan kısayollardan başlatabilirsiniz.",IDC_STATIC,192,55,312,30
+    LTEXT           "Kurulumdan çıkmak için Bitir seçeneğine tıklayın.",IDC_STATIC,192,88,312,14
+    CONTROL         "Başlat System Informer",IDC_STARTAPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,192,112,312,12
+END
+
+IDD_ERROR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Setup Başarısız"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,20,13
+    LTEXT           "System Informer Kurulum Sihirbazı başarısız oldu",IDC_TITLE,192,4,325,34
+    LTEXT           "Operasyonun tamamlanamamıştı.",IDC_STATIC,192,55,312,14
+    LTEXT           "",IDC_STATUS,192,78,312,42
+    LTEXT           "Tekrar denemek için Yeniden dene seçeneğine tıklayın. Kurulumdan çıkmak için İptal seçeneğine tıklayın.",IDC_STATIC,192,130,312,14
+END
+
+IDD_UNINSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Kaldır"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Uninstall için hazır",IDC_TITLE,20,0,439,10
+    LTEXT           "Setup kaldırılmaya hazır System Informer Bilgisayarınızdan.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Devam etmek için Kaldır seçeneğine tıklayın. Ayarları gözden geçirmek veya değiştirmek için Geri seçeneğine tıklayın.",IDC_STATIC,32,40,465,18
+    CONTROL         "Uygulama ayarlarını kaldırın",IDC_REMOVESETTINGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,70,465,12
+END
+
+IDD_UPDATE DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Güncelleştirme"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Güncelleştirmeye Hazır",IDC_TITLE,20,0,439,10
+    LTEXT           "Setup güncellenmeye hazır System Informer Bilgisayarınızda.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Devam etmek için Güncelle seçeneğine tıklayın. Ayarları gözden geçirmek veya değiştirmek için Geri seçeneğine tıklayın.",IDC_STATIC,32,40,465,18
+END
+
+IDD_REPAIR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Onar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Onarım için hazır",IDC_TITLE,20,0,439,10
+    LTEXT           "Yükleme tamir için hazır System Informer Bilgisayarınızda.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Devam etmek için Onar seçeneğine tıklayın. Ayarları gözden geçirmek veya değiştirmek için Geri seçeneğine tıklayın.",IDC_STATIC,32,40,465,18
+END
+
+
+// it
+LANGUAGE 0x10, 0x01
+IDD_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer Il setup"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Benvenuto nell’installazione guidata di System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "Verrà installato System Informer sul computer. System Informer aiuta a monitorare le risorse di sistema, eseguire il debug del software e rilevare malware.",IDC_STATIC,192,55,312,30
+    LTEXT           "Si consiglia di chiudere tutte le altre applicazioni prima di continuare.",IDC_STATIC,192,94,312,18
+    LTEXT           "Fai clic su Avanti per continuare o su Annulla per uscire dall’installazione.",IDC_STATIC,192,126,312,14
+    LTEXT           "Lingua:",IDC_LANGUAGELABEL,192,154,312,10
+    COMBOBOX        IDC_LANGUAGE,192,168,312,110,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_UNINSTALL_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer Disinstalla"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Benvenuto nella disinstallazione guidata di System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "Verrà disinstallato System Informer dal computer. System Informer aiuta a monitorare le risorse di sistema, eseguire il debug del software e rilevare malware.",IDC_STATIC,192,55,312,30
+    LTEXT           "Si consiglia di chiudere tutte le altre applicazioni prima di continuare.",IDC_STATIC,192,94,312,18
+    LTEXT           "Fai clic su Avanti per continuare o su Annulla per uscire dalla disinstallazione.",IDC_STATIC,192,126,312,14
+END
+
+IDD_CONFIG DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Opzioni di configurazione"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Selezionare la posizione di destinazione",IDC_TITLE,20,0,439,10
+    LTEXT           "Dove si dovrebbe System Informer essere installato?",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "La configurazione sarà installata System Informer nella seguente cartella.",IDC_STATIC,32,40,465,10
+    LTEXT           "Per continuare, fai clic su Avanti. Per selezionare un’altra cartella, fai clic su Sfoglia.",IDC_STATIC,32,64,465,10
+    EDITTEXT        IDC_PATH,32,78,391,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "Sfoglia...",IDC_BROWSE,434,77,64,16
+END
+
+IDD_SHORTCUTS DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Opzioni collegamenti"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Scegli cartella del menu Start",IDC_TITLE,20,0,439,10
+    LTEXT           "Scegli una cartella del menu Start per i collegamenti di System Informer.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Selezionare una cartella di Start Menu esistente o inserire un nome per creare una nuova cartella.",IDC_STATIC,32,40,465,18
+    EDITTEXT        IDC_STARTMENUFOLDER,32,65,465,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    LISTBOX         IDC_STARTMENUFOLDERLIST,32,83,465,91,LBS_NOTIFY | LBS_SORT | WS_VSCROLL | WS_TABSTOP,WS_EX_CLIENTEDGE
+    CONTROL         "Non creare collegamenti nel menu Start",IDC_NOSTARTMENUSHORTCUTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,181,260,12
+    CONTROL         "Crea collegamento sul desktop",IDC_DESKTOPSHORTCUT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,200,234,12
+END
+
+IDD_INSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Installazione"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Installazione",IDC_TITLE,20,0,439,10
+    LTEXT           "Si prega di aspettare fino a quando l'installazione System Informer sul tuo computer.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Statuto:",IDC_STATIC,32,40,465,10
+    LTEXT           "",IDC_STATUS,32,52,465,10
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_MARQUEE,32,70,465,13
+END
+
+IDD_COMPLETED DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Installazione completa"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Completamento dell’installazione guidata di System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "L’installazione di System Informer sul computer è terminata. Puoi avviare l’applicazione tramite i collegamenti installati.",IDC_STATIC,192,55,312,30
+    LTEXT           "Fai clic su Fine per uscire dal programma di installazione.",IDC_STATIC,192,88,312,14
+    CONTROL         "Avvia System Informer",IDC_STARTAPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,192,112,312,12
+END
+
+IDD_ERROR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "La configurazione fallita"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,20,13
+    LTEXT           "L’installazione guidata di System Informer non è riuscita",IDC_TITLE,192,4,325,34
+    LTEXT           "La struttura non è riuscita a completare l’operazione.",IDC_STATIC,192,55,312,14
+    LTEXT           "",IDC_STATUS,192,78,312,42
+    LTEXT           "Fai clic su Riprova per riprovare o su Annulla per uscire dall’installazione.",IDC_STATIC,192,130,312,14
+END
+
+IDD_UNINSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Disinstalla"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Pronto a disinstallare",IDC_TITLE,20,0,439,10
+    LTEXT           "La configurazione è pronta a rimuovere System Informer dal tuo computer.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Clicca per disinstallare per proseguire con la disinstallazione, o clicca Ritorno se si desidera rivedere o modificare qualsiasi impostazione.",IDC_STATIC,32,40,465,18
+    CONTROL         "Rimuovere le impostazioni di applicazione",IDC_REMOVESETTINGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,70,465,12
+END
+
+IDD_UPDATE DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Aggiornamento"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Preparazione per aggiornare",IDC_TITLE,20,0,439,10
+    LTEXT           "La configurazione è pronta ad aggiornare System Informer sul tuo computer.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Clicca su Aggiornamento per continuare con l'installazione, o clicca su Ritorno se si desidera rivedere o modificare qualsiasi impostazione.",IDC_STATIC,32,40,465,18
+END
+
+IDD_REPAIR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "riparazione"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Pronto a riparare",IDC_TITLE,20,0,439,10
+    LTEXT           "La struttura è pronta per la riparazione System Informer sul tuo computer.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Fare clic su Riparazione per continuare, o fare clic di Ritorno se si desidera rivedere o modificare qualsiasi impostazione.",IDC_STATIC,32,40,465,18
+END
+
+
+// pl
+LANGUAGE 0x15, 0x01
+IDD_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer ustawienia"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Witamy w kreatorze instalacji System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "System Informer zostanie zainstalowany na komputerze. System Informer pomaga monitorować zasoby systemu, debugować oprogramowanie i wykrywać złośliwe oprogramowanie.",IDC_STATIC,192,55,312,30
+    LTEXT           "Zaleca się zamknięcie wszystkich innych aplikacji przed kontynuowaniem.",IDC_STATIC,192,94,312,18
+    LTEXT           "Kliknij „Dalej”, aby kontynuować. Kliknij „Anuluj”, aby zakończyć instalator.",IDC_STATIC,192,126,312,14
+    LTEXT           "Język:",IDC_LANGUAGELABEL,192,154,312,10
+    COMBOBOX        IDC_LANGUAGE,192,168,312,110,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_UNINSTALL_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer Odinstaluj"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Witamy w kreatorze odinstalowania System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "System Informer zostanie odinstalowany z komputera. System Informer pomaga monitorować zasoby systemu, debugować oprogramowanie i wykrywać złośliwe oprogramowanie.",IDC_STATIC,192,55,312,30
+    LTEXT           "Zaleca się zamknięcie wszystkich innych aplikacji przed kontynuowaniem.",IDC_STATIC,192,94,312,18
+    LTEXT           "Kliknij „Dalej”, aby kontynuować. Kliknij „Anuluj”, aby zakończyć instalator.",IDC_STATIC,192,126,312,14
+END
+
+IDD_CONFIG DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Opcje ustawienia"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Wybierz miejsce docelowe",IDC_TITLE,20,0,439,10
+    LTEXT           "Gdzie zainstalować System Informer?",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Instalacja będzie System Informer w następującym folderze.",IDC_STATIC,32,40,465,10
+    LTEXT           "Kliknij „Dalej”, aby kontynuować. Aby wybrać inny folder, kliknij „Przeglądaj”.",IDC_STATIC,32,64,465,10
+    EDITTEXT        IDC_PATH,32,78,391,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "Przeglądaj...",IDC_BROWSE,434,77,64,16
+END
+
+IDD_SHORTCUTS DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Opcje Shortcut"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Wybierz Start Menu Folder",IDC_TITLE,20,0,439,10
+    LTEXT           "Wybierz folder Start Menu dla System Informer Krótkość.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Wybierz istniejący folder Start menu lub wprowadź nazwę, aby utworzyć nowy folder.",IDC_STATIC,32,40,465,18
+    EDITTEXT        IDC_STARTMENUFOLDER,32,65,465,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    LISTBOX         IDC_STARTMENUFOLDERLIST,32,83,465,91,LBS_NOTIFY | LBS_SORT | WS_VSCROLL | WS_TABSTOP,WS_EX_CLIENTEDGE
+    CONTROL         "Nie twórz skrótów w menu Start",IDC_NOSTARTMENUSHORTCUTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,181,260,12
+    CONTROL         "Utwórz skrót na pulpicie",IDC_DESKTOPSHORTCUT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,200,234,12
+END
+
+IDD_INSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Instalacja"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Instalacja",IDC_TITLE,20,0,439,10
+    LTEXT           "Proszę poczekać, aż instalacja System Informer Na Twoim komputerze.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Stan:",IDC_STATIC,32,40,465,10
+    LTEXT           "",IDC_STATUS,32,52,465,10
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_MARQUEE,32,70,465,13
+END
+
+IDD_COMPLETED DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Instalacja kompletna"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Dokonując System Informer Zestaw Wizard",IDC_TITLE,192,4,325,34
+    LTEXT           "System Informer został zainstalowany. Aplikację można uruchomić za pomocą utworzonych skrótów.",IDC_STATIC,192,55,312,30
+    LTEXT           "Kliknij „Zakończ”, aby zakończyć instalator.",IDC_STATIC,192,88,312,14
+    CONTROL         "Uruchom System Informer",IDC_STARTAPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,192,112,312,12
+END
+
+IDD_ERROR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Instalacja nie powiodła się"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,20,13
+    LTEXT           "Kreator instalacji System Informer nie powiódł się",IDC_TITLE,192,4,325,34
+    LTEXT           "Instalacja nie była w stanie zakończyć operacji.",IDC_STATIC,192,55,312,14
+    LTEXT           "",IDC_STATUS,192,78,312,42
+    LTEXT           "Aby spróbować ponownie, kliknij „Ponów próbę”. Kliknij „Anuluj”, aby zakończyć instalator.",IDC_STATIC,192,130,312,14
+END
+
+IDD_UNINSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Odinstaluj"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "gotowy do odinstalowania",IDC_TITLE,20,0,439,10
+    LTEXT           "Instalacja jest gotowa do usunięcia System Informer z Twojego komputera.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Kliknij „Odinstaluj”, aby kontynuować. Aby przejrzeć lub zmienić ustawienia, kliknij „Wstecz”.",IDC_STATIC,32,40,465,18
+    CONTROL         "Usuń ustawienia aplikacji",IDC_REMOVESETTINGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,70,465,12
+END
+
+IDD_UPDATE DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Aktualizacja"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "gotowy do aktualizacji",IDC_TITLE,20,0,439,10
+    LTEXT           "Instalacja jest gotowa do aktualizacji System Informer Na Twoim komputerze.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Kliknij „Aktualizuj”, aby kontynuować. Aby przejrzeć lub zmienić ustawienia, kliknij „Wstecz”.",IDC_STATIC,32,40,465,18
+END
+
+IDD_REPAIR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Napraw"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "gotowy do naprawy",IDC_TITLE,20,0,439,10
+    LTEXT           "Instalacja jest gotowa do naprawy System Informer Na Twoim komputerze.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Kliknij „Napraw”, aby kontynuować. Aby przejrzeć lub zmienić ustawienia, kliknij „Wstecz”.",IDC_STATIC,32,40,465,18
+END
+
+
+// cs
+LANGUAGE 0x05, 0x01
+IDD_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer nastavení"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Vítejte v průvodci instalací System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "System Informer bude nainstalován do počítače. System Informer pomáhá sledovat systémové prostředky, ladit software a odhalovat malware.",IDC_STATIC,192,55,312,30
+    LTEXT           "Doporučuje se ukončit všechny ostatní aplikace před pokračováním.",IDC_STATIC,192,94,312,18
+    LTEXT           "Pokračujte kliknutím na „Další“. Kliknutím na „Zrušit“ ukončíte instalaci.",IDC_STATIC,192,126,312,14
+    LTEXT           "Jazyk:",IDC_LANGUAGELABEL,192,154,312,10
+    COMBOBOX        IDC_LANGUAGE,192,168,312,110,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_UNINSTALL_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer Odinstalovat"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Vítejte v průvodci odinstalací System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "System Informer bude odinstalován z počítače. System Informer pomáhá sledovat systémové prostředky, ladit software a odhalovat malware.",IDC_STATIC,192,55,312,30
+    LTEXT           "Doporučuje se ukončit všechny ostatní aplikace před pokračováním.",IDC_STATIC,192,94,312,18
+    LTEXT           "Pokračujte kliknutím na „Další“. Kliknutím na „Zrušit“ ukončíte instalaci.",IDC_STATIC,192,126,312,14
+END
+
+IDD_CONFIG DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "nastavení opcí"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Výběr místa určení",IDC_TITLE,20,0,439,10
+    LTEXT           "Kam nainstalovat System Informer?",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Instalace bude System Informer Do následujícího složky.",IDC_STATIC,32,40,465,10
+    LTEXT           "Pokračujte kliknutím na „Další“. Chcete-li vybrat jinou složku, klikněte na „Procházet“.",IDC_STATIC,32,64,465,10
+    EDITTEXT        IDC_PATH,32,78,391,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "Procházet...",IDC_BROWSE,434,77,64,16
+END
+
+IDD_SHORTCUTS DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Shortcut možnosti"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Vyberte Start Menu Folder",IDC_TITLE,20,0,439,10
+    LTEXT           "Vyberte složku Start Menu pro System Informer Krátké.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Vyberte stávající složku Start menu nebo zadejte jméno, abyste vytvořili novou složku.",IDC_STATIC,32,40,465,18
+    EDITTEXT        IDC_STARTMENUFOLDER,32,65,465,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    LISTBOX         IDC_STARTMENUFOLDERLIST,32,83,465,91,LBS_NOTIFY | LBS_SORT | WS_VSCROLL | WS_TABSTOP,WS_EX_CLIENTEDGE
+    CONTROL         "Nevytvářet zástupce v nabídce Start",IDC_NOSTARTMENUSHORTCUTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,181,260,12
+    CONTROL         "Vytvořit zástupce na ploše",IDC_DESKTOPSHORTCUT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,200,234,12
+END
+
+IDD_INSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Instalace"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Instalace",IDC_TITLE,20,0,439,10
+    LTEXT           "Prosím, počkejte, dokud se instalace System Informer na vašem počítači.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Stav:",IDC_STATIC,32,40,465,10
+    LTEXT           "",IDC_STATUS,32,52,465,10
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_MARQUEE,32,70,465,13
+END
+
+IDD_COMPLETED DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "kompletní instalace"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Dokončení System Informer Instalace čarodějnice",IDC_TITLE,192,4,325,34
+    LTEXT           "Instalace System Informer byla dokončena. Aplikaci lze spustit pomocí vytvořených zástupců.",IDC_STATIC,192,55,312,30
+    LTEXT           "Kliknutím na „Dokončit“ ukončíte instalaci.",IDC_STATIC,192,88,312,14
+    CONTROL         "Spustit System Informer",IDC_STARTAPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,192,112,312,12
+END
+
+IDD_ERROR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Setup selhal"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,20,13
+    LTEXT           "Průvodce instalací System Informer selhal",IDC_TITLE,192,4,325,34
+    LTEXT           "Společnost nebyla schopna dokončit operaci.",IDC_STATIC,192,55,312,14
+    LTEXT           "",IDC_STATUS,192,78,312,42
+    LTEXT           "Pro další pokus klikněte na „Opakovat“. Kliknutím na „Zrušit“ ukončíte instalaci.",IDC_STATIC,192,130,312,14
+END
+
+IDD_UNINSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Odinstalovat"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Připraven k odinstalování",IDC_TITLE,20,0,439,10
+    LTEXT           "Setup je připraven k odstranění System Informer z vašeho počítače.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Pokračujte kliknutím na „Odinstalovat“. Chcete-li zkontrolovat nebo změnit nastavení, klikněte na „Zpět“.",IDC_STATIC,32,40,465,18
+    CONTROL         "Odstranit aplikační nastavení",IDC_REMOVESETTINGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,70,465,12
+END
+
+IDD_UPDATE DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Aktualizace"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Připraven k aktualizaci",IDC_TITLE,20,0,439,10
+    LTEXT           "Setup je připraven k aktualizaci System Informer na vašem počítači.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Pokračujte kliknutím na „Aktualizovat“. Chcete-li zkontrolovat nebo změnit nastavení, klikněte na „Zpět“.",IDC_STATIC,32,40,465,18
+END
+
+IDD_REPAIR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Opravit"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Připravený na opravu",IDC_TITLE,20,0,439,10
+    LTEXT           "Setup je připraven na opravu System Informer na vašem počítači.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Pokračujte kliknutím na „Opravit“. Chcete-li zkontrolovat nebo změnit nastavení, klikněte na „Zpět“.",IDC_STATIC,32,40,465,18
+END
+
+
+// ms
+LANGUAGE 0x3e, 0x01
+IDD_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Persediaan System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Selamat datang ke bestari persediaan System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "Ini akan memasang System Informer pada komputer anda. System Informer membantu anda memantau sumber sistem, menyahpepijat perisian dan mengesan perisian hasad.",IDC_STATIC,192,55,312,30
+    LTEXT           "Kami mengesyorkan anda menutup semua aplikasi lain sebelum meneruskan.",IDC_STATIC,192,94,312,18
+    LTEXT           "Klik Seterusnya untuk meneruskan, atau Batalkan untuk keluar setup.",IDC_STATIC,192,126,312,14
+    LTEXT           "Bahasa:",IDC_LANGUAGELABEL,192,154,312,10
+    COMBOBOX        IDC_LANGUAGE,192,168,312,110,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_UNINSTALL_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer Nyahpasang"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Selamat datang ke bestari penyahpasangan System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "Ini akan menyahpasang System Informer daripada komputer anda. System Informer membantu anda memantau sumber sistem, menyahpepijat perisian dan mengesan perisian hasad.",IDC_STATIC,192,55,312,30
+    LTEXT           "Kami mengesyorkan anda menutup semua aplikasi lain sebelum meneruskan.",IDC_STATIC,192,94,312,18
+    LTEXT           "Klik Seterusnya untuk meneruskan, atau Batalkan untuk keluar pemadaman.",IDC_STATIC,192,126,312,14
+END
+
+IDD_CONFIG DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Pilihan Setup"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Pilih lokasi destinasi",IDC_TITLE,20,0,439,10
+    LTEXT           "Di mana hendaklah System Informer Berasaskan?",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Setup akan dipasang System Informer ke dalam folder berikut.",IDC_STATIC,32,40,465,10
+    LTEXT           "Untuk meneruskan, klik Seterusnya.Jika anda ingin memilih folder yang berbeza, klik Melayari.",IDC_STATIC,32,64,465,10
+    EDITTEXT        IDC_PATH,32,78,391,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "Semak imbas...",IDC_BROWSE,434,77,64,16
+END
+
+IDD_SHORTCUTS DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Pilihan pintasan"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Pilih Start Menu Folder",IDC_TITLE,20,0,439,10
+    LTEXT           "Pilih folder Menu Mula untuk pintasan System Informer.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Pilih folder Menu Mulakan yang sedia ada atau masukkan nama untuk mencipta folder baru.",IDC_STATIC,32,40,465,18
+    EDITTEXT        IDC_STARTMENUFOLDER,32,65,465,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    LISTBOX         IDC_STARTMENUFOLDERLIST,32,83,465,91,LBS_NOTIFY | LBS_SORT | WS_VSCROLL | WS_TABSTOP,WS_EX_CLIENTEDGE
+    CONTROL         "Jangan buat Start Menu singkatan",IDC_NOSTARTMENUSHORTCUTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,181,260,12
+    CONTROL         "Mencipta desktop shortcut",IDC_DESKTOPSHORTCUT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,200,234,12
+END
+
+IDD_INSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "pemasangan"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "pemasangan",IDC_TITLE,20,0,439,10
+    LTEXT           "Sila tunggu setup anda System Informer Pada komputer anda.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Status yang:",IDC_STATIC,32,40,465,10
+    LTEXT           "",IDC_STATUS,32,52,465,10
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_MARQUEE,32,70,465,13
+END
+
+IDD_COMPLETED DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Pemasangan lengkap"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Melengkapkan bestari persediaan System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "Persediaan telah selesai memasang System Informer pada komputer anda. Aplikasi boleh dilancarkan melalui pintasan yang dipasang.",IDC_STATIC,192,55,312,30
+    LTEXT           "Klik selesai untuk keluar setup.",IDC_STATIC,192,88,312,14
+    CONTROL         "Mulakan System Informer",IDC_STARTAPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,192,112,312,12
+END
+
+IDD_ERROR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Setup gagal"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,20,13
+    LTEXT           "Bestari persediaan System Informer gagal",IDC_TITLE,192,4,325,34
+    LTEXT           "Setup tidak dapat menyelesaikan operasi.",IDC_STATIC,192,55,312,14
+    LTEXT           "",IDC_STATUS,192,78,312,42
+    LTEXT           "Klik Cuba Semula untuk mencuba lagi, atau Batal untuk keluar daripada persediaan.",IDC_STATIC,192,130,312,14
+END
+
+IDD_UNINSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Nyahpasang"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Bersedia untuk memadamkan",IDC_TITLE,20,0,439,10
+    LTEXT           "Setup bersedia untuk dihapuskan System Informer daripada komputer anda.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Klik Uninstall untuk meneruskan dengan penghapusan, atau klik Kembali jika anda ingin meninjau atau mengubah sebarang tetapan.",IDC_STATIC,32,40,465,18
+    CONTROL         "Menghapuskan tetapan aplikasi",IDC_REMOVESETTINGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,70,465,12
+END
+
+IDD_UPDATE DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Update untuk"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Bersedia untuk update",IDC_TITLE,20,0,439,10
+    LTEXT           "Setup Siap Untuk Dikemaskini System Informer Pada komputer anda.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Klik Update untuk meneruskan pemasangan, atau klik Kembali jika anda ingin meninjau atau mengubah sebarang tetapan.",IDC_STATIC,32,40,465,18
+END
+
+IDD_REPAIR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Perbaikan"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Bersedia untuk memperbaiki",IDC_TITLE,20,0,439,10
+    LTEXT           "Setup Siap Untuk Perbaikan System Informer Pada komputer anda.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Klik Perbaikan untuk meneruskan, atau klik Kembali jika anda ingin meninjau atau mengubah sebarang tetapan.",IDC_STATIC,32,40,465,18
+END
+
+
+// ro
+LANGUAGE 0x18, 0x01
+IDD_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Instalare System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Bun venit la expertul de instalare System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "System Informer va fi instalat pe computer. System Informer ajută la monitorizarea resurselor sistemului, depanarea software-ului și detectarea programelor malware.",IDC_STATIC,192,55,312,30
+    LTEXT           "Vă recomandăm să închideți toate celelalte aplicații înainte de a continua.",IDC_STATIC,192,94,312,18
+    LTEXT           "Faceți clic pe Înainte pentru a continua sau pe Anulează pentru a ieși din instalare.",IDC_STATIC,192,126,312,14
+    LTEXT           "Limbă:",IDC_LANGUAGELABEL,192,154,312,10
+    COMBOBOX        IDC_LANGUAGE,192,168,312,110,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_UNINSTALL_WELCOME DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "System Informer Dezinstalează"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Bun venit la expertul de dezinstalare System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "System Informer va fi dezinstalat de pe computer. System Informer ajută la monitorizarea resurselor sistemului, depanarea software-ului și detectarea programelor malware.",IDC_STATIC,192,55,312,30
+    LTEXT           "Vă recomandăm să închideți toate celelalte aplicații înainte de a continua.",IDC_STATIC,192,94,312,18
+    LTEXT           "Faceți clic pe Înainte pentru a continua sau pe Anulează pentru a ieși din dezinstalare.",IDC_STATIC,192,126,312,14
+END
+
+IDD_CONFIG DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Opțiuni de setare"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Selectați locația de destinație",IDC_TITLE,20,0,439,10
+    LTEXT           "Unde ar trebui System Informer să fie instalat?",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Programul de instalare va instala System Informer în următorul folder.",IDC_STATIC,32,40,465,10
+    LTEXT           "Pentru a continua, faceți clic pe Următorul. Pentru a selecta alt folder, faceți clic pe Răsfoire.",IDC_STATIC,32,64,465,10
+    EDITTEXT        IDC_PATH,32,78,391,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "Răsfoire...",IDC_BROWSE,434,77,64,16
+END
+
+IDD_SHORTCUTS DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Opțiuni de comenzi rapide"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Alegeți folderul din meniul Start",IDC_TITLE,20,0,439,10
+    LTEXT           "Alegeți un folder din meniul Start pentru comenzile rapide System Informer.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Selectați o folderă de Start meniu existentă sau introduceți un nume pentru a crea o folderă nouă.",IDC_STATIC,32,40,465,18
+    EDITTEXT        IDC_STARTMENUFOLDER,32,65,465,14,ES_AUTOHSCROLL,WS_EX_CLIENTEDGE
+    LISTBOX         IDC_STARTMENUFOLDERLIST,32,83,465,91,LBS_NOTIFY | LBS_SORT | WS_VSCROLL | WS_TABSTOP,WS_EX_CLIENTEDGE
+    CONTROL         "Nu crea comenzi rapide în meniul Start",IDC_NOSTARTMENUSHORTCUTS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,181,260,12
+    CONTROL         "Creează comandă rapidă pe desktop",IDC_DESKTOPSHORTCUT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,200,234,12
+END
+
+IDD_INSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Instalarea"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Instalarea",IDC_TITLE,20,0,439,10
+    LTEXT           "Vă rugăm să așteptați până când se instalează System Informer pe computerul tău.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Statutul:",IDC_STATIC,32,40,465,10
+    LTEXT           "",IDC_STATUS,32,52,465,10
+    CONTROL         "",IDC_PROGRESS,"msctls_progress32",PBS_MARQUEE,32,70,465,13
+END
+
+IDD_COMPLETED DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Instalare completă"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,182,212
+    LTEXT           "Finalizarea expertului de instalare System Informer",IDC_TITLE,192,4,325,34
+    LTEXT           "Instalarea System Informer pe computer s-a încheiat. Aplicația poate fi pornită folosind comenzile rapide instalate.",IDC_STATIC,192,55,312,30
+    LTEXT           "Faceți clic pe Finalizare pentru a ieși din programul de instalare.",IDC_STATIC,192,88,312,14
+    CONTROL         "Pornește System Informer",IDC_STARTAPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,192,112,312,12
+END
+
+IDD_ERROR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Instalarea eșuată"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_SIDEBAR,"Static",SS_BITMAP,27,20,20,13
+    LTEXT           "Expertul de instalare System Informer a eșuat",IDC_TITLE,192,4,325,34
+    LTEXT           "Instalarea nu a reușit să finalizeze operațiunea.",IDC_STATIC,192,55,312,14
+    LTEXT           "",IDC_STATUS,192,78,312,42
+    LTEXT           "Faceți clic pe Reîncearcă pentru a încerca din nou sau pe Anulează pentru a ieși din instalare.",IDC_STATIC,192,130,312,14
+END
+
+IDD_UNINSTALL DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Dezinstalează"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Pregătită pentru dezinstalare",IDC_TITLE,20,0,439,10
+    LTEXT           "Instalarea este gata de îndepărtare System Informer din computerul tău.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Faceți clic pe Dezinstalare pentru a continua cu dezinstalarea sau faceți clic pe Înapoi dacă doriți să revizuiți sau să modificați orice setări.",IDC_STATIC,32,40,465,18
+    CONTROL         "Îndepărtați setările de aplicație",IDC_REMOVESETTINGS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,32,70,465,12
+END
+
+IDD_UPDATE DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Actualizare"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Pregătită pentru actualizare",IDC_TITLE,20,0,439,10
+    LTEXT           "Instalația este pregătită pentru actualizare System Informer pe computerul tău.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Faceți clic pe Actualizare pentru a continua instalarea sau faceți clic pe Înapoi dacă doriți să revizuiți sau să modificați orice setări.",IDC_STATIC,32,40,465,18
+END
+
+IDD_REPAIR DIALOGEX 0, 0, 530, 234
+STYLE DS_SETFONT | WS_CHILD | WS_DISABLED | WS_CAPTION
+CAPTION "Repararea"
+FONT 8, "MS Shell Dlg", 400, 0, 0x0
+BEGIN
+    LTEXT           "Pregătită pentru reparare",IDC_TITLE,20,0,439,10
+    LTEXT           "Instalarea este gata pentru reparare System Informer pe computerul tău.",IDC_SUBTITLE,32,11,439,10
+    ICON            IDI_ICON,IDC_PAGEICON,491,0,26,20
+    LTEXT           "Faceți clic pe Reparare pentru a continua sau faceți clic pe Înapoi dacă doriți să revizuiți sau să modificați orice setări.",IDC_STATIC,32,40,465,18
+END
+
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US

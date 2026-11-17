@@ -1104,16 +1104,16 @@ BOOLEAN NTAPI PhSipNotifyPhysicalGraph(
                     {
                         PH_FORMAT format[13];
 
-                        PhInitFormatS(&format[0], L"Physical memory: ");
+                        PhInitFormatS(&format[0], PhTranslate(L"Physical memory: "));
                         PhInitFormatSize(&format[1], UInt32x32To64(usedPages, PAGE_SIZE));
                         PhInitFormatC(&format[2], L'\n');
-                        PhInitFormatS(&format[3], L"Compressed memory: ");
+                        PhInitFormatS(&format[3], PhTranslate(L"Compressed memory: "));
                         PhInitFormatSize(&format[4], (ULONG64)currentCompressedMemory);
                         PhInitFormatC(&format[5], L'\n');
-                        PhInitFormatS(&format[6], L"Total compressed: ");
+                        PhInitFormatS(&format[6], PhTranslate(L"Total compressed: "));
                         PhInitFormatSize(&format[7], (ULONG64)totalCompressedMemory);
                         PhInitFormatC(&format[8], L'\n');
-                        PhInitFormatS(&format[9], L"Total memory saved: ");
+                        PhInitFormatS(&format[9], PhTranslate(L"Total memory saved: "));
                         PhInitFormatSize(&format[10], (ULONG64)totalSavedMemory);
                         PhInitFormatC(&format[11], L'\n');
                         PhInitFormatSR(&format[12], PH_AUTO_T(PH_STRING, PhGetStatisticsTimeString(NULL, getTooltipText->Index))->sr);
@@ -1479,27 +1479,27 @@ VOID PhSipUpdateMemoryPanel(
             PCWSTR string;
 
             PhInitFormatU(&format[0], MemorySlotsUsed);
-            PhInitFormatS(&format[1], L" of ");
+            PhInitFormatS(&format[1], PhTranslate(L" of "));
             PhInitFormatU(&format[2], MemorySlotsTotal);
             PhSetDialogItemText(MemoryPanel, IDC_ZMEMSLOTS_V, PhaFormat(format, 3, 10)->Buffer);
 
             if (PhFindStringSiKeyValuePairs(MemoryFormFactors, sizeof(MemoryFormFactors), MemoryFormFactor, &string))
                 PhSetDialogItemText(MemoryPanel, IDC_ZMEMFORMFACTOR_V, string);
             else
-                PhSetDialogItemText(MemoryPanel, IDC_ZMEMFORMFACTOR_V, L"Undefined");
+                PhSetDialogItemText(MemoryPanel, IDC_ZMEMFORMFACTOR_V, PhTranslate(L"Undefined"));
 
             if (PhFindStringSiKeyValuePairs(MemoryTypes, sizeof(MemoryTypes), MemoryType, &string))
                 PhSetDialogItemText(MemoryPanel, IDC_ZMEMTYPE_V, string);
             else
-                PhSetDialogItemText(MemoryPanel, IDC_ZMEMTYPE_V, L"Undefined");
+                PhSetDialogItemText(MemoryPanel, IDC_ZMEMTYPE_V, PhTranslate(L"Undefined"));
 
             if (PhFindStringSiKeyValuePairs(MemoryTechnologies, sizeof(MemoryTechnologies), MemoryTechnology, &string))
                 PhSetDialogItemText(MemoryPanel, IDC_ZMEMTECHNOLOGY_V, string);
             else
-                PhSetDialogItemText(MemoryPanel, IDC_ZMEMTECHNOLOGY_V, L"Undefined");
+                PhSetDialogItemText(MemoryPanel, IDC_ZMEMTECHNOLOGY_V, PhTranslate(L"Undefined"));
 
             PhInitFormatU(&format[0], MemorySpeed);
-            PhInitFormatS(&format[1], L" MT/s");
+            PhInitFormatS(&format[1], PhTranslate(L" MT/s"));
             PhSetDialogItemText(MemoryPanel, IDC_ZMEMSPEED_V, PhaFormat(format, 2, 10)->Buffer);
         }
     }

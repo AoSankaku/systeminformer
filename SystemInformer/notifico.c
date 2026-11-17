@@ -1726,7 +1726,7 @@ VOID PhNfpCpuHistoryIconUpdateCallback(
     else
         maxCpuProcessItem = NULL;
 
-    PhInitFormatS(&format[0], L"CPU history: ");
+    PhInitFormatS(&format[0], PhTranslate(L"CPU history: "));
     PhInitFormatF(&format[1], (PhCpuKernelUsage + PhCpuUserUsage) * 100, PhMaxPrecisionUnit);
     PhInitFormatC(&format[2], '%');
 
@@ -1940,7 +1940,7 @@ VOID PhNfpCommitHistoryIconUpdateCallback(
 
     commitFraction = (FLOAT)PhPerfInformation.CommittedPages / (FLOAT)PhPerfInformation.CommitLimit;
 
-    PhInitFormatS(&format[0], L"Commit: ");
+    PhInitFormatS(&format[0], PhTranslate(L"Commit: "));
     PhInitFormatSize(&format[1], UInt32x32To64(PhPerfInformation.CommittedPages, PAGE_SIZE));
     PhInitFormatS(&format[2], L" (");
     PhInitFormatF(&format[3], commitFraction * 100, PhMaxPrecisionUnit);
@@ -2027,7 +2027,7 @@ VOID PhNfpPhysicalHistoryIconUpdateCallback(
     physicalUsage = PhSystemBasicInformation.NumberOfPhysicalPages - PhPerfInformation.AvailablePages;
     physicalFraction = (FLOAT)physicalUsage / (FLOAT)PhSystemBasicInformation.NumberOfPhysicalPages;
 
-    PhInitFormatS(&format[0], L"Physical memory: ");
+    PhInitFormatS(&format[0], PhTranslate(L"Physical memory: "));
     PhInitFormatSize(&format[1], UInt32x32To64(physicalUsage, PAGE_SIZE));
     PhInitFormatS(&format[2], L" (");
     PhInitFormatF(&format[3], physicalFraction * 100, PhMaxPrecisionUnit);
@@ -2173,7 +2173,7 @@ VOID PhNfpCpuUsageIconUpdateCallback(
         }
     }
 
-    PhInitFormatS(&format[0], L"CPU usage: ");
+    PhInitFormatS(&format[0], PhTranslate(L"CPU usage: "));
     PhInitFormatF(&format[1], (PhCpuKernelUsage + PhCpuUserUsage) * 100, PhMaxPrecisionUnit);
     PhInitFormatC(&format[2], L'%');
     if (maxCpuText) PhInitFormatSR(&format[3], maxCpuText->sr);
@@ -2268,7 +2268,7 @@ VOID PhNfpCpuUsageTextIconUpdateCallback(
         }
     }
 
-    PhInitFormatS(&format[0], L"CPU usage: ");
+    PhInitFormatS(&format[0], PhTranslate(L"CPU usage: "));
     PhInitFormatF(&format[1], (PhCpuKernelUsage + PhCpuUserUsage) * 100.f, PhMaxPrecisionUnit);
     PhInitFormatC(&format[2], L'%');
     if (maxCpuText) PhInitFormatSR(&format[3], maxCpuText->sr);
@@ -2453,7 +2453,7 @@ VOID PhNfpCommitTextIconUpdateCallback(
 
     // Text
 
-    PhInitFormatS(&format[0], L"Commit: ");
+    PhInitFormatS(&format[0], PhTranslate(L"Commit: "));
     PhInitFormatSize(&format[1], UInt32x32To64(PhPerfInformation.CommittedPages, PAGE_SIZE));
     PhInitFormatS(&format[2], L" (");
     PhInitFormatF(&format[3], commitFraction, PhMaxPrecisionUnit);
@@ -2535,7 +2535,7 @@ VOID PhNfpPhysicalUsageTextIconUpdateCallback(
 
     // Text
 
-    PhInitFormatS(&format[0], L"Physical memory: ");
+    PhInitFormatS(&format[0], PhTranslate(L"Physical memory: "));
     PhInitFormatSize(&format[1], UInt32x32To64(physicalUsage, PAGE_SIZE));
     PhInitFormatS(&format[2], L" (");
     PhInitFormatF(&format[3], physicalFraction * 100.f, PhMaxPrecisionUnit);

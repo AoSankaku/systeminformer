@@ -181,9 +181,9 @@ VOID EtProcessTreeNewInitializing(
             previousAdapterIndex = adapterIndex;
 
             if (nodeName && nodeName->Length)
-                columnText = PhFormatString(L"GPU %lu node %lu (%s)", adapterIndex, adapterNodeIndex, nodeName->Buffer);
+                columnText = PhFormatString(PhTranslate(L"GPU %lu node %lu (%s)"), adapterIndex, adapterNodeIndex, nodeName->Buffer);
             else
-                columnText = PhFormatString(L"GPU %lu node %lu", adapterIndex, adapterNodeIndex);
+                columnText = PhFormatString(PhTranslate(L"GPU %lu node %lu"), adapterIndex, adapterNodeIndex);
 
             PhAddItemList(EtGpuNodeColumnTextList, columnText);
             EtpAddTreeNewColumn(
@@ -1689,14 +1689,20 @@ VOID EtNetworkTreeNewMessage(
                             PH_STRINGREF_INIT(L"Not allowed, not restricted"),
                             PH_STRINGREF_INIT(L"Not allowed, restricted"),
                         };
+                        PCWSTR translatedText = PhTranslate(strings[block->FirewallStatus].Buffer);
+                        SIZE_T translatedLength = min(
+                            wcslen(translatedText),
+                            RTL_NUMBER_OF(block->TextCache[message->SubId]) - 1
+                            );
 
-                        block->TextCacheLength[message->SubId] = strings[block->FirewallStatus].Length;
+                        block->TextCacheLength[message->SubId] = translatedLength * sizeof(WCHAR);
                         memcpy_s(
                             block->TextCache[message->SubId],
                             sizeof(block->TextCache[message->SubId]),
-                            strings[block->FirewallStatus].Buffer,
-                            strings[block->FirewallStatus].Length
+                            translatedText,
+                            block->TextCacheLength[message->SubId]
                             );
+                        block->TextCache[message->SubId][translatedLength] = UNICODE_NULL;
                     }
                 }
                 break;

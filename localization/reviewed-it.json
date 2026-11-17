@@ -1,0 +1,3062 @@
+{
+  "\n\nRevoke grants on the Agents options page, or disconnecting the agent, undoes it.": {
+    "it": "\n\nRevocare le autorizzazioni nella pagina delle opzioni degli agenti o disconnettere l’agente annulla questa operazione."
+  },
+  "\nBroker: %s (verified)": {
+    "it": "\nBroker: %s (verificato)"
+  },
+  "\nClient: a console": {
+    "it": "\nClient: una console"
+  },
+  "\nSigner: Trusted (": {
+    "it": "\nFirmatario: attendibile ("
+  },
+  "\nSigner: not trusted": {
+    "it": "\nFirmatario: non attendibile"
+  },
+  "\nSigner: not verified": {
+    "it": "\nFirmatario: non verificato"
+  },
+  " (Arg0: 0x": {
+    "it": " (Arg0: 0x"
+  },
+  " (Authenticode)": {
+    "it": " (Authenticode)"
+  },
+  " (unverified)": {
+    "it": " (non verificato)"
+  },
+  " (unverified) launched via ": {
+    "it": " (non verificato) avviato tramite "
+  },
+  " Referenced handle": {
+    "it": " Handle referenziato"
+  },
+  " String": {
+    "it": " Stringa"
+  },
+  " bytes)": {
+    "it": " byte)"
+  },
+  " mA": {
+    "it": " mA"
+  },
+  " mV": {
+    "it": " mV"
+  },
+  " mW*s": {
+    "it": " mW*s"
+  },
+  " mtCO2e": {
+    "it": " mtCO2e"
+  },
+  " nJ": {
+    "it": " nJ"
+  },
+  " strings": {
+    "it": " stringhe"
+  },
+  " uJ": {
+    "it": " uJ"
+  },
+  "%\nNode ": {
+    "it": "%\nNodo "
+  },
+  "% (Node ": {
+    "it": "% (Nodo "
+  },
+  "%lu bytes": {
+    "it": "%lu byte"
+  },
+  "%lu frames, symbols loaded": {
+    "it": "%lu frame, simboli caricati"
+  },
+  "%s\r\n\r\nSelect Close to exit setup.": {
+    "it": "%s\r\n\r\nSelezionare Chiudi per uscire dal programma di installazione."
+  },
+  "%s\r\n\r\nUninstalling System Informer will delete this folder and everything in it, including files that were not installed by setup. Continue?": {
+    "it": "%s\r\n\r\nLa disinstallazione di System Informer eliminerà questa cartella e tutto il suo contenuto, compresi i file non installati dal programma di installazione. Continuare?"
+  },
+  "%s\r\n\r\npoints to\r\n\r\n%s\r\n\r\nSystem Informer will be installed into the target folder, and uninstalling will delete the target folder and everything in it. Continue?": {
+    "it": "%s\r\n\r\nrimanda a\r\n\r\n%s\r\n\r\nSystem Informer verrà installato nella cartella di destinazione, e la disinstallazione eliminerà tale cartella e tutto il suo contenuto. Continuare?"
+  },
+  "%s (Forwarded)": {
+    "it": "%s (inoltrato)"
+  },
+  "%s (incorrect, %s) (overlay, %s - %s)": {
+    "it": "%s (errato, %s) (overlay, %s - %s)"
+  },
+  "%s [Alias: %s]": {
+    "it": "%s [Alias: %s]"
+  },
+  "%s referred the request to %s\n": {
+    "it": "%s ha inoltrato la richiesta a %s\n"
+  },
+  "%s strings found...": {
+    "it": "%s stringhe trovate..."
+  },
+  "%u bytes": {
+    "it": "%u byte"
+  },
+  "%u epilogues, %u bytes, %u branches (%u byte elems)": {
+    "it": "%u epiloghi, %u byte, %u rami (elementi da %u byte)"
+  },
+  "&Below normal (2s)": {
+    "it": "Sotto la norma (2s)(&B)"
+  },
+  "&Collapse all": {
+    "it": "Comprimi tutto(&C)"
+  },
+  "&Decommit": {
+    "it": "Annulla impegno memoria(&D)"
+  },
+  "&Detach from debugger": {
+    "it": "Scollega dal debugger(&D)"
+  },
+  "&Disable": {
+    "it": "Disabilita(&D)"
+  },
+  "&Empty": {
+    "it": "Svuota(&E)"
+  },
+  "&Empty working set...": {
+    "it": "Svuota working set...(&E)"
+  },
+  "&Enable": {
+    "it": "Abilita(&E)"
+  },
+  "&Enable all": {
+    "it": "Abilita tutto(&E)"
+  },
+  "&Fast (0.5s)": {
+    "it": "Veloce (0.5s)(&F)"
+  },
+  "&Find handles or DLLs...\bCtrl+F": {
+    "it": "Trova handle o DLL...(&F)\bCtrl+F"
+  },
+  "&Free": {
+    "it": "Libera(&F)"
+  },
+  "&Freeze": {
+    "it": "Congela(&F)"
+  },
+  "&Go to device driver": {
+    "it": "Vai al driver del dispositivo(&G)"
+  },
+  "&Group processes by application": {
+    "it": "Raggruppa processi per applicazione(&G)"
+  },
+  "&Group services by": {
+    "it": "Raggruppa servizi per(&G)"
+  },
+  "&Hibernate": {
+    "it": "Iberna(&H)"
+  },
+  "&Hide driver services": {
+    "it": "Nascondi servizi dei driver(&H)"
+  },
+  "&Hide processes from other users": {
+    "it": "Nascondi processi degli altri utenti(&H)"
+  },
+  "&Idle": {
+    "it": "Inattivo(&I)"
+  },
+  "&Load order group": {
+    "it": "Gruppo dell’ordine di caricamento(&L)"
+  },
+  "&Lock": {
+    "it": "Blocca(&L)"
+  },
+  "&Logoff": {
+    "it": "Disconnetti sessione(&L)"
+  },
+  "&Medium": {
+    "it": "Media(&M)"
+  },
+  "&Miscellaneous": {
+    "it": "Varie(&M)"
+  },
+  "&Normal (1s)": {
+    "it": "Normale (1s)(&N)"
+  },
+  "&Opaque": {
+    "it": "Opaco(&O)"
+  },
+  "&Open file location": {
+    "it": "Apri percorso file(&O)"
+  },
+  "&Pagefiles": {
+    "it": "File di paging(&P)"
+  },
+  "&Ping": {
+    "it": "Ping(&P)"
+  },
+  "&Priority class": {
+    "it": "Classe di priorità(&P)"
+  },
+  ".NET assemblies": {
+    "it": "Assembly .NET"
+  },
+  "ACPI Tables": {
+    "it": "Tabelle ACPI"
+  },
+  "Collapse all": {
+    "it": "Comprimi tutto"
+  },
+  "Disable": {
+    "it": "Disabilita"
+  },
+  "Enable": {
+    "it": "Abilita"
+  },
+  "Enable all": {
+    "it": "Abilita tutto"
+  },
+  "Freeze": {
+    "it": "Congela"
+  },
+  "Idle": {
+    "it": "Inattivo"
+  },
+  "Open &file location": {
+    "it": "Apri percorso file(&f)"
+  },
+  "Open &file location\bCtrl+Enter": {
+    "it": "Apri percorso file(&f)\bCtrl+Enter"
+  },
+  "Open &file location\bEnter": {
+    "it": "Apri percorso file(&f)\bEnter"
+  },
+  "Pagefiles": {
+    "it": "File di paging"
+  },
+  "disable": {
+    "it": "disabilita"
+  },
+  "enable": {
+    "it": "abilita"
+  },
+  "freeze": {
+    "it": "congela"
+  },
+  "logoff": {
+    "it": "disconnetti"
+  },
+  "&Registers...": {
+    "it": "Registri...(&R)"
+  },
+  "&Removed devices": {
+    "it": "Dispositivi rimossi(&R)"
+  },
+  "&Reset sort": {
+    "it": "Reimposta ordinamento(&R)"
+  },
+  "&Run as...": {
+    "it": "Esegui come...(&R)"
+  },
+  "&Search thread stacks": {
+    "it": "Cerca negli stack dei thread(&S)"
+  },
+  "&Show/Hide System Informer": {
+    "it": "Mostra/Nascondi System Informer(&S)"
+  },
+  "&Slow (5s)": {
+    "it": "Lento (5s)(&S)"
+  },
+  "&Thaw": {
+    "it": "Scongela(&T)"
+  },
+  "&Traceroute": {
+    "it": "Traceroute(&T)"
+  },
+  "&Tray icons": {
+    "it": "Icone nell’area di notifica(&T)"
+  },
+  "&Two graphs per row": {
+    "it": "Due grafici per riga(&T)"
+  },
+  "&Very slow (10s)": {
+    "it": "Molto lento (10s)(&V)"
+  },
+  "&Whois": {
+    "it": "Whois(&W)"
+  },
+  "Registe&rs": {
+    "it": "Registri(&r)"
+  },
+  "Reset sort": {
+    "it": "Reimposta ordinamento"
+  },
+  "Run &as...\bCtrl+Shift+R": {
+    "it": "Esegui come...(&a)\bCtrl+Shift+R"
+  },
+  "Run As": {
+    "it": "Esegui come"
+  },
+  "Thaw": {
+    "it": "Scongela"
+  },
+  "Traceroute": {
+    "it": "Traceroute"
+  },
+  "Whois": {
+    "it": "Whois"
+  },
+  ") (Arg0: 0x": {
+    "it": ") (Arg0: 0x"
+  },
+  ", ActiveConsoleId: ": {
+    "it": ", ActiveConsoleId: "
+  },
+  ", ServerActiveConsoleId: ": {
+    "it": ", ServerActiveConsoleId: "
+  },
+  ", ServerContainerId: ": {
+    "it": ", ServerContainerId: "
+  },
+  ", ServerHostSilo: Yes": {
+    "it": ", ServerHostSilo: Sì"
+  },
+  ", ServerServiceSessionId: ": {
+    "it": ", ServerServiceSessionId: "
+  },
+  ", ServerSiloIdentifier: ": {
+    "it": ", ServerSiloIdentifier: "
+  },
+  ", ServerSiloName: ": {
+    "it": ", ServerSiloName: "
+  },
+  ", ServiceSessionId: ": {
+    "it": ", ServiceSessionId: "
+  },
+  ", ShareMode: ": {
+    "it": ", ShareMode: "
+  },
+  ", SiloIdentifier: ": {
+    "it": ", SiloIdentifier: "
+  },
+  "%u zombie process(es), %u terminated process(es).": {
+    "it": "%u processi zombie, %u processi terminati."
+  },
+  "(Octet string of ": {
+    "it": "(Stringa di ottetti di "
+  },
+  "(Repurposed)": {
+    "it": "(Riutilizzato)"
+  },
+  ") exited with 0x": {
+    "it": ") terminato con 0x"
+  },
+  ", Dest PID: ": {
+    "it": ", PID destinazione: "
+  },
+  ", Dest: ": {
+    "it": ", Destinazione: "
+  },
+  ", Kernel handle: Yes": {
+    "it": ", Handle kernel: Sì"
+  },
+  ", Node ": {
+    "it": ", Nodo "
+  },
+  ", Socket ": {
+    "it": ", Socket "
+  },
+  ", memory-mapped": {
+    "it": ", mappato in memoria"
+  },
+  "0x0 (real 0x%I32x)": {
+    "it": "0x0 (reale 0x%I32x)"
+  },
+  "; running as %s at %s integrity": {
+    "it": "; in esecuzione come %s con integrità %s"
+  },
+  "A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.": {
+    "it": "Uno strumento gratuito, potente e versatile per monitorare le risorse di sistema, eseguire il debug del software e rilevare malware."
+  },
+  "A newer build of System Informer is available.": {
+    "it": "È disponibile una nuova build di System Informer."
+  },
+  "Adapter Details": {
+    "it": "Dettagli dell’adattatore"
+  },
+  "Alertable": {
+    "it": "Attesa interrompibile"
+  },
+  "Alias": {
+    "it": "Alias"
+  },
+  "Allocations (delta)": {
+    "it": "Allocazioni (delta)"
+  },
+  "Allocations (total)": {
+    "it": "Allocazioni (totale)"
+  },
+  "Allocs delta": {
+    "it": "Delta allocazioni"
+  },
+  "Attach": {
+    "it": "Collega"
+  },
+  "Attach to Process": {
+    "it": "Collega al processo"
+  },
+  "Attached PID": {
+    "it": "PID collegato"
+  },
+  "Auth rights": {
+    "it": "Diritti di autenticazione"
+  },
+  "Base priority (actual)": {
+    "it": "Priorità di base (effettiva)"
+  },
+  "Batch": {
+    "it": "Batch"
+  },
+  "Boot Configuration Log": {
+    "it": "Registro configurazione di avvio"
+  },
+  "Bring to &front": {
+    "it": "Porta in primo &piano"
+  },
+  "Bring to front": {
+    "it": "Porta in primo piano"
+  },
+  "Bytes (delta)": {
+    "it": "Byte (delta)"
+  },
+  "Bytes (total)": {
+    "it": "Byte (totale)"
+  },
+  "Bytes delta": {
+    "it": "Delta byte"
+  },
+  "Bytes per cluster": {
+    "it": "Byte per cluster"
+  },
+  "Bytes per file record segment": {
+    "it": "Byte per segmento di record file"
+  },
+  "Bytes per sector": {
+    "it": "Byte per settore"
+  },
+  "Bytes read": {
+    "it": "Byte letti"
+  },
+  "CF Guard": {
+    "it": "CF Guard"
+  },
+  "CLR Table": {
+    "it": "Tabella CLR"
+  },
+  "CLR Tables": {
+    "it": "Tabelle CLR"
+  },
+  "COM apartment": {
+    "it": "Apartment COM"
+  },
+  "CPU cores": {
+    "it": "Core CPU"
+  },
+  "Cache Latency": {
+    "it": "Latenza cache"
+  },
+  "Cancel Setup?": {
+    "it": "Annullare l’installazione?"
+  },
+  "Changelog": {
+    "it": "Registro modifiche"
+  },
+  "Checksum": {
+    "it": "Checksum"
+  },
+  "Clear": {
+    "it": "Svuota"
+  },
+  "Clear &list": {
+    "it": "Svuota e&lenco"
+  },
+  "Code page": {
+    "it": "Pagina codici"
+  },
+  "Collapse": {
+    "it": "Comprimi"
+  },
+  "Collapse services on start": {
+    "it": "Comprimi i servizi all’avvio"
+  },
+  "Commandline": {
+    "it": "Riga di comando"
+  },
+  "Comment": {
+    "it": "Commento"
+  },
+  "Compartment ID": {
+    "it": "ID compartimento"
+  },
+  "Completing the System Informer Setup Wizard": {
+    "it": "Completamento dell’installazione guidata di System Informer"
+  },
+  "Compress memory pages": {
+    "it": "Comprimi pagine di memoria"
+  },
+  "Config": {
+    "it": "Configurazione"
+  },
+  "Contains (case-insensitive)...": {
+    "it": "Contiene (senza distinzione tra maiuscole e minuscole)..."
+  },
+  "Contention count": {
+    "it": "Conteggio contese"
+  },
+  "Context Switches": {
+    "it": "Cambi di contesto"
+  },
+  "Context switches": {
+    "it": "Cambi di contesto"
+  },
+  "Context switches delta": {
+    "it": "Delta cambi di contesto"
+  },
+  "Cores": {
+    "it": "Core"
+  },
+  "Count": {
+    "it": "Conteggio"
+  },
+  "Count:": {
+    "it": "Conteggio:"
+  },
+  "Counter": {
+    "it": "Contatore"
+  },
+  "Create desktop shortcut": {
+    "it": "Crea collegamento sul desktop"
+  },
+  "Create suspended": {
+    "it": "Crea sospeso"
+  },
+  "Creating shortcuts...": {
+    "it": "Creazione dei collegamenti..."
+  },
+  "Creating uninstall files...": {
+    "it": "Creazione dei file di disinstallazione..."
+  },
+  "Current (delta)": {
+    "it": "Attuale (delta)"
+  },
+  "Current (total)": {
+    "it": "Attuale (totale)"
+  },
+  "Current Power Scheme": {
+    "it": "Combinazione di risparmio energia attuale"
+  },
+  "Current instances": {
+    "it": "Istanze correnti"
+  },
+  "AddressSection: %lu, Flags: %s%s%s": {
+    "it": "Sezione indirizzo: %lu, Flag: %s%s%s"
+  },
+  "Affinity controls which CPUs threads are allowed to execute on.": {
+    "it": "L’affinità determina su quali CPU possono essere eseguiti i thread."
+  },
+  "AgentTools: connection %u (%s, client %s) %s on %s%s%s: %s": {
+    "it": "AgentTools: connessione %u (%s, client %s) %s su %s%s%s: %s"
+  },
+  "AgentTools: connection %u (%s, client %s) %s: %s": {
+    "it": "AgentTools: connessione %u (%s, client %s) %s: %s"
+  },
+  "AppUserModelId:": {
+    "it": "AppUserModelId:"
+  },
+  "Append /fail=%1% to pass the fail count to the program.": {
+    "it": "Aggiungi /fail=%1% per passare al programma il numero di errori."
+  },
+  "Auto-hide main menu (Alt or F10 key toggle)": {
+    "it": "Nascondi automaticamente il menu principale (mostra/nascondi con Alt o F10)"
+  },
+  "Automatically denied in %u seconds.": {
+    "it": "Rifiutato automaticamente tra %u secondi."
+  },
+  "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)": {
+    "it": "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)"
+  },
+  "Capture Hypervisor pages": {
+    "it": "Acquisisci pagine dell’hypervisor"
+  },
+  "Check for an updated System Informer release?": {
+    "it": "Verificare la disponibilità di una nuova versione di System Informer?"
+  },
+  "Checking the canary channel...": {
+    "it": "Verifica del canale Canary..."
+  },
+  "Choose a Start Menu folder for System Informer shortcuts.": {
+    "it": "Scegli una cartella del menu Start per i collegamenti di System Informer."
+  },
+  "Click Finish to exit Setup.": {
+    "it": "Fai clic su Fine per uscire dal programma di installazione."
+  },
+  "Click Next to continue, or Cancel to exit setup.": {
+    "it": "Fai clic su Avanti per continuare o su Annulla per uscire dall’installazione."
+  },
+  "Click Retry to try again, or Cancel to exit Setup.": {
+    "it": "Fai clic su Riprova per riprovare o su Annulla per uscire dall’installazione."
+  },
+  "Click close to exit setup.": {
+    "it": "Fai clic su Chiudi per uscire dall’installazione."
+  },
+  "Click retry to try again or close to exit setup.": {
+    "it": "Fai clic su Riprova per riprovare o su Chiudi per uscire dall’installazione."
+  },
+  "Closing handles may cause system instability and data corruption.": {
+    "it": "La chiusura degli handle può causare instabilità del sistema e danneggiamento dei dati."
+  },
+  "Code range %lu Native": {
+    "it": "Intervallo di codice %lu nativo"
+  },
+  "Commit is Private Bytes: privately committed memory. It can include memory that is not currently resident in RAM, so it differs from RAM usage. Group rows show the total for the grouped processes.": {
+    "it": "Commit indica i byte privati: memoria privata impegnata. Può includere memoria attualmente non residente nella RAM e quindi differisce dall’utilizzo della RAM. Le righe dei gruppi mostrano il totale dei processi raggruppati."
+  },
+  "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx": {
+    "it": "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx"
+  },
+  "ContainerId: ": {
+    "it": "ContainerId: "
+  },
+  "DanS signature present": {
+    "it": "Firma DanS presente"
+  },
+  "Debug Print": {
+    "it": "Output di debug"
+  },
+  "Delegate to client uses the client's prompt. Not required never asks.": {
+    "it": "«Delega al client» usa la richiesta di autorizzazione del client. «Non richiesto» non chiede mai."
+  },
+  "Detect Unicode": {
+    "it": "Rileva Unicode"
+  },
+  "Digest": {
+    "it": "Digest"
+  },
+  "Digest value": {
+    "it": "Valore digest"
+  },
+  "Directories": {
+    "it": "Directory"
+  },
+  "Disabled": {
+    "it": "Disabilitato"
+  },
+  "Disabled (modified)": {
+    "it": "Disabilitato (modificato)"
+  },
+  "Disabled / Hyper-V": {
+    "it": "Disabilitato / Hyper-V"
+  },
+  "Disabled Plugins": {
+    "it": "Plugin disabilitati"
+  },
+  "Disk reads": {
+    "it": "Letture disco"
+  },
+  "Disk writes": {
+    "it": "Scritture disco"
+  },
+  "Downloaded: ~ of ~ (~%%)\r\nSpeed: ~/s": {
+    "it": "Scaricato: ~ di ~ (~%%)\r\nVelocità: ~/s"
+  },
+  "Driver": {
+    "it": "Driver"
+  },
+  "Driver Date": {
+    "it": "Data del driver"
+  },
+  "Driver Version": {
+    "it": "Versione del driver"
+  },
+  "Driver WS": {
+    "it": "WS driver"
+  },
+  "Dynamic Relocations": {
+    "it": "Rilocazioni dinamiche"
+  },
+  "ELAM Driver": {
+    "it": "Driver ELAM"
+  },
+  "Empty &all": {
+    "it": "Svuota tutto(&a)"
+  },
+  "Empty &modified file cache": {
+    "it": "Svuota cache dei file modificati(&m)"
+  },
+  "Empty &modified page list": {
+    "it": "Svuota elenco pagine modificate(&m)"
+  },
+  "Empty &priority 0 standby list": {
+    "it": "Svuota elenco standby a priorità 0(&p)"
+  },
+  "Empty &registry cache": {
+    "it": "Svuota cache del registro(&r)"
+  },
+  "Empty &working sets": {
+    "it": "Svuota working set(&w)"
+  },
+  "Emptying compression store...": {
+    "it": "Svuotamento archivio di compressione..."
+  },
+  "Emptying priority 0 standby list...": {
+    "it": "Svuotamento elenco standby a priorità 0..."
+  },
+  "Emptying standby list...": {
+    "it": "Svuotamento elenco standby..."
+  },
+  "Emptying working sets...": {
+    "it": "Svuotamento working set..."
+  },
+  "Enabled (modified)": {
+    "it": "Abilitato (modificato)"
+  },
+  "Enable AVX extensions (experimental)": {
+    "it": "Abilita estensioni AVX (sperimentale)"
+  },
+  "Enable column header totals (experimental)": {
+    "it": "Abilita totali nelle intestazioni di colonna (sperimentale)"
+  },
+  "Enable column remaining space resize": {
+    "it": "Ridimensiona colonna per occupare lo spazio rimanente"
+  },
+  "Enable extended TCP statistics": {
+    "it": "Abilita statistiche TCP estese"
+  },
+  "Enable legacy properties window": {
+    "it": "Abilita finestra delle proprietà classica"
+  },
+  "Enable low-latency mode (experimental)": {
+    "it": "Abilita modalità a bassa latenza (sperimentale)"
+  },
+  "Enable monospace fonts": {
+    "it": "Abilita caratteri a spaziatura fissa"
+  },
+  "Enable new memory strings dialog": {
+    "it": "Abilita nuova finestra delle stringhe in memoria"
+  },
+  "Enable per-process GPU adapter statistics": {
+    "it": "Abilita statistiche dell’adattatore GPU per processo"
+  },
+  "Enable process monitor (experimental)": {
+    "it": "Abilita monitor processi (sperimentale)"
+  },
+  "Enable streamer mode (disable window capture) (experimental)": {
+    "it": "Abilita modalità streamer (disabilita cattura finestra) (sperimentale)"
+  },
+  "Enable tray information window": {
+    "it": "Abilita finestra informazioni dell’area di notifica"
+  },
+  "Enable undecorated symbols": {
+    "it": "Abilita simboli senza decorazione"
+  },
+  "Event Pair": {
+    "it": "Coppia di eventi"
+  },
+  "Examples:\nWdi*\nseclogon": {
+    "it": "Esempi:\nWdi*\nseclogon"
+  },
+  "Examples:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*": {
+    "it": "Esempi:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*"
+  },
+  "Exception dispatches": {
+    "it": "Dispatch di eccezioni"
+  },
+  "Exit: 0x": {
+    "it": "Uscita: 0x"
+  },
+  "Exited": {
+    "it": "Terminato"
+  },
+  "Face: %s, Height: %d": {
+    "it": "Carattere: %s, Altezza: %d"
+  },
+  "File read bytes": {
+    "it": "Byte letti dai file"
+  },
+  "File trim bytes": {
+    "it": "Byte TRIM file"
+  },
+  "File write bytes": {
+    "it": "Byte scritti nei file"
+  },
+  "Filename": {
+    "it": "Nome del file"
+  },
+  "Filter non-writable": {
+    "it": "Filtra aree non scrivibili"
+  },
+  "Firmware Table": {
+    "it": "Tabella firmware"
+  },
+  "Frees (delta)": {
+    "it": "Rilasci (delta)"
+  },
+  "Frees (total)": {
+    "it": "Rilasci (totale)"
+  },
+  "Frees delta": {
+    "it": "Delta rilasci"
+  },
+  "FsControlCode: 0x": {
+    "it": "FsControlCode: 0x"
+  },
+  "GDI shared handle table": {
+    "it": "Tabella handle GDI condivisi"
+  },
+  "GPU Adapter Details": {
+    "it": "Dettagli adattatore GPU"
+  },
+  "GetProcAddress": {
+    "it": "GetProcAddress"
+  },
+  "Go to &upper device driver": {
+    "it": "Vai al driver del dispositivo superiore(&u)"
+  },
+  "Granted access (symbolic)": {
+    "it": "Accesso concesso (simbolico)"
+  },
+  "Guid": {
+    "it": "GUID"
+  },
+  "Guid Name": {
+    "it": "Nome GUID"
+  },
+  "Guid: ": {
+    "it": "GUID: "
+  },
+  "Handle Create (Desktop)": {
+    "it": "Creazione handle (desktop)"
+  },
+  "Handle Create (Process)": {
+    "it": "Creazione handle (processo)"
+  },
+  "Handle Create (Thread)": {
+    "it": "Creazione handle (thread)"
+  },
+  "Handle Duplicate (Desktop)": {
+    "it": "Duplicazione handle (desktop)"
+  },
+  "Handle Duplicate (Process)": {
+    "it": "Duplicazione handle (processo)"
+  },
+  "Handle Duplicate (Thread)": {
+    "it": "Duplicazione handle (thread)"
+  },
+  "Handle Statistics": {
+    "it": "Statistiche handle"
+  },
+  "Handle count": {
+    "it": "Conteggio handle"
+  },
+  "Handle snapshots": {
+    "it": "Istantanee degli handle"
+  },
+  "Handler": {
+    "it": "Gestore"
+  },
+  "Headers": {
+    "it": "Intestazioni"
+  },
+  "Heap Counters": {
+    "it": "Contatori heap"
+  },
+  "Heap Size": {
+    "it": "Dimensione heap"
+  },
+  "Hide &system processes": {
+    "it": "Nascondi processi di sistema(&s)"
+  },
+  "Hide cmd": {
+    "it": "Nascondi cmd"
+  },
+  "Hide default": {
+    "it": "Nascondi valori predefiniti"
+  },
+  "Hide default namespace": {
+    "it": "Nascondi spazio dei nomi predefinito"
+  },
+  "Hide default services": {
+    "it": "Nascondi servizi predefiniti"
+  },
+  "Hide dynamic": {
+    "it": "Nascondi elementi dinamici"
+  },
+  "Hide etw handles": {
+    "it": "Nascondi handle ETW"
+  },
+  "Hide executable": {
+    "it": "Nascondi eseguibili"
+  },
+  "Hide exports with invalid RVA": {
+    "it": "Nascondi esportazioni con RVA non valido"
+  },
+  "Hide free pages": {
+    "it": "Nascondi pagine libere"
+  },
+  "Hide guard pages": {
+    "it": "Nascondi pagine di guardia"
+  },
+  "Hide gui": {
+    "it": "Nascondi interfaccia grafica"
+  },
+  "Hide inherit handles": {
+    "it": "Nascondi handle ereditati"
+  },
+  "Hide inline frames": {
+    "it": "Nascondi frame inline"
+  },
+  "Hide knowndlls images": {
+    "it": "Nascondi immagini KnownDLLs"
+  },
+  "Hide low image coherency": {
+    "it": "Nascondi immagini con bassa coerenza"
+  },
+  "Hide mapped": {
+    "it": "Nascondi elementi mappati"
+  },
+  "Hide native": {
+    "it": "Nascondi elementi nativi"
+  },
+  "Hide protected handles": {
+    "it": "Nascondi handle protetti"
+  },
+  "Hide readable": {
+    "it": "Nascondi aree leggibili"
+  },
+  "Hide reserved pages": {
+    "it": "Nascondi pagine riservate"
+  },
+  "Hide si&gned processes": {
+    "it": "Nascondi processi firmati(&g)"
+  },
+  "Hide static": {
+    "it": "Nascondi elementi statici"
+  },
+  "Hide suspended": {
+    "it": "Nascondi elementi sospesi"
+  },
+  "Hide system frames": {
+    "it": "Nascondi frame di sistema"
+  },
+  "Hide unnamed handles": {
+    "it": "Nascondi handle senza nome"
+  },
+  "Hide user": {
+    "it": "Nascondi elementi utente"
+  },
+  "Hide user frames": {
+    "it": "Nascondi frame utente"
+  },
+  "Hide verified": {
+    "it": "Nascondi elementi verificati"
+  },
+  "Hide writable": {
+    "it": "Nascondi aree scrivibili"
+  },
+  "Highlight .NET modules": {
+    "it": "Evidenzia moduli .NET"
+  },
+  "Highlight CFG pages": {
+    "it": "Evidenzia pagine CFG"
+  },
+  "Highlight cmd": {
+    "it": "Evidenzia cmd"
+  },
+  "Highlight code": {
+    "it": "Evidenzia codice"
+  },
+  "Highlight default": {
+    "it": "Evidenzia valori predefiniti"
+  },
+  "Highlight default IME windows": {
+    "it": "Evidenzia finestre IME predefinite"
+  },
+  "Highlight default namespace": {
+    "it": "Evidenzia spazio dei nomi predefinito"
+  },
+  "Highlight delay execution": {
+    "it": "Evidenzia attese di esecuzione ritardata"
+  },
+  "Highlight dynamic": {
+    "it": "Evidenzia elementi dinamici"
+  },
+  "Highlight executable": {
+    "it": "Evidenzia eseguibili"
+  },
+  "Highlight executable pages": {
+    "it": "Evidenzia pagine eseguibili"
+  },
+  "Highlight executive": {
+    "it": "Evidenzia attese Executive"
+  },
+  "Highlight forwarded exports": {
+    "it": "Evidenzia esportazioni inoltrate"
+  },
+  "Highlight gui": {
+    "it": "Evidenzia interfaccia grafica"
+  },
+  "Highlight immersive modules": {
+    "it": "Evidenzia moduli immersivi"
+  },
+  "Highlight inherit handles": {
+    "it": "Evidenzia handle ereditati"
+  },
+  "Highlight inline frames": {
+    "it": "Evidenzia frame inline"
+  },
+  "Highlight knowndlls images": {
+    "it": "Evidenzia immagini KnownDLLs"
+  },
+  "Highlight low image coherency": {
+    "it": "Evidenzia immagini con bassa coerenza"
+  },
+  "Highlight mapped modules": {
+    "it": "Evidenzia moduli mappati"
+  },
+  "Highlight message-only windows": {
+    "it": "Evidenzia finestre di soli messaggi"
+  },
+  "Highlight modified": {
+    "it": "Evidenzia elementi modificati"
+  },
+  "Highlight modified/COW pages": {
+    "it": "Evidenzia pagine modificate/COW"
+  },
+  "Highlight native": {
+    "it": "Evidenzia elementi nativi"
+  },
+  "Highlight native modules": {
+    "it": "Evidenzia moduli nativi"
+  },
+  "Highlight ordinal exports": {
+    "it": "Evidenzia esportazioni per ordinale"
+  },
+  "Highlight private pages": {
+    "it": "Evidenzia pagine private"
+  },
+  "Highlight process": {
+    "it": "Evidenzia processo"
+  },
+  "Highlight protected handles": {
+    "it": "Evidenzia handle protetti"
+  },
+  "Highlight queue": {
+    "it": "Evidenzia coda"
+  },
+  "Highlight readable": {
+    "it": "Evidenzia aree leggibili"
+  },
+  "Highlight relocated modules": {
+    "it": "Evidenzia moduli rilocati"
+  },
+  "Highlight suspended": {
+    "it": "Evidenzia elementi sospesi"
+  },
+  "Highlight system": {
+    "it": "Evidenzia elementi di sistema"
+  },
+  "Highlight system frames": {
+    "it": "Evidenzia frame di sistema"
+  },
+  "Highlight system modules": {
+    "it": "Evidenzia moduli di sistema"
+  },
+  "Highlight system pages": {
+    "it": "Evidenzia pagine di sistema"
+  },
+  "Highlight untrusted modules": {
+    "it": "Evidenzia moduli non attendibili"
+  },
+  "Highlight user frames": {
+    "it": "Evidenzia frame utente"
+  },
+  "Highlight user request": {
+    "it": "Evidenzia attese di richiesta utente"
+  },
+  "Highlight writable": {
+    "it": "Evidenzia aree scrivibili"
+  },
+  "Highlight": {
+    "it": "Evidenzia"
+  },
+  "Highlighting": {
+    "it": "Evidenziazione"
+  },
+  "Highlighting duration:": {
+    "it": "Durata evidenziazione:"
+  },
+  "Home directory": {
+    "it": "Home directory"
+  },
+  "Home directory drive": {
+    "it": "Unità della home directory"
+  },
+  "I/O deltas": {
+    "it": "Delta I/O"
+  },
+  "I/O other bytes": {
+    "it": "Altri byte I/O"
+  },
+  "I/O read bytes": {
+    "it": "Byte letti I/O"
+  },
+  "I/O write bytes": {
+    "it": "Byte scritti I/O"
+  },
+  "I/O writes delta": {
+    "it": "Delta scritture I/O"
+  },
+  "IAT %05x reg x%u%ls%ls": {
+    "it": "IAT %05x reg x%u%ls%ls"
+  },
+  "IATEntry": {
+    "it": "IATEntry"
+  },
+  "Id": {
+    "it": "ID"
+  },
+  "Id: %lu, ChecksumType: %lu": {
+    "it": "Id: %lu, ChecksumType: %lu"
+  },
+  "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s": {
+    "it": "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s"
+  },
+  "Image Load": {
+    "it": "Caricamento immagine eseguibile"
+  },
+  "Image Verify": {
+    "it": "Verifica immagine eseguibile"
+  },
+  "Include usage of collapsed processes": {
+    "it": "Includi utilizzo dei processi compressi"
+  },
+  "Initializing System Informer kernel driver...": {
+    "it": "Inizializzazione del driver kernel di System Informer..."
+  },
+  "Initializing kernelbase symbols...": {
+    "it": "Inizializzazione dei simboli kernelbase..."
+  },
+  "Input": {
+    "it": "Input"
+  },
+  "Input Prompt": {
+    "it": "Richiesta di input"
+  },
+  "Internal state directory:": {
+    "it": "Directory dello stato interno:"
+  },
+  "Internal state key:": {
+    "it": "Chiave dello stato interno:"
+  },
+  "Interrupts and DPCs": {
+    "it": "Interrupt e DPC"
+  },
+  "Interrupts delta": {
+    "it": "Delta interrupt"
+  },
+  "Invalid install location.": {
+    "it": "Percorso di installazione non valido."
+  },
+  "IoControlCode: 0x": {
+    "it": "IoControlCode: 0x"
+  },
+  "Issuer": {
+    "it": "Emittente"
+  },
+  "Kernel time (period)": {
+    "it": "Tempo kernel (periodo)"
+  },
+  "Key modified time": {
+    "it": "Ora modifica chiave"
+  },
+  "Known Bad": {
+    "it": "Noto come dannoso"
+  },
+  "Known Bad (Boot Critical)": {
+    "it": "Noto come dannoso (critico per l’avvio)"
+  },
+  "KsiOsBuild: ": {
+    "it": "KsiOsBuild: "
+  },
+  "Large Pool Allocations": {
+    "it": "Allocazioni grandi del pool"
+  },
+  "Lazy start": {
+    "it": "Avvio differito"
+  },
+  "Linklocal": {
+    "it": "Link-local"
+  },
+  "Links": {
+    "it": "Collegamenti"
+  },
+  "Live kernel dump": {
+    "it": "Dump live del kernel"
+  },
+  "Load count": {
+    "it": "Conteggio caricamenti"
+  },
+  "Load reason": {
+    "it": "Motivo caricamento"
+  },
+  "Load time": {
+    "it": "Ora caricamento"
+  },
+  "Loadlibrary": {
+    "it": "LoadLibrary"
+  },
+  "Local address scope": {
+    "it": "Ambito indirizzo locale"
+  },
+  "Local hostname": {
+    "it": "Nome host locale"
+  },
+  "Local port": {
+    "it": "Porta locale"
+  },
+  "Local port service": {
+    "it": "Servizio porta locale"
+  },
+  "Lock the toolbar": {
+    "it": "Blocca barra degli strumenti"
+  },
+  "Locked WS": {
+    "it": "WS bloccato"
+  },
+  "Locks...": {
+    "it": "Lock..."
+  },
+  "Log o&ff": {
+    "it": "Disconnetti(&f)"
+  },
+  "Logoff time": {
+    "it": "Ora disconnessione"
+  },
+  "LongJump": {
+    "it": "LongJump"
+  },
+  "Longon script": {
+    "it": "Script di accesso"
+  },
+  "Make default...": {
+    "it": "Imposta come predefinito..."
+  },
+  "Mapped": {
+    "it": "Mappato"
+  },
+  "Mapped IO": {
+    "it": "I/O mappato"
+  },
+  "Mapped reads": {
+    "it": "Letture mappate"
+  },
+  "Mapped writes": {
+    "it": "Scritture mappate"
+  },
+  "Mapped writes delta": {
+    "it": "Delta scritture mappate"
+  },
+  "Max Tracert Hops:": {
+    "it": "Hop massimi Tracert:"
+  },
+  "Max instances": {
+    "it": "Istanze massime"
+  },
+  "Memory Bandwidth": {
+    "it": "Larghezza di banda della memoria"
+  },
+  "Metadata disk writes": {
+    "it": "Scritture disco metadati"
+  },
+  "Metadata read bytes": {
+    "it": "Byte letti dei metadati"
+  },
+  "Metadata reads": {
+    "it": "Letture metadati"
+  },
+  "Metadata write bytes": {
+    "it": "Byte scritti dei metadati"
+  },
+  "Metadata writes": {
+    "it": "Scritture metadati"
+  },
+  "Mft read bytes": {
+    "it": "Byte MFT letti"
+  },
+  "Mft write bytes": {
+    "it": "Byte MFT scritti"
+  },
+  "Multicast-Linklocal": {
+    "it": "Multicast-Linklocal"
+  },
+  "NPU Adapter Details": {
+    "it": "Dettagli adattatore NPU"
+  },
+  "NT Heap (Lookaside)": {
+    "it": "Heap NT (Lookaside)"
+  },
+  "NTFS Reparse Points": {
+    "it": "Reparse point NTFS"
+  },
+  "Named Pipes": {
+    "it": "Named pipe"
+  },
+  "Namespace": {
+    "it": "Spazio dei nomi"
+  },
+  "Loading directories from image...": {
+    "it": "Caricamento di directory dall’immagine..."
+  },
+  "Loading dynamic relocations from image...": {
+    "it": "Caricamento di rilocazioni dinamiche dall’immagine..."
+  },
+  "Loading exports from image...": {
+    "it": "Caricamento di esportazioni dall’immagine..."
+  },
+  "Loading imports from image...": {
+    "it": "Caricamento di importazioni dall’immagine..."
+  },
+  "Loading resources from image...": {
+    "it": "Caricamento di risorse dall’immagine..."
+  },
+  "Loading sections from image...": {
+    "it": "Caricamento di sezioni dall’immagine..."
+  },
+  "Loading strings from image...": {
+    "it": "Caricamento di stringhe dall’immagine..."
+  },
+  "Log all events to this file (leave blank to disable this feature):": {
+    "it": "Registra tutti gli eventi in questo file (lascia vuoto per disabilitare questa funzione):"
+  },
+  "Memory (Node: ": {
+    "it": "Memoria (nodo: "
+  },
+  "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu": {
+    "it": "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu"
+  },
+  "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s": {
+    "it": "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s"
+  },
+  "MinorFunction: 0x": {
+    "it": "MinorFunction: 0x"
+  },
+  "No-Execute-Up": {
+    "it": "Vieta esecuzione verso livello superiore"
+  },
+  "No-Read-Up": {
+    "it": "Vieta lettura da livello superiore"
+  },
+  "No-Write-Up": {
+    "it": "Vieta scrittura verso livello superiore"
+  },
+  "Non-paged allocations (delta)": {
+    "it": "Allocazioni non di paging (delta)"
+  },
+  "Non-paged allocations (total)": {
+    "it": "Allocazioni non di paging (totale)"
+  },
+  "Non-paged bytes (delta)": {
+    "it": "Byte non di paging (delta)"
+  },
+  "Non-paged bytes (total)": {
+    "it": "Byte non di paging (totale)"
+  },
+  "Non-paged current (delta)": {
+    "it": "Utilizzo attuale non di paging (delta)"
+  },
+  "Non-paged current (total)": {
+    "it": "Utilizzo attuale non di paging (totale)"
+  },
+  "Non-paged frees (delta)": {
+    "it": "Rilasci non di paging (delta)"
+  },
+  "Non-paged frees (total)": {
+    "it": "Rilasci non di paging (totale)"
+  },
+  "Nonpaged size": {
+    "it": "Dimensione non di paging"
+  },
+  "Ntdll handles": {
+    "it": "Handle Ntdll"
+  },
+  "Only kernel thread stacks": {
+    "it": "Solo stack dei thread kernel"
+  },
+  "Open &key": {
+    "it": "Apri chiave(&k)"
+  },
+  "Open &source link": {
+    "it": "Apri link sorgente(&s)"
+  },
+  "Open key": {
+    "it": "Apri chiave"
+  },
+  "Open native file location": {
+    "it": "Apri percorso del file nativo"
+  },
+  "OpenResult: ": {
+    "it": "OpenResult: "
+  },
+  "Ordinal/Hint": {
+    "it": "Ordinal/Hint"
+  },
+  "Other bytes": {
+    "it": "Altri byte"
+  },
+  "Other bytes delta": {
+    "it": "Delta altri byte"
+  },
+  "Other bytes:": {
+    "it": "Altri byte:"
+  },
+  "Overwritten": {
+    "it": "Sovrascritto"
+  },
+  "PE Viewer": {
+    "it": "Visualizzatore PE"
+  },
+  "PE viewer:": {
+    "it": "Visualizzatore PE:"
+  },
+  "Page faults delta": {
+    "it": "Delta errori di pagina"
+  },
+  "Page reads delta": {
+    "it": "Delta letture pagine"
+  },
+  "Paged allocations (delta)": {
+    "it": "Allocazioni di paging (delta)"
+  },
+  "Paged allocations (total)": {
+    "it": "Allocazioni di paging (totale)"
+  },
+  "Paged bytes (delta)": {
+    "it": "Byte di paging (delta)"
+  },
+  "Paged bytes (total)": {
+    "it": "Byte di paging (totale)"
+  },
+  "Paged current (delta)": {
+    "it": "Utilizzo attuale di paging (delta)"
+  },
+  "Paged current (total)": {
+    "it": "Utilizzo attuale di paging (totale)"
+  },
+  "Paged frees (delta)": {
+    "it": "Rilasci di paging (delta)"
+  },
+  "Paged frees (total)": {
+    "it": "Rilasci di paging (totale)"
+  },
+  "Paged size": {
+    "it": "Dimensione di paging"
+  },
+  "Pagefile writes delta": {
+    "it": "Delta scritture file di paging"
+  },
+  "Paging": {
+    "it": "Paging"
+  },
+  "Password last set": {
+    "it": "Ultima modifica password"
+  },
+  "Paste": {
+    "it": "Incolla"
+  },
+  "Peak non-paged pool": {
+    "it": "Picco pool non di paging"
+  },
+  "Peak paged pool": {
+    "it": "Picco pool di paging"
+  },
+  "Peak private bytes": {
+    "it": "Picco byte privati"
+  },
+  "Peak virtual size": {
+    "it": "Dimensione virtuale massima"
+  },
+  "Persist tray icon layout": {
+    "it": "Mantieni disposizione delle icone nell’area di notifica"
+  },
+  "Pids": {
+    "it": "PID"
+  },
+  "Pings lost: 0 (0%)": {
+    "it": "Ping persi: 0 (0%)"
+  },
+  "Pool Table": {
+    "it": "Tabella pool"
+  },
+  "Power Policies": {
+    "it": "Criteri di alimentazione"
+  },
+  "Power throttling": {
+    "it": "Limitazione energetica"
+  },
+  "Present duration": {
+    "it": "Durata presentazione"
+  },
+  "Present interval": {
+    "it": "Intervallo presentazione"
+  },
+  "Preshutdown timeout:": {
+    "it": "Timeout pre-arresto:"
+  },
+  "Preview": {
+    "it": "Anteprima"
+  },
+  "Priority (symbolic)": {
+    "it": "Priorità (simbolica)"
+  },
+  "Private bytes delta": {
+    "it": "Delta byte privati"
+  },
+  "Process activation context data": {
+    "it": "Dati del contesto di attivazione del processo"
+  },
+  "Process handles": {
+    "it": "Handle del processo"
+  },
+  "Processes in job:": {
+    "it": "Processi nel job"
+  },
+  "Processing kernel minidump": {
+    "it": "Elaborazione del minidump kernel"
+  },
+  "Processing live kernel dump...": {
+    "it": "Elaborazione del dump live del kernel..."
+  },
+  "ProdID": {
+    "it": "ProdID"
+  },
+  "PublicKeyToken:": {
+    "it": "PublicKeyToken:"
+  },
+  "Queue delta": {
+    "it": "Delta coda"
+  },
+  "Read bytes": {
+    "it": "Byte letti"
+  },
+  "Read bytes delta": {
+    "it": "Delta byte letti"
+  },
+  "Read bytes:": {
+    "it": "Byte letti:"
+  },
+  "Read rate": {
+    "it": "Velocità lettura"
+  },
+  "Read rate average": {
+    "it": "Velocità media di lettura"
+  },
+  "Reads delta": {
+    "it": "Delta letture"
+  },
+  "Receive bytes": {
+    "it": "Byte ricevuti"
+  },
+  "Receive bytes delta": {
+    "it": "Delta byte ricevuti"
+  },
+  "Receive bytes:": {
+    "it": "Byte ricevuti:"
+  },
+  "Receives delta": {
+    "it": "Delta ricezioni"
+  },
+  "Refresh a&utomatically\bF6": {
+    "it": "Aggiorna automaticamente(&u)\bF6"
+  },
+  "Refresh i&nterval": {
+    "it": "Intervallo di aggiornamento(&n)"
+  },
+  "Regex (case-insensitive)...": {
+    "it": "Regex (senza distinzione tra maiuscole e minuscole)..."
+  },
+  "Register": {
+    "it": "Registro"
+  },
+  "Register %u": {
+    "it": "Registro %u"
+  },
+  "Registry handles": {
+    "it": "Handle del registro"
+  },
+  "Relocations": {
+    "it": "Rilocazioni"
+  },
+  "No answer in %u seconds keeps asking each time.": {
+    "it": "Senza risposta entro %u secondi, l’autorizzazione continuerà a essere richiesta ogni volta."
+  },
+  "Private RAM is the private working set: RAM-resident memory that is not shared. It differs from Private Bytes, which measures private committed memory whether or not it is currently in RAM. Group rows show the total for the grouped processes.": {
+    "it": "La RAM privata è il working set privato: memoria residente nella RAM che non è condivisa. Differisce dai byte privati, che misurano la memoria privata impegnata, indipendentemente dalla sua attuale presenza nella RAM. Le righe dei gruppi mostrano il totale dei processi raggruppati."
+  },
+  "RAM (WS) is the working set: memory currently resident in RAM, including private and shared pages. It differs from Private Bytes (private commit). Shared pages can appear in multiple processes, so process and group totals overlap and do not represent unique system RAM use. Group rows show the same total whether expanded or collapsed.": {
+    "it": "RAM (WS) è il working set: memoria attualmente residente nella RAM, incluse le pagine private e condivise. Differisce dai byte privati (memoria privata impegnata). Le pagine condivise possono comparire in più processi, quindi i totali di processi e gruppi si sovrappongono e non rappresentano l’uso univoco della RAM di sistema. Le righe dei gruppi mostrano lo stesso totale quando sono espanse o compresse."
+  },
+  "&Reset": {
+    "it": "Ripristina(&R)"
+  },
+  "Re&set": {
+    "it": "Ripristina(&s)"
+  },
+  "Removing previous shortcuts...": {
+    "it": "Rimozione dei collegamenti precedenti..."
+  },
+  "Rename": {
+    "it": "Rinomina"
+  },
+  "Reparse tag": {
+    "it": "Tag reparse"
+  },
+  "Required State Failure": {
+    "it": "Errore stato richiesto"
+  },
+  "Reset": {
+    "it": "Ripristina"
+  },
+  "Resolve DNS over HTTPS (DoH)": {
+    "it": "Risolvi DNS tramite HTTPS (DoH)"
+  },
+  "Resolve ghost windows to hung windows": {
+    "it": "Associa finestre fantasma a finestre bloccate"
+  },
+  "Restore default...": {
+    "it": "Ripristina predefiniti..."
+  },
+  "Revoke grants": {
+    "it": "Revoca autorizzazioni"
+  },
+  "Run as &package...\bCtrl+Shift+P": {
+    "it": "Esegui come pacchetto...(&p)\bCtrl+Shift+P"
+  },
+  "Running": {
+    "it": "In esecuzione"
+  },
+  "SEH Handler": {
+    "it": "Gestore SEH"
+  },
+  "Sa&ve column set...": {
+    "it": "Salva insieme di colonne...(&v)"
+  },
+  "Scanning disabled": {
+    "it": "Scansione disabilitata"
+  },
+  "Search Assemblies (Ctrl+K)": {
+    "it": "Cerca assembly (Ctrl+K)"
+  },
+  "Search Pool Tags (Ctrl+K)": {
+    "it": "Cerca tag del pool (Ctrl+K)"
+  },
+  "Search Windows (Ctrl+K)": {
+    "it": "Cerca finestre (Ctrl+K)"
+  },
+  "Search disabled": {
+    "it": "Ricerca disabilitata"
+  },
+  "Search driver update": {
+    "it": "Cerca aggiornamenti driver"
+  },
+  "Secure Boot Certificates": {
+    "it": "Certificati di avvio protetto"
+  },
+  "Segment Heap (Lookaside)": {
+    "it": "Heap a segmenti (Lookaside)"
+  },
+  "Select Close to exit setup.": {
+    "it": "Seleziona Chiudi per uscire dall’installazione."
+  },
+  "Select Close to exit.": {
+    "it": "Seleziona Chiudi per uscire."
+  },
+  "Selected private bytes: ": {
+    "it": "Byte privati selezionati: "
+  },
+  "Send bytes": {
+    "it": "Byte inviati"
+  },
+  "Send bytes delta": {
+    "it": "Delta byte inviati"
+  },
+  "Send bytes:": {
+    "it": "Byte inviati:"
+  },
+  "Sends delta": {
+    "it": "Delta invii"
+  },
+  "Session grants": {
+    "it": "Autorizzazioni della sessione"
+  },
+  "Shadow Stack": {
+    "it": "Shadow stack"
+  },
+  "Shadow stack": {
+    "it": "Shadow stack"
+  },
+  "Shadow stack...": {
+    "it": "Shadow stack..."
+  },
+  "Severity": {
+    "it": "Gravità"
+  },
+  "Shadow stack (thread %lu)": {
+    "it": "Shadow stack (thread %lu)"
+  },
+  "Shared commit": {
+    "it": "Memoria impegnata condivisa"
+  },
+  "Shared state directory:": {
+    "it": "Directory dello stato condiviso:"
+  },
+  "Shortcut Options": {
+    "it": "Opzioni collegamenti"
+  },
+  "Show all-valid (no CFG) ranges": {
+    "it": "Mostra intervalli interamente validi (senza CFG)"
+  },
+  "Shu&t down": {
+    "it": "Arresta il sistema(&t)"
+  },
+  "Shu&t down (Critical)": {
+    "it": "Arresta il sistema (critico)(&t)"
+  },
+  "Shu&t down (Native)": {
+    "it": "Arresta il sistema (nativo)(&t)"
+  },
+  "Size all columns to fit": {
+    "it": "Adatta tutte le colonne al contenuto"
+  },
+  "Size column to fit": {
+    "it": "Adatta colonna al contenuto"
+  },
+  "Skip .text section": {
+    "it": "Ignora sezione .text"
+  },
+  "Skip high entropy sections": {
+    "it": "Ignora sezioni ad alta entropia"
+  },
+  "Skip strings with numbers": {
+    "it": "Ignora stringhe con numeri"
+  },
+  "Skip strings with symbols": {
+    "it": "Ignora stringhe con simboli"
+  },
+  "Socket": {
+    "it": "Socket"
+  },
+  "Sockets": {
+    "it": "Sockets"
+  },
+  "Sort &child processes": {
+    "it": "Ordina processi figli(&c)"
+  },
+  "Sort &root processes": {
+    "it": "Ordina processi radice(&r)"
+  },
+  "Start address (symbolic)": {
+    "it": "Indirizzo iniziale (simbolico)"
+  },
+  "Start program when setup exits": {
+    "it": "Avvia il programma all’uscita dall’installazione"
+  },
+  "Startup delay (seconds):": {
+    "it": "Ritardo di avvio (secondi):"
+  },
+  "Subprocesses": {
+    "it": "Sottoprocessi"
+  },
+  "Superseded": {
+    "it": "Sostituito"
+  },
+  "Symbol path:": {
+    "it": "Percorso simboli:"
+  },
+  "System Informer Setup Wizard failed": {
+    "it": "L’installazione guidata di System Informer non è riuscita"
+  },
+  "System calls delta": {
+    "it": "Delta chiamate di sistema"
+  },
+  "System file cache emptied: ": {
+    "it": "Cache file di sistema svuotata: "
+  },
+  "shut down": {
+    "it": "arresta il sistema"
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nFirst target: %s\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "it": "System Informer: consentire all’agente collegato di %s per il resto della sessione?\n\nPrima destinazione: %s\n\nRichiesto da: %s\n\nConferma solo se intendevi eseguire questa azione."
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "it": "System Informer: consentire all’agente collegato di %s per il resto della sessione?\n\nRichiesto da: %s\n\nConferma solo se intendevi eseguire questa azione."
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\n%s\n\nRequested by: %s\n\nThis request was made by an AI agent through System Informer. Confirm only if you intended it.": {
+    "it": "System Informer: consentire all’agente collegato di %s%s%s?\n\n%s\n\nRichiesto da: %s\n\nQuesta richiesta è stata effettuata da un agente IA tramite System Informer. Conferma solo se intendevi eseguire questa azione."
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\nRequested by: %s\n\nThis sends the request off this machine to a service on the internet. Confirm only if you intended it.": {
+    "it": "System Informer: consentire all’agente collegato di %s%s%s?\n\nRichiesto da: %s\n\nLa richiesta verrà inviata da questo computer a un servizio su Internet. Conferma solo se intendevi eseguire questa azione."
+  },
+  "Total handles found:": {
+    "it": "Totale handle trovati:"
+  },
+  "UIAccess:": {
+    "it": "UIAccess:"
+  },
+  "Unable to commit detours transaction.": {
+    "it": "Impossibile confermare la transazione Detours."
+  },
+  "Unable to enumerate process handles": {
+    "it": "Impossibile enumerare gli handle del processo"
+  },
+  "Unable to log off the computer.": {
+    "it": "Impossibile disconnettere la sessione del computer."
+  },
+  "Unable to logoff the session": {
+    "it": "Impossibile disconnettere la sessione"
+  },
+  "Unable to query process affinity.": {
+    "it": "Impossibile interrogare l’affinità del processo."
+  },
+  "Unable to refresh the stack.": {
+    "it": "Impossibile aggiornare lo stack."
+  },
+  "Unable to remove the reparse point.": {
+    "it": "Impossibile rimuovere il reparse point."
+  },
+  "Unable to save resource.": {
+    "it": "Impossibile salvare la risorsa."
+  },
+  "Unable to shutdown WSL instances.": {
+    "it": "Impossibile arrestare le istanze WSL."
+  },
+  "Undo": {
+    "it": "Annulla"
+  },
+  "Unicast": {
+    "it": "Unicast"
+  },
+  "Unloaded Modules": {
+    "it": "Moduli scaricati"
+  },
+  "Unsigned": {
+    "it": "Non firmato"
+  },
+  "Untrusted": {
+    "it": "Non attendibile"
+  },
+  "Unwind": {
+    "it": "Unwind"
+  },
+  "Update and shut down": {
+    "it": "Aggiorna e arresta il sistema"
+  },
+  "Uptime": {
+    "it": "Tempo di attività"
+  },
+  "User time (period)": {
+    "it": "Tempo utente (periodo)"
+  },
+  "Verified signer": {
+    "it": "Firmatario verificato"
+  },
+  "Thread Context": {
+    "it": "Contesto del thread"
+  },
+  "Thread Exit": {
+    "it": "Uscita del thread"
+  },
+  "Thread Stack": {
+    "it": "Stack del thread"
+  },
+  "Thumbprint": {
+    "it": "Impronta digitale"
+  },
+  "Thumbprint (SHA1)": {
+    "it": "Impronta digitale (SHA1)"
+  },
+  "Time Stamp": {
+    "it": "Timestamp"
+  },
+  "Time stamp": {
+    "it": "Timestamp"
+  },
+  "Timeout": {
+    "it": "Timeout"
+  },
+  "Timer": {
+    "it": "Timer"
+  },
+  "Timestamp": {
+    "it": "Timestamp"
+  },
+  "Toggle elevation": {
+    "it": "Attiva/disattiva elevazione privilegi"
+  },
+  "Volume partition identifier(s)": {
+    "it": "Identificatori di partizione del volume"
+  },
+  "Volume trim bytes": {
+    "it": "Byte TRIM volume"
+  },
+  "Volume trim skipped bytes": {
+    "it": "Byte TRIM volume ignorati"
+  },
+  "Volume(s)": {
+    "it": "Volume/i"
+  },
+  "WMI Root Namespace": {
+    "it": "Spazio dei nomi radice WMI"
+  },
+  "WS Watch": {
+    "it": "Monitoraggio working set"
+  },
+  "WS watch is enabled.": {
+    "it": "Il monitoraggio del working set è abilitato."
+  },
+  "Wait Chain Traversal": {
+    "it": "Attraversamento catene di attesa"
+  },
+  "Waiting exclusive count": {
+    "it": "Conteggio attese esclusive"
+  },
+  "Waiting shared count": {
+    "it": "Conteggio attese condivise"
+  },
+  "Welcome to the System Informer Setup Wizard": {
+    "it": "Benvenuto nell’installazione guidata di System Informer"
+  },
+  "Welcome to the System Informer Uninstall Wizard": {
+    "it": "Benvenuto nella disinstallazione guidata di System Informer"
+  },
+  "Windows Defender Offline Scan": {
+    "it": "Scansione offline di Windows Defender"
+  },
+  "With AVX state context registers": {
+    "it": "Con registri di contesto dello stato AVX"
+  },
+  "With handle data": {
+    "it": "Con dati degli handle"
+  },
+  "With private read-write memory": {
+    "it": "Con memoria privata in lettura e scrittura"
+  },
+  "With unloaded modules": {
+    "it": "Con moduli scaricati"
+  },
+  "Worker Factory": {
+    "it": "Worker Factory"
+  },
+  "Write bytes": {
+    "it": "Byte scritti"
+  },
+  "Write bytes delta": {
+    "it": "Delta byte scritti"
+  },
+  "Write bytes:": {
+    "it": "Byte scritti:"
+  },
+  "Writes delta": {
+    "it": "Delta scritture"
+  },
+  "critical handle(s)": {
+    "it": "handle critici"
+  },
+  "critical process handle(s)": {
+    "it": "handle di processi critici"
+  },
+  "the repase point": {
+    "it": "il reparse point"
+  },
+  "the selected handle": {
+    "it": "l’handle selezionato"
+  },
+  "the selected handles": {
+    "it": "gli handle selezionati"
+  },
+  ".NET Core %lu.%lu.%lu.%lu": {
+    "it": ".NET Core %lu.%lu.%lu.%lu"
+  },
+  ".NET Framework %lu.%lu.%lu.%lu": {
+    "it": ".NET Framework %lu.%lu.%lu.%lu"
+  },
+  "Add privilege": {
+    "it": "Aggiungi privilegio"
+  },
+  "CFG export suppression": {
+    "it": "Soppressione esportazioni CFG"
+  },
+  "CPU history": {
+    "it": "Cronologia CPU"
+  },
+  "Characteristics": {
+    "it": "Caratteristiche"
+  },
+  "Column Set Name": {
+    "it": "Nome insieme di colonne"
+  },
+  "Connect to session": {
+    "it": "Connetti alla sessione"
+  },
+  "Country": {
+    "it": "Paese"
+  },
+  "Desktop Windows": {
+    "it": "Finestre del desktop"
+  },
+  "Display windows for the following desktop:": {
+    "it": "Mostra finestre del seguente desktop:"
+  },
+  "Edit entry": {
+    "it": "Modifica voce"
+  },
+  "Edit the value:": {
+    "it": "Modifica il valore:"
+  },
+  "Enter a custom integrity level:": {
+    "it": "Inserisci un livello di integrità personalizzato:"
+  },
+  "Enter a name for this column set:": {
+    "it": "Inserisci un nome per questo insieme di colonne:"
+  },
+  "Enter an address:": {
+    "it": "Inserisci un indirizzo:"
+  },
+  "Enter an offset:": {
+    "it": "Inserisci un offset:"
+  },
+  "Enter new Window DPI:": {
+    "it": "Inserisci il nuovo DPI della finestra:"
+  },
+  "Enter the filter pattern:": {
+    "it": "Inserisci il modello del filtro:"
+  },
+  "Enter the new value:": {
+    "it": "Inserisci il nuovo valore:"
+  },
+  "Forwarded name": {
+    "it": "Nome inoltrato"
+  },
+  "Go to Offset": {
+    "it": "Vai all’offset"
+  },
+  "Hint": {
+    "it": "Hint"
+  },
+  "I/O history": {
+    "it": "Cronologia I/O"
+  },
+  "Integrity Level": {
+    "it": "Livello di integrità"
+  },
+  "New entry": {
+    "it": "Nuova voce"
+  },
+  "Ordinal": {
+    "it": "Ordinale"
+  },
+  "Ordinal name": {
+    "it": "Nome ordinale"
+  },
+  "Ping the Hostname or IP Address": {
+    "it": "Esegui ping del nome host o indirizzo IP"
+  },
+  "Private bytes history": {
+    "it": "Cronologia byte privati"
+  },
+  "RAW (end)": {
+    "it": "RAW (fine)"
+  },
+  "RAW (size)": {
+    "it": "RAW (dimensione)"
+  },
+  "RAW (start)": {
+    "it": "RAW (inizio)"
+  },
+  "RVA (size)": {
+    "it": "RVA (dimensione)"
+  },
+  "Read/Write Address": {
+    "it": "Leggi/Scrivi indirizzo"
+  },
+  "Select a privilege to add:": {
+    "it": "Seleziona un privilegio da aggiungere:"
+  },
+  "Slack space": {
+    "it": "Spazio inutilizzato"
+  },
+  "String": {
+    "it": "Stringa"
+  },
+  "Symbol name": {
+    "it": "Nome simbolo"
+  },
+  "System Idle Process": {
+    "it": "Processo inattivo del sistema"
+  },
+  "Timeline": {
+    "it": "Sequenza temporale"
+  },
+  "Tracert the Hostname or IP Address": {
+    "it": "Traccia percorso verso nome host o indirizzo IP"
+  },
+  "Undecorated name": {
+    "it": "Nome senza decorazione"
+  },
+  "Whois the Hostname or IP Address": {
+    "it": "Interroga Whois per nome host o indirizzo IP"
+  },
+  "You can use an IPv4 or IPv6 address as the target or a fully qualified domain name (FQDN) or a website URL as the target.": {
+    "it": "Puoi usare come destinazione un indirizzo IPv4 o IPv6, un nome di dominio completo (FQDN) o l’URL di un sito web."
+  },
+  "Thanks to:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Contributors</a> - thank you for your additions!\n    Donors - thank you for your support!\n\nSystem Informer uses the following components:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> by Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> by Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> by Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> by Michael Clark\n    MD5 code by Jouni Malinen\n    SHA1 code by Filip Navara, based on code by Steve Reid\n": {
+    "it": "Grazie a:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Collaboratori</a> - grazie per i vostri contributi!\n    Donatori - grazie per il vostro sostegno!\n\nSystem Informer utilizza i seguenti componenti:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> di Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> di Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> di Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> di Michael Clark\n    Codice MD5 di Jouni Malinen\n    Codice SHA1 di Filip Navara, basato sul codice di Steve Reid\n"
+  },
+  "Possible values:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nModifiers:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n": {
+    "it": "Valori possibili:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nModificatori:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n"
+  },
+  "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s": {
+    "it": "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s"
+  },
+  "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu": {
+    "it": "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu"
+  },
+  "accept: application/json": {
+    "it": "accept: application/json"
+  },
+  "Winsider Seminars & Solutions Inc.": {
+    "it": "Winsider Seminars & Solutions Inc."
+  },
+  "Copyright (c) Winsider Seminars && Solutions, Inc.": {
+    "it": "Copyright (c) Winsider Seminars && Solutions, Inc."
+  },
+  "Enter a full path, for example C:\\Program Files\\SystemInformer.": {
+    "it": "Inserisci un percorso completo, ad esempio C:\\Program Files\\SystemInformer."
+  },
+  "Hide when minimized": {
+    "it": "Nascondi quando ridotto a icona"
+  },
+  "No.": {
+    "it": "N."
+  },
+  "Setup has finished installing System Informer on your computer. The application may be launched by selecting the installed shortcuts.": {
+    "it": "L’installazione di System Informer sul computer è terminata. Puoi avviare l’applicazione tramite i collegamenti installati."
+  },
+  "Setup is currently in progress. Cancelling now may leave System Informer partially installed or updated.\r\n\r\nAre you sure you want to cancel?": {
+    "it": "L’installazione è in corso. Annullarla ora potrebbe lasciare System Informer parzialmente installato o aggiornato.\r\n\r\nVuoi davvero annullare?"
+  },
+  "The repase point will be permanently deleted.": {
+    "it": "Il reparse point verrà eliminato definitivamente."
+  },
+  "True": {
+    "it": "Vero"
+  },
+  "Working set watch allows you to monitor page faults that occur in a process. You must enable WS watch for the process to start the monitoring. Once WS watch is enabled, it cannot be disabled.": {
+    "it": "Il monitoraggio del working set consente di osservare gli errori di pagina di un processo. Per iniziare, devi abilitare WS Watch per il processo. Una volta abilitato, non può essere disabilitato."
+  },
+  "algorithm %lu, %lu byte signature": {
+    "it": "algoritmo %lu, firma di %lu byte"
+  },
+  "algorithm %lu, RSA %lu-bit (exponent %lu bytes, modulus %lu bytes)": {
+    "it": "algoritmo %lu, RSA %lu bit (esponente %lu byte, modulo %lu byte)"
+  },
+  "🪟 WinDbg (Preview)\n%s": {
+    "it": "🪟 WinDbg (Preview)\n%s"
+  },
+  "%u h %u m %u s ago": {
+    "it": "%u h %u m %u s fa"
+  },
+  "%u h %u m ago": {
+    "it": "%u h %u m fa"
+  },
+  "%u h %u s ago": {
+    "it": "%u h %u s fa"
+  },
+  "%u h ago": {
+    "it": "%u h fa"
+  },
+  "%u m %u s ago": {
+    "it": "%u m %u s fa"
+  },
+  "%u m ago": {
+    "it": "%u m fa"
+  },
+  "%u s ago": {
+    "it": "%u s fa"
+  },
+  "ProdID SHA-256 (PE Viewer)": {
+    "it": "ProdID SHA-256 (PE Viewer)"
+  },
+  "ProdID count SHA-256 (PE Viewer)": {
+    "it": "ProdID count SHA-256 (PE Viewer)"
+  },
+  "ProdID version SHA-256 (PE Viewer)": {
+    "it": "ProdID version SHA-256 (PE Viewer)"
+  },
+  "ProdID version count SHA-256 (PE Viewer)": {
+    "it": "ProdID version count SHA-256 (PE Viewer)"
+  },
+  "Rich header MD5 (deobfuscated)": {
+    "it": "Intestazione Rich MD5 (deoffuscata)"
+  },
+  "Rich header MD5 (obfuscated)": {
+    "it": "Intestazione Rich MD5 (offuscata)"
+  },
+  "Rich header SHA-1 (deobfuscated)": {
+    "it": "Intestazione Rich SHA-1 (deoffuscata)"
+  },
+  "Rich header SHA-1 (obfuscated)": {
+    "it": "Intestazione Rich SHA-1 (offuscata)"
+  },
+  "Sorted ProdID SHA-256 (PE Viewer)": {
+    "it": "Sorted ProdID SHA-256 (PE Viewer)"
+  },
+  "Sorted ProdID count SHA-256 (PE Viewer)": {
+    "it": "Sorted ProdID count SHA-256 (PE Viewer)"
+  },
+  "Sorted ProdID version SHA-256 (PE Viewer)": {
+    "it": "Sorted ProdID version SHA-256 (PE Viewer)"
+  },
+  "Sorted ProdID version count SHA-256 (PE Viewer)": {
+    "it": "Sorted ProdID version count SHA-256 (PE Viewer)"
+  },
+  "Failed to get process start key.": {
+    "it": "Impossibile ottenere la chiave di avvio del processo."
+  },
+  "Group processes by application (show group totals)": {
+    "it": "Raggruppa processi per applicazione (mostra totali dei gruppi)"
+  },
+  "Highlight alert by thread ID": {
+    "it": "Evidenzia attese interrompibili per ID thread"
+  },
+  "Image base: 0x%I64x\r\nImage length: 0x%I64x\r\nLink-time address: 0x%I64x\r\nDevice path length: %I64u bytes": {
+    "it": "Indirizzo base dell’immagine: 0x%I64x\r\nLunghezza immagine: 0x%I64x\r\nIndirizzo in fase di collegamento: 0x%I64x\r\nLunghezza percorso dispositivo: %I64u byte"
+  },
+  "Processing memory regions": {
+    "it": "Elaborazione delle regioni di memoria"
+  },
+  "Select the default process page priority.": {
+    "it": "Seleziona la priorità predefinita delle pagine di memoria dei processi."
+  },
+  "Selected private bytes: N/A": {
+    "it": "Byte privati selezionati: N/A"
+  },
+  "Show commit charge instead of physical memory in summary view": {
+    "it": "Mostra memoria impegnata anziché memoria fisica nel riepilogo"
+  },
+  "The IO priority will be applied by Windows even when System Informer isn't currently running. Note: High IO priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "it": "La priorità I/O verrà applicata da Windows anche quando System Informer non è in esecuzione. Nota: la priorità I/O alta richiede che l’utente disponga del privilegio SeIncreaseBasePriorityPrivilege o che il processo sia eseguito come amministratore."
+  },
+  "The process is in a job, but opening one has no user-mode route: it comes from the System Informer driver, which is not available to this instance (access level: %s).": {
+    "it": "Il processo appartiene a un job, ma non è possibile aprirlo in modalità utente. Occorre il driver di System Informer, non disponibile per questa istanza (livello di accesso: %s)."
+  },
+  "The process priority will be applied by Windows even when System Informer isn't currently running. Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "it": "La priorità del processo verrà applicata da Windows anche quando System Informer non è in esecuzione. Nota: la priorità in tempo reale richiede che l’utente disponga del privilegio SeIncreaseBasePriorityPrivilege o che il processo sia eseguito come amministratore."
+  },
+  "There are no threads to display.": {
+    "it": "Non ci sono thread da visualizzare."
+  },
+  "Total memory saved: ": {
+    "it": "Memoria totale risparmiata: "
+  },
+  "Unable to empty the memory list.": {
+    "it": "Impossibile svuotare l’elenco di memoria."
+  },
+  "Unable to query process boost.": {
+    "it": "Impossibile interrogare l’aumento di priorità del processo."
+  },
+  "the selected process(es)": {
+    "it": "i processi selezionati"
+  },
+  "A license key and account number are required to download GeoLite database updates and either the key or number are not configured.\n\nGeoLite license keys and accounts are free. If you're unsure how to create keys then please review the documentation here: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nOnce you've created the key you can copy/paste the text into the Options window > NetworkTools settings and System Informer can start downloading GeoLite database updates.\n\nSpecial thanks to MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) for continuing free GeoLite services <3": {
+    "it": "Per scaricare gli aggiornamenti del database GeoLite occorrono una chiave di licenza e un numero di account. La chiave o il numero non sono configurati.\n\nLe chiavi di licenza e gli account GeoLite sono gratuiti. Per sapere come creare una chiave, consulta la documentazione: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nUna volta creata la chiave, copia e incolla il testo nella finestra Opzioni > impostazioni NetworkTools. System Informer potrà così scaricare gli aggiornamenti del database GeoLite.\n\nUn ringraziamento speciale a MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) per continuare a offrire gratuitamente i servizi GeoLite <3"
+  },
+  "Unable to query handle information:\n%s": {
+    "it": "Impossibile interrogare le informazioni dell’handle:\n%s"
+  },
+  "This will install System Informer on your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "it": "Verrà installato System Informer sul computer. System Informer aiuta a monitorare le risorse di sistema, eseguire il debug del software e rilevare malware."
+  },
+  "This will uninstall System Informer from your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "it": "Verrà disinstallato System Informer dal computer. System Informer aiuta a monitorare le risorse di sistema, eseguire il debug del software e rilevare malware."
+  },
+  "Connected agents will be able to use it without anyone being asked.": {
+    "it": "Gli agenti collegati potranno usarlo senza chiedere il permesso a nessuno."
+  },
+  "Activity moderation": {
+    "it": "Moderazione attività"
+  },
+  "Enable cycle-based CPU usage": {
+    "it": "Calcola utilizzo CPU in base ai cicli"
+  },
+  "Enable fixed graph scaling (experimental)": {
+    "it": "Abilita scala fissa dei grafici (sperimentale)"
+  },
+  "Enable start as admin (experimental)": {
+    "it": "Abilita avvio come amministratore (sperimentale)"
+  },
+  "File reads": {
+    "it": "Letture di file"
+  },
+  "File trim count": {
+    "it": "Conteggio TRIM file"
+  },
+  "File writes": {
+    "it": "Scritture di file"
+  },
+  "Hash check failed. Click Retry to download the channel again.": {
+    "it": "La verifica dell’hash non è riuscita. Fai clic su Riprova per scaricare nuovamente il canale."
+  },
+  "I/O reads": {
+    "it": "Letture I/O"
+  },
+  "I/O writes": {
+    "it": "Scritture I/O"
+  },
+  "Reads": {
+    "it": "Letture"
+  },
+  "Signature check failed. Click Retry to download the channel again.": {
+    "it": "La verifica della firma non è riuscita. Fai clic su Riprova per scaricare nuovamente il canale."
+  },
+  "Disk    R: ": {
+    "it": "Disco    R: "
+  },
+  "Disposition: Opened": {
+    "it": "Disposizione: aperto"
+  },
+  "Flush heaps": {
+    "it": "Svuota heap"
+  },
+  "OpFlags: 0x": {
+    "it": "OpFlags: 0x"
+  },
+  "Ready to switch to the canary channel?": {
+    "it": "Passare al canale Canary?"
+  },
+  "Stack parameter #4": {
+    "it": "Parametro stack #4"
+  },
+  "Unable to preview CLR table rows because CLR metadata is unavailable.": {
+    "it": "Impossibile visualizzare l’anteprima delle righe della tabella CLR perché i metadati CLR non sono disponibili."
+  },
+  "- Process Hacker was renamed System Informer.\n- Process Hacker does not support Windows 10 or 11.\n- Process Hacker will not be updated.\n- Process Hacker will not be uninstalled.\n\nThis update will now install System Informer.\n\nPlease remember to uninstall Process Hacker. Thanks <3": {
+    "it": "- Process Hacker è stato rinominato System Informer.\n- Process Hacker non supporta Windows 10 o 11.\n- Process Hacker non verrà aggiornato.\n- Process Hacker non verrà disinstallato.\n\nQuesto aggiornamento installerà System Informer.\n\nRicorda di disinstallare Process Hacker. Grazie <3"
+  },
+  "Note: FPS monitoring requires either administrative privileges or the current user a member of the \"Performance Log Users\" group.": {
+    "it": "Nota: il monitoraggio FPS richiede privilegi amministrativi oppure l’appartenenza dell’utente corrente al gruppo «Performance Log Users»."
+  },
+  "Setting handle attributes requires a connection to the kernel driver.": {
+    "it": "L’impostazione degli attributi degli handle richiede una connessione al driver kernel."
+  },
+  "&Edit columns…": {
+    "it": "Modifica colonne…(&E)"
+  },
+  "Loa&d column set": {
+    "it": "Carica insieme di colonne(&d)"
+  },
+  "&Inherit": {
+    "it": "Eredita(&I)"
+  },
+  "&Inspect": {
+    "it": "Ispeziona(&I)"
+  },
+  "&Inspect\bEnter": {
+    "it": "Ispeziona(&I)\bEnter"
+  },
+  "&Sleep": {
+    "it": "Sospendi(&S)"
+  },
+  "\nLauncher: %s (self-reported)": {
+    "it": "\nAvviatore: %s (autodichiarato)"
+  },
+  " (Antimalware)": {
+    "it": " (Antimalware)"
+  },
+  " bits)": {
+    "it": " bit)"
+  },
+  "&Open link\bEnter": {
+    "it": "Apri collegamento(&O)\bEnter"
+  },
+  "&Restore": {
+    "it": "Ripristina(&R)"
+  },
+  "&System variables": {
+    "it": "Variabili di sistema(&S)"
+  },
+  "Restore": {
+    "it": "Ripristina"
+  },
+  "(Not responding) ": {
+    "it": "(Non risponde) "
+  },
+  "(unnamed)": {
+    "it": "(senza nome)"
+  },
+  "%s\r\n\r\nThis folder is a link to %s, which is a protected folder.": {
+    "it": "%s\r\n\r\nQuesta cartella è un collegamento a %s, che è una cartella protetta."
+  },
+  "Binding": {
+    "it": "Associazione"
+  },
+  "Bits": {
+    "it": "Bits"
+  },
+  "Anon replies: 0": {
+    "it": "Risposte anonime: 0"
+  },
+  "Attached start key": {
+    "it": "Chiave di avvio del processo collegato"
+  },
+  "Current Window Desktop": {
+    "it": "Desktop della finestra corrente"
+  },
+  "Check images for coherency": {
+    "it": "Verifica la coerenza delle immagini eseguibili"
+  },
+  "Check images for digital signatures": {
+    "it": "Verifica le firme digitali delle immagini eseguibili"
+  },
+  "Edit Environment Variable": {
+    "it": "Modifica variabile d’ambiente"
+  },
+  "Disk monitoring requires System Informer to be restarted with administrative privileges.": {
+    "it": "Per monitorare i dischi occorre riavviare System Informer con privilegi amministrativi."
+  },
+  "Enable Disk and Network graphs": {
+    "it": "Abilita grafici disco e rete"
+  },
+  "Enable actions for stops with errors": {
+    "it": "Abilita azioni per arresti con errori"
+  },
+  "Enable icons": {
+    "it": "Abilita icone"
+  },
+  "Enable kernel-mode driver": {
+    "it": "Abilita driver in modalità kernel"
+  },
+  "Enable large toolbar icons": {
+    "it": "Abilita icone grandi della barra degli strumenti"
+  },
+  "Enable modern icons": {
+    "it": "Abilita icone moderne"
+  },
+  "Enable plugins": {
+    "it": "Abilita plugin"
+  },
+  "Enable smooth graphs": {
+    "it": "Abilita grafici fluidi"
+  },
+  "Enable status bar": {
+    "it": "Abilita barra di stato"
+  },
+  "Enable theme support": {
+    "it": "Abilita supporto temi"
+  },
+  "Enable theme support (experimental)": {
+    "it": "Abilita supporto temi (sperimentale)"
+  },
+  "Examples:\nUSB*\n*Keyboard*": {
+    "it": "Esempi:\nUSB*\n*Keyboard*"
+  },
+  "Freezing does not persist after exiting System Informer.": {
+    "it": "Il blocco non persiste dopo l’uscita da System Informer."
+  },
+  "Interrupts": {
+    "it": "Interrupt"
+  },
+  "Kernel time": {
+    "it": "Tempo kernel"
+  },
+  "Kickoff time": {
+    "it": "Ora disconnessione forzata"
+  },
+  "Light": {
+    "it": "Chiaro"
+  },
+  "Logon server": {
+    "it": "Server di accesso"
+  },
+  "M&aximize": {
+    "it": "Ingrandisci(&a)"
+  },
+  "M&inimize": {
+    "it": "Riduci a icona(&i)"
+  },
+  "Maximize": {
+    "it": "Ingrandisci"
+  },
+  "Minimize": {
+    "it": "Riduci a icona"
+  },
+  "Mft reads": {
+    "it": "Letture MFT"
+  },
+  "Mft writes": {
+    "it": "Scritture MFT"
+  },
+  "NTFS SecurityID": {
+    "it": "NTFS SecurityID"
+  },
+  "New Environment Variable": {
+    "it": "Nuova variabile d’ambiente"
+  },
+  "Open File...": {
+    "it": "Apri file..."
+  },
+  "Open a portable executable, library, driver, or debug symbol file.": {
+    "it": "Apri un eseguibile portabile (PE), una libreria, un driver o un file di simboli di debug."
+  },
+  "PE Viewer has crashed :(\r\n\r\n%s": {
+    "it": "Il visualizzatore PE si è arrestato :(\r\n\r\n%s"
+  },
+  "Peak job usage": {
+    "it": "Utilizzo massimo del job"
+  },
+  "RECT { left: %.0f, top: %.0f, right: %.0f, bottom: %.0f }": {
+    "it": "RECT { left: %.0f, top: %.0f, right: %.0f, bottom: %.0f }"
+  },
+  "Read data available": {
+    "it": "Dati disponibili in lettura"
+  },
+  "Read mode": {
+    "it": "Modalità lettura"
+  },
+  "Right Edge": {
+    "it": "Bordo destro"
+  },
+  "Run Container": {
+    "it": "Esegui contenitore"
+  },
+  "Scan exclusions": {
+    "it": "Esclusioni scansione"
+  },
+  "Scene Assembly": {
+    "it": "Assemblaggio scena"
+  },
+  "Search stack frames": {
+    "it": "Cerca frame dello stack"
+  },
+  "Select the default process IO priority.": {
+    "it": "Seleziona la priorità I/O predefinita dei processi."
+  },
+  "Select the graphics scheduling priority.": {
+    "it": "Seleziona la priorità di pianificazione grafica."
+  },
+  "Show update prompt before main window": {
+    "it": "Mostra la richiesta di aggiornamento prima della finestra principale"
+  },
+  "Store": {
+    "it": "Store"
+  },
+  "Table": {
+    "it": "Tabella"
+  },
+  "Total processes": {
+    "it": "Totale processi"
+  },
+  "Unable to create the CLR table preview window.": {
+    "it": "Impossibile creare l’anteprima della tabella CLR."
+  },
+  "Unable to display Find dialog.": {
+    "it": "Impossibile visualizzare la finestra Trova."
+  },
+  "Unable to enable WS watch.": {
+    "it": "Impossibile abilitare il monitoraggio del working set."
+  },
+  "Unable to query heap information.": {
+    "it": "Impossibile interrogare le informazioni dell’heap."
+  },
+  "Unable to query page priority.": {
+    "it": "Impossibile interrogare la priorità delle pagine di memoria."
+  },
+  "Unable to preview CLR table rows": {
+    "it": "Impossibile visualizzare l’anteprima delle righe della tabella CLR"
+  },
+  "Unable to remove attribute.": {
+    "it": "Impossibile rimuovere l’attributo."
+  },
+  "Unable to sleep the computer.": {
+    "it": "Impossibile sospendere il computer."
+  },
+  "Unavailable": {
+    "it": "Non disponibile"
+  },
+  "Unaware": {
+    "it": "Non compatibile con DPI"
+  },
+  "Updater Options": {
+    "it": "Opzioni aggiornamento"
+  },
+  "Wait time": {
+    "it": "Tempo di attesa"
+  },
+  "Unaware (GDI scaled)": {
+    "it": "Non compatibile con DPI (ridimensionato da GDI)"
+  },
+  "Uploaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s": {
+    "it": "Caricato: ~ di ~ (0%)\r\nVelocità: ~ KB/s"
+  },
+  "Values (one per line):": {
+    "it": "Valori (uno per riga):"
+  },
+  "With Intel processor trace data": {
+    "it": "Con dati Intel Processor Trace"
+  },
+  "With module headers": {
+    "it": "Con intestazioni dei moduli"
+  },
+  "the selected privilege(s)": {
+    "it": "i privilegi selezionati"
+  },
+  "&About": {
+    "it": "Informazioni(&A)"
+  },
+  "&Always on top": {
+    "it": "Sempre in primo piano(&A)"
+  },
+  "About": {
+    "it": "Informazioni"
+  },
+  "Always on top": {
+    "it": "Sempre in primo piano"
+  },
+  "Application font:": {
+    "it": "Carattere dell’applicazione:"
+  },
+  "Automatic submission": {
+    "it": "Invio automatico"
+  },
+  "Executive": {
+    "it": "Executive"
+  },
+  "File share access": {
+    "it": "Accesso condiviso ai file"
+  },
+  "Filter module paths": {
+    "it": "Filtra percorsi dei moduli"
+  },
+  "PCIE Bandwidth": {
+    "it": "Larghezza di banda PCIE"
+  },
+  "Pure host": {
+    "it": "Host puro"
+  },
+  "Query: ": {
+    "it": "Query: "
+  },
+  "Start key": {
+    "it": "Chiave di avvio"
+  },
+  "Video Encode": {
+    "it": "Codifica video"
+  },
+  "Windows list": {
+    "it": "Elenco finestre"
+  },
+  "Click Check to continue.": {
+    "it": "Fai clic su Verifica per continuare."
+  },
+  "Click Next to continue, or Cancel to exit uninstallation.": {
+    "it": "Fai clic su Avanti per continuare o su Annulla per uscire dalla disinstallazione."
+  },
+  "Click Retry to download the channel again.": {
+    "it": "Fai clic su Riprova per scaricare nuovamente il canale."
+  },
+  "Click Retry to download the update again.": {
+    "it": "Fai clic su Riprova per scaricare di nuovo l’aggiornamento."
+  },
+  "Installation Folder:\r\n\r\n%s": {
+    "it": "Cartella di installazione:\r\n\r\n%s"
+  },
+  "Installation Folder:\r\n\r\nSelect \"Browse\" to continue.": {
+    "it": "Cartella di installazione:\r\n\r\nSeleziona «Sfoglia» per continuare."
+  },
+  "To continue, click Next. If you would like to select a different folder, click Browse.": {
+    "it": "Per continuare, fai clic su Avanti. Per selezionare un’altra cartella, fai clic su Sfoglia."
+  },
+  "Automatically denied in ": {
+    "it": "Rifiutato automaticamente tra "
+  },
+  "Clusters per File record segment": {
+    "it": "Cluster per segmento di record file"
+  },
+  "Confirm Parent Visibility Change": {
+    "it": "Conferma modifica visibilità della finestra padre"
+  },
+  "Do not create Start Menu shortcuts": {
+    "it": "Non creare collegamenti nel menu Start"
+  },
+  "Extracting updated files...": {
+    "it": "Estrazione dei file aggiornati..."
+  },
+  "Failed to query": {
+    "it": "Interrogazione non riuscita"
+  },
+  "Icon click toggles visibility": {
+    "it": "Un clic sull’icona mostra o nasconde la finestra"
+  },
+  "Invalid Start Menu folder": {
+    "it": "Cartella del menu Start non valida"
+  },
+  "MFT mirror start": {
+    "it": "Inizio mirror MFT"
+  },
+  "Redirection entry %lu": {
+    "it": "Voce di reindirizzamento %lu"
+  },
+  "Serve agent tools (MCP) for this session": {
+    "it": "Offri strumenti agente (MCP) per questa sessione"
+  },
+  "Start when I log on": {
+    "it": "Avvia all’accesso"
+  },
+  "Valid to": {
+    "it": "Valido fino al"
+  },
+  "⚙ (System Default)\n%s": {
+    "it": "⚙ (Predefinito di sistema)\n%s"
+  },
+  "There are no dynamic relocations to display.": {
+    "it": "Non ci sono rilocazioni dinamiche da visualizzare."
+  },
+  "There are no handles to display.": {
+    "it": "Non ci sono handle da visualizzare."
+  },
+  "There are no strings to display.": {
+    "it": "Non ci sono stringhe da visualizzare."
+  },
+  "Organize Column Sets": {
+    "it": "Organizza insiemi di colonne"
+  },
+  "Restart the computer after:": {
+    "it": "Riavvia il computer dopo:"
+  },
+  "Stopping the kernel driver...": {
+    "it": "Arresto del driver kernel..."
+  },
+  "update and shutdown": {
+    "it": "aggiorna e arresta il sistema"
+  },
+  "\nCommit: ": {
+    "it": "\nMemoria impegnata: "
+  },
+  " (MFT record: ": {
+    "it": " (Record MFT: "
+  },
+  "%s (%s ago)": {
+    "it": "%s (%s fa)"
+  },
+  "%s ago (%s)": {
+    "it": "%s fa (%s)"
+  },
+  "&Boost": {
+    "it": "Aumenta(&B)"
+  },
+  "), Source PID: ": {
+    "it": "), PID origine: "
+  },
+  "< Hide": {
+    "it": "< Nascondi"
+  },
+  "<a>Company Name Link</a>": {
+    "it": "<a>Collegamento del nome dell’azienda</a>"
+  },
+  "<a>Company name link</a>": {
+    "it": "<a>Collegamento del nome dell’azienda</a>"
+  },
+  "Add/Update": {
+    "it": "Aggiungi/Aggiorna"
+  },
+  "App ID": {
+    "it": "ID applicazione"
+  },
+  "Choose Start Menu Folder": {
+    "it": "Scegli cartella del menu Start"
+  },
+  "Checkout <a href=\"\">How-to-generate-a-license-key</a>": {
+    "it": "Consulta <a href=\"\">Come generare una chiave di licenza</a>"
+  },
+  "Checkout <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">How-to-generate-a-license-key</a>": {
+    "it": "Consulta <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Come generare una chiave di licenza</a>"
+  },
+  "Code range %lu UNKNOWN (%lu)": {
+    "it": "Intervallo di codice %lu sconosciuto (%lu)"
+  },
+  "Current directory": {
+    "it": "Directory corrente"
+  },
+  "Current directory:": {
+    "it": "Directory corrente:"
+  },
+  "Developer signed": {
+    "it": "Firmato dallo sviluppatore"
+  },
+  "Developer unsigned": {
+    "it": "Non firmato dallo sviluppatore"
+  },
+  "Deviation: 0.00 ms": {
+    "it": "Deviazione: 0.00 ms"
+  },
+  "Disk Drives": {
+    "it": "Unità disco"
+  },
+  "Enter a valid Start Menu folder name.": {
+    "it": "Inserisci un nome valido per la cartella del menu Start."
+  },
+  "Enter the command to start as the specified package.": {
+    "it": "Inserisci il comando da avviare come pacchetto specificato."
+  },
+  "Enter the command to start as the specified user.": {
+    "it": "Inserisci il comando da avviare come utente specificato."
+  },
+  "Enumerate message-only windows": {
+    "it": "Elenca finestre di soli messaggi"
+  },
+  "H&ybrid shut down": {
+    "it": "Arresto ibrido(&y)"
+  },
+  "I/O reads delta": {
+    "it": "Delta letture I/O"
+  },
+  "Main menu (auto-hide)": {
+    "it": "Menu principale (nascondi automaticamente)"
+  },
+  "Network    R: ": {
+    "it": "Rete    R: "
+  },
+  "Next update check: N/A": {
+    "it": "Prossima ricerca aggiornamenti: N/A"
+  },
+  "Not trusted": {
+    "it": "Non attendibile"
+  },
+  "Paste the account id here:": {
+    "it": "Incolla l’ID account qui:"
+  },
+  "Paste the key below:": {
+    "it": "Incolla la chiave qui sotto:"
+  },
+  "Paste the license key below:": {
+    "it": "Incolla la chiave di licenza qui sotto:"
+  },
+  "Paste the license key here:": {
+    "it": "Incolla la chiave di licenza qui:"
+  },
+  "Please wait while Setup removes System Informer from your computer.": {
+    "it": "Attendi mentre il programma di installazione rimuove System Informer dal computer."
+  },
+  "Restart computer options...": {
+    "it": "Opzioni riavvio computer..."
+  },
+  "Results appear in the Hybrid-Analysis column. To show it, right-click any column header and select \"Choose columns...\".": {
+    "it": "I risultati compaiono nella colonna Hybrid-Analysis. Per mostrarla, fai clic con il pulsante destro su un’intestazione di colonna e seleziona «Scegli colonne...»."
+  },
+  "Service Control Manager": {
+    "it": "Gestione controllo servizi"
+  },
+  "Start module": {
+    "it": "Modulo di avvio"
+  },
+  "TID (hex)": {
+    "it": "TID (hex)"
+  },
+  "Telemetry coverage map": {
+    "it": "Mappa copertura telemetria"
+  },
+  "Thread Stacks": {
+    "it": "Stack dei thread"
+  },
+  "To end the remote control session, press this key and the modifiers selected below:": {
+    "it": "Per terminare la sessione di controllo remoto, premi questo tasto insieme ai modificatori selezionati di seguito:"
+  },
+  "Total CPU time": {
+    "it": "Tempo CPU totale"
+  },
+  "Unable to configure termination policy.": {
+    "it": "Impossibile configurare i criteri di terminazione."
+  },
+  "Unable to enumerate the objects.": {
+    "it": "Impossibile enumerare gli oggetti."
+  },
+  "Unable to shut down the computer.": {
+    "it": "Impossibile arrestare il computer."
+  },
+  "Uploaded: ": {
+    "it": "Caricato: "
+  },
+  "Use old colors (black background)": {
+    "it": "Usa i vecchi colori (sfondo nero)"
+  },
+  "the computer for Windows Defender Offline Scan": {
+    "it": "il computer per la scansione offline di Windows Defender"
+  },
+  "the object identifier": {
+    "it": "l’identificatore dell’oggetto"
+  },
+  " (Audit)": {
+    "it": " (Audit)"
+  },
+  "Changes to settings will require a restart of System Informer.": {
+    "it": "Le modifiche alle impostazioni richiedono il riavvio di System Informer."
+  },
+  "Changes will require a restart of System Informer.": {
+    "it": "Le modifiche richiedono il riavvio di System Informer."
+  },
+  "Code entry range %lu": {
+    "it": "Intervallo di ingresso codice %lu"
+  },
+  "Code range %lu": {
+    "it": "Intervallo di codice %lu"
+  },
+  "Code range %lu AMD64": {
+    "it": "Intervallo di codice %lu AMD64"
+  },
+  "Code range %lu ARM64": {
+    "it": "Intervallo di codice %lu ARM64"
+  },
+  "Code range %lu ARM64EC": {
+    "it": "Intervallo di codice %lu ARM64EC"
+  },
+  "Sends": {
+    "it": "Invii"
+  },
+  "Show >": {
+    "it": "Mostra >"
+  },
+  "Show CPU &below 0.01": {
+    "it": "Mostra CPU sotto 0.01(&b)"
+  },
+  "System activation context data": {
+    "it": "Dati del contesto di attivazione del sistema"
+  },
+  "System calls": {
+    "it": "Chiamate di sistema"
+  },
+  "Use snapshot window finder": {
+    "it": "Usa ricerca finestre tramite istantanea"
+  },
+  "Available status bar entries:": {
+    "it": "Voci disponibili della barra di stato:"
+  },
+  "Available toolbar buttons:": {
+    "it": "Pulsanti disponibili della barra degli strumenti:"
+  },
+  "Current status bar entries:": {
+    "it": "Voci attuali della barra di stato:"
+  },
+  "Would you like to download the Canary build?": {
+    "it": "Vuoi scaricare la build Canary?"
+  },
+  "Algorithm": {
+    "it": "Algoritmo"
+  },
+  "Restore token": {
+    "it": "Ripristina token"
+  },
+  "Stopping System Informer...": {
+    "it": "Arresto di System Informer..."
+  },
+  "Updating the uninstaller...": {
+    "it": "Aggiornamento del programma di disinstallazione..."
+  },
+  "A hard restart does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "it": "Un riavvio forzato non arresta Windows correttamente e può causare danneggiamento dei file o instabilità del sistema."
+  },
+  "A critical restart forces Windows to restart immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "it": "Un riavvio critico forza il riavvio immediato di Windows senza un arresto corretto e può causare danneggiamento dei file o instabilità del sistema."
+  },
+  "A hard shutdown does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "it": "Un arresto forzato non chiude Windows correttamente e può causare danneggiamento dei file o instabilità del sistema."
+  },
+  "A critical shutdown forces Windows to shut down immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "it": "Un arresto critico forza l’arresto immediato di Windows senza una chiusura corretta e può causare danneggiamento dei file o instabilità del sistema."
+  },
+  "This operation will affect one or more system processes.": {
+    "it": "Questa operazione interesserà uno o più processi di sistema."
+  },
+  "This operation will affect one or more critical processes.": {
+    "it": "Questa operazione interesserà uno o più processi critici."
+  },
+  "Terminating one or more critical processes will shut down the operating system immediately.": {
+    "it": "La terminazione di uno o più processi critici arresterà immediatamente il sistema operativo."
+  },
+  "%s (process tree)": {
+    "it": "%s (albero dei processi)"
+  },
+  "Unable to set the I/O priority of %s": {
+    "it": "Impossibile impostare la priorità I/O di %s"
+  },
+  "Unable to set the priority class of %s": {
+    "it": "Impossibile impostare la classe di priorità di %s"
+  },
+  "Action in progress": {
+    "it": "Operazione in corso"
+  },
+  "Unable to %s %s.": {
+    "it": "Impossibile %s %s."
+  },
+  "the selected service": {
+    "it": "il servizio selezionato"
+  },
+  "the selected services": {
+    "it": "i servizi selezionati"
+  },
+  "services": {
+    "it": "servizi"
+  },
+  "the selected process": {
+    "it": "il processo selezionato"
+  },
+  "the selected processes": {
+    "it": "i processi selezionati"
+  },
+  "processes": {
+    "it": "processi"
+  },
+  "Completed": {
+    "it": "Completato"
+  },
+  "One or more selected items could not be processed.": {
+    "it": "Impossibile elaborare uno o più elementi selezionati."
+  },
+  "Starting a service might prevent the system from functioning properly.": {
+    "it": "L’avvio di un servizio potrebbe impedire il corretto funzionamento del sistema."
+  },
+  "Continuing a service might prevent the system from functioning properly.": {
+    "it": "La ripresa di un servizio potrebbe impedire il corretto funzionamento del sistema."
+  },
+  "Pausing a service might prevent the system from functioning properly.": {
+    "it": "La messa in pausa di un servizio potrebbe impedire il corretto funzionamento del sistema."
+  },
+  "Stopping a service might prevent the system from functioning properly.": {
+    "it": "L’arresto di un servizio potrebbe impedire il corretto funzionamento del sistema."
+  },
+  "Restarting a service might prevent the system from functioning properly.": {
+    "it": "Il riavvio di un servizio potrebbe impedire il corretto funzionamento del sistema."
+  },
+  "start": {
+    "it": "avvia"
+  },
+  "continue": {
+    "it": "riprendi"
+  },
+  "pause": {
+    "it": "metti in pausa"
+  },
+  "stop": {
+    "it": "arresta"
+  },
+  "Terminating a process will cause unsaved data to be lost.": {
+    "it": "La terminazione di un processo causerà la perdita dei dati non salvati."
+  },
+  ", HostSilo: Yes": {
+    "it": ", HostSilo: Sì"
+  }
+}

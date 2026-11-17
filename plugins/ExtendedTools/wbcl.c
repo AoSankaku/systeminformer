@@ -896,7 +896,7 @@ PPH_STRING EtWbclFormatSipaPayload(
                 break;
 
             return PhFormatString(
-                L"algorithm %lu, RSA %lu-bit (exponent %lu bytes, modulus %lu bytes)",
+                PhTranslate(L"algorithm %lu, RSA %lu-bit (exponent %lu bytes, modulus %lu bytes)"),
                 idk->KeyAlgId,
                 idk->KeyBitLength,
                 idk->PublicExpLengthBytes,
@@ -938,7 +938,7 @@ PPH_STRING EtWbclFormatSipaPayload(
                 break;
 
             return PhFormatString(
-                L"algorithm %lu, %lu byte signature",
+                PhTranslate(L"algorithm %lu, %lu byte signature"),
                 signature->SignAlgId,
                 signature->SignatureLength
                 );
@@ -1219,7 +1219,7 @@ PPH_STRING EtWbclFormatEventData(
                     nameString = PhCreateString(L"?");
 
                 result = PhFormatString(
-                    L"Variable: %s\r\nGUID: %s\r\nData length: %I64u",
+                    PhTranslate(L"Variable: %s\r\nGUID: %s\r\nData length: %I64u"),
                     nameString->Buffer,
                     guidString->Buffer,
                     variable->VariableDataLength
@@ -1240,7 +1240,7 @@ PPH_STRING EtWbclFormatEventData(
             if (EventSize >= RTL_SIZEOF_THROUGH_FIELD(ET_UEFI_IMAGE_LOAD_EVENT, LengthOfDevicePath))
             {
                 return PhFormatString(
-                    L"Image base: 0x%I64x\r\nImage length: 0x%I64x\r\nLink-time address: 0x%I64x\r\nDevice path length: %I64u bytes",
+                    PhTranslate(L"Image base: 0x%I64x\r\nImage length: 0x%I64x\r\nLink-time address: 0x%I64x\r\nDevice path length: %I64u bytes"),
                     image->ImageLocationInMemory,
                     image->ImageLengthInMemory,
                     image->ImageLinkTimeAddress,
@@ -1256,7 +1256,7 @@ PPH_STRING EtWbclFormatEventData(
             if (EventSize >= sizeof(ET_UEFI_PLATFORM_FIRMWARE_BLOB))
             {
                 return PhFormatString(
-                    L"Blob base: 0x%I64x\r\nBlob length: 0x%I64x",
+                    PhTranslate(L"Blob base: 0x%I64x\r\nBlob length: 0x%I64x"),
                     blob->BlobBase,
                     blob->BlobLength
                     );
@@ -2294,28 +2294,28 @@ static INT_PTR CALLBACK EtWbclGeneralDlgProc(
             WbclGeneralWindowFont = PhCreateTreeWindowFont(PhGetWindowDpi(WindowHandle));
             SetWindowFont(listViewHandle, WbclGeneralWindowFont, FALSE);
 
-            PhAddListViewItem(listViewHandle, MAXINT, L"Index", NULL);
+            PhAddListViewItem(listViewHandle, MAXINT, PhTranslate(L"Index"), NULL);
             PhSetListViewSubItem(listViewHandle, 0, 1, PH_AUTO_T(PH_STRING, PhFormatUInt64(entry->Index, FALSE))->Buffer);
 
-            PhAddListViewItem(listViewHandle, MAXINT, L"PCR index", NULL);
+            PhAddListViewItem(listViewHandle, MAXINT, PhTranslate(L"PCR index"), NULL);
             PhSetListViewSubItem(listViewHandle, 1, 1, PH_AUTO_T(PH_STRING, PhFormatUInt64(entry->PcrIndex, FALSE))->Buffer);
 
-            PhAddListViewItem(listViewHandle, MAXINT, L"Event type", NULL);
+            PhAddListViewItem(listViewHandle, MAXINT, PhTranslate(L"Event type"), NULL);
             PhSetListViewSubItem(listViewHandle, 2, 1, PH_AUTO_T(PH_STRING, PhFormatString(
                 L"%s (0x%08lx)",
                 EtWbclEventTypeToString(entry->EventType) ? EtWbclEventTypeToString(entry->EventType) : L"Unknown",
                 entry->EventType
                 ))->Buffer);
 
-            PhAddListViewItem(listViewHandle, MAXINT, L"Digest", NULL);
+            PhAddListViewItem(listViewHandle, MAXINT, PhTranslate(L"Digest"), NULL);
             PhSetListViewSubItem(listViewHandle, 3, 1, EtWbclAlgorithmToString(entry->FirstDigestAlg));
 
-            PhAddListViewItem(listViewHandle, MAXINT, L"Digest value", NULL);
+            PhAddListViewItem(listViewHandle, MAXINT, PhTranslate(L"Digest value"), NULL);
 
             if (entry->FirstDigestSize)
                 PhSetListViewSubItem(listViewHandle, 4, 1, PH_AUTO_T(PH_STRING, PhBufferToHexString((PUCHAR)entry->FirstDigest, entry->FirstDigestSize))->Buffer);
 
-            PhAddListViewItem(listViewHandle, MAXINT, L"Event size", NULL);
+            PhAddListViewItem(listViewHandle, MAXINT, PhTranslate(L"Event size"), NULL);
             PhSetListViewSubItem(listViewHandle, 5, 1, PH_AUTO_T(PH_STRING, PhFormatSize(entry->EventSize, ULONG_MAX))->Buffer);
         }
         return TRUE;

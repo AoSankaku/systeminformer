@@ -110,3 +110,5 @@ END
 /////////////////////////////////////////////////////////////////////////////
 #endif    // not APSTUDIO_INVOKED
 
+
+#include "../../localization/generated/resources/plugins_DotNetTools_DotNetTools.rc"

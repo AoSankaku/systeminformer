@@ -18,6 +18,122 @@
 #define SETUP_CMD_UNATTENDED 5
 #define SETUP_CMD_NOSTART    6
 #define SETUP_CMD_HIDE       7
+#define SETUP_CMD_LANGUAGE   8
+#define SETUP_CMD_VALIDATE_LANGUAGE 9
+
+BOOLEAN SetupSetLanguage(
+    _Inout_ PPH_SETUP_CONTEXT Context,
+    _In_ PCWSTR Locale,
+    _In_ BOOLEAN Explicit
+    )
+{
+    ULONG count;
+    const PH_UI_LANGUAGE* languages = PhGetUILanguages(&count);
+
+    for (ULONG i = 0; i < count; i++)
+    {
+        if (PhEqualStringZ(Locale, languages[i].Code, TRUE))
+        {
+            Context->SetupLanguage = languages[i].Code;
+            Context->SetupLanguageExplicit = Explicit;
+            return TRUE;
+        }
+    }
+
+    return FALSE;
+}
+
+BOOLEAN SetupIsLanguageRightToLeft(
+    VOID
+    )
+{
+    return PhIsUILanguageRTL();
+}
+
+VOID SetupInitializeLanguage(
+    _Inout_ PPH_SETUP_CONTEXT Context
+    )
+{
+    PCWSTR locale;
+
+    if (!Context->SetupLanguageExplicit)
+    {
+        locale = PhGetInstallUILanguage(PhGetString(Context->SetupInstallPath));
+        if (!locale)
+            locale = PhGetDefaultUILanguage();
+        if (!SetupSetLanguage(Context, locale, FALSE))
+            SetupSetLanguage(Context, L"en", FALSE);
+    }
+
+    PhSetUILanguage(PhInstanceHandle, Context->SetupLanguage);
+}
+
+PPH_STRING SetupGetLanguageCommandLine(
+    _In_ PPH_SETUP_CONTEXT Context,
+    _In_ PPH_STRINGREF CommandLine
+    )
+{
+    PPH_STRING suffix;
+    PPH_STRING commandLine;
+
+    // The validated locale contains no quoting or command-line metacharacters.
+    suffix = PhFormatString(L" -language %s", Context->SetupLanguage);
+    commandLine = PhConcatStringRef2(CommandLine, &suffix->sr);
+    PhDereferenceObject(suffix);
+    return commandLine;
+}
+
+static ULONG SetupValidateLanguage(
+    _In_ PPH_SETUP_CONTEXT Context
+    )
+{
+    static const USHORT pageIds[] =
+    {
+        IDD_WELCOME, IDD_CONFIG, IDD_SHORTCUTS, IDD_UNINSTALL,
+        IDD_INSTALL, IDD_COMPLETED, IDD_ERROR
+    };
+    PPH_STRING catalogName;
+    BOOLEAN catalogExists;
+    LANGID languageId;
+
+    if (Context->SetupOperationSpecified)
+        return ERROR_INVALID_PARAMETER;
+
+    if (!PhSetUILanguage(PhInstanceHandle, Context->SetupValidationLanguage))
+        return ERROR_RESOURCE_DATA_NOT_FOUND;
+
+    languageId = PhGetUILanguageId();
+
+    catalogName = PhConcatStrings2(L"PH_TRANSLATION_", Context->SetupValidationLanguage);
+    for (PWSTR character = catalogName->Buffer; *character; character++)
+    {
+        if (*character == L'-')
+            *character = L'_';
+        else if (*character >= L'a' && *character <= L'z')
+            *character -= L'a' - L'A';
+    }
+    catalogExists = FindResource(PhInstanceHandle, PhGetString(catalogName), RT_RCDATA) != NULL;
+    PhDereferenceObject(catalogName);
+    if (!catalogExists)
+        return ERROR_RESOURCE_DATA_NOT_FOUND;
+
+    // This source is present in the welcome dialog for every supported locale.
+    // Checking its translation also detects a malformed/unloaded catalog that
+    // would otherwise silently fall back to English.
+    if (!PhEqualStringZ(Context->SetupValidationLanguage, L"en", FALSE) &&
+        PhEqualStringZ(PhTranslate(L"Language:"), L"Language:", FALSE))
+    {
+        return ERROR_RESOURCE_DATA_NOT_FOUND;
+    }
+
+    for (ULONG i = 0; i < ARRAYSIZE(pageIds); i++)
+    {
+        if (!FindResourceEx(PhInstanceHandle, RT_DIALOG, MAKEINTRESOURCE(pageIds[i]), languageId))
+            return ERROR_RESOURCE_DATA_NOT_FOUND;
+    }
+
+    return ERROR_SUCCESS;
+}
 
 /**
  * Subclass procedure for the setup task dialog.
@@ -193,20 +309,24 @@ LONG SetupShowMessagePromptForLegacyVersion(
     VOID
     )
 {
-    LONG result;
+    ULONG result;
+    TASKDIALOG_BUTTON button = { IDOK, PhTranslate(L"OK") };
     TASKDIALOGCONFIG config = { sizeof(TASKDIALOGCONFIG) };
 
     config.dwFlags = TDF_ALLOW_DIALOG_CANCELLATION;
-    config.dwCommonButtons = TDCBF_OK_BUTTON;
-    config.pszWindowTitle = PhApplicationName;
+    if (SetupIsLanguageRightToLeft())
+        config.dwFlags |= TDF_RTL_LAYOUT;
+    config.cButtons = 1;
+    config.pButtons = &button;
+    config.pszWindowTitle = PhTranslate(L"System Informer Setup");
     config.pszMainIcon = TD_INFORMATION_ICON;
-    config.pszMainInstruction = L"Hey there, before we continue...";
+    config.pszMainInstruction = PhTranslate(L"Hey there, before we continue...");
     config.pszContent =
-        L"- Process Hacker was renamed System Informer.\n"
+        PhTranslate(L"- Process Hacker was renamed System Informer.\n"
         L"- Process Hacker does not support Windows 10 or 11.\n"
         L"- Process Hacker will not be updated.\n"
         L"- Process Hacker will not be uninstalled.\n\n"
-        L"This update will now install System Informer.\n\nPlease remember to uninstall Process Hacker. Thanks <3";
+        L"This update will now install System Informer.\n\nPlease remember to uninstall Process Hacker. Thanks <3");
     config.cxWidth = 200;
 
     //PhShowInformation2(
@@ -218,12 +338,12 @@ LONG SetupShowMessagePromptForLegacyVersion(
     //    L"The updater is now installing System Informer. The Process Hacker installation must be manually uninstalled"
     //    );
 
-    if (SUCCEEDED(TaskDialogIndirect(
+    if (PhShowTaskDialog(
         &config,
         &result,
         NULL,
         NULL
-        )))
+        ))
     {
         return result;
     }
@@ -243,7 +363,7 @@ VOID SetupShowDialog(
     )
 {
     PH_AUTO_POOL autoPool;
-    BOOL value = FALSE;
+    BOOLEAN value = FALSE;
     TASKDIALOGCONFIG config;
 
     assert(!Context->Silent);
@@ -258,12 +378,14 @@ VOID SetupShowDialog(
     memset(&config, 0, sizeof(TASKDIALOGCONFIG));
     config.cbSize = sizeof(TASKDIALOGCONFIG);
     config.dwFlags = TDF_ALLOW_DIALOG_CANCELLATION | TDF_CAN_BE_MINIMIZED;
+    if (SetupIsLanguageRightToLeft())
+        config.dwFlags |= TDF_RTL_LAYOUT;
     config.hInstance = PhInstanceHandle;
-    config.pszContent = L"Initializing...";
+    config.pszContent = PhTranslate(L"Initializing...");
     config.pfCallback = SetupTaskDialogBootstrapCallback;
     config.lpCallbackData = (LONG_PTR)Context;
 
-    TaskDialogIndirect(&config, NULL, NULL, &value);
+    PhShowTaskDialog(&config, NULL, NULL, &value);
 
     if (value && Context->SetupCompleted && Context->SetupMode == SetupCommandInstall)
     {
@@ -315,6 +437,7 @@ VOID SetupSilent(
     else
     {
         PPH_STRING applicationFileName;
+        PPH_STRING elevatedCommandLine;
         PH_STRINGREF applicationCommandLine;
 
         if (!NT_SUCCESS(status = PhGetProcessCommandLineStringRef(&applicationCommandLine)))
@@ -329,16 +452,19 @@ VOID SetupSilent(
             return;
         }
 
+        elevatedCommandLine = SetupGetLanguageCommandLine(Context, &applicationCommandLine);
         status = PhShellExecuteEx(
             NULL,
             PhGetString(applicationFileName),
-            PhGetStringRefZ(&applicationCommandLine),
+            PhGetString(elevatedCommandLine),
             NULL,
             SW_SHOW,
             PH_SHELL_EXECUTE_ADMIN,
             INFINITE,
             &Context->SubProcessHandle
             );
+        PhDereferenceObject(elevatedCommandLine);
+        PhDereferenceObject(applicationFileName);
 
         if (!NT_SUCCESS(status))
         {
@@ -437,6 +563,9 @@ BOOLEAN NTAPI MainPropSheetCommandLineCallback(
 
     if (Option)
     {
+        if (Option->Id == SETUP_CMD_INSTALL || Option->Id == SETUP_CMD_UNINSTALL || Option->Id == SETUP_CMD_UPDATE)
+            context->SetupOperationSpecified = TRUE;
+
         switch (Option->Id)
         {
         case SETUP_CMD_INSTALL:
@@ -458,6 +587,21 @@ BOOLEAN NTAPI MainPropSheetCommandLineCallback(
         case SETUP_CMD_HIDE:
             context->Hide = TRUE;
             break;
+        case SETUP_CMD_LANGUAGE:
+            if (!Value || !SetupSetLanguage(context, PhGetString(Value), TRUE))
+            {
+                context->LastStatus = STATUS_INVALID_PARAMETER;
+                return FALSE;
+            }
+            break;
+        case SETUP_CMD_VALIDATE_LANGUAGE:
+            if (!Value || !SetupSetLanguage(context, PhGetString(Value), TRUE))
+            {
+                context->LastStatus = STATUS_INVALID_PARAMETER;
+                return FALSE;
+            }
+            context->SetupValidationLanguage = context->SetupLanguage;
+            break;
         }
 
         if (Option->Id == SETUP_CMD_UPDATE && Value)
@@ -475,13 +619,6 @@ BOOLEAN NTAPI MainPropSheetCommandLineCallback(
                     PhMoveReference(&context->SetupInstallPath, PhConcatStringRef2(&directory->sr, &PhNtPathSeparatorString));
                 }
 
-                // Check the path for the legacy directory name.
-                if (CheckApplicationInstallPathLegacy(context->SetupInstallPath))
-                {
-                    // Update the directory path to the new directory.
-                    PhMoveReference(&context->SetupInstallPath, SetupFindInstallDirectory());
-                    context->SetupIsLegacyUpdate = TRUE;
-                }
             }
         }
     }
@@ -527,19 +664,26 @@ VOID SetupParseCommandLine(
         // tray and does not show the main window.
         //
         { SETUP_CMD_HIDE,       L"hide",       NoArgumentType },
+        // A pending optional argument invokes the callback with NULL at EOF,
+        // allowing us to reject a missing locale as well as an unknown one.
+        { SETUP_CMD_LANGUAGE,   L"language",   OptionalArgumentType },
+        { SETUP_CMD_VALIDATE_LANGUAGE, L"validate-language", OptionalArgumentType },
     };
     PH_STRINGREF commandLine;
 
     if (NT_SUCCESS(PhGetProcessCommandLineStringRef(&commandLine)))
     {
-        PhParseCommandLine(
+        if (!PhParseCommandLine(
             &commandLine,
             options,
             ARRAYSIZE(options),
             PH_COMMAND_LINE_IGNORE_UNKNOWN_OPTIONS | PH_COMMAND_LINE_IGNORE_FIRST_PART,
             MainPropSheetCommandLineCallback,
             Context
-            );
+            ))
+        {
+            Context->LastStatus = STATUS_INVALID_PARAMETER;
+        }
     }
 }
 
@@ -589,12 +733,6 @@ INT WINAPI wWinMain(
 
     if (!NT_SUCCESS(PhInitializePhLib(L"System Informer - Setup")))
         return EXIT_FAILURE;
-    if (!HR_SUCCESS(CoInitializeEx(NULL, COINIT_APARTMENTTHREADED | COINIT_DISABLE_OLE1DDE)))
-        return EXIT_FAILURE;
-
-    SetupInitializeMutant();
-    PhGuiSupportInitialization();
-    PhConsoleSetForeground(NtCurrentProcess(), TRUE);
 
     context = PhAllocateZeroSafe(sizeof(PH_SETUP_CONTEXT));
     if (!context) return EXIT_FAILURE;
@@ -603,12 +741,29 @@ INT WINAPI wWinMain(
     context->SetupCreateDesktopShortcut = TRUE;
     context->SetupStartMenuFolderName = PhReferenceEmptyString();
 
-    if (PhIsNullOrEmptyString(context->SetupInstallPath))
-    {
-        context->SetupInstallPath = SetupFindInstallDirectory();
-    }
-
     SetupParseCommandLine(context);
+    if (!NT_SUCCESS(context->LastStatus))
+        return PhNtStatusToDosError(context->LastStatus);
+    // The validation path has no windows, elevation, installation lookup,
+    // registry/service operations, or persistent filesystem changes.
+    if (context->SetupValidationLanguage)
+        return SetupValidateLanguage(context);
+
+    if (!HR_SUCCESS(CoInitializeEx(NULL, COINIT_APARTMENTTHREADED | COINIT_DISABLE_OLE1DDE)))
+        return EXIT_FAILURE;
+    SetupInitializeMutant();
+    PhGuiSupportInitialization();
+    PhConsoleSetForeground(NtCurrentProcess(), TRUE);
+
+    if (!PhIsNullOrEmptyString(context->SetupInstallPath) && CheckApplicationInstallPathLegacy(context->SetupInstallPath))
+    {
+        PhMoveReference(&context->SetupInstallPath, SetupFindInstallDirectory());
+        context->SetupIsLegacyUpdate = TRUE;
+    }
+    if (PhIsNullOrEmptyString(context->SetupInstallPath))
+        context->SetupInstallPath = SetupFindInstallDirectory();
+
+    SetupInitializeLanguage(context);
     SetupInitializeShortcutOptions(context);
     
     if (!context->Silent && context->SetupMode == SetupCommandUpdate && !PhGetOwnTokenAttributes().Elevated)
@@ -621,7 +776,7 @@ INT WINAPI wWinMain(
         {
             if (applicationFileName = PhGetApplicationFileNameWin32())
             {
-                PPH_STRING applicationCommandLine = PhCreateString2(&applicationCommandLineStringRef);
+                PPH_STRING applicationCommandLine = SetupGetLanguageCommandLine(context, &applicationCommandLineStringRef);
 
                 status = PhShellExecuteEx(
                     NULL,

@@ -253,8 +253,8 @@ INT_PTR CALLBACK PhChoiceDlgProc(
 
             checkBoxHandle = GetDlgItem(WindowHandle, IDC_OPTION);
 
-            PhSetWindowText(WindowHandle, context->Title);
-            PhSetWindowText(GetDlgItem(WindowHandle, IDC_MESSAGE), context->Message);
+            PhSetWindowText(WindowHandle, PhTranslate(context->Title));
+            PhSetWindowText(GetDlgItem(WindowHandle, IDC_MESSAGE), PhTranslate(context->Message));
             PhCenterWindow(WindowHandle, GetParent(WindowHandle));
 
             type = context->Flags & PH_CHOICE_DIALOG_TYPE_MASK;
@@ -375,7 +375,7 @@ INT_PTR CALLBACK PhChoiceDlgProc(
 
             if (context->Option)
             {
-                PhSetWindowText(checkBoxHandle, context->Option);
+                PhSetWindowText(checkBoxHandle, PhTranslate(context->Option));
 
                 if (context->SelectedOption)
                     Button_SetCheck(checkBoxHandle, *context->SelectedOption ? BST_CHECKED : BST_UNCHECKED);
@@ -569,8 +569,8 @@ INT_PTR CALLBACK PhChooseNewPageDlgProc(
             PhSetApplicationWindowIcon(WindowHandle);
 
             PhSetWindowText(WindowHandle, PhApplicationName);
-            PhSetWindowText(GetDlgItem(WindowHandle, IDC_TITLE), context->Title);
-            PhSetWindowText(GetDlgItem(WindowHandle, IDC_TEXT), context->Message);
+            PhSetWindowText(GetDlgItem(WindowHandle, IDC_TITLE), PhTranslate(context->Title));
+            PhSetWindowText(GetDlgItem(WindowHandle, IDC_TEXT), PhTranslate(context->Message));
 
             PhpChoiceDialogUpdateFonts(WindowHandle, context, PhGetWindowDpi(WindowHandle));
 

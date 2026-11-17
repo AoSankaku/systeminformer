@@ -1726,8 +1726,9 @@ HWND PhCreateWindowExHook(
     if (!windowHandle)
         return NULL;
 
-    // Re-point the class background brush when the theme changed since the class last had a window.
-    PhThemeWindowClassCreated(windowHandle);
+    // Refresh application-owned class backgrounds without changing system control classes.
+    if ((HINSTANCE)GetClassLongPtr(windowHandle, GCLP_HMODULE) == PhInstanceHandle)
+        PhUpdateWindowClassBackground(windowHandle);
 
     if (Parent == NULL)
     {

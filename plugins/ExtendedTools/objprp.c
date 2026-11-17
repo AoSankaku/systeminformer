@@ -476,7 +476,7 @@ VOID EtpObjectGeneralPageUpdate(
                     NULL
                     ))
                 {
-                    PhSetListViewSubItem(context->ListViewHandle, OBJECT_GENERAL_INDEX_WINSTAVISIBLE, 1, userFlags.dwFlags & WSF_VISIBLE ? L"True" : L"False");
+                    PhSetListViewSubItem(context->ListViewHandle, OBJECT_GENERAL_INDEX_WINSTAVISIBLE, 1, userFlags.dwFlags & WSF_VISIBLE ? PhTranslate(L"True") : PhTranslate(L"False"));
                 }
 
                 CloseWindowStation(hWinStation);
@@ -506,7 +506,7 @@ VOID EtpObjectGeneralPageUpdate(
 
                 if (GetUserObjectInformation(hDesktop, UOI_IO, &vInfo, sizeof(ULONG), NULL))
                 {
-                    PhSetListViewSubItem(context->ListViewHandle, OBJECT_GENERAL_INDEX_DESKTOPIO, 1, !!vInfo ? L"True" : L"False");
+                    PhSetListViewSubItem(context->ListViewHandle, OBJECT_GENERAL_INDEX_DESKTOPIO, 1, !!vInfo ? PhTranslate(L"True") : PhTranslate(L"False"));
                 }
 
                 if (GetUserObjectInformation(hDesktop, UOI_USER_SID, UserSid, SECURITY_MAX_SID_SIZE, &length))
@@ -715,16 +715,16 @@ PPH_STRING EtGetWindowStationType(
 
     PhInitFormatC(&format[0], UNICODE_NULL);
     PhInitFormatC(&format[1], L' ');
-    PhInitFormatS(&format[2], L"logon session");
+    PhInitFormatS(&format[2], PhTranslate(L"logon session"));
 
     if (PhFindStringInStringRefZ(StationName, T_WINSTA_SYSTEM, TRUE) != SIZE_MAX)
-        PhInitFormatS(&format[0], L"System");
+        PhInitFormatS(&format[0], PhTranslate(L"System"));
     if (PhFindStringInStringRefZ(StationName, T_WINSTA_ANONYMOUS, TRUE) != SIZE_MAX)
-        PhInitFormatS(&format[0], L"Anonymous");
+        PhInitFormatS(&format[0], PhTranslate(L"Anonymous"));
     if (PhFindStringInStringRefZ(StationName, T_WINSTA_LOCALSERVICE, TRUE) != SIZE_MAX)
-        PhInitFormatS(&format[0], L"Local Service");
+        PhInitFormatS(&format[0], PhTranslate(L"Local Service"));
     if (PhFindStringInStringRefZ(StationName, T_WINSTA_NETWORK_SERVICE, TRUE) != SIZE_MAX)
-        PhInitFormatS(&format[0], L"Network Service");
+        PhInitFormatS(&format[0], PhTranslate(L"Network Service"));
 
     return format[0].u.Char != UNICODE_NULL ? PhFormat(format, RTL_NUMBER_OF(format), 0) : NULL;
 }
@@ -1255,15 +1255,15 @@ VOID EtpEnumObjectHandles(
             switch (handleInfo->HandleAttributes & (OBJ_PROTECT_CLOSE | OBJ_INHERIT))
             {
                 case OBJ_PROTECT_CLOSE:
-                    PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, ETHNLVC_ATTRIBUTES, L"Protected");
+                    PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, ETHNLVC_ATTRIBUTES, PhTranslate(L"Protected"));
                     entry->Color = colorProtected, entry->UseCustomColor = TRUE;
                     break;
                 case OBJ_INHERIT:
-                    PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, ETHNLVC_ATTRIBUTES, L"Inherit");
+                    PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, ETHNLVC_ATTRIBUTES, PhTranslate(L"Inherit"));
                     entry->Color = colorInherit, entry->UseCustomColor = TRUE;
                     break;
                 case OBJ_PROTECT_CLOSE | OBJ_INHERIT:
-                    PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, ETHNLVC_ATTRIBUTES, L"Protected, Inherit");
+                    PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, ETHNLVC_ATTRIBUTES, PhTranslate(L"Protected, Inherit"));
                     entry->Color = colorProtectedInherit, entry->UseCustomColor = TRUE;
                     break;
             }
@@ -1312,7 +1312,7 @@ VOID EtpEnumObjectHandles(
     }
 
     if (isTypeObject)
-        PhSetDialogItemText(Context->WindowHandle, IDC_OBJ_HANDLESBYNAME_L, L"By type:");
+        PhSetDialogItemText(Context->WindowHandle, IDC_OBJ_HANDLESBYNAME_L, PhTranslate(L"By type:"));
 
     PhPrintUInt32(string, Context->TotalHandlesCount);
     PhSetDialogItemText(Context->WindowHandle, IDC_OBJ_HANDLESTOTAL, string);
@@ -1851,15 +1851,15 @@ INT_PTR CALLBACK EtpObjHandlesPageDlgProc(
                                 switch (listviewItems[0]->HandleItem->Attributes & (OBJ_PROTECT_CLOSE | OBJ_INHERIT))
                                 {
                                 case OBJ_PROTECT_CLOSE:
-                                    PhSetListViewSubItem(context->ListViewHandle, lvItemIndex, ETHNLVC_ATTRIBUTES, L"Protected");
+                                    PhSetListViewSubItem(context->ListViewHandle, lvItemIndex, ETHNLVC_ATTRIBUTES, PhTranslate(L"Protected"));
                                     listviewItems[0]->Color = PhGetIntegerSetting(SETTING_COLOR_PROTECTED_HANDLES), listviewItems[0]->UseCustomColor = TRUE;
                                     break;
                                 case OBJ_INHERIT:
-                                    PhSetListViewSubItem(context->ListViewHandle, lvItemIndex, ETHNLVC_ATTRIBUTES, L"Inherit");
+                                    PhSetListViewSubItem(context->ListViewHandle, lvItemIndex, ETHNLVC_ATTRIBUTES, PhTranslate(L"Inherit"));
                                     listviewItems[0]->Color = PhGetIntegerSetting(SETTING_COLOR_INHERIT_HANDLES), listviewItems[0]->UseCustomColor = TRUE;
                                     break;
                                 case OBJ_PROTECT_CLOSE | OBJ_INHERIT:
-                                    PhSetListViewSubItem(context->ListViewHandle, lvItemIndex, ETHNLVC_ATTRIBUTES, L"Protected, Inherit");
+                                    PhSetListViewSubItem(context->ListViewHandle, lvItemIndex, ETHNLVC_ATTRIBUTES, PhTranslate(L"Protected, Inherit"));
                                     listviewItems[0]->Color = PhGetIntegerSetting(SETTING_COLOR_PARTIALLY_SUSPENDED), listviewItems[0]->UseCustomColor = TRUE;
                                     break;
                                 default:
@@ -1997,7 +1997,7 @@ static BOOL CALLBACK EtpEnumDesktopsCallback(
 
         if (GetUserObjectInformation(hDesktop, UOI_IO, &vInfo, sizeof(ULONG), NULL))
         {
-            PhSetListViewSubItem(context->ListViewHandle, lvItemIndex, ETDTLVC_IO, !!vInfo ? L"True" : L"False");
+            PhSetListViewSubItem(context->ListViewHandle, lvItemIndex, ETDTLVC_IO, !!vInfo ? PhTranslate(L"True") : PhTranslate(L"False"));
         }
 
         CloseDesktop(hDesktop);

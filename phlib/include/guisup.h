@@ -115,6 +115,39 @@ typedef LPNMRUNFILEDLGW LPNMRUNFILEDLG;
 
 extern LONG PhFontQuality;
 
+FORCEINLINE VOID PhSetListViewLayoutLTR(
+    _In_ HWND ListViewHandle
+    )
+{
+    HWND handles[2];
+
+    handles[0] = ListViewHandle;
+    handles[1] = ListView_GetHeader(ListViewHandle);
+
+    for (ULONG i = 0; i < RTL_NUMBER_OF(handles); i++)
+    {
+        LONG_PTR extendedStyle;
+        LONG_PTR newExtendedStyle;
+
+        if (!handles[i])
+            continue;
+
+        extendedStyle = GetWindowLongPtr(handles[i], GWL_EXSTYLE);
+        newExtendedStyle = (extendedStyle & ~WS_EX_LAYOUTRTL) | WS_EX_NOINHERITLAYOUT;
+
+        if (newExtendedStyle != extendedStyle)
+        {
+            SetWindowLongPtr(handles[i], GWL_EXSTYLE, newExtendedStyle);
+            SetWindowPos(
+                handles[i],
+                NULL,
+                0, 0, 0, 0,
+                SWP_NOMOVE | SWP_NOSIZE | SWP_NOZORDER | SWP_NOACTIVATE | SWP_FRAMECHANGED
+                );
+        }
+    }
+}
+
 typedef enum _PH_OWN_WINDOW_ATOM
 {
     PhOwnWindowAtomTreeNew,
@@ -1773,6 +1806,8 @@ FORCEINLINE VOID PhSetListViewStyle(
     )
 {
     ULONG style;
+
+    PhSetListViewLayoutLTR(Handle);
 
     style = LVS_EX_FULLROWSELECT | LVS_EX_DOUBLEBUFFER | LVS_EX_INFOTIP;
 

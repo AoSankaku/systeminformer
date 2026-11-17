@@ -1,0 +1,4661 @@
+{
+  "\n\nRevoke grants on the Agents options page, or disconnecting the agent, undoes it.": {
+    "ar": "\n\nيمكن التراجع عن ذلك بإلغاء الأذونات من صفحة خيارات الوكلاء أو بقطع اتصال الوكيل."
+  },
+  "\nBroker: %s (verified)": {
+    "ar": "\nالوسيط: %s (تم التحقق)"
+  },
+  "\nClient: ": {
+    "ar": "\nالعميل: "
+  },
+  "\nClient: a console": {
+    "ar": "\nالعميل: وحدة تحكم"
+  },
+  "\nClient: not verified": {
+    "ar": "\nالعميل: لم يتم التحقق"
+  },
+  "\nInstance: ": {
+    "ar": "\nمثيل: "
+  },
+  "\nSigner: Trusted (": {
+    "ar": "\nالموقّع: موثوق ("
+  },
+  "\nSigner: not trusted": {
+    "ar": "\nالموقّع: غير موثوق"
+  },
+  "\nSigner: not verified": {
+    "ar": "\nالموقّع: لم يتم التحقق"
+  },
+  "\nStart type: %s": {
+    "ar": "\nنوع بدء التشغيل: %s"
+  },
+  "\nState: %s": {
+    "ar": "\nالحالة: %s"
+  },
+  " (Arg0: 0x": {
+    "ar": " (Arg0: 0x"
+  },
+  " (Authenticode)": {
+    "ar": " (Authenticode)"
+  },
+  " (unverified)": {
+    "ar": " (لم يتم التحقق)"
+  },
+  " (unverified) launched via ": {
+    "ar": " (لم يتم التحقق)، تم التشغيل عبر "
+  },
+  " D1 latency": {
+    "ar": " زمن استجابة D1"
+  },
+  " D2 latency": {
+    "ar": " زمن استجابة D2"
+  },
+  " D3 latency": {
+    "ar": " زمن استجابة D3"
+  },
+  " Referenced handle": {
+    "ar": " المقبض المشار إليه"
+  },
+  " String": {
+    "ar": " سلسلة نصية"
+  },
+  " bytes)": {
+    "ar": " بايت)"
+  },
+  " mA": {
+    "ar": " mA"
+  },
+  " mV": {
+    "ar": " mV"
+  },
+  " mtCO2e": {
+    "ar": " mtCO2e"
+  },
+  " nJ": {
+    "ar": " nJ"
+  },
+  " strings": {
+    "ar": " سلاسل نصية"
+  },
+  " uJ": {
+    "ar": " uJ"
+  },
+  "%\nNode ": {
+    "ar": "%\nالعقدة "
+  },
+  "% (Node ": {
+    "ar": "% (العقدة "
+  },
+  "%lu bytes": {
+    "ar": "%lu بايت"
+  },
+  "%lu frames, symbols loaded": {
+    "ar": "%lu إطارًا، تم تحميل الرموز"
+  },
+  "%s\r\n\r\nSelect Close to exit setup.": {
+    "ar": "%s\r\n\r\nاختر «إغلاق» للخروج من برنامج التثبيت."
+  },
+  "%s\r\n\r\nThe folder could not be resolved, or it points to the root of a drive.": {
+    "ar": "%s\r\n\r\nتعذّر تحديد مسار المجلد، أو أنه يشير إلى جذر محرك أقراص."
+  },
+  "%s\r\n\r\nUninstalling System Informer will delete this folder and everything in it, including files that were not installed by setup. Continue?": {
+    "ar": "%s\r\n\r\nستؤدي إزالة System Informer إلى حذف هذا المجلد وكل محتوياته، بما في ذلك الملفات التي لم يثبّتها برنامج التثبيت. هل تريد المتابعة؟"
+  },
+  "%s\r\n\r\nUninstalling removes the entire install folder. Choose a dedicated folder, for example C:\\Program Files\\SystemInformer.": {
+    "ar": "%s\r\n\r\nتؤدي إزالة التثبيت إلى حذف مجلد التثبيت بالكامل. اختر مجلدًا مخصصًا، مثل C:\\Program Files\\SystemInformer."
+  },
+  "%s\r\n\r\npoints to\r\n\r\n%s\r\n\r\nSystem Informer will be installed into the target folder, and uninstalling will delete the target folder and everything in it. Continue?": {
+    "ar": "%s\r\n\r\nيشير إلى\r\n\r\n%s\r\n\r\nسيُثبّت System Informer في المجلد الهدف. ستؤدي إزالة التثبيت إلى حذف المجلد الهدف وكل محتوياته. هل تريد المتابعة؟"
+  },
+  "%s (%lu entries)": {
+    "ar": "%s (%lu إدخالات)"
+  },
+  "%s (%s) (deterministic)": {
+    "ar": "%s (%s) (حتمي)"
+  },
+  "%s (0x%lx) (0x%s) (deterministic)": {
+    "ar": "%s (0x%lx) (0x%s) (حتمي)"
+  },
+  "%s (Forwarded)": {
+    "ar": "%s (معاد توجيهه)"
+  },
+  "%s (deterministic)": {
+    "ar": "%s (حتمي)"
+  },
+  "%s (incorrect, %s) (overlay, %s - %s)": {
+    "ar": "%s (غير صحيح، %s) (تراكب، %s - %s)"
+  },
+  "%s [Alias: %s]": {
+    "ar": "%s [الاسم المستعار: %s]"
+  },
+  "%s complete.": {
+    "ar": "اكتمل %s."
+  },
+  "%s referred the request to %s\n": {
+    "ar": "أحال %s الطلب إلى %s\n"
+  },
+  "%s strings found...": {
+    "ar": "تم العثور على %s سلسلة..."
+  },
+  "%u bytes": {
+    "ar": "%u بايت"
+  },
+  "%u epilogues, %u bytes, %u branches (%u byte elems)": {
+    "ar": "%u خاتمة، %u بايت، %u فرع (عناصر بحجم %u بايت)"
+  },
+  "&Above normal": {
+    "ar": "أعلى من العادي(&A)"
+  },
+  "&Below normal": {
+    "ar": "أقل من العادي(&B)"
+  },
+  "&Below normal (2s)": {
+    "ar": "أقل من العادي (2s)(&B)"
+  },
+  "&Collapse all": {
+    "ar": "طي الكل(&C)"
+  },
+  "&Critical": {
+    "ar": "حرج(&C)"
+  },
+  "&Decommit": {
+    "ar": "إلغاء تخصيص الذاكرة(&D)"
+  },
+  "&Detach from debugger": {
+    "ar": "فصل عن مصحح الأخطاء(&D)"
+  },
+  "&Disable": {
+    "ar": "تعطيل(&D)"
+  },
+  "&Disconnect": {
+    "ar": "قطع الاتصال(&D)"
+  },
+  "&Empty": {
+    "ar": "إفراغ(&E)"
+  },
+  "&Empty working set...": {
+    "ar": "إفراغ مجموعة العمل...(&E)"
+  },
+  "&Enable all": {
+    "ar": "تمكين الكل(&E)"
+  },
+  "&Expand all": {
+    "ar": "توسيع الكل(&E)"
+  },
+  "&Fast (0.5s)": {
+    "ar": "سريع (0.5s)(&F)"
+  },
+  "&Find handles or DLLs...\bCtrl+F": {
+    "ar": "البحث عن مقابض أو DLL...(&F)\bCtrl+F"
+  },
+  "&Free": {
+    "ar": "تحرير(&F)"
+  },
+  "&Go to device driver": {
+    "ar": "الانتقال إلى برنامج تشغيل الجهاز(&G)"
+  },
+  "&Go to lower device driver": {
+    "ar": "الانتقال إلى برنامج التشغيل الأدنى(&G)"
+  },
+  "&Go to process": {
+    "ar": "الانتقال إلى العملية(&G)"
+  },
+  "&Go to process\bCtrl+Enter": {
+    "ar": "الانتقال إلى العملية(&G)\bCtrl+Enter"
+  },
+  "&Go to process\bEnter": {
+    "ar": "الانتقال إلى العملية(&G)\bEnter"
+  },
+  "&Go to process...": {
+    "ar": "الانتقال إلى العملية...(&G)"
+  },
+  "&Go to thread...": {
+    "ar": "الانتقال إلى مؤشر الترابط...(&G)"
+  },
+  "&Group processes by application": {
+    "ar": "تجميع العمليات حسب التطبيق(&G)"
+  },
+  "&Group services by": {
+    "ar": "تجميع الخدمات حسب(&G)"
+  },
+  "&Hibernate": {
+    "ar": "إسبات(&H)"
+  },
+  "&Hide driver services": {
+    "ar": "إخفاء خدمات برامج التشغيل(&H)"
+  },
+  "&Hide processes from other users": {
+    "ar": "إخفاء عمليات المستخدمين الآخرين(&H)"
+  },
+  "&Idle": {
+    "ar": "خامل(&I)"
+  },
+  "&Load order group": {
+    "ar": "مجموعة ترتيب التحميل(&L)"
+  },
+  "&Logoff": {
+    "ar": "تسجيل الخروج(&L)"
+  },
+  "&Miscellaneous": {
+    "ar": "متفرقات(&M)"
+  },
+  "&None": {
+    "ar": "بلا(&N)"
+  },
+  "&Normal (1s)": {
+    "ar": "عادي (1s)(&N)"
+  },
+  "&One graph per row": {
+    "ar": "رسم بياني واحد لكل صف(&O)"
+  },
+  "&Opacity": {
+    "ar": "العتامة(&O)"
+  },
+  "&Opaque": {
+    "ar": "معتم(&O)"
+  },
+  "&Open file location": {
+    "ar": "فتح موقع الملف(&O)"
+  },
+  "&Pagefiles": {
+    "ar": "ملفات ترحيل الصفحات(&P)"
+  },
+  "&Pause": {
+    "ar": "إيقاف مؤقت(&P)"
+  },
+  ".NET assemblies": {
+    "ar": "تجميعات .NET"
+  },
+  ".NET performance": {
+    "ar": "أداء .NET"
+  },
+  "ACPI Tables": {
+    "ar": "جداول ACPI"
+  },
+  "Above normal": {
+    "ar": "أعلى من العادي"
+  },
+  "Acquire": {
+    "ar": "اكتساب"
+  },
+  "Activation context data": {
+    "ar": "بيانات سياق التنشيط"
+  },
+  "Below normal": {
+    "ar": "أقل من العادي"
+  },
+  "Collapse all": {
+    "ar": "طي الكل"
+  },
+  "Critical": {
+    "ar": "حرج"
+  },
+  "Disable": {
+    "ar": "تعطيل"
+  },
+  "Disconnect": {
+    "ar": "قطع الاتصال"
+  },
+  "Enable all": {
+    "ar": "تمكين الكل"
+  },
+  "Expand all": {
+    "ar": "توسيع الكل"
+  },
+  "Find Handles or DLLs": {
+    "ar": "البحث عن مقابض أو DLL"
+  },
+  "Free": {
+    "ar": "متاح"
+  },
+  "Go to &process...": {
+    "ar": "الانتقال إلى العملية...(&p)"
+  },
+  "Go to Process...": {
+    "ar": "الانتقال إلى العملية..."
+  },
+  "Go to Thread...": {
+    "ar": "الانتقال إلى مؤشر الترابط..."
+  },
+  "Go to process...": {
+    "ar": "الانتقال إلى العملية..."
+  },
+  "Go to thread...": {
+    "ar": "الانتقال إلى مؤشر الترابط..."
+  },
+  "Idle": {
+    "ar": "خامل"
+  },
+  "None": {
+    "ar": "بلا"
+  },
+  "Opaque": {
+    "ar": "معتم"
+  },
+  "Open &file location": {
+    "ar": "فتح موقع الملف(&f)"
+  },
+  "Open &file location\bCtrl+Enter": {
+    "ar": "فتح موقع الملف(&f)\bCtrl+Enter"
+  },
+  "Open &file location\bEnter": {
+    "ar": "فتح موقع الملف(&f)\bEnter"
+  },
+  "Pagefiles": {
+    "ar": "ملفات ترحيل الصفحات"
+  },
+  "Pause": {
+    "ar": "إيقاف مؤقت"
+  },
+  "disable": {
+    "ar": "تعطيل"
+  },
+  "enable": {
+    "ar": "تمكين"
+  },
+  "logoff": {
+    "ar": "تسجيل الخروج"
+  },
+  "&Read/Write memory": {
+    "ar": "قراءة/كتابة الذاكرة(&R)"
+  },
+  "&Read/Write memory...": {
+    "ar": "قراءة/كتابة الذاكرة...(&R)"
+  },
+  "&Reset sort": {
+    "ar": "إعادة تعيين الفرز(&R)"
+  },
+  "&Run as...": {
+    "ar": "تشغيل باسم...(&R)"
+  },
+  "&Search thread stacks": {
+    "ar": "البحث في مكدسات مؤشرات الترابط(&S)"
+  },
+  "&Show one graph per CPU": {
+    "ar": "إظهار رسم بياني لكل CPU(&S)"
+  },
+  "&Show/Hide System Informer": {
+    "ar": "إظهار/إخفاء System Informer(&S)"
+  },
+  "&Slow (5s)": {
+    "ar": "بطيء (5s)(&S)"
+  },
+  "&Thaw": {
+    "ar": "إلغاء التجميد(&T)"
+  },
+  "&Traceroute": {
+    "ar": "تتبع المسار(&T)"
+  },
+  "&Tray icons": {
+    "ar": "أيقونات علبة النظام(&T)"
+  },
+  "&Two graphs per row": {
+    "ar": "رسمان بيانيان لكل صف(&T)"
+  },
+  "&Unload\bDel": {
+    "ar": "إلغاء تحميل الوحدة(&U)\bDel"
+  },
+  "&Very slow (10s)": {
+    "ar": "بطيء جدًا (10s)(&V)"
+  },
+  "&Whois": {
+    "ar": "Whois(&W)"
+  },
+  "Read/Write memory": {
+    "ar": "قراءة/كتابة الذاكرة"
+  },
+  "Reset sort": {
+    "ar": "إعادة تعيين الفرز"
+  },
+  "Run &as...\bCtrl+Shift+R": {
+    "ar": "تشغيل باسم...(&a)\bCtrl+Shift+R"
+  },
+  "Run As": {
+    "ar": "تشغيل باسم"
+  },
+  "Thaw": {
+    "ar": "إلغاء التجميد"
+  },
+  "Traceroute": {
+    "ar": "تتبع المسار"
+  },
+  "Un&load": {
+    "ar": "إلغاء تحميل الوحدة(&l)"
+  },
+  "Unload": {
+    "ar": "إلغاء تحميل الوحدة"
+  },
+  "Whois": {
+    "ar": "Whois"
+  },
+  ") (Arg0: 0x": {
+    "ar": ") (Arg0: 0x"
+  },
+  ", ActiveConsoleId: ": {
+    "ar": ", ActiveConsoleId: "
+  },
+  ", HostSilo: Yes": {
+    "ar": ", HostSilo: نعم"
+  },
+  ", ServerActiveConsoleId: ": {
+    "ar": ", ServerActiveConsoleId: "
+  },
+  ", ServerContainerId: ": {
+    "ar": ", ServerContainerId: "
+  },
+  ", ServerHostSilo: Yes": {
+    "ar": ", ServerHostSilo: نعم"
+  },
+  ", ServerServiceSessionId: ": {
+    "ar": ", ServerServiceSessionId: "
+  },
+  ", ServerSiloIdentifier: ": {
+    "ar": ", ServerSiloIdentifier: "
+  },
+  ", ServerSiloName: ": {
+    "ar": ", ServerSiloName: "
+  },
+  ", ServiceSessionId: ": {
+    "ar": ", ServiceSessionId: "
+  },
+  ", ShareMode: ": {
+    "ar": ", ShareMode: "
+  },
+  ", SiloIdentifier: ": {
+    "ar": ", SiloIdentifier: "
+  },
+  "%u zombie process(es), %u terminated process(es).": {
+    "ar": "%u عملية زومبي، %u عملية منتهية."
+  },
+  "(Octet string of ": {
+    "ar": "(سلسلة ثمانيات بطول "
+  },
+  "(Repurposed)": {
+    "ar": "(أعيد توظيفه)"
+  },
+  ", Dest PID: ": {
+    "ar": ", معرّف العملية الهدف: "
+  },
+  ", Dest: ": {
+    "ar": ", الوجهة: "
+  },
+  ", Kernel handle: Yes": {
+    "ar": ", مقبض النواة: نعم"
+  },
+  ", Node ": {
+    "ar": ", العقدة "
+  },
+  ", Socket ": {
+    "ar": ", المقبس "
+  },
+  "0x0 (real 0x%I32x)": {
+    "ar": "0x0 (القيمة الفعلية 0x%I32x)"
+  },
+  "; running as %s at %s integrity": {
+    "ar": "; المستخدم: %s، مستوى التكامل: %s"
+  },
+  "A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.": {
+    "ar": "أداة مجانية وقوية ومتعددة الأغراض تساعد على مراقبة موارد النظام وتصحيح أخطاء البرامج واكتشاف البرمجيات الضارة."
+  },
+  "A newer build of System Informer is available.": {
+    "ar": "يتوفر إصدار بناء أحدث من System Informer."
+  },
+  "A reboot is required to complete the uninstall.": {
+    "ar": "تلزم إعادة التشغيل لإكمال إزالة التثبيت."
+  },
+  "Adapter Details": {
+    "ar": "تفاصيل المحوّل"
+  },
+  "Alertable": {
+    "ar": "قابل للتنبيه"
+  },
+  "Alias": {
+    "ar": "اسم مستعار"
+  },
+  "Allocation base": {
+    "ar": "عنوان التخصيص الأساسي"
+  },
+  "Allocations (delta)": {
+    "ar": "تخصيصات (Δ)"
+  },
+  "Allocations (total)": {
+    "ar": "تخصيصات (الإجمالي)"
+  },
+  "Allocs delta": {
+    "ar": "تخصيصات Δ"
+  },
+  "Allow only one instance": {
+    "ar": "السماح بمثيل واحد فقط"
+  },
+  "Architecture": {
+    "ar": "البنية"
+  },
+  "Attach": {
+    "ar": "إرفاق"
+  },
+  "Attach to Process": {
+    "ar": "إرفاق بالعملية"
+  },
+  "Attached PID": {
+    "ar": "PID العملية المرفقة"
+  },
+  "Auth rights": {
+    "ar": "حقوق التخويل"
+  },
+  "Authentication package": {
+    "ar": "حزمة المصادقة"
+  },
+  "Base priority (actual)": {
+    "ar": "الأولوية الأساسية (الفعلية)"
+  },
+  "Bitmap": {
+    "ar": "صورة نقطية"
+  },
+  "Boot Configuration Log": {
+    "ar": "سجل تكوين التمهيد"
+  },
+  "Bring to &front": {
+    "ar": "إحضار إلى المقدمة(&f)"
+  },
+  "Bring to front": {
+    "ar": "إحضار إلى المقدمة"
+  },
+  "Brute force": {
+    "ar": "البحث الشامل"
+  },
+  "Bytes (delta)": {
+    "ar": "بايت (Δ)"
+  },
+  "Bytes (total)": {
+    "ar": "بايت (الإجمالي)"
+  },
+  "Bytes delta": {
+    "ar": "بايت Δ"
+  },
+  "Bytes per cluster": {
+    "ar": "بايت لكل كتلة"
+  },
+  "Bytes per file record segment": {
+    "ar": "بايت لكل مقطع سجل ملف"
+  },
+  "Bytes per sector": {
+    "ar": "بايت لكل قطاع"
+  },
+  "Bytes read": {
+    "ar": "بايت مقروء"
+  },
+  "Bytes received": {
+    "ar": "بايت مستلم"
+  },
+  "Bytes sent": {
+    "ar": "بايت مرسل"
+  },
+  "Bytes total": {
+    "ar": "إجمالي البايت"
+  },
+  "Bytes written": {
+    "ar": "بايت مكتوب"
+  },
+  "CF Guard": {
+    "ar": "CF Guard"
+  },
+  "CFG bitmap": {
+    "ar": "خريطة بتات CFG"
+  },
+  "CFG bitmap...": {
+    "ar": "خريطة بتات CFG..."
+  },
+  "CLR Imports": {
+    "ar": "استيرادات CLR"
+  },
+  "CLR Table": {
+    "ar": "جدول CLR"
+  },
+  "CLR Tables": {
+    "ar": "جداول CLR"
+  },
+  "COM Launch Permissions": {
+    "ar": "أذونات تشغيل COM"
+  },
+  "COM apartment": {
+    "ar": "نمط تنفيذ COM"
+  },
+  "COM flags": {
+    "ar": "أعلام COM"
+  },
+  "CPU cores": {
+    "ar": "نوى CPU"
+  },
+  "Cache Latency": {
+    "ar": "زمن استجابة الذاكرة المؤقتة"
+  },
+  "Cache WS": {
+    "ar": "WS المخبأ"
+  },
+  "Call VA": {
+    "ar": "العنوان الظاهري للاستدعاء"
+  },
+  "Calls": {
+    "ar": "الاستدعاءات"
+  },
+  "Cancel Setup?": {
+    "ar": "هل تريد إلغاء التثبيت؟"
+  },
+  "Changelog": {
+    "ar": "سجل التغييرات"
+  },
+  "Checksum": {
+    "ar": "المجموع الاختباري"
+  },
+  "Checksum valid": {
+    "ar": "المجموع الاختباري صالح"
+  },
+  "Clear": {
+    "ar": "مسح"
+  },
+  "Clear &list": {
+    "ar": "مسح القائمة(&l)"
+  },
+  "Client": {
+    "ar": "العميل"
+  },
+  "Collapse": {
+    "ar": "طي"
+  },
+  "Collapse services on start": {
+    "ar": "طي الخدمات عند البدء"
+  },
+  "Commandline": {
+    "ar": "سطر الأوامر"
+  },
+  "Comment": {
+    "ar": "تعليق"
+  },
+  "Committed": {
+    "ar": "ملتزم بها"
+  },
+  "Compartment ID": {
+    "ar": "معرّف حجرة الشبكة"
+  },
+  "Compress memory pages": {
+    "ar": "ضغط صفحات الذاكرة"
+  },
+  "Config": {
+    "ar": "التكوين"
+  },
+  "Contains (case-insensitive)...": {
+    "ar": "يحتوي على (دون تمييز حالة الأحرف)..."
+  },
+  "Contention count": {
+    "ar": "عدد حالات التنافس"
+  },
+  "Context Switches": {
+    "ar": "تبديلات السياق"
+  },
+  "Context switches": {
+    "ar": "تبديلات السياق"
+  },
+  "Context switches delta": {
+    "ar": "تبديلات السياق Δ"
+  },
+  "Cores": {
+    "ar": "النوى"
+  },
+  "Count": {
+    "ar": "العدد"
+  },
+  "Count:": {
+    "ar": "العدد:"
+  },
+  "Counter": {
+    "ar": "عدّاد"
+  },
+  "Create desktop shortcut": {
+    "ar": "إنشاء اختصار على سطح المكتب"
+  },
+  "Create suspended": {
+    "ar": "إنشاء في حالة تعليق"
+  },
+  "Creating shortcuts...": {
+    "ar": "جارٍ إنشاء الاختصارات..."
+  },
+  "Creating uninstall files...": {
+    "ar": "جارٍ إنشاء ملفات إزالة التثبيت..."
+  },
+  "Critical section": {
+    "ar": "مقطع حرج"
+  },
+  "Current (delta)": {
+    "ar": "الحالي (Δ)"
+  },
+  "Current (total)": {
+    "ar": "الحالي (الإجمالي)"
+  },
+  "Current Power Scheme": {
+    "ar": "خطة الطاقة الحالية"
+  },
+  "Current instances": {
+    "ar": "المثيلات الحالية"
+  },
+  "Customize...": {
+    "ar": "تخصيص..."
+  },
+  "D3DKMT scheduling priority": {
+    "ar": "أولوية جدولة D3DKMT"
+  },
+  "AddressSection: %lu, Flags: %s%s%s": {
+    "ar": "AddressSection: %lu, Flags: %s%s%s"
+  },
+  "Affinity controls which CPUs threads are allowed to execute on.": {
+    "ar": "يحدد ارتباط المعالج وحدات CPU التي يُسمح لمؤشرات الترابط بالعمل عليها."
+  },
+  "AgentTools: connection %u (%s, client %s) %s on %s%s%s: %s": {
+    "ar": "AgentTools: الاتصال %u (%s، العميل %s)، الإجراء %s، الهدف %s%s%s: %s"
+  },
+  "AgentTools: connection %u (%s, client %s) %s: %s": {
+    "ar": "AgentTools: الاتصال %u (%s، العميل %s)، الإجراء %s: %s"
+  },
+  "Altering the integrity label for a process may produce undesirable results, instability or data corruption.": {
+    "ar": "قد يؤدي تغيير تسمية التكامل لعملية إلى سلوك غير مرغوب فيه أو عدم استقرار أو تلف البيانات."
+  },
+  "AppUserModelId:": {
+    "ar": "AppUserModelId:"
+  },
+  "Append /fail=%1% to pass the fail count to the program.": {
+    "ar": "أضف /fail=%1% لتمرير عدد مرات الفشل إلى البرنامج."
+  },
+  "Ask before allowing an agent to connect": {
+    "ar": "طلب التأكيد قبل السماح باتصال وكيل"
+  },
+  "Auto-hide main menu (Alt or F10 key toggle)": {
+    "ar": "إخفاء القائمة الرئيسية تلقائيًا (التبديل بمفتاح Alt أو F10)"
+  },
+  "Automatically denied in %u seconds.": {
+    "ar": "سيتم الرفض تلقائيًا بعد %u ثانية."
+  },
+  "Blob base: 0x%I64x\r\nBlob length: 0x%I64x": {
+    "ar": "عنوان أساس كتلة البيانات: 0x%I64x\r\nطول كتلة البيانات: 0x%I64x"
+  },
+  "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)": {
+    "ar": "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)"
+  },
+  "Capture Hypervisor pages": {
+    "ar": "التقاط صفحات مراقب الأجهزة الافتراضية"
+  },
+  "Check for an updated System Informer release?": {
+    "ar": "هل تريد البحث عن إصدار أحدث من System Informer؟"
+  },
+  "Checking the canary channel...": {
+    "ar": "جارٍ التحقق من قناة Canary..."
+  },
+  "Checking the release channel...": {
+    "ar": "جارٍ التحقق من قناة الإصدارات..."
+  },
+  "Click Finish to exit Setup.": {
+    "ar": "انقر على «إنهاء» للخروج من برنامج التثبيت."
+  },
+  "Click Next to continue, or Cancel to exit setup.": {
+    "ar": "انقر على «التالي» للمتابعة. انقر على «إلغاء» للخروج من برنامج التثبيت."
+  },
+  "Click Retry to try again, or Cancel to exit Setup.": {
+    "ar": "للمحاولة مجددًا، انقر على «إعادة المحاولة». انقر على «إلغاء» للخروج من برنامج التثبيت."
+  },
+  "Click close to exit setup.": {
+    "ar": "انقر على «إغلاق» للخروج من برنامج التثبيت."
+  },
+  "Click retry to try again or close to exit setup.": {
+    "ar": "للمحاولة مجددًا، انقر على «إعادة المحاولة». انقر على «إغلاق» للخروج من برنامج التثبيت."
+  },
+  "Closing handles may cause system instability and data corruption.": {
+    "ar": "قد يؤدي إغلاق المقابض إلى عدم استقرار النظام وتلف البيانات."
+  },
+  "Commit is Private Bytes: privately committed memory. It can include memory that is not currently resident in RAM, so it differs from RAM usage. Group rows show the total for the grouped processes.": {
+    "ar": "Commit هو Private Bytes: الذاكرة الخاصة الملتزم بها. قد يتضمن ذاكرة غير موجودة حاليًا في RAM، ولذلك يختلف عن استخدام RAM. تعرض صفوف المجموعات الإجمالي لعمليات المجموعة."
+  },
+  "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx": {
+    "ar": "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx"
+  },
+  "ContainerId: ": {
+    "ar": "ContainerId: "
+  },
+  "DanS signature present": {
+    "ar": "توقيع DanS موجود"
+  },
+  "De&bug": {
+    "ar": "تصحيح الأخطاء(&b)"
+  },
+  "Debu&g console": {
+    "ar": "وحدة تصحيح الأخطاء(&g)"
+  },
+  "Debug": {
+    "ar": "تصحيح الأخطاء"
+  },
+  "Debug Print": {
+    "ar": "مخرجات تصحيح الأخطاء"
+  },
+  "Debugger": {
+    "ar": "مصحح الأخطاء"
+  },
+  "Dedicated memory": {
+    "ar": "ذاكرة مخصصة"
+  },
+  "Dedicated memory:": {
+    "ar": "ذاكرة مخصصة:"
+  },
+  "Default token": {
+    "ar": "رمز الوصول الافتراضي"
+  },
+  "Deferred procedure calls": {
+    "ar": "استدعاءات الإجراءات المؤجلة"
+  },
+  "Delegate to client uses the client's prompt. Not required never asks.": {
+    "ar": "عند التفويض إلى العميل، يطلب العميل التأكيد. خيار «غير مطلوب» لا يطلب التأكيد أبدًا."
+  },
+  "Deltas": {
+    "ar": "الفروق"
+  },
+  "Deselect all": {
+    "ar": "إلغاء تحديد الكل"
+  },
+  "Desktop heap": {
+    "ar": "كومة سطح المكتب"
+  },
+  "Digest": {
+    "ar": "بصمة"
+  },
+  "Digest value": {
+    "ar": "قيمة البصمة"
+  },
+  "Directories": {
+    "ar": "المجلدات"
+  },
+  "Disabled": {
+    "ar": "معطّل"
+  },
+  "Disabled (modified)": {
+    "ar": "معطّل (معدّل)"
+  },
+  "Disabled / Hyper-V": {
+    "ar": "معطّل / Hyper-V"
+  },
+  "Disabled Plugins": {
+    "ar": "الإضافات المعطّلة"
+  },
+  "Disabled plugins (0)": {
+    "ar": "الإضافات المعطّلة (0)"
+  },
+  "Disconnected": {
+    "ar": "غير متصل"
+  },
+  "Downloaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s": {
+    "ar": "تم التنزيل: ~ من ~ (0%)\r\nالسرعة: ~ KB/s"
+  },
+  "Downloaded: ~ of ~ (~%%)\r\nSpeed: ~/s": {
+    "ar": "تم التنزيل: ~ من ~ (~%%)\r\nالسرعة: ~/s"
+  },
+  "Driver": {
+    "ar": "برنامج التشغيل"
+  },
+  "Driver Date": {
+    "ar": "تاريخ برنامج التشغيل"
+  },
+  "Driver Version": {
+    "ar": "إصدار برنامج التشغيل"
+  },
+  "Driver WS": {
+    "ar": "WS برامج التشغيل"
+  },
+  "Dynamic Relocations": {
+    "ar": "إعادات تحديد الموقع الديناميكية"
+  },
+  "ELAM Driver": {
+    "ar": "برنامج تشغيل ELAM"
+  },
+  "Elevated:": {
+    "ar": "بامتيازات مرتفعة:"
+  },
+  "Elevation": {
+    "ar": "رفع الامتيازات"
+  },
+  "Empty &compression cache": {
+    "ar": "إفراغ ذاكرة التخزين المؤقت للضغط(&c)"
+  },
+  "Empty &modified file cache": {
+    "ar": "إفراغ ذاكرة التخزين المؤقت للملفات المعدلة(&m)"
+  },
+  "Empty &modified page list": {
+    "ar": "إفراغ قائمة الصفحات المعدلة(&m)"
+  },
+  "Empty &priority 0 standby list": {
+    "ar": "إفراغ قائمة الاستعداد ذات الأولوية 0(&p)"
+  },
+  "Empty &registry cache": {
+    "ar": "إفراغ ذاكرة التخزين المؤقت للسجل(&r)"
+  },
+  "Empty &standby list": {
+    "ar": "إفراغ قائمة الاستعداد(&s)"
+  },
+  "Empty &working sets": {
+    "ar": "إفراغ مجموعات العمل(&w)"
+  },
+  "Empty system &file cache": {
+    "ar": "إفراغ ذاكرة التخزين المؤقت لملفات النظام(&f)"
+  },
+  "Emptying compression store...": {
+    "ar": "جارٍ إفراغ مخزن الضغط..."
+  },
+  "Emptying modified file cache...": {
+    "ar": "جارٍ إفراغ ذاكرة التخزين المؤقت للملفات المعدلة..."
+  },
+  "Emptying modified page list...": {
+    "ar": "جارٍ إفراغ قائمة الصفحات المعدلة..."
+  },
+  "Emptying priority 0 standby list...": {
+    "ar": "جارٍ إفراغ قائمة الاستعداد ذات الأولوية 0..."
+  },
+  "Emptying registry cache...": {
+    "ar": "جارٍ إفراغ ذاكرة التخزين المؤقت للسجل..."
+  },
+  "Emptying standby list...": {
+    "ar": "جارٍ إفراغ قائمة الاستعداد..."
+  },
+  "Emptying working sets...": {
+    "ar": "جارٍ إفراغ مجموعات العمل..."
+  },
+  "Enabled": {
+    "ar": "ممكّن"
+  },
+  "Enabled (modified)": {
+    "ar": "ممكّن (معدّل)"
+  },
+  "Enclave size": {
+    "ar": "حجم الجيب المعزول"
+  },
+  "Enclave type": {
+    "ar": "نوع الجيب المعزول"
+  },
+  "Entries": {
+    "ar": "الإدخالات"
+  },
+  "Entries: %u, Size: %s": {
+    "ar": "الإدخالات: %u، الحجم: %s"
+  },
+  "Entry count": {
+    "ar": "عدد الإدخالات"
+  },
+  "Enable AVX extensions (experimental)": {
+    "ar": "تمكين امتدادات AVX (تجريبي)"
+  },
+  "Enable FPS monitoring": {
+    "ar": "تمكين مراقبة FPS"
+  },
+  "Enable GPU monitoring": {
+    "ar": "تمكين مراقبة GPU"
+  },
+  "Enable NPU monitoring": {
+    "ar": "تمكين مراقبة NPU"
+  },
+  "Enable column header totals (experimental)": {
+    "ar": "تمكين الإجماليات في رؤوس الأعمدة (تجريبي)"
+  },
+  "Enable column remaining space resize": {
+    "ar": "تمكين تغيير حجم الأعمدة لملاءمة المساحة المتبقية"
+  },
+  "Enable extended TCP statistics": {
+    "ar": "تمكين إحصاءات TCP الموسعة"
+  },
+  "Enable initialization delay": {
+    "ar": "تمكين تأخير التهيئة"
+  },
+  "Enable legacy properties window": {
+    "ar": "تمكين نافذة الخصائص القديمة"
+  },
+  "Enable low-latency mode (experimental)": {
+    "ar": "تمكين وضع زمن الاستجابة المنخفض (تجريبي)"
+  },
+  "Enable monospace fonts": {
+    "ar": "تمكين الخطوط ثابتة العرض"
+  },
+  "Enable new memory strings dialog": {
+    "ar": "تمكين مربع حوار سلاسل الذاكرة الجديد"
+  },
+  "Enable per-process GPU adapter statistics": {
+    "ar": "تمكين إحصاءات محوّل GPU لكل عملية"
+  },
+  "Enable process monitor (experimental)": {
+    "ar": "تمكين مراقب العمليات (تجريبي)"
+  },
+  "Enable streamer mode (disable window capture) (experimental)": {
+    "ar": "وضع البث (منع التقاط النافذة) (تجريبي)"
+  },
+  "Enable tray information window": {
+    "ar": "تمكين نافذة معلومات علبة النظام"
+  },
+  "Enable undecorated symbols": {
+    "ar": "تمكين أسماء الرموز دون زخرفة"
+  },
+  "Enable view borders": {
+    "ar": "تمكين حدود العرض"
+  },
+  "Event Pair": {
+    "ar": "زوج أحداث"
+  },
+  "Examples:\nWdi*\nseclogon": {
+    "ar": "أمثلة:\nWdi*\nseclogon"
+  },
+  "Examples:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*": {
+    "ar": "أمثلة:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*"
+  },
+  "Exception dispatches": {
+    "ar": "توزيع الاستثناءات"
+  },
+  "Exited": {
+    "ar": "تم الخروج"
+  },
+  "Expired certificate": {
+    "ar": "شهادة منتهية الصلاحية"
+  },
+  "Exports": {
+    "ar": "التصديرات"
+  },
+  "Face: %s, Height: %d": {
+    "ar": "الخط: %s، الارتفاع: %d"
+  },
+  "Fiber": {
+    "ar": "ليف"
+  },
+  "File read bytes": {
+    "ar": "بايت قراءة الملفات"
+  },
+  "File trim bytes": {
+    "ar": "بايت TRIM للملف"
+  },
+  "File trim time": {
+    "ar": "وقت TRIM للملف"
+  },
+  "File write bytes": {
+    "ar": "بايت كتابة الملفات"
+  },
+  "Filename": {
+    "ar": "اسم الملف"
+  },
+  "Filter non-writable": {
+    "ar": "تصفية المناطق غير القابلة للكتابة"
+  },
+  "Filter write-combined memory": {
+    "ar": "تصفية ذاكرة دمج الكتابة"
+  },
+  "Firewall": {
+    "ar": "جدار الحماية"
+  },
+  "Firmware Table": {
+    "ar": "جدول البرنامج الثابت"
+  },
+  "Flags": {
+    "ar": "الأعلام"
+  },
+  "Flags:": {
+    "ar": "الأعلام:"
+  },
+  "Flags: %s (0x%lx)": {
+    "ar": "الأعلام: %s (0x%lx)"
+  },
+  "Form factor": {
+    "ar": "عامل الشكل"
+  },
+  "Free clusters": {
+    "ar": "الكتل المتاحة"
+  },
+  "Free memory: ": {
+    "ar": "الذاكرة المتاحة: "
+  },
+  "Frees (delta)": {
+    "ar": "تحرير (Δ)"
+  },
+  "Frees (total)": {
+    "ar": "تحرير (الإجمالي)"
+  },
+  "Frees delta": {
+    "ar": "تحرير Δ"
+  },
+  "FsControlCode: 0x": {
+    "ar": "FsControlCode: 0x"
+  },
+  "GDI shared handle table": {
+    "ar": "جدول مقابض GDI المشترك"
+  },
+  "GPU Adapter Details": {
+    "ar": "تفاصيل محوّل GPU"
+  },
+  "GPU Nodes": {
+    "ar": "عقد GPU"
+  },
+  "GetProcAddress": {
+    "ar": "GetProcAddress"
+  },
+  "Go to &upper device driver": {
+    "ar": "الانتقال إلى برنامج التشغيل الأعلى(&u)"
+  },
+  "Granted access (symbolic)": {
+    "ar": "الوصول الممنوح (رمزي)"
+  },
+  "Guid": {
+    "ar": "GUID"
+  },
+  "Guid Name": {
+    "ar": "اسم GUID"
+  },
+  "Guid: ": {
+    "ar": "GUID: "
+  },
+  "Handle Create (Desktop)": {
+    "ar": "إنشاء المقبض (سطح المكتب)"
+  },
+  "Handle Create (Process)": {
+    "ar": "إنشاء المقبض (العملية)"
+  },
+  "Handle Create (Thread)": {
+    "ar": "إنشاء المقبض (مؤشر الترابط)"
+  },
+  "Handle Duplicate (Desktop)": {
+    "ar": "تكرار المقبض (سطح المكتب)"
+  },
+  "Handle Duplicate (Process)": {
+    "ar": "تكرار المقبض (العملية)"
+  },
+  "Handle Duplicate (Thread)": {
+    "ar": "تكرار المقبض (مؤشر الترابط)"
+  },
+  "Handle Statistics": {
+    "ar": "إحصاءات المقابض"
+  },
+  "Handle count": {
+    "ar": "عدد المقابض"
+  },
+  "Handle snapshots": {
+    "ar": "لقطات المقابض"
+  },
+  "Handler": {
+    "ar": "المعالج"
+  },
+  "Hashes": {
+    "ar": "قيم التجزئة"
+  },
+  "Headers": {
+    "ar": "الرؤوس"
+  },
+  "Heap Counters": {
+    "ar": "عدّادات كومات الذاكرة"
+  },
+  "Heap Size": {
+    "ar": "حجم كومة الذاكرة"
+  },
+  "Hide &system processes": {
+    "ar": "إخفاء عمليات النظام(&s)"
+  },
+  "Hide default": {
+    "ar": "إخفاء العناصر الافتراضية"
+  },
+  "Hide default namespace": {
+    "ar": "إخفاء مساحة الأسماء الافتراضية"
+  },
+  "Hide dynamic": {
+    "ar": "إخفاء العناصر الديناميكية"
+  },
+  "Hide etw handles": {
+    "ar": "إخفاء مقابض ETW"
+  },
+  "Hide executable": {
+    "ar": "إخفاء العناصر القابلة للتنفيذ"
+  },
+  "Hide exports with invalid RVA": {
+    "ar": "إخفاء التصديرات ذات RVA غير صالح"
+  },
+  "Hide free pages": {
+    "ar": "إخفاء الصفحات المتاحة"
+  },
+  "Hide guard pages": {
+    "ar": "إخفاء صفحات الحماية"
+  },
+  "Hide gui": {
+    "ar": "إخفاء GUI"
+  },
+  "Hide inherit handles": {
+    "ar": "إخفاء المقابض القابلة للتوريث"
+  },
+  "Hide inline frames": {
+    "ar": "إخفاء الإطارات المضمنة"
+  },
+  "Hide knowndlls images": {
+    "ar": "إخفاء صور KnownDLLs"
+  },
+  "Hide low image coherency": {
+    "ar": "إخفاء الصور منخفضة الاتساق"
+  },
+  "Hide mapped": {
+    "ar": "إخفاء العناصر المعيّنة"
+  },
+  "Hide modified": {
+    "ar": "إخفاء العناصر المعدّلة"
+  },
+  "Hide native": {
+    "ar": "إخفاء العناصر الأصلية"
+  },
+  "Hide process": {
+    "ar": "إخفاء العمليات"
+  },
+  "Hide protected handles": {
+    "ar": "إخفاء المقابض المحمية"
+  },
+  "Hide readable": {
+    "ar": "إخفاء العناصر القابلة للقراءة"
+  },
+  "Hide reserved pages": {
+    "ar": "إخفاء الصفحات المحجوزة"
+  },
+  "Hide si&gned processes": {
+    "ar": "إخفاء العمليات الموقّعة(&g)"
+  },
+  "Hide static": {
+    "ar": "إخفاء العناصر الثابتة"
+  },
+  "Hide suspended": {
+    "ar": "إخفاء العناصر المعلّقة"
+  },
+  "Hide system": {
+    "ar": "إخفاء عناصر النظام"
+  },
+  "Hide system frames": {
+    "ar": "إخفاء إطارات النظام"
+  },
+  "Hide unnamed handles": {
+    "ar": "إخفاء المقابض بلا اسم"
+  },
+  "Hide user": {
+    "ar": "إخفاء عناصر المستخدم"
+  },
+  "Hide user frames": {
+    "ar": "إخفاء إطارات المستخدم"
+  },
+  "Hide verified": {
+    "ar": "إخفاء العناصر المتحقق منها"
+  },
+  "Hide writable": {
+    "ar": "إخفاء العناصر القابلة للكتابة"
+  },
+  "Highlight .NET modules": {
+    "ar": "تمييز وحدات .NET"
+  },
+  "Highlight CFG pages": {
+    "ar": "تمييز صفحات CFG"
+  },
+  "Highlight cmd": {
+    "ar": "تمييز CMD"
+  },
+  "Highlight code": {
+    "ar": "تمييز الكود"
+  },
+  "Highlight default": {
+    "ar": "تمييز العناصر الافتراضية"
+  },
+  "Highlight default IME windows": {
+    "ar": "تمييز نوافذ IME الافتراضية"
+  },
+  "Highlight default namespace": {
+    "ar": "تمييز مساحة الأسماء الافتراضية"
+  },
+  "Highlight delay execution": {
+    "ar": "تمييز انتظار تأخير التنفيذ"
+  },
+  "Highlight dynamic": {
+    "ar": "تمييز العناصر الديناميكية"
+  },
+  "Highlight executable": {
+    "ar": "تمييز العناصر القابلة للتنفيذ"
+  },
+  "Highlight executable pages": {
+    "ar": "تمييز الصفحات القابلة للتنفيذ"
+  },
+  "Highlight executive": {
+    "ar": "تمييز انتظار Executive"
+  },
+  "Highlight forwarded exports": {
+    "ar": "تمييز التصديرات المعاد توجيهها"
+  },
+  "Highlight gui": {
+    "ar": "تمييز GUI"
+  },
+  "Highlight immersive modules": {
+    "ar": "تمييز وحدات Immersive"
+  },
+  "Highlight inherit handles": {
+    "ar": "تمييز المقابض القابلة للتوريث"
+  },
+  "Highlight inline frames": {
+    "ar": "تمييز الإطارات المضمنة"
+  },
+  "Highlight knowndlls images": {
+    "ar": "تمييز صور KnownDLLs"
+  },
+  "Highlight low image coherency": {
+    "ar": "تمييز الصور منخفضة الاتساق"
+  },
+  "Highlight mapped modules": {
+    "ar": "تمييز الوحدات المعيّنة"
+  },
+  "Highlight message-only windows": {
+    "ar": "تمييز نوافذ الرسائل فقط"
+  },
+  "Highlight modified": {
+    "ar": "تمييز العناصر المعدّلة"
+  },
+  "Highlight modified/COW pages": {
+    "ar": "تمييز الصفحات المعدّلة/COW"
+  },
+  "Highlight native": {
+    "ar": "تمييز العناصر الأصلية"
+  },
+  "Highlight native modules": {
+    "ar": "تمييز الوحدات الأصلية"
+  },
+  "Highlight ordinal exports": {
+    "ar": "تمييز التصديرات حسب الرقم الترتيبي"
+  },
+  "Highlight private pages": {
+    "ar": "تمييز الصفحات الخاصة"
+  },
+  "Highlight process": {
+    "ar": "تمييز العمليات"
+  },
+  "Highlight protected handles": {
+    "ar": "تمييز المقابض المحمية"
+  },
+  "Highlight queue": {
+    "ar": "تمييز انتظار قائمة الانتظار"
+  },
+  "Highlight readable": {
+    "ar": "تمييز العناصر القابلة للقراءة"
+  },
+  "Highlight relocated modules": {
+    "ar": "تمييز الوحدات المعاد تحديد موقعها"
+  },
+  "Highlight suspended": {
+    "ar": "تمييز العناصر المعلّقة"
+  },
+  "Highlight system": {
+    "ar": "تمييز عناصر النظام"
+  },
+  "Highlight system frames": {
+    "ar": "تمييز إطارات النظام"
+  },
+  "Highlight system modules": {
+    "ar": "تمييز وحدات النظام"
+  },
+  "Highlight system pages": {
+    "ar": "تمييز صفحات النظام"
+  },
+  "Highlight untrusted modules": {
+    "ar": "تمييز الوحدات غير الموثوقة"
+  },
+  "Highlight user": {
+    "ar": "تمييز عناصر المستخدم"
+  },
+  "Highlight user frames": {
+    "ar": "تمييز إطارات المستخدم"
+  },
+  "Highlight user request": {
+    "ar": "تمييز انتظار طلب المستخدم"
+  },
+  "Highlight writable": {
+    "ar": "تمييز العناصر القابلة للكتابة"
+  },
+  "Highlight": {
+    "ar": "تمييز"
+  },
+  "Highlighting": {
+    "ar": "التمييز"
+  },
+  "Home directory": {
+    "ar": "المجلد الرئيسي"
+  },
+  "Home directory drive": {
+    "ar": "محرك المجلد الرئيسي"
+  },
+  "I/O for the selected thread": {
+    "ar": "الإدخال/الإخراج لمؤشر الترابط المحدد"
+  },
+  "I/O other bytes": {
+    "ar": "بايت إدخال/إخراج آخر"
+  },
+  "I/O read bytes": {
+    "ar": "بايت قراءة الإدخال/الإخراج"
+  },
+  "I/O read+other rate": {
+    "ar": "معدل القراءة والإدخال/الإخراج الآخر"
+  },
+  "I/O total bytes": {
+    "ar": "إجمالي بايت الإدخال/الإخراج"
+  },
+  "I/O total rate": {
+    "ar": "إجمالي معدل الإدخال/الإخراج"
+  },
+  "I/O write bytes": {
+    "ar": "بايت كتابة الإدخال/الإخراج"
+  },
+  "I/O write rate": {
+    "ar": "معدل كتابة الإدخال/الإخراج"
+  },
+  "I/O writes delta": {
+    "ar": "كتابة الإدخال/الإخراج Δ"
+  },
+  "IAT %05x reg x%u%ls%ls": {
+    "ar": "IAT %05x reg x%u%ls%ls"
+  },
+  "IATEntry": {
+    "ar": "IATEntry"
+  },
+  "Id": {
+    "ar": "Id"
+  },
+  "Id: %lu, ChecksumType: %lu": {
+    "ar": "Id: %lu, ChecksumType: %lu"
+  },
+  "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s": {
+    "ar": "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s"
+  },
+  "Ignore inaccessible memory": {
+    "ar": "تجاهل الذاكرة التي يتعذر الوصول إليها"
+  },
+  "Image Load": {
+    "ar": "تحميل الصورة التنفيذية"
+  },
+  "Image Verify": {
+    "ar": "التحقق من الصورة التنفيذية"
+  },
+  "Impersonation": {
+    "ar": "انتحال الهوية"
+  },
+  "Implicit MTA": {
+    "ar": "MTA ضمني"
+  },
+  "Imports": {
+    "ar": "الاستيرادات"
+  },
+  "Inactive columns...": {
+    "ar": "الأعمدة غير النشطة..."
+  },
+  "Inactive columns:": {
+    "ar": "الأعمدة غير النشطة:"
+  },
+  "Include usage of collapsed processes": {
+    "ar": "تضمين استخدام العمليات المطوية"
+  },
+  "Initialized": {
+    "ar": "تمت التهيئة"
+  },
+  "Initializing System Informer kernel driver...": {
+    "ar": "جارٍ تهيئة برنامج تشغيل نواة System Informer..."
+  },
+  "Initializing kernelbase symbols...": {
+    "ar": "جارٍ تهيئة رموز kernelbase..."
+  },
+  "Initializing...": {
+    "ar": "جارٍ التهيئة..."
+  },
+  "Input Prompt": {
+    "ar": "مطالبة بالإدخال"
+  },
+  "Internal state directory:": {
+    "ar": "مجلد الحالة الداخلي:"
+  },
+  "Internal state key:": {
+    "ar": "مفتاح الحالة الداخلي:"
+  },
+  "Interrupts and DPCs": {
+    "ar": "المقاطعات وDPC"
+  },
+  "Interrupts delta": {
+    "ar": "المقاطعات Δ"
+  },
+  "Invalid": {
+    "ar": "غير صالح"
+  },
+  "Invalid hash": {
+    "ar": "قيمة تجزئة غير صالحة"
+  },
+  "Invalid install location.": {
+    "ar": "موقع تثبيت غير صالح."
+  },
+  "IoControlCode: 0x": {
+    "ar": "IoControlCode: 0x"
+  },
+  "Issuer": {
+    "ar": "جهة الإصدار"
+  },
+  "Job Object ID": {
+    "ar": "معرّف كائن المهمة"
+  },
+  "Kernel time (period)": {
+    "ar": "وقت النواة (الفترة)"
+  },
+  "Key modified time": {
+    "ar": "وقت تعديل المفتاح"
+  },
+  "Known Bad": {
+    "ar": "معروف بأنه غير سليم"
+  },
+  "Known Bad (Boot Critical)": {
+    "ar": "معروف بأنه غير سليم (ضروري للتمهيد)"
+  },
+  "Known Good": {
+    "ar": "معروف بأنه سليم"
+  },
+  "KsiOsBuild: ": {
+    "ar": "KsiOsBuild: "
+  },
+  "Large Pool Allocations": {
+    "ar": "تخصيصات التجمّع الكبيرة"
+  },
+  "Last failed logon": {
+    "ar": "آخر تسجيل دخول فاشل"
+  },
+  "Lazy start": {
+    "ar": "بدء مؤجل"
+  },
+  "Line number": {
+    "ar": "رقم السطر"
+  },
+  "Link state": {
+    "ar": "حالة الرابط"
+  },
+  "Linklocal": {
+    "ar": "محلي للرابط"
+  },
+  "Links": {
+    "ar": "الروابط"
+  },
+  "Live kernel dump": {
+    "ar": "تفريغ حي للنواة"
+  },
+  "Load config": {
+    "ar": "تكوين التحميل"
+  },
+  "Load count": {
+    "ar": "عدد مرات التحميل"
+  },
+  "Load module...": {
+    "ar": "تحميل وحدة..."
+  },
+  "Load reason": {
+    "ar": "سبب التحميل"
+  },
+  "Load time": {
+    "ar": "وقت التحميل"
+  },
+  "Loadlibrary": {
+    "ar": "Loadlibrary"
+  },
+  "Local port": {
+    "ar": "المنفذ المحلي"
+  },
+  "Local port service": {
+    "ar": "خدمة المنفذ المحلي"
+  },
+  "Lock the toolbar": {
+    "ar": "قفل شريط الأدوات"
+  },
+  "Locked WS": {
+    "ar": "مجموعة عمل مقفلة"
+  },
+  "Log o&ff": {
+    "ar": "تسجيل الخروج(&f)"
+  },
+  "Logging": {
+    "ar": "تسجيل السجل"
+  },
+  "Logoff time": {
+    "ar": "وقت تسجيل الخروج"
+  },
+  "Logon type": {
+    "ar": "نوع تسجيل الدخول"
+  },
+  "LongJump": {
+    "ar": "LongJump"
+  },
+  "Longon script": {
+    "ar": "برنامج تسجيل الدخول النصي"
+  },
+  "Loopback": {
+    "ar": "الاسترجاع"
+  },
+  "Make default...": {
+    "ar": "تعيين كافتراضي..."
+  },
+  "Mapped": {
+    "ar": "معيّن"
+  },
+  "Mapped IO": {
+    "ar": "إدخال/إخراج معيّن"
+  },
+  "Mapped file": {
+    "ar": "ملف معيّن"
+  },
+  "Mapped reads": {
+    "ar": "قراءات معيّنة"
+  },
+  "Mapped writes": {
+    "ar": "كتابات معيّنة"
+  },
+  "Mapped writes delta": {
+    "ar": "كتابات معيّنة Δ"
+  },
+  "Mappings": {
+    "ar": "التعيينات"
+  },
+  "Max instances": {
+    "ar": "أقصى عدد مثيلات"
+  },
+  "Maximum working set": {
+    "ar": "أقصى WS"
+  },
+  "Memory Bandwidth": {
+    "ar": "عرض نطاق الذاكرة"
+  },
+  "Memory Frequency": {
+    "ar": "تردد الذاكرة"
+  },
+  "Metadata disk reads": {
+    "ar": "قراءات القرص للبيانات الوصفية"
+  },
+  "Metadata disk writes": {
+    "ar": "كتابات القرص للبيانات الوصفية"
+  },
+  "Metadata read bytes": {
+    "ar": "بايت قراءة البيانات الوصفية"
+  },
+  "Metadata reads": {
+    "ar": "قراءات البيانات الوصفية"
+  },
+  "Metadata write bytes": {
+    "ar": "بايت كتابة البيانات الوصفية"
+  },
+  "Metadata writes": {
+    "ar": "كتابات البيانات الوصفية"
+  },
+  "Mft read bytes": {
+    "ar": "بايت قراءة MFT"
+  },
+  "Mft write bytes": {
+    "ar": "بايت كتابة MFT"
+  },
+  "Minimum working set": {
+    "ar": "أدنى WS"
+  },
+  "Modified pagefile": {
+    "ar": "صفحات ملف الترحيل المعدّلة"
+  },
+  "Monospace...": {
+    "ar": "ثابت العرض..."
+  },
+  "Multicast": {
+    "ar": "بث متعدد"
+  },
+  "Multicast-Linklocal": {
+    "ar": "بث متعدد محلي للرابط"
+  },
+  "Mutant": {
+    "ar": "Mutant"
+  },
+  "NPU Adapter Details": {
+    "ar": "تفاصيل محوّل NPU"
+  },
+  "NPU Nodes": {
+    "ar": "عقد NPU"
+  },
+  "NT Heap (Lookaside)": {
+    "ar": "كومة NT (Lookaside)"
+  },
+  "NTFS Reparse Points": {
+    "ar": "نقاط إعادة التحليل NTFS"
+  },
+  "Named Pipes": {
+    "ar": "الأنابيب المسماة"
+  },
+  "Namespace": {
+    "ar": "مساحة الأسماء"
+  },
+  "Log all events to this file (leave blank to disable this feature):": {
+    "ar": "تسجيل جميع الأحداث في هذا الملف (اتركه فارغًا للتعطيل):"
+  },
+  "Memory (Node: ": {
+    "ar": "الذاكرة (العقدة: "
+  },
+  "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu": {
+    "ar": "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu"
+  },
+  "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s": {
+    "ar": "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s"
+  },
+  "MinorFunction: 0x": {
+    "ar": "MinorFunction: 0x"
+  },
+  "Network Stack": {
+    "ar": "مكدس الشبكة"
+  },
+  "New credentials": {
+    "ar": "بيانات اعتماد جديدة"
+  },
+  "No-Execute-Up": {
+    "ar": "No-Execute-Up"
+  },
+  "No-Read-Up": {
+    "ar": "No-Read-Up"
+  },
+  "No-Write-Up": {
+    "ar": "No-Write-Up"
+  },
+  "Nodes": {
+    "ar": "العقد"
+  },
+  "Non-paged allocations (delta)": {
+    "ar": "غير مقسّم تخصيصات (Δ)"
+  },
+  "Non-paged allocations (total)": {
+    "ar": "غير مقسّم تخصيصات (الإجمالي)"
+  },
+  "Non-paged bytes (delta)": {
+    "ar": "غير مقسّم بايت (Δ)"
+  },
+  "Non-paged bytes (total)": {
+    "ar": "غير مقسّم بايت (الإجمالي)"
+  },
+  "Non-paged current (delta)": {
+    "ar": "غير مقسّم الحالي (Δ)"
+  },
+  "Non-paged current (total)": {
+    "ar": "غير مقسّم الحالي (الإجمالي)"
+  },
+  "Non-paged frees (delta)": {
+    "ar": "غير مقسّم تحرير (Δ)"
+  },
+  "Non-paged frees (total)": {
+    "ar": "غير مقسّم تحرير (الإجمالي)"
+  },
+  "Nonpaged size": {
+    "ar": "حجم غير مقسّم إلى صفحات"
+  },
+  "Ntdll handles": {
+    "ar": "مقابض Ntdll"
+  },
+  "Objects": {
+    "ar": "الكائنات"
+  },
+  "Offset": {
+    "ar": "الإزاحة"
+  },
+  "Offset: ": {
+    "ar": "الإزاحة: "
+  },
+  "Only kernel thread stacks": {
+    "ar": "مكدسات مؤشرات ترابط النواة فقط"
+  },
+  "Open &containing folder": {
+    "ar": "فتح المجلد الحاوي(&c)"
+  },
+  "Open &key": {
+    "ar": "فتح المفتاح(&k)"
+  },
+  "Open &source link": {
+    "ar": "فتح رابط المصدر(&s)"
+  },
+  "Open key": {
+    "ar": "فتح المفتاح"
+  },
+  "Open native file location": {
+    "ar": "فتح موقع الملف الأصلي"
+  },
+  "OpenResult: ": {
+    "ar": "OpenResult: "
+  },
+  "Ordinal/Hint": {
+    "ar": "الرقم الترتيبي/التلميح"
+  },
+  "Other bytes": {
+    "ar": "بايتات أخرى"
+  },
+  "Other bytes delta": {
+    "ar": "بايتات أخرى Δ"
+  },
+  "Other bytes:": {
+    "ar": "بايتات أخرى:"
+  },
+  "Outbound quota": {
+    "ar": "حصة البيانات الصادرة"
+  },
+  "Overlay": {
+    "ar": "تراكب"
+  },
+  "Overwritten": {
+    "ar": "تمت الكتابة فوقه"
+  },
+  "PCR state": {
+    "ar": "حالة PCR"
+  },
+  "PE Viewer": {
+    "ar": "عارض PE"
+  },
+  "PE viewer:": {
+    "ar": "عارض PE:"
+  },
+  "Page faults delta": {
+    "ar": "أخطاء الصفحات Δ"
+  },
+  "Paged allocations (delta)": {
+    "ar": "مقسّم تخصيصات (Δ)"
+  },
+  "Paged allocations (total)": {
+    "ar": "مقسّم تخصيصات (الإجمالي)"
+  },
+  "Paged bytes (delta)": {
+    "ar": "مقسّم بايت (Δ)"
+  },
+  "Paged bytes (total)": {
+    "ar": "مقسّم بايت (الإجمالي)"
+  },
+  "Paged current (delta)": {
+    "ar": "مقسّم الحالي (Δ)"
+  },
+  "Paged current (total)": {
+    "ar": "مقسّم الحالي (الإجمالي)"
+  },
+  "Paged frees (delta)": {
+    "ar": "مقسّم تحرير (Δ)"
+  },
+  "Paged frees (total)": {
+    "ar": "مقسّم تحرير (الإجمالي)"
+  },
+  "Paged size": {
+    "ar": "حجم مقسّم إلى صفحات"
+  },
+  "Paging": {
+    "ar": "ترحيل الصفحات"
+  },
+  "Parent": {
+    "ar": "الكائن الأصل"
+  },
+  "Parent PID": {
+    "ar": "PID العملية الأصل"
+  },
+  "Parent base address": {
+    "ar": "عنوان الأساس للكائن الأصل"
+  },
+  "Parent console PID": {
+    "ar": "PID وحدة التحكم الأصل"
+  },
+  "Parent console:": {
+    "ar": "وحدة التحكم الأصل:"
+  },
+  "Parent:": {
+    "ar": "الكائن الأصل:"
+  },
+  "Password last set": {
+    "ar": "آخر تغيير لكلمة المرور"
+  },
+  "Paste": {
+    "ar": "لصق"
+  },
+  "Path": {
+    "ar": "المسار"
+  },
+  "Peak": {
+    "ar": "الذروة"
+  },
+  "Peak non-paged pool": {
+    "ar": "ذروة التجمّع غير المقسّم"
+  },
+  "Peak paged pool": {
+    "ar": "ذروة التجمّع المقسّم"
+  },
+  "Peak private bytes": {
+    "ar": "ذروة البايتات الخاصة"
+  },
+  "Peak virtual size": {
+    "ar": "ذروة الحجم الظاهري"
+  },
+  "Peak working set": {
+    "ar": "ذروة WS"
+  },
+  "Pending IRP": {
+    "ar": "IRP معلق"
+  },
+  "Pending...": {
+    "ar": "معلق..."
+  },
+  "Per-monitor V2": {
+    "ar": "لكل شاشة V2"
+  },
+  "Per-monitor aware": {
+    "ar": "مدرك لـ DPI لكل شاشة"
+  },
+  "Persist tray icon layout": {
+    "ar": "حفظ تخطيط أيقونات علبة النظام"
+  },
+  "Pinging X with X bytes of data:": {
+    "ar": "جارٍ إرسال Ping إلى X ببيانات حجمها X بايت:"
+  },
+  "Pings lost: 0 (0%)": {
+    "ar": "رسائل Ping المفقودة: 0 (0%)"
+  },
+  "Pool Table": {
+    "ar": "جدول التجمّع"
+  },
+  "Power Policies": {
+    "ar": "سياسات الطاقة"
+  },
+  "Power throttling": {
+    "ar": "تقييد استهلاك الطاقة"
+  },
+  "Present duration": {
+    "ar": "مدة Present"
+  },
+  "Present interval": {
+    "ar": "فاصل Present"
+  },
+  "Preview": {
+    "ar": "معاينة"
+  },
+  "Principal": {
+    "ar": "كيان الأمان"
+  },
+  "Priority (symbolic)": {
+    "ar": "الأولوية (رمزية)"
+  },
+  "Private": {
+    "ar": "خاص"
+  },
+  "Private WS": {
+    "ar": "WS خاص"
+  },
+  "Private bytes delta": {
+    "ar": "البايتات الخاصة Δ"
+  },
+  "Process Create": {
+    "ar": "إنشاء عملية"
+  },
+  "Process Exit": {
+    "ar": "خروج العملية"
+  },
+  "Process handles": {
+    "ar": "مقابض العملية"
+  },
+  "Processes in job:": {
+    "ar": "عمليات المهمة:"
+  },
+  "ProdID": {
+    "ar": "ProdID"
+  },
+  "Property": {
+    "ar": "خاصية"
+  },
+  "Property Editor": {
+    "ar": "محرر الخصائص"
+  },
+  "Property Storage": {
+    "ar": "تخزين الخصائص"
+  },
+  "PublicKeyToken:": {
+    "ar": "PublicKeyToken:"
+  },
+  "Queue delta": {
+    "ar": "تغير قائمة الانتظار"
+  },
+  "Read bytes": {
+    "ar": "بايت مقروء"
+  },
+  "Read bytes delta": {
+    "ar": "بايت مقروء Δ"
+  },
+  "Read bytes:": {
+    "ar": "بايت مقروء:"
+  },
+  "Read rate": {
+    "ar": "معدل القراءة"
+  },
+  "Read rate average": {
+    "ar": "متوسط معدل القراءة"
+  },
+  "Reads delta": {
+    "ar": "عمليات القراءة Δ"
+  },
+  "Receive bytes": {
+    "ar": "بايت مستلم"
+  },
+  "Receive bytes delta": {
+    "ar": "بايت مستلم Δ"
+  },
+  "Receive bytes:": {
+    "ar": "بايت مستلم:"
+  },
+  "Receives delta": {
+    "ar": "عمليات الاستلام Δ"
+  },
+  "Recursion count": {
+    "ar": "عدد مرات الاستدعاء الذاتي"
+  },
+  "Reduce working &set": {
+    "ar": "تقليل مجموعة العمل(&s)"
+  },
+  "Refresh a&utomatically\bF6": {
+    "ar": "التحديث التلقائي(&u)\bF6"
+  },
+  "Refresh i&nterval": {
+    "ar": "فاصل التحديث(&n)"
+  },
+  "Regex (case-insensitive)...": {
+    "ar": "تعبير نمطي (دون تمييز حالة الأحرف)..."
+  },
+  "Regex...": {
+    "ar": "تعبير نمطي..."
+  },
+  "Region base": {
+    "ar": "عنوان أساس المنطقة"
+  },
+  "Register": {
+    "ar": "سجل"
+  },
+  "Registry": {
+    "ar": "السجل"
+  },
+  "Registry handles": {
+    "ar": "مقابض السجل"
+  },
+  "Relocations": {
+    "ar": "إعادة تحديد المواقع"
+  },
+  "Remote clients": {
+    "ar": "العملاء البعيدون"
+  },
+  "Remote hostname": {
+    "ar": "اسم المضيف البعيد"
+  },
+  "Remote port": {
+    "ar": "المنفذ البعيد"
+  },
+  "Remote port service": {
+    "ar": "خدمة المنفذ البعيد"
+  },
+  "No answer in %u seconds keeps asking each time.": {
+    "ar": "إذا لم تجب خلال %u ثانية، فسيستمر طلب التأكيد في كل مرة."
+  },
+  "Private RAM is the private working set: RAM-resident memory that is not shared. It differs from Private Bytes, which measures private committed memory whether or not it is currently in RAM. Group rows show the total for the grouped processes.": {
+    "ar": "Private RAM هي مجموعة العمل الخاصة: الذاكرة الموجودة في RAM وغير المشتركة. وهي تختلف عن Private Bytes التي تقيس الذاكرة الخاصة الملتزم بها سواء كانت موجودة حاليًا في RAM أم لا. تعرض صفوف المجموعات الإجمالي لعمليات المجموعة."
+  },
+  "RAM (WS) is the working set: memory currently resident in RAM, including private and shared pages. It differs from Private Bytes (private commit). Shared pages can appear in multiple processes, so process and group totals overlap and do not represent unique system RAM use. Group rows show the same total whether expanded or collapsed.": {
+    "ar": "RAM (WS) هي مجموعة العمل: الذاكرة الموجودة حاليًا في RAM، بما فيها الصفحات الخاصة والمشتركة. تختلف عن Private Bytes (الالتزام الخاص بالذاكرة). قد تظهر الصفحات المشتركة في عدة عمليات، لذلك تتداخل إجماليات العمليات والمجموعات ولا تمثل استخدام RAM الفريد على مستوى النظام. يبقى إجمالي المجموعة نفسه عند توسيعها أو طيّها."
+  },
+  "&Reset": {
+    "ar": "إعادة تعيين(&R)"
+  },
+  "Re&set": {
+    "ar": "إعادة تعيين(&s)"
+  },
+  "Rename": {
+    "ar": "إعادة تسمية"
+  },
+  "Reparse tag": {
+    "ar": "وسم إعادة التحليل"
+  },
+  "Required State Failure": {
+    "ar": "عدم مطابقة الحالة المطلوبة"
+  },
+  "Reserved Memory": {
+    "ar": "ذاكرة محجوزة"
+  },
+  "Reset": {
+    "ar": "إعادة تعيين"
+  },
+  "Reset all to defaults": {
+    "ar": "إعادة تعيين الكل إلى الافتراضي"
+  },
+  "Reset persistent layout": {
+    "ar": "إعادة تعيين التخطيط المحفوظ"
+  },
+  "Resolve DNS over HTTPS (DoH)": {
+    "ar": "حل DNS عبر HTTPS ‏(DoH)"
+  },
+  "Resolve ghost windows to hung windows": {
+    "ar": "تحديد النوافذ المتوقفة عن الاستجابة من نوافذها البديلة"
+  },
+  "Revoke grants": {
+    "ar": "إلغاء الأذونات"
+  },
+  "Run program": {
+    "ar": "تشغيل برنامج"
+  },
+  "Running": {
+    "ar": "قيد التشغيل"
+  },
+  "Runtime Debug": {
+    "ar": "تصحيح أخطاء وقت التشغيل"
+  },
+  "S&hadow stack...": {
+    "ar": "المكدس الظلي...(&h)"
+  },
+  "SEH Handler": {
+    "ar": "معالج SEH"
+  },
+  "Sa&ve column set...": {
+    "ar": "حفظ مجموعة الأعمدة...(&v)"
+  },
+  "Save resource...": {
+    "ar": "حفظ المورد..."
+  },
+  "Scan memory": {
+    "ar": "فحص الذاكرة"
+  },
+  "Scanning disabled": {
+    "ar": "الفحص معطّل"
+  },
+  "Scroll Down": {
+    "ar": "تمرير لأسفل"
+  },
+  "Scroll Here": {
+    "ar": "التمرير هنا"
+  },
+  "Scroll Right": {
+    "ar": "تمرير لليمين"
+  },
+  "Scroll Up": {
+    "ar": "تمرير لأعلى"
+  },
+  "Search Assemblies (Ctrl+K)": {
+    "ar": "البحث عن التجميعات (Ctrl+K)"
+  },
+  "Search Pool Tags (Ctrl+K)": {
+    "ar": "البحث عن وسوم التجمّع (Ctrl+K)"
+  },
+  "Search Processes (Ctrl+K)": {
+    "ar": "البحث عن العمليات (Ctrl+K)"
+  },
+  "Search Windows (Ctrl+K)": {
+    "ar": "البحث عن النوافذ (Ctrl+K)"
+  },
+  "Search disabled": {
+    "ar": "البحث معطّل"
+  },
+  "Search driver update": {
+    "ar": "البحث عن تحديث برنامج التشغيل"
+  },
+  "Searching memory strings...": {
+    "ar": "جارٍ البحث عن سلاسل في الذاكرة..."
+  },
+  "Secure Boot Certificates": {
+    "ar": "شهادات التمهيد الآمن"
+  },
+  "Segment Heap": {
+    "ar": "كومة مقطعية"
+  },
+  "Segment Heap (LFH)": {
+    "ar": "كومة مقطعية (LFH)"
+  },
+  "Segment Heap (Lookaside)": {
+    "ar": "كومة مقطعية (Lookaside)"
+  },
+  "Select Close to exit setup.": {
+    "ar": "انقر على «إغلاق» للخروج من برنامج التثبيت."
+  },
+  "Semaphore": {
+    "ar": "إشارة تزامن"
+  },
+  "Send bytes": {
+    "ar": "بايت مرسل"
+  },
+  "Send bytes delta": {
+    "ar": "بايت مرسل Δ"
+  },
+  "Send bytes:": {
+    "ar": "بايت مرسل:"
+  },
+  "Sends delta": {
+    "ar": "عمليات الإرسال Δ"
+  },
+  "Session": {
+    "ar": "جلسة"
+  },
+  "Session ID": {
+    "ar": "معرّف الجلسة"
+  },
+  "Session ID:": {
+    "ar": "معرّف الجلسة:"
+  },
+  "Session Properties": {
+    "ar": "خصائص الجلسة"
+  },
+  "Session grants": {
+    "ar": "أذونات الجلسة"
+  },
+  "Session:": {
+    "ar": "جلسة:"
+  },
+  "Setting Editor": {
+    "ar": "محرر الإعدادات"
+  },
+  "Shadow Stack": {
+    "ar": "المكدس الظلي"
+  },
+  "Shadow stack": {
+    "ar": "المكدس الظلي"
+  },
+  "Shadow stack...": {
+    "ar": "المكدس الظلي..."
+  },
+  "Severity": {
+    "ar": "الخطورة"
+  },
+  "Shadow stack (thread %lu)": {
+    "ar": "المكدس الظلي (مؤشر الترابط %lu)"
+  },
+  "Shareable WS": {
+    "ar": "WS قابل للمشاركة"
+  },
+  "Shared WS": {
+    "ar": "WS مشترك"
+  },
+  "Shared commit": {
+    "ar": "ذاكرة ملتزم بها مشتركة"
+  },
+  "Shared state directory:": {
+    "ar": "مجلد الحالة المشترك:"
+  },
+  "Shared state key:": {
+    "ar": "مفتاح الحالة المشترك:"
+  },
+  "Show all-valid (no CFG) ranges": {
+    "ar": "إظهار النطاقات الصالحة بالكامل (دون CFG)"
+  },
+  "Shu&t down": {
+    "ar": "إيقاف التشغيل(&t)"
+  },
+  "Shu&t down (Critical)": {
+    "ar": "إيقاف التشغيل (حرج)(&t)"
+  },
+  "Shu&t down (Native)": {
+    "ar": "إيقاف التشغيل (Native)(&t)"
+  },
+  "Silo Terminate": {
+    "ar": "إنهاء Silo"
+  },
+  "Skip .text section": {
+    "ar": "تخطي القسم .text"
+  },
+  "Skip high entropy sections": {
+    "ar": "تخطي الأقسام عالية الإنتروبيا"
+  },
+  "Skip strings with numbers": {
+    "ar": "تخطي السلاسل التي تحتوي على أرقام"
+  },
+  "Skip strings with symbols": {
+    "ar": "تخطي السلاسل التي تحتوي على رموز"
+  },
+  "Socket": {
+    "ar": "مقبس"
+  },
+  "Sockets": {
+    "ar": "المقابس"
+  },
+  "Sort &child processes": {
+    "ar": "فرز العمليات الفرعية(&c)"
+  },
+  "Sort &root processes": {
+    "ar": "فرز العمليات الجذرية(&r)"
+  },
+  "Stack address": {
+    "ar": "عنوان المكدس"
+  },
+  "Stack usage": {
+    "ar": "استخدام المكدس"
+  },
+  "Standby": {
+    "ar": "استعداد"
+  },
+  "Start program when setup exits": {
+    "ar": "تشغيل البرنامج عند انتهاء التثبيت"
+  },
+  "Start t&ype": {
+    "ar": "نوع بدء التشغيل(&y)"
+  },
+  "Start type": {
+    "ar": "نوع بدء التشغيل"
+  },
+  "Start type:": {
+    "ar": "نوع بدء التشغيل:"
+  },
+  "State": {
+    "ar": "الحالة"
+  },
+  "String Search": {
+    "ar": "البحث عن سلاسل نصية"
+  },
+  "String/Ordinal": {
+    "ar": "سلسلة/رقم ترتيبي"
+  },
+  "Strings": {
+    "ar": "سلاسل نصية"
+  },
+  "Strings...": {
+    "ar": "سلاسل نصية..."
+  },
+  "Superseded": {
+    "ar": "تم استبداله"
+  },
+  "Symbol path:": {
+    "ar": "مسار الرموز:"
+  },
+  "System Informer Setup Wizard failed": {
+    "ar": "فشل معالج تثبيت System Informer"
+  },
+  "System Informer has been uninstalled.": {
+    "ar": "أُزيل تثبيت System Informer."
+  },
+  "System calls delta": {
+    "ar": "استدعاءات النظام Δ"
+  },
+  "shut down": {
+    "ar": "إيقاف التشغيل"
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nFirst target: %s\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "ar": "System Informer: هل تسمح للوكيل المتصل بالعملية التالية لبقية هذه الجلسة: %s؟\n\nالهدف الأول: %s\n\nمقدم الطلب: %s\n\nأكد فقط إذا كانت العملية مقصودة."
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "ar": "System Informer: هل تسمح للوكيل المتصل بالعملية التالية لبقية هذه الجلسة: %s؟\n\nمقدم الطلب: %s\n\nأكد فقط إذا كانت العملية مقصودة."
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\n%s\n\nRequested by: %s\n\nThis request was made by an AI agent through System Informer. Confirm only if you intended it.": {
+    "ar": "System Informer: هل تسمح للوكيل المتصل بالعملية التالية: %s%s%s؟\n\n%s\n\nمقدم الطلب: %s\n\nأرسل هذا الطلب وكيل ذكاء اصطناعي عبر System Informer. أكد فقط إذا كانت العملية مقصودة."
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\nRequested by: %s\n\nThis sends the request off this machine to a service on the internet. Confirm only if you intended it.": {
+    "ar": "System Informer: هل تسمح للوكيل المتصل بالعملية التالية: %s%s%s؟\n\nمقدم الطلب: %s\n\nسيُرسل الطلب من هذا الكمبيوتر إلى خدمة على الإنترنت. أكد فقط إذا كانت العملية مقصودة."
+  },
+  "Total bytes": {
+    "ar": "إجمالي البايت"
+  },
+  "Total clusters": {
+    "ar": "إجمالي الكتل"
+  },
+  "Total free": {
+    "ar": "إجمالي المتاح"
+  },
+  "Total rate": {
+    "ar": "المعدل الإجمالي"
+  },
+  "Total rate average": {
+    "ar": "متوسط المعدل الإجمالي"
+  },
+  "Total sectors": {
+    "ar": "إجمالي القطاعات"
+  },
+  "Trigger": {
+    "ar": "مشغّل"
+  },
+  "Triggers": {
+    "ar": "المشغلات"
+  },
+  "UIAccess:": {
+    "ar": "UIAccess:"
+  },
+  "Unable to capture the thread shadow stack.": {
+    "ar": "تعذّر التقاط المكدس الظلي لمؤشر الترابط."
+  },
+  "Unable to change service trigger information.": {
+    "ar": "تعذّر تغيير معلومات مشغلات الخدمة."
+  },
+  "Unable to commit detours transaction.": {
+    "ar": "تعذّر تثبيت معاملة Detours."
+  },
+  "Unable to create the search thread": {
+    "ar": "تعذّر إنشاء مؤشر ترابط البحث"
+  },
+  "Unable to disconnect the session": {
+    "ar": "تعذّر قطع اتصال الجلسة"
+  },
+  "Unable to enumerate process handles": {
+    "ar": "تعذّر تعداد مقابض العملية"
+  },
+  "Unable to enumerate the CFG bitmap.": {
+    "ar": "تعذّر تعداد خريطة بتات CFG."
+  },
+  "Unable to hibernate the computer.": {
+    "ar": "تعذّر إدخال الكمبيوتر في وضع الإسبات."
+  },
+  "Unable to load the archive file": {
+    "ar": "تعذّر تحميل ملف الأرشيف"
+  },
+  "Unable to load the pdb file": {
+    "ar": "تعذّر تحميل ملف PDB"
+  },
+  "Unable to load the settings file.": {
+    "ar": "تعذّر تحميل ملف الإعدادات."
+  },
+  "Unable to load the stack.": {
+    "ar": "تعذّر تحميل المكدس."
+  },
+  "Unable to locate routines.": {
+    "ar": "تعذّر العثور على الإجراءات."
+  },
+  "Unable to log off the computer.": {
+    "ar": "تعذّر تسجيل الخروج من الكمبيوتر."
+  },
+  "Unable to logoff the session": {
+    "ar": "تعذّر تسجيل الخروج من الجلسة"
+  },
+  "Unable to open the semaphore": {
+    "ar": "تعذّر فتح إشارة التزامن"
+  },
+  "Unable to open the thread": {
+    "ar": "تعذّر فتح مؤشر الترابط"
+  },
+  "Unable to open the thread.": {
+    "ar": "تعذّر فتح مؤشر الترابط."
+  },
+  "Unable to open the timer": {
+    "ar": "تعذّر فتح المؤقت"
+  },
+  "Unable to query pagefile information.": {
+    "ar": "تعذّر الاستعلام: معلومات ملف ترحيل الصفحات."
+  },
+  "Unable to query process affinity.": {
+    "ar": "تعذّر الاستعلام: ارتباط المعالج للعملية."
+  },
+  "Unable to query the current affinity.": {
+    "ar": "تعذّر الاستعلام: ارتباط المعالج الحالي."
+  },
+  "Unable to read memory": {
+    "ar": "تعذّرت قراءة الذاكرة"
+  },
+  "Unable to read the mapped image.": {
+    "ar": "تعذّرت قراءة الصورة المعيّنة."
+  },
+  "Unable to refresh the stack.": {
+    "ar": "تعذّر تحديث المكدس."
+  },
+  "Unable to remove the reparse point.": {
+    "ar": "تعذّرت إزالة نقطة إعادة التحليل."
+  },
+  "Unable to save resource.": {
+    "ar": "تعذّر حفظ المورد."
+  },
+  "Unable to save the live kernel dump.": {
+    "ar": "تعذّر حفظ التفريغ الحي للنواة."
+  },
+  "Unable to shutdown WSL instances.": {
+    "ar": "تعذّر إيقاف تشغيل مثيلات WSL."
+  },
+  "Unable to terminate the job": {
+    "ar": "تعذّر إنهاء كائن المهمة"
+  },
+  "Unable to unload the module": {
+    "ar": "تعذّر إلغاء تحميل الوحدة"
+  },
+  "Unable to write memory": {
+    "ar": "تعذّرت الكتابة إلى الذاكرة"
+  },
+  "Undo": {
+    "ar": "تراجع"
+  },
+  "Unicast": {
+    "ar": "بث أحادي"
+  },
+  "Uninstall complete.": {
+    "ar": "اكتملت إزالة التثبيت."
+  },
+  "Uninstall failed with an error.": {
+    "ar": "فشلت إزالة التثبيت بسبب خطأ."
+  },
+  "Uninstall failed.": {
+    "ar": "فشلت إزالة التثبيت."
+  },
+  "Uninstalling": {
+    "ar": "جارٍ إزالة التثبيت"
+  },
+  "Uninstalling System Informer...": {
+    "ar": "جارٍ إزالة تثبيت System Informer..."
+  },
+  "Unloaded Modules": {
+    "ar": "الوحدات الملغى تحميلها"
+  },
+  "Unsigned": {
+    "ar": "غير موقّع"
+  },
+  "Untrusted": {
+    "ar": "غير موثوق"
+  },
+  "Unwind": {
+    "ar": "فك المكدس"
+  },
+  "Update and shut down": {
+    "ar": "التحديث وإيقاف التشغيل"
+  },
+  "Uptime": {
+    "ar": "مدة التشغيل"
+  },
+  "Verified signer": {
+    "ar": "الموقّع المتحقق منه"
+  },
+  "Thread Context": {
+    "ar": "سياق مؤشر الترابط"
+  },
+  "Thread Exit": {
+    "ar": "خروج مؤشر الترابط"
+  },
+  "Thread Stack": {
+    "ar": "مكدس مؤشر الترابط"
+  },
+  "Thread Stack Scan": {
+    "ar": "فحص مكدسات مؤشرات الترابط"
+  },
+  "Thread local storage": {
+    "ar": "التخزين المحلي لمؤشر الترابط"
+  },
+  "Thumbprint": {
+    "ar": "بصمة"
+  },
+  "Time Stamp": {
+    "ar": "الطابع الزمني"
+  },
+  "Time stamp": {
+    "ar": "الطابع الزمني"
+  },
+  "Timeout": {
+    "ar": "مهلة"
+  },
+  "Timeout (s):": {
+    "ar": "المهلة (s):"
+  },
+  "Timer": {
+    "ar": "مؤقت"
+  },
+  "Timestamp": {
+    "ar": "الطابع الزمني"
+  },
+  "Toggle elevation": {
+    "ar": "تبديل رفع الامتيازات"
+  },
+  "Volume": {
+    "ar": "وحدة تخزين"
+  },
+  "Volume creation time": {
+    "ar": "وقت إنشاء وحدة التخزين"
+  },
+  "Volume file system": {
+    "ar": "نظام ملفات وحدة التخزين"
+  },
+  "Volume partition identifier(s)": {
+    "ar": "معرّفات أقسام وحدة التخزين"
+  },
+  "Volume serial number": {
+    "ar": "الرقم التسلسلي لوحدة التخزين"
+  },
+  "Volume trim bytes": {
+    "ar": "بايت TRIM لوحدة التخزين"
+  },
+  "Volume trim count": {
+    "ar": "عدد TRIM لوحدة التخزين"
+  },
+  "Volume trim skipped bytes": {
+    "ar": "بايت TRIM المتخطى لوحدة التخزين"
+  },
+  "Volume trim skipped count": {
+    "ar": "عدد مرات تخطي TRIM لوحدة التخزين"
+  },
+  "Volume trim time": {
+    "ar": "وقت TRIM لوحدة التخزين"
+  },
+  "Volume unique identifier": {
+    "ar": "المعرّف الفريد لوحدة التخزين"
+  },
+  "Volume version": {
+    "ar": "إصدار وحدة التخزين"
+  },
+  "Volume(s)": {
+    "ar": "وحدات التخزين"
+  },
+  "WMI Root Namespace": {
+    "ar": "مساحة الأسماء الجذرية WMI"
+  },
+  "WS Watch": {
+    "ar": "مراقبة مجموعة العمل"
+  },
+  "WS watch is enabled.": {
+    "ar": "مراقبة مجموعة العمل ممكّنة."
+  },
+  "Wait Chain Traversal": {
+    "ar": "اجتياز سلسلة الانتظار"
+  },
+  "Waiting exclusive count": {
+    "ar": "عدد المنتظرين حصريًا"
+  },
+  "Waiting shared count": {
+    "ar": "عدد المنتظرين بشكل مشترك"
+  },
+  "Welcome to the System Informer Setup Wizard": {
+    "ar": "مرحبًا بك في معالج تثبيت System Informer"
+  },
+  "Welcome to the System Informer Uninstall Wizard": {
+    "ar": "مرحبًا بك في معالج إزالة تثبيت System Informer"
+  },
+  "Windows Defender Offline Scan": {
+    "ar": "فحص Windows Defender دون اتصال"
+  },
+  "With AVX state context registers": {
+    "ar": "تضمين سجلات سياق حالة AVX"
+  },
+  "With full auxiliary state": {
+    "ar": "تضمين الحالة المساعدة الكاملة"
+  },
+  "With full memory": {
+    "ar": "تضمين الذاكرة الكاملة"
+  },
+  "With handle data": {
+    "ar": "تضمين بيانات المقابض"
+  },
+  "With indirectly referenced memory": {
+    "ar": "تضمين الذاكرة المشار إليها بشكل غير مباشر"
+  },
+  "With private read-write memory": {
+    "ar": "تضمين الذاكرة الخاصة القابلة للقراءة والكتابة"
+  },
+  "With private write-copy memory": {
+    "ar": "تضمين الذاكرة الخاصة للنسخ عند الكتابة"
+  },
+  "With process and thread data": {
+    "ar": "تضمين بيانات العمليات ومؤشرات الترابط"
+  },
+  "With thread info": {
+    "ar": "تضمين معلومات مؤشرات الترابط"
+  },
+  "With unloaded modules": {
+    "ar": "تضمين الوحدات الملغى تحميلها"
+  },
+  "Without auxiliary state": {
+    "ar": "دون الحالة المساعدة"
+  },
+  "Worker Factory": {
+    "ar": "مصنع مؤشرات الترابط العاملة"
+  },
+  "Worker thread context: Unknown": {
+    "ar": "سياق مؤشر الترابط العامل: غير معروف"
+  },
+  "Worker thread start: Unknown": {
+    "ar": "بداية مؤشر الترابط العامل: غير معروفة"
+  },
+  "Write bytes": {
+    "ar": "بايت مكتوب"
+  },
+  "Write bytes delta": {
+    "ar": "بايت مكتوب Δ"
+  },
+  "Write bytes:": {
+    "ar": "بايت مكتوب:"
+  },
+  "Write rate": {
+    "ar": "معدل الكتابة"
+  },
+  "Writes": {
+    "ar": "عمليات الكتابة"
+  },
+  "Writes delta": {
+    "ar": "عمليات الكتابة Δ"
+  },
+  "critical handle(s)": {
+    "ar": "المقابض الحرجة"
+  },
+  "critical process handle(s)": {
+    "ar": "مقابض العملية الحرجة"
+  },
+  "critical status on the thread": {
+    "ar": "الحالة الحرجة لمؤشر الترابط"
+  },
+  "the job": {
+    "ar": "كائن المهمة"
+  },
+  "the repase point": {
+    "ar": "نقطة إعادة التحليل"
+  },
+  "the selected handle": {
+    "ar": "المقبض المحدد"
+  },
+  "the selected handles": {
+    "ar": "المقابض المحددة"
+  },
+  "the window property": {
+    "ar": "خاصية النافذة"
+  },
+  ".NET Core %lu.%lu.%lu.%lu": {
+    "ar": ".NET Core %lu.%lu.%lu.%lu"
+  },
+  ".NET Framework %lu.%lu.%lu.%lu": {
+    "ar": ".NET Framework %lu.%lu.%lu.%lu"
+  },
+  "Add privilege": {
+    "ar": "إضافة امتياز"
+  },
+  "CFG export suppression": {
+    "ar": "منع تصديرات CFG"
+  },
+  "CPU history": {
+    "ar": "سجل استخدام CPU"
+  },
+  "Characteristics": {
+    "ar": "الخصائص"
+  },
+  "Column Set Name": {
+    "ar": "اسم مجموعة الأعمدة"
+  },
+  "Connect to session": {
+    "ar": "الاتصال بالجلسة"
+  },
+  "Country": {
+    "ar": "البلد"
+  },
+  "Desktop Windows": {
+    "ar": "نوافذ سطح المكتب"
+  },
+  "Display windows for the following desktop:": {
+    "ar": "عرض نوافذ سطح المكتب التالي:"
+  },
+  "Edit entry": {
+    "ar": "تحرير الإدخال"
+  },
+  "Edit the value:": {
+    "ar": "حرر القيمة:"
+  },
+  "Enter a custom integrity level:": {
+    "ar": "أدخل مستوى تكامل مخصصًا:"
+  },
+  "Enter a name for this column set:": {
+    "ar": "أدخل اسمًا لمجموعة الأعمدة هذه:"
+  },
+  "Enter an address:": {
+    "ar": "أدخل عنوانًا:"
+  },
+  "Enter an offset:": {
+    "ar": "أدخل إزاحة:"
+  },
+  "Enter new Window DPI:": {
+    "ar": "أدخل قيمة DPI الجديدة للنافذة:"
+  },
+  "Enter the filter pattern:": {
+    "ar": "أدخل نمط عامل التصفية:"
+  },
+  "Enter the new value:": {
+    "ar": "أدخل القيمة الجديدة:"
+  },
+  "Forwarded name": {
+    "ar": "الاسم المعاد توجيهه"
+  },
+  "Go to Offset": {
+    "ar": "الانتقال إلى الإزاحة"
+  },
+  "Hint": {
+    "ar": "تلميح"
+  },
+  "I/O history": {
+    "ar": "سجل الإدخال/الإخراج"
+  },
+  "Integrity Level": {
+    "ar": "مستوى التكامل"
+  },
+  "New entry": {
+    "ar": "إدخال جديد"
+  },
+  "Ordinal": {
+    "ar": "الرقم الترتيبي"
+  },
+  "Ordinal name": {
+    "ar": "اسم الرقم الترتيبي"
+  },
+  "Ping the Hostname or IP Address": {
+    "ar": "إرسال Ping إلى اسم المضيف أو عنوان IP"
+  },
+  "Private bytes history": {
+    "ar": "سجل البايتات الخاصة"
+  },
+  "RAW (end)": {
+    "ar": "RAW (النهاية)"
+  },
+  "RAW (size)": {
+    "ar": "RAW (الحجم)"
+  },
+  "RAW (start)": {
+    "ar": "RAW (البداية)"
+  },
+  "RVA (size)": {
+    "ar": "RVA (الحجم)"
+  },
+  "Read/Write Address": {
+    "ar": "قراءة/كتابة العنوان"
+  },
+  "Select a privilege to add:": {
+    "ar": "اختر امتيازًا لإضافته:"
+  },
+  "Slack space": {
+    "ar": "مساحة غير مستخدمة"
+  },
+  "String": {
+    "ar": "سلسلة نصية"
+  },
+  "Symbol name": {
+    "ar": "اسم الرمز"
+  },
+  "System Idle Process": {
+    "ar": "عملية خمول النظام"
+  },
+  "Timeline": {
+    "ar": "المخطط الزمني"
+  },
+  "Tracert the Hostname or IP Address": {
+    "ar": "تتبع المسار إلى اسم المضيف أو عنوان IP"
+  },
+  "Undecorated name": {
+    "ar": "اسم دون زخرفة"
+  },
+  "Whois the Hostname or IP Address": {
+    "ar": "استعلام Whois لاسم المضيف أو عنوان IP"
+  },
+  "You can use an IPv4 or IPv6 address as the target or a fully qualified domain name (FQDN) or a website URL as the target.": {
+    "ar": "يمكن استخدام عنوان IPv4 أو IPv6 أو اسم نطاق مؤهل بالكامل (FQDN) أو عنوان URL لموقع ويب كهدف."
+  },
+  "Thanks to:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Contributors</a> - thank you for your additions!\n    Donors - thank you for your support!\n\nSystem Informer uses the following components:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> by Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> by Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> by Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> by Michael Clark\n    MD5 code by Jouni Malinen\n    SHA1 code by Filip Navara, based on code by Steve Reid\n": {
+    "ar": "شكر وتقدير:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">المساهمون</a> — شكرًا على مساهماتكم!\n    المتبرعون — شكرًا لدعمكم!\n\nيستخدم System Informer المكونات التالية:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> by Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> by Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> by Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> by Michael Clark\n    MD5 code by Jouni Malinen\n    SHA1 code by Filip Navara, based on code by Steve Reid\n"
+  },
+  "Possible values:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nModifiers:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n": {
+    "ar": "القيم الممكنة:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nالمعدّلات:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n"
+  },
+  "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s": {
+    "ar": "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s"
+  },
+  "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu": {
+    "ar": "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu"
+  },
+  "accept: application/json": {
+    "ar": "accept: application/json"
+  },
+  "Winsider Seminars & Solutions Inc.": {
+    "ar": "Winsider Seminars & Solutions Inc."
+  },
+  "Copyright (c) Winsider Seminars && Solutions, Inc.": {
+    "ar": "Copyright (c) Winsider Seminars && Solutions, Inc."
+  },
+  "False": {
+    "ar": "خطأ"
+  },
+  "No.": {
+    "ar": "رقم"
+  },
+  "Release": {
+    "ar": "تحرير"
+  },
+  "Resuming a process tree will cause the process and its descendants to be resumed.": {
+    "ar": "سيؤدي استئناف شجرة العمليات إلى استئناف العملية وكل العمليات المتفرعة منها."
+  },
+  "Setup has finished installing System Informer on your computer. The application may be launched by selecting the installed shortcuts.": {
+    "ar": "اكتمل تثبيت System Informer. يمكن تشغيل التطبيق باستخدام الاختصارات التي أُنشئت."
+  },
+  "Setup is currently in progress. Cancelling now may leave System Informer partially installed or updated.\r\n\r\nAre you sure you want to cancel?": {
+    "ar": "التثبيت قيد التنفيذ. قد يؤدي الإلغاء الآن إلى ترك System Informer مثبتًا أو محدثًا جزئيًا.\r\n\r\nهل تريد الإلغاء؟"
+  },
+  "Terminating a job will terminate all processes assigned to it.": {
+    "ar": "سيؤدي إنهاء كائن المهمة إلى إنهاء جميع العمليات المسندة إليه."
+  },
+  "The repase point will be permanently deleted.": {
+    "ar": "ستُحذف نقطة إعادة التحليل نهائيًا."
+  },
+  "True": {
+    "ar": "صحيح"
+  },
+  "Working set watch allows you to monitor page faults that occur in a process. You must enable WS watch for the process to start the monitoring. Once WS watch is enabled, it cannot be disabled.": {
+    "ar": "تتيح مراقبة مجموعة العمل تتبع أخطاء الصفحات في العملية. لبدء المراقبة، يجب تمكين مراقبة WS للعملية. بعد تمكينها لا يمكن تعطيلها."
+  },
+  "algorithm %lu, RSA %lu-bit (exponent %lu bytes, modulus %lu bytes)": {
+    "ar": "الخوارزمية %lu، RSA بطول %lu بت (الأس %lu بايت، المعامل %lu بايت)"
+  },
+  "false": {
+    "ar": "خطأ"
+  },
+  "true": {
+    "ar": "صحيح"
+  },
+  "•  SHA-256 hashes of scanned images, for reputation lookup": {
+    "ar": "•  قيم SHA-256 لصور الملفات المفحوصة للاستعلام عن السمعة"
+  },
+  "🪟 WinDbg (Preview)\n%s": {
+    "ar": "🪟 WinDbg (Preview)\n%s"
+  },
+  "%u h %u m %u s ago": {
+    "ar": "منذ %u ساعة %u دقيقة %u ثانية"
+  },
+  "%u h %u m ago": {
+    "ar": "منذ %u ساعة %u دقيقة"
+  },
+  "%u h %u s ago": {
+    "ar": "منذ %u ساعة %u ثانية"
+  },
+  "%u h ago": {
+    "ar": "منذ %u ساعة"
+  },
+  "%u m %u s ago": {
+    "ar": "منذ %u دقيقة %u ثانية"
+  },
+  "%u m ago": {
+    "ar": "منذ %u دقيقة"
+  },
+  "%u s ago": {
+    "ar": "منذ %u ثانية"
+  },
+  "ProdID SHA-256 (PE Viewer)": {
+    "ar": "ProdID SHA-256 (PE Viewer)"
+  },
+  "ProdID count SHA-256 (PE Viewer)": {
+    "ar": "ProdID count SHA-256 (PE Viewer)"
+  },
+  "ProdID version SHA-256 (PE Viewer)": {
+    "ar": "ProdID version SHA-256 (PE Viewer)"
+  },
+  "ProdID version count SHA-256 (PE Viewer)": {
+    "ar": "ProdID version count SHA-256 (PE Viewer)"
+  },
+  "Rich header MD5 (deobfuscated)": {
+    "ar": "MD5 لترويسة Rich (بعد إزالة الإخفاء)"
+  },
+  "Rich header MD5 (obfuscated)": {
+    "ar": "MD5 لترويسة Rich (مع الإخفاء)"
+  },
+  "Rich header SHA-1 (deobfuscated)": {
+    "ar": "SHA-1 لترويسة Rich (بعد إزالة الإخفاء)"
+  },
+  "Rich header SHA-1 (obfuscated)": {
+    "ar": "SHA-1 لترويسة Rich (مع الإخفاء)"
+  },
+  "Sorted ProdID SHA-256 (PE Viewer)": {
+    "ar": "Sorted ProdID SHA-256 (PE Viewer)"
+  },
+  "Sorted ProdID count SHA-256 (PE Viewer)": {
+    "ar": "Sorted ProdID count SHA-256 (PE Viewer)"
+  },
+  "Sorted ProdID version SHA-256 (PE Viewer)": {
+    "ar": "Sorted ProdID version SHA-256 (PE Viewer)"
+  },
+  "Sorted ProdID version count SHA-256 (PE Viewer)": {
+    "ar": "Sorted ProdID version count SHA-256 (PE Viewer)"
+  },
+  "Enable Services submenu for processes": {
+    "ar": "تمكين قائمة الخدمات الفرعية للعمليات"
+  },
+  "Group processes by application (show group totals)": {
+    "ar": "تجميع العمليات حسب التطبيق (إظهار إجماليات المجموعات)"
+  },
+  "Highlight alert by thread ID": {
+    "ar": "تمييز التنبيه حسب معرّف مؤشر الترابط"
+  },
+  "Image base: 0x%I64x\r\nImage length: 0x%I64x\r\nLink-time address: 0x%I64x\r\nDevice path length: %I64u bytes": {
+    "ar": "عنوان أساس الصورة: 0x%I64x\r\nطول الصورة: 0x%I64x\r\nالعنوان وقت الربط: 0x%I64x\r\nطول مسار الجهاز: %I64u بايت"
+  },
+  "Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "ar": "ملاحظة: تتطلب أولوية الوقت الحقيقي امتياز SeIncreaseBasePriorityPrivilege للمستخدم أو تشغيل العملية كمسؤول."
+  },
+  "Processes highlighted red are hidden while those highlighted grey have terminated.": {
+    "ar": "العمليات المميزة بالأحمر مخفية، والمميزة بالرمادي منتهية."
+  },
+  "Processing thread ": {
+    "ar": "جارٍ معالجة مؤشر الترابط "
+  },
+  "Removing privileges may reduce the functionality of the process, and is permanent for the lifetime of the process.": {
+    "ar": "قد تؤدي إزالة الامتيازات إلى تقليل وظائف العملية. ولا يمكن استعادة الامتيازات المحذوفة طوال عمر هذه العملية."
+  },
+  "Select the default process page priority.": {
+    "ar": "اختر أولوية صفحات الذاكرة الافتراضية للعمليات."
+  },
+  "Select the default process priority.": {
+    "ar": "اختر الأولوية الافتراضية للعمليات."
+  },
+  "Select the process activity moderation throttling state.": {
+    "ar": "اختر حالة تقييد تنظيم نشاط العملية."
+  },
+  "Show commit charge instead of physical memory in summary view": {
+    "ar": "عرض الذاكرة الملتزم بها بدلاً من الذاكرة الفعلية في الملخص"
+  },
+  "Suspending a process tree will cause the process and its descendants to be suspended.": {
+    "ar": "سيؤدي تعليق شجرة العمليات إلى تعليق العملية وكل العمليات المتفرعة منها."
+  },
+  "Terminating a process tree will cause the process and its descendants to be terminated.": {
+    "ar": "سيؤدي إنهاء شجرة العمليات إلى إنهاء العملية وكل العمليات المتفرعة منها."
+  },
+  "The IO priority will be applied by Windows even when System Informer isn't currently running. Note: High IO priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "ar": "سيطبق Windows أولوية الإدخال/الإخراج هذه حتى عندما لا يكون System Informer قيد التشغيل. ملاحظة: تتطلب أولوية الإدخال/الإخراج العالية امتياز SeIncreaseBasePriorityPrivilege للمستخدم أو تشغيل العملية كمسؤول."
+  },
+  "The process is in a job, but opening one has no user-mode route: it comes from the System Informer driver, which is not available to this instance (access level: %s).": {
+    "ar": "تنتمي العملية إلى كائن مهمة، لكن لا توجد وسيلة لفتحه من وضع المستخدم. يلزم برنامج تشغيل System Informer غير المتاح لهذا المثيل (مستوى الوصول: %s)."
+  },
+  "The process priority will be applied by Windows even when System Informer isn't currently running. Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "ar": "سيطبق Windows أولوية العملية هذه حتى عندما لا يكون System Informer قيد التشغيل. ملاحظة: تتطلب أولوية الوقت الحقيقي امتياز SeIncreaseBasePriorityPrivilege للمستخدم أو تشغيل العملية كمسؤول."
+  },
+  "The process will be restarted with the same command line, working directory and privileges.": {
+    "ar": "ستُعاد العملية باستخدام سطر الأوامر ومجلد العمل والامتيازات نفسها."
+  },
+  "There are no threads to display.": {
+    "ar": "لا توجد مؤشرات ترابط لعرضها."
+  },
+  "Thread Create": {
+    "ar": "إنشاء مؤشر ترابط"
+  },
+  "Thread Execute": {
+    "ar": "تنفيذ مؤشر الترابط"
+  },
+  "Unable to add the process to the job": {
+    "ar": "تعذّرت إضافة العملية إلى كائن المهمة"
+  },
+  "Unable to change the thread critical status.": {
+    "ar": "تعذّر تغيير الحالة الحرجة لمؤشر الترابط."
+  },
+  "Unable to empty the memory list.": {
+    "ar": "تعذّر إفراغ قائمة الذاكرة."
+  },
+  "Unable to open the process": {
+    "ar": "تعذّر فتح العملية"
+  },
+  "Unable to open the process.": {
+    "ar": "تعذّر فتح العملية."
+  },
+  "Unable to query memory information:\n%s": {
+    "ar": "تعذّر الاستعلام: معلومات الذاكرة:\n%s"
+  },
+  "Unable to query process boost.": {
+    "ar": "تعذّر الاستعلام: تعزيز أولوية العملية."
+  },
+  "Unable to query process efficiency mode.": {
+    "ar": "تعذّر الاستعلام: وضع كفاءة العملية."
+  },
+  "Unable to query the process.": {
+    "ar": "تعذّر الاستعلام: العملية."
+  },
+  "Unable to query the thread context.": {
+    "ar": "تعذّر الاستعلام: سياق مؤشر الترابط."
+  },
+  "With full memory info": {
+    "ar": "تضمين معلومات الذاكرة الكاملة"
+  },
+  "critical status on the process": {
+    "ar": "الحالة الحرجة للعملية"
+  },
+  "the selected process(es)": {
+    "ar": "العمليات المحددة"
+  },
+  "A license key and account number are required to download GeoLite database updates and either the key or number are not configured.\n\nGeoLite license keys and accounts are free. If you're unsure how to create keys then please review the documentation here: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nOnce you've created the key you can copy/paste the text into the Options window > NetworkTools settings and System Informer can start downloading GeoLite database updates.\n\nSpecial thanks to MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) for continuing free GeoLite services <3": {
+    "ar": "يلزم مفتاح ترخيص ورقم حساب لتنزيل تحديثات قاعدة بيانات GeoLite، لكن أحدهما غير مهيأ.\n\nمفاتيح ترخيص GeoLite وحساباتها مجانية. لتعلّم إنشاء مفتاح، راجع: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nبعد إنشاء المفتاح، انسخه والصقه في نافذة الخيارات > إعدادات NetworkTools. سيتمكن System Informer بعدها من تنزيل تحديثات قاعدة بيانات GeoLite.\n\nشكر خاص إلى MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) على استمرار خدمات GeoLite المجانية <3"
+  },
+  "Later requests to %s are confirmed by the connected client instead of by System Informer, which cannot check how the client presents them.": {
+    "ar": "سيؤكد العميل المتصل الطلبات اللاحقة إلى %s بدلاً من System Informer. لا يستطيع System Informer التحقق من طريقة عرض العميل لها."
+  },
+  "Unable to query handle information:\n%s": {
+    "ar": "تعذّر الاستعلام: معلومات المقبض:\n%s"
+  },
+  "The selected installation directory already contains files and data. If you continue this directory and files will be deleted.\r\n\r\nDo you want to change the directory?": {
+    "ar": "يحتوي مجلد التثبيت المحدد على ملفات وبيانات. ستؤدي المتابعة إلى حذف هذا المجلد والملفات.\r\n\r\nهل تريد تغيير المجلد؟"
+  },
+  "This will install System Informer on your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "ar": "سيُثبّت System Informer على الكمبيوتر. يساعد System Informer على مراقبة موارد النظام وتصحيح أخطاء البرامج واكتشاف البرمجيات الضارة."
+  },
+  "This will uninstall System Informer from your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "ar": "ستتم إزالة تثبيت System Informer من الكمبيوتر. يساعد System Informer على مراقبة موارد النظام وتصحيح أخطاء البرامج واكتشاف البرمجيات الضارة."
+  },
+  "Unable to retrieve unload event trace information.": {
+    "ar": "تعذّر استرداد معلومات تتبع أحداث إلغاء تحميل الوحدات."
+  },
+  "change the execution required state": {
+    "ar": "تغيير حالة التنفيذ المطلوب"
+  },
+  "•  Files unknown to Hybrid-Analysis are uploaded for full analysis": {
+    "ar": "•  تُرفع الملفات غير المعروفة لدى Hybrid-Analysis لإجراء تحليل كامل"
+  },
+  "an MCP client that did not identify itself": {
+    "ar": "عميل MCP لم يقدم معلومات هويته"
+  },
+  "an unidentified client": {
+    "ar": "عميل غير محدد الهوية"
+  },
+  "Activity moderation": {
+    "ar": "تنظيم النشاط"
+  },
+  "Enable cycle-based CPU usage": {
+    "ar": "تمكين حساب استخدام CPU بناءً على الدورات"
+  },
+  "Enable fixed graph scaling (experimental)": {
+    "ar": "تمكين مقياس الرسوم الثابت (تجريبي)"
+  },
+  "Enable persistent layout": {
+    "ar": "تمكين حفظ التخطيط"
+  },
+  "Enable start as admin (experimental)": {
+    "ar": "تمكين البدء كمسؤول (تجريبي)"
+  },
+  "File reads": {
+    "ar": "عمليات قراءة الملفات"
+  },
+  "File trim count": {
+    "ar": "عدد TRIM للملف"
+  },
+  "File writes": {
+    "ar": "عمليات كتابة الملفات"
+  },
+  "I/O writes": {
+    "ar": "عمليات كتابة الإدخال/الإخراج"
+  },
+  "Signature check failed. Click Retry to download the channel again.": {
+    "ar": "فشل التحقق من التوقيع. انقر على «إعادة المحاولة» لتنزيل القناة مجددًا."
+  },
+  "Time &critical": {
+    "ar": "حرج زمنيًا(&c)"
+  },
+  "Time critical": {
+    "ar": "حرج زمنيًا"
+  },
+  "The page priority will be applied by Windows even when System Informer isn't currently running.": {
+    "ar": "سيطبق Windows أولوية الصفحات هذه حتى عندما لا يكون System Informer قيد التشغيل."
+  },
+  "Disposition: ": {
+    "ar": "نتيجة الفتح: "
+  },
+  "Disposition: Created": {
+    "ar": "نتيجة الفتح: تم الإنشاء"
+  },
+  "Disposition: Opened": {
+    "ar": "نتيجة الفتح: تم الفتح"
+  },
+  "Extended character set": {
+    "ar": "مجموعة أحرف موسعة"
+  },
+  "Failed logon attempts since": {
+    "ar": "محاولات تسجيل الدخول الفاشلة منذ"
+  },
+  "Flush heaps": {
+    "ar": "إفراغ كومات الذاكرة"
+  },
+  "OpFlags: 0x": {
+    "ar": "OpFlags: 0x"
+  },
+  "Unable to preview CLR table rows because CLR metadata is unavailable.": {
+    "ar": "تعذّرت معاينة صفوف جدول CLR لعدم توفر بيانات CLR الوصفية."
+  },
+  "- Process Hacker was renamed System Informer.\n- Process Hacker does not support Windows 10 or 11.\n- Process Hacker will not be updated.\n- Process Hacker will not be uninstalled.\n\nThis update will now install System Informer.\n\nPlease remember to uninstall Process Hacker. Thanks <3": {
+    "ar": "- أُعيدت تسمية Process Hacker إلى System Informer.\n- لا يدعم Process Hacker نظامي Windows 10 و11.\n- لن يُحدّث Process Hacker.\n- لن تتم إزالة تثبيت Process Hacker تلقائيًا.\n\nسيثبّت هذا التحديث System Informer الآن.\n\nيرجى عدم نسيان إزالة تثبيت Process Hacker. شكرًا <3"
+  },
+  "Note: FPS monitoring requires either administrative privileges or the current user a member of the \"Performance Log Users\" group.": {
+    "ar": "ملاحظة: تتطلب مراقبة FPS امتيازات المسؤول أو عضوية المستخدم الحالي في مجموعة \"Performance Log Users\"."
+  },
+  "Setting handle attributes requires a connection to the kernel driver.": {
+    "ar": "يتطلب تعيين سمات المقابض اتصالًا ببرنامج تشغيل النواة."
+  },
+  "&Disable all": {
+    "ar": "تعطيل الكل(&D)"
+  },
+  "&Edit columns…": {
+    "ar": "تحرير الأعمدة…(&E)"
+  },
+  "Disable all": {
+    "ar": "تعطيل الكل"
+  },
+  "Loa&d column set": {
+    "ar": "تحميل مجموعة أعمدة(&d)"
+  },
+  "Allow sandboxed clients (AppContainer or low integrity)": {
+    "ar": "السماح بعملاء البيئة المعزولة (AppContainer أو تكامل منخفض)"
+  },
+  "Adapter": {
+    "ar": "المحوّل"
+  },
+  "Adapter ": {
+    "ar": "المحوّل "
+  },
+  "Hide code": {
+    "ar": "إخفاء الكود"
+  },
+  "&Inherit": {
+    "ar": "توريث(&I)"
+  },
+  "&Inspect": {
+    "ar": "فحص(&I)"
+  },
+  "&Inspect\bEnter": {
+    "ar": "فحص(&I)\bEnter"
+  },
+  "&Sleep": {
+    "ar": "سكون(&S)"
+  },
+  "Connected": {
+    "ar": "متصل"
+  },
+  "Inherit": {
+    "ar": "توريث"
+  },
+  "Inspect": {
+    "ar": "فحص"
+  },
+  "\nLauncher: %s (self-reported)": {
+    "ar": "\nالمشغّل: %s (وفق إفادته)"
+  },
+  "\nObject: ": {
+    "ar": "\nالكائن: "
+  },
+  " (Antimalware)": {
+    "ar": " (مكافحة البرمجيات الضارة)"
+  },
+  " bits)": {
+    "ar": " بت)"
+  },
+  " load": {
+    "ar": " الحمل"
+  },
+  "&Hide waiting connections": {
+    "ar": "إخفاء الاتصالات المنتظرة(&H)"
+  },
+  "&Open link\bEnter": {
+    "ar": "فتح الرابط(&O)\bEnter"
+  },
+  "&System variables": {
+    "ar": "متغيرات النظام(&S)"
+  },
+  "(Not responding) ": {
+    "ar": "(لا يستجيب) "
+  },
+  "(Terminated) ": {
+    "ar": "(منتهية) "
+  },
+  "(unnamed)": {
+    "ar": "(بلا اسم)"
+  },
+  ", Core ": {
+    "ar": ", النواة "
+  },
+  "%s\r\n\r\nThis folder is a link to %s, which is a protected folder.": {
+    "ar": "%s\r\n\r\nهذا المجلد رابط إلى المجلد المحمي %s."
+  },
+  "Are you sure you want to uninstall System Informer?": {
+    "ar": "هل تريد إزالة تثبيت System Informer؟"
+  },
+  "Attributes": {
+    "ar": "السمات"
+  },
+  "Authorization": {
+    "ar": "التخويل"
+  },
+  "Binary path": {
+    "ar": "مسار الملف التنفيذي"
+  },
+  "Binary path:": {
+    "ar": "مسار الملف التنفيذي:"
+  },
+  "Binding": {
+    "ar": "الربط"
+  },
+  "Bits": {
+    "ar": "بت"
+  },
+  "AppDomain: ": {
+    "ar": "AppDomain: "
+  },
+  "Anon replies: 0": {
+    "ar": "ردود مجهولة المصدر: 0"
+  },
+  "Attached start key": {
+    "ar": "مفتاح بدء العملية المرفقة"
+  },
+  "&Create service...": {
+    "ar": "إنشاء خدمة...(&C)"
+  },
+  "C&ontinue": {
+    "ar": "متابعة(&o)"
+  },
+  "CPU (relative)": {
+    "ar": "CPU (نسبي)"
+  },
+  "Cleared": {
+    "ar": "تم المسح"
+  },
+  "CodePage data": {
+    "ar": "بيانات صفحة الرموز"
+  },
+  "Configuration": {
+    "ar": "التكوين"
+  },
+  "Configure": {
+    "ar": "تكوين"
+  },
+  "Contains...": {
+    "ar": "يحتوي على..."
+  },
+  "Continue": {
+    "ar": "متابعة"
+  },
+  "Create Service": {
+    "ar": "إنشاء خدمة"
+  },
+  "Create dump fi&le": {
+    "ar": "إنشاء ملف تفريغ(&l)"
+  },
+  "Create live kernel dump fi&le": {
+    "ar": "إنشاء تفريغ حي للنواة(&l)"
+  },
+  "Crypto": {
+    "ar": "التشفير"
+  },
+  "Current Window Desktop": {
+    "ar": "سطح مكتب النافذة الحالية"
+  },
+  "Capture user pages": {
+    "ar": "التقاط صفحات المستخدم"
+  },
+  "Change directory": {
+    "ar": "تغيير المجلد"
+  },
+  "Check images for coherency": {
+    "ar": "التحقق من اتساق صور الملفات التنفيذية"
+  },
+  "Check images for digital signatures": {
+    "ar": "التحقق من التوقيعات الرقمية لصور الملفات التنفيذية"
+  },
+  "Check services for digital signatures": {
+    "ar": "التحقق من التوقيعات الرقمية للخدمات"
+  },
+  "Checking for an updated release...": {
+    "ar": "جارٍ البحث عن إصدار أحدث..."
+  },
+  "Checking for pending platform update...": {
+    "ar": "جارٍ البحث عن تحديث منصة معلق..."
+  },
+  "Create this task with Administrative privileges.": {
+    "ar": "إنشاء هذه المهمة بامتيازات المسؤول."
+  },
+  "Create this task with TrustedInstaller privileges.": {
+    "ar": "إنشاء هذه المهمة بامتيازات TrustedInstaller."
+  },
+  "Cut": {
+    "ar": "قص"
+  },
+  "Destroy": {
+    "ar": "إتلاف"
+  },
+  "Display name": {
+    "ar": "اسم العرض"
+  },
+  "Display name:": {
+    "ar": "اسم العرض:"
+  },
+  "Duration": {
+    "ar": "المدة"
+  },
+  "Edit Data": {
+    "ar": "تحرير البيانات"
+  },
+  "Edit Environment Variable": {
+    "ar": "تحرير متغير البيئة"
+  },
+  "Edit Text": {
+    "ar": "تحرير النص"
+  },
+  "Customize Toolbar": {
+    "ar": "تخصيص شريط الأدوات"
+  },
+  "Disk monitoring requires System Informer to be restarted with administrative privileges.": {
+    "ar": "تتطلب مراقبة الأقراص إعادة تشغيل System Informer بامتيازات المسؤول."
+  },
+  "Emptying system file cache ...": {
+    "ar": "جارٍ إفراغ ذاكرة التخزين المؤقت لملفات النظام..."
+  },
+  "Enable Disk and Network graphs": {
+    "ar": "تمكين رسوم القرص والشبكة"
+  },
+  "Enable Disk and Network monitoring": {
+    "ar": "تمكين مراقبة القرص والشبكة"
+  },
+  "Enable actions for stops with errors": {
+    "ar": "تمكين الإجراءات عند التوقف بسبب أخطاء"
+  },
+  "Enable auto focus to search box": {
+    "ar": "تمكين التركيز التلقائي على مربع البحث"
+  },
+  "Enable icons": {
+    "ar": "تمكين الأيقونات"
+  },
+  "Enable kernel-mode driver": {
+    "ar": "تمكين برنامج تشغيل وضع النواة"
+  },
+  "Enable large toolbar icons": {
+    "ar": "تمكين الأيقونات الكبيرة لشريط الأدوات"
+  },
+  "Enable plugins": {
+    "ar": "تمكين الإضافات"
+  },
+  "Enable scanning": {
+    "ar": "تمكين الفحص"
+  },
+  "Enable single click icons": {
+    "ar": "تمكين استخدام الأيقونات بنقرة واحدة"
+  },
+  "Enable smooth graphs": {
+    "ar": "تمكين تنعيم الرسوم البيانية"
+  },
+  "Enable status bar": {
+    "ar": "تمكين شريط الحالة"
+  },
+  "Enable theme support": {
+    "ar": "تمكين دعم السمات"
+  },
+  "Enable theme support (experimental)": {
+    "ar": "تمكين دعم السمات (تجريبي)"
+  },
+  "Enable toolbar": {
+    "ar": "تمكين شريط الأدوات"
+  },
+  "Enable warnings": {
+    "ar": "تمكين التحذيرات"
+  },
+  "Examples:\nUSB*\n*Keyboard*": {
+    "ar": "أمثلة:\nUSB*\n*Keyboard*"
+  },
+  "I/O other": {
+    "ar": "إدخال/إخراج آخر"
+  },
+  "I/O other delta": {
+    "ar": "إدخال/إخراج آخر Δ"
+  },
+  "File propert&ies": {
+    "ar": "خصائص الملف(&i)"
+  },
+  "Filter origin": {
+    "ar": "مصدر عامل التصفية"
+  },
+  "Function": {
+    "ar": "الدالة"
+  },
+  "Graph layout": {
+    "ar": "تخطيط الرسوم البيانية"
+  },
+  "Graphs": {
+    "ar": "الرسوم البيانية"
+  },
+  "Hash": {
+    "ar": "التجزئة"
+  },
+  "Firewall monitoring requires System Informer to be restarted with administrative privileges.": {
+    "ar": "تتطلب مراقبة جدار الحماية إعادة تشغيل System Informer بامتيازات المسؤول."
+  },
+  "Freezing does not persist after exiting System Informer.": {
+    "ar": "ينتهي التجميد عند الخروج من System Informer."
+  },
+  "Interrupts": {
+    "ar": "المقاطعات"
+  },
+  "Kernel CPU time": {
+    "ar": "وقت CPU للنواة"
+  },
+  "Kernel WS": {
+    "ar": "WS النواة"
+  },
+  "Kernel stack usage": {
+    "ar": "استخدام مكدس النواة"
+  },
+  "Kickoff time": {
+    "ar": "وقت تسجيل الخروج الإجباري"
+  },
+  "Last successful logon": {
+    "ar": "آخر تسجيل دخول ناجح"
+  },
+  "Last system call": {
+    "ar": "آخر استدعاء للنظام"
+  },
+  "Latency": {
+    "ar": "زمن الاستجابة"
+  },
+  "Launcher": {
+    "ar": "المشغّل"
+  },
+  "Left Edge": {
+    "ar": "الحافة اليسرى"
+  },
+  "Light": {
+    "ar": "فاتح"
+  },
+  "Linked Token": {
+    "ar": "رمز الوصول المرتبط"
+  },
+  "Linked token": {
+    "ar": "رمز الوصول المرتبط"
+  },
+  "Lock count": {
+    "ar": "عدد الأقفال"
+  },
+  "Logon ID": {
+    "ar": "معرّف تسجيل الدخول"
+  },
+  "Logon domain": {
+    "ar": "مجال تسجيل الدخول"
+  },
+  "Logon server": {
+    "ar": "خادم تسجيل الدخول"
+  },
+  "Logon time": {
+    "ar": "وقت تسجيل الدخول"
+  },
+  "M&aximize": {
+    "ar": "تكبير(&a)"
+  },
+  "M&inimize": {
+    "ar": "تصغير(&i)"
+  },
+  "Maximize": {
+    "ar": "تكبير"
+  },
+  "Minimize": {
+    "ar": "تصغير"
+  },
+  "Mft reads": {
+    "ar": "قراءات MFT"
+  },
+  "Mft writes": {
+    "ar": "كتابات MFT"
+  },
+  "Mitigation Policies": {
+    "ar": "سياسات تخفيف المخاطر"
+  },
+  "Mitigation policies": {
+    "ar": "سياسات تخفيف المخاطر"
+  },
+  "Mitigation policies:": {
+    "ar": "سياسات تخفيف المخاطر:"
+  },
+  "Move Down": {
+    "ar": "تحريك لأسفل"
+  },
+  "Move Up": {
+    "ar": "تحريك لأعلى"
+  },
+  "Move down": {
+    "ar": "تحريك لأسفل"
+  },
+  "Move up": {
+    "ar": "تحريك لأعلى"
+  },
+  "NTFS Object Identifiers": {
+    "ar": "معرّفات كائنات NTFS"
+  },
+  "NTFS Security Descriptors": {
+    "ar": "واصفات أمان NTFS"
+  },
+  "NTFS SecurityID": {
+    "ar": "معرّف أمان NTFS"
+  },
+  "New Environment Variable": {
+    "ar": "متغير بيئة جديد"
+  },
+  "New variable...": {
+    "ar": "متغير جديد..."
+  },
+  "Object": {
+    "ar": "الكائن"
+  },
+  "Object address": {
+    "ar": "عنوان الكائن"
+  },
+  "Object identifier": {
+    "ar": "معرّف الكائن"
+  },
+  "Open File...": {
+    "ar": "فتح ملف..."
+  },
+  "Open recent": {
+    "ar": "فتح العناصر الأخيرة"
+  },
+  "Open recent file": {
+    "ar": "فتح ملف حديث"
+  },
+  "Open a portable executable, library, driver, or debug symbol file.": {
+    "ar": "فتح ملف تنفيذي بتنسيق PE أو مكتبة أو برنامج تشغيل أو ملف رموز تصحيح الأخطاء."
+  },
+  "PE Viewer has crashed :(\r\n\r\n%s": {
+    "ar": "تعطّل عارض PE :(\r\n\r\n%s"
+  },
+  "Peak job usage": {
+    "ar": "ذروة استخدام المهمة"
+  },
+  "Peak process usage": {
+    "ar": "ذروة استخدام العملية"
+  },
+  "Peak usage": {
+    "ar": "ذروة الاستخدام"
+  },
+  "Parked\n": {
+    "ar": "متوقف مؤقتًا\n"
+  },
+  "Password can set": {
+    "ar": "وقت السماح بتغيير كلمة المرور"
+  },
+  "Password must set": {
+    "ar": "موعد وجوب تغيير كلمة المرور"
+  },
+  "Pings sent: 0": {
+    "ar": "رسائل Ping المرسلة: 0"
+  },
+  "RECT { left: %.0f, top: %.0f, right: %.0f, bottom: %.0f }": {
+    "ar": "RECT { left: %.0f, top: %.0f, right: %.0f, bottom: %.0f }"
+  },
+  "Read data available": {
+    "ar": "البيانات المتاحة للقراءة"
+  },
+  "Read mode": {
+    "ar": "وضع القراءة"
+  },
+  "Reference count": {
+    "ar": "عدد المراجع"
+  },
+  "Remote address": {
+    "ar": "العنوان البعيد"
+  },
+  "Remote address scope": {
+    "ar": "نطاق العنوان البعيد"
+  },
+  "Removed objects": {
+    "ar": "الكائنات المحذوفة"
+  },
+  "Removed objects:": {
+    "ar": "الكائنات المحذوفة:"
+  },
+  "Required privileges:": {
+    "ar": "الامتيازات المطلوبة:"
+  },
+  "Revert": {
+    "ar": "تراجع"
+  },
+  "Revoked certificate": {
+    "ar": "شهادة ملغاة"
+  },
+  "Right Edge": {
+    "ar": "الحافة اليمنى"
+  },
+  "Run &as this user...": {
+    "ar": "تشغيل باسم هذا المستخدم...(&a)"
+  },
+  "Run Container": {
+    "ar": "تشغيل حاوية"
+  },
+  "Scan exclusions": {
+    "ar": "استثناءات الفحص"
+  },
+  "Scene Assembly": {
+    "ar": "تجميع المشهد"
+  },
+  "Scroll Left": {
+    "ar": "تمرير لليسار"
+  },
+  "Search stack frames": {
+    "ar": "البحث في إطارات المكدس"
+  },
+  "Service SIDs": {
+    "ar": "معرّفات SID للخدمات"
+  },
+  "Show tooltips instantly": {
+    "ar": "إظهار التلميحات فورًا"
+  },
+  "Signature owner": {
+    "ar": "مالك التوقيع"
+  },
+  "Select the default process IO priority.": {
+    "ar": "اختر أولوية الإدخال/الإخراج الافتراضية للعمليات."
+  },
+  "Select the graphics scheduling priority.": {
+    "ar": "اختر أولوية جدولة الرسومات."
+  },
+  "Show update notifications instead of update prompts": {
+    "ar": "عرض إشعارات التحديث بدلاً من مربعات طلب التأكيد."
+  },
+  "Show update prompt before main window": {
+    "ar": "إظهار طلب التحديث قبل النافذة الرئيسية"
+  },
+  "Search Devices": {
+    "ar": "البحث عن الأجهزة"
+  },
+  "Search Disk": {
+    "ar": "البحث عن الأقراص"
+  },
+  "Search Network (Ctrl+K)": {
+    "ar": "البحث عن اتصالات الشبكة (Ctrl+K)"
+  },
+  "Search Services (Ctrl+K)": {
+    "ar": "البحث عن الخدمات (Ctrl+K)"
+  },
+  "Start hidden": {
+    "ar": "البدء مخفيًا"
+  },
+  "Store": {
+    "ar": "مخزن"
+  },
+  "Table": {
+    "ar": "جدول"
+  },
+  "The window property will be permanently deleted.": {
+    "ar": "ستُحذف خاصية النافذة نهائيًا."
+  },
+  "This connection will be able to %s without being asked again.": {
+    "ar": "سيتمكن هذا الاتصال من تنفيذ العملية التالية دون طلب التأكيد مجددًا: %s."
+  },
+  "This connection will be able to %s, against any target, without being asked again.": {
+    "ar": "سيتمكن هذا الاتصال من تنفيذ العملية التالية على أي هدف دون طلب التأكيد مجددًا: %s."
+  },
+  "Total physical": {
+    "ar": "إجمالي الذاكرة الفعلية"
+  },
+  "Total processes": {
+    "ar": "إجمالي العمليات"
+  },
+  "Tree": {
+    "ar": "شجرة"
+  },
+  "Unable to access the dump file": {
+    "ar": "تعذّر الوصول إلى ملف التفريغ"
+  },
+  "Unable to cancel synchronous I/O": {
+    "ar": "تعذّر إلغاء الإدخال/الإخراج المتزامن"
+  },
+  "Unable to close the TCP connection": {
+    "ar": "تعذّر إغلاق اتصال TCP"
+  },
+  "Unable to configure IFEO priority for this image.": {
+    "ar": "تعذّر تكوين أولوية IFEO لهذه الصورة."
+  },
+  "Unable to create the CLR table preview window.": {
+    "ar": "تعذّر إنشاء نافذة معاينة جدول CLR."
+  },
+  "Unable to create the window property.": {
+    "ar": "تعذّر إنشاء خاصية النافذة."
+  },
+  "Unable to determine whether the thread is waiting.": {
+    "ar": "تعذّر تحديد ما إذا كان مؤشر الترابط ينتظر."
+  },
+  "Unable to display Find dialog.": {
+    "ar": "تعذّر عرض مربع حوار البحث."
+  },
+  "Unable to display the whois window.": {
+    "ar": "تعذّر عرض نافذة Whois."
+  },
+  "Unable to empty the region working set.": {
+    "ar": "تعذّر إفراغ مجموعة العمل للمنطقة."
+  },
+  "Unable to enable WS watch.": {
+    "ar": "تعذّر تمكين مراقبة مجموعة العمل."
+  },
+  "Unable to enable environment privilege.": {
+    "ar": "تعذّر تمكين امتياز البيئة."
+  },
+  "Unable to execute the setup.": {
+    "ar": "تعذّر تشغيل برنامج التثبيت."
+  },
+  "Unable to locate the application directory.": {
+    "ar": "تعذّر العثور على مجلد التطبيق."
+  },
+  "Unable to locate the target.": {
+    "ar": "تعذّر العثور على الهدف."
+  },
+  "Unable to lock the computer.": {
+    "ar": "تعذّر قفل الكمبيوتر."
+  },
+  "Unable to map a view of the section.": {
+    "ar": "تعذّر تعيين عرض القسم."
+  },
+  "Unable to monitor the named pipe directory": {
+    "ar": "تعذّرت مراقبة مجلد الأنابيب المسماة"
+  },
+  "Unable to open LSA policy": {
+    "ar": "تعذّر فتح سياسة LSA"
+  },
+  "Unable to query IO priority.": {
+    "ar": "تعذّر الاستعلام: أولوية الإدخال/الإخراج."
+  },
+  "Unable to query directory object.": {
+    "ar": "تعذّر الاستعلام: كائن المجلد."
+  },
+  "Unable to query graphics scheduling priority": {
+    "ar": "تعذّر الاستعلام: أولوية جدولة الرسومات"
+  },
+  "Unable to query heap information.": {
+    "ar": "تعذّر الاستعلام: معلومات كومة الذاكرة."
+  },
+  "Unable to query lock information.": {
+    "ar": "تعذّر الاستعلام: معلومات الأقفال."
+  },
+  "Unable to query module information:\n%s": {
+    "ar": "تعذّر الاستعلام: معلومات الوحدة:\n%s"
+  },
+  "Unable to query module references.": {
+    "ar": "تعذّر الاستعلام: مراجع الوحدة."
+  },
+  "Unable to query page priority.": {
+    "ar": "تعذّر الاستعلام: أولوية الصفحات."
+  },
+  "Unable to query priority.": {
+    "ar": "تعذّر الاستعلام: الأولوية."
+  },
+  "Unable to query the EFI variable.": {
+    "ar": "تعذّر الاستعلام: متغير EFI."
+  },
+  "Unable to query the TPM": {
+    "ar": "تعذّر الاستعلام: TPM"
+  },
+  "Unable to query the section.": {
+    "ar": "تعذّر الاستعلام: القسم."
+  },
+  "Unable to query the service.": {
+    "ar": "تعذّر الاستعلام: الخدمة."
+  },
+  "Unable to open the event pair": {
+    "ar": "تعذّر فتح زوج الأحداث"
+  },
+  "Unable to preview CLR table rows": {
+    "ar": "تعذّرت معاينة صفوف جدول CLR"
+  },
+  "Unable to read the log file": {
+    "ar": "تعذّرت قراءة ملف السجل"
+  },
+  "Unable to read the measured boot log": {
+    "ar": "تعذّرت قراءة سجل التمهيد المقاس"
+  },
+  "Unable to remove attribute.": {
+    "ar": "تعذّرت إزالة السمة."
+  },
+  "Unable to remove the window property.": {
+    "ar": "تعذّرت إزالة خاصية النافذة."
+  },
+  "Unable to set the environment variable.": {
+    "ar": "تعذّر تعيين متغير البيئة."
+  },
+  "Unable to set the integrity label": {
+    "ar": "تعذّر تعيين تسمية التكامل"
+  },
+  "Unable to set the integrity level": {
+    "ar": "تعذّر تعيين مستوى التكامل"
+  },
+  "Unable to sleep the computer.": {
+    "ar": "تعذّر إدخال الكمبيوتر في وضع السكون."
+  },
+  "Unable to update graphics scheduling priority": {
+    "ar": "تعذّر تحديث أولوية جدولة الرسومات"
+  },
+  "Unable to update the window property.": {
+    "ar": "تعذّر تحديث خاصية النافذة."
+  },
+  "Unable to write to the TPM": {
+    "ar": "تعذّرت الكتابة إلى TPM"
+  },
+  "Unavailable": {
+    "ar": "غير متاح"
+  },
+  "Unaware": {
+    "ar": "غير مدرك لـ DPI"
+  },
+  "Undefined": {
+    "ar": "غير معرّف"
+  },
+  "Unset - optional": {
+    "ar": "غير معيّن — اختياري"
+  },
+  "Updater Options": {
+    "ar": "خيارات التحديث"
+  },
+  "User principal name": {
+    "ar": "الاسم الأساسي للمستخدم"
+  },
+  "Variable": {
+    "ar": "متغير"
+  },
+  "Volatile Metadata": {
+    "ar": "بيانات وصفية متطايرة"
+  },
+  "Wait time": {
+    "ar": "وقت الانتظار"
+  },
+  "Waiting": {
+    "ar": "قيد الانتظار"
+  },
+  "Unaware (GDI scaled)": {
+    "ar": "غير مدرك لـ DPI (تحجيم GDI)"
+  },
+  "Unnamed file: ": {
+    "ar": "ملف بلا اسم: "
+  },
+  "Uploaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s": {
+    "ar": "تم الرفع: ~ من ~ (0%)\r\nالسرعة: ~ KB/s"
+  },
+  "Uploading %s...": {
+    "ar": "جارٍ رفع %s..."
+  },
+  "Values (one per line):": {
+    "ar": "القيم (واحدة لكل سطر):"
+  },
+  "Width: %u, Height: %u, Depth: %u, Size: %s": {
+    "ar": "العرض: %u، الارتفاع: %u، العمق: %u، الحجم: %s"
+  },
+  "With Intel processor trace data": {
+    "ar": "تضمين بيانات تتبع معالج Intel"
+  },
+  "With code segments": {
+    "ar": "تضمين مقاطع الكود"
+  },
+  "With data segments": {
+    "ar": "تضمين مقاطع البيانات"
+  },
+  "With filter triage data": {
+    "ar": "تضمين بيانات الفرز التشخيصي المصفاة"
+  },
+  "With module headers": {
+    "ar": "تضمين رؤوس الوحدات"
+  },
+  "With token information": {
+    "ar": "تضمين معلومات رمز الوصول"
+  },
+  "the authorization for %u tools": {
+    "ar": "التخويل لـ %u أداة"
+  },
+  "the integrity label": {
+    "ar": "تسمية التكامل"
+  },
+  "the integrity level": {
+    "ar": "مستوى التكامل"
+  },
+  "the selected environment variable": {
+    "ar": "متغير البيئة المحدد"
+  },
+  "the selected privilege(s)": {
+    "ar": "الامتيازات المحددة"
+  },
+  "&About": {
+    "ar": "حول البرنامج(&A)"
+  },
+  "&Always on top": {
+    "ar": "دائمًا في المقدمة(&A)"
+  },
+  "&Create live dump...": {
+    "ar": "إنشاء تفريغ حي...(&C)"
+  },
+  "About": {
+    "ar": "حول البرنامج"
+  },
+  "Always on top": {
+    "ar": "دائمًا في المقدمة"
+  },
+  "Application font:": {
+    "ar": "خط التطبيق:"
+  },
+  "Auto-scroll": {
+    "ar": "التمرير التلقائي"
+  },
+  "Automatic submission": {
+    "ar": "الإرسال التلقائي"
+  },
+  "Child": {
+    "ar": "فرعي"
+  },
+  "Copy Object &Address\bCtrl+Shift+C": {
+    "ar": "نسخ عنوان الكائن(&A)\bCtrl+Shift+C"
+  },
+  "Creating": {
+    "ar": "جارٍ الإنشاء"
+  },
+  "End": {
+    "ar": "النهاية"
+  },
+  "Error Reports": {
+    "ar": "تقارير الأخطاء"
+  },
+  "Error control": {
+    "ar": "التحكم بالأخطاء"
+  },
+  "Error control:": {
+    "ar": "التحكم بالأخطاء:"
+  },
+  "Executive": {
+    "ar": "Executive"
+  },
+  "File modified time": {
+    "ar": "وقت تعديل الملف"
+  },
+  "File reputation analysis": {
+    "ar": "تحليل سمعة الملف"
+  },
+  "File share access": {
+    "ar": "وصول مشاركة الملفات"
+  },
+  "Filter module paths": {
+    "ar": "تصفية مسارات الوحدات"
+  },
+  "Frame address": {
+    "ar": "عنوان الإطار"
+  },
+  "Go to service": {
+    "ar": "الانتقال إلى الخدمة"
+  },
+  "Go to service...": {
+    "ar": "الانتقال إلى الخدمة..."
+  },
+  "Image coherency": {
+    "ar": "اتساق الصورة التنفيذية"
+  },
+  "Inbox": {
+    "ar": "مضمّن"
+  },
+  "Keep enabled": {
+    "ar": "إبقاؤه ممكّنًا"
+  },
+  "Line of business": {
+    "ar": "تطبيق أعمال"
+  },
+  "Minimum length...": {
+    "ar": "أدنى طول..."
+  },
+  "Minimum length:": {
+    "ar": "أدنى طول:"
+  },
+  "Modified no-write": {
+    "ar": "معدّل دون كتابة"
+  },
+  "PCIE Bandwidth": {
+    "ar": "عرض نطاق PCIe"
+  },
+  "Plugin Properties": {
+    "ar": "خصائص الإضافة"
+  },
+  "Policy app ID": {
+    "ar": "معرّف تطبيق السياسة"
+  },
+  "Pull": {
+    "ar": "سحب"
+  },
+  "Pure host": {
+    "ar": "مضيف خالص"
+  },
+  "Query: ": {
+    "ar": "استعلام: "
+  },
+  "Resource": {
+    "ar": "مورد"
+  },
+  "Resource Viewer": {
+    "ar": "عارض الموارد"
+  },
+  "Save certificate...": {
+    "ar": "حفظ الشهادة..."
+  },
+  "Show allocations": {
+    "ar": "إظهار التخصيصات"
+  },
+  "Start key": {
+    "ar": "مفتاح البدء"
+  },
+  "Start time": {
+    "ar": "وقت البدء"
+  },
+  "System host": {
+    "ar": "مضيف النظام"
+  },
+  "Theme mode:": {
+    "ar": "وضع المظهر:"
+  },
+  "Themes": {
+    "ar": "المظاهر"
+  },
+  "UEFI Variable": {
+    "ar": "متغير UEFI"
+  },
+  "Video Decode": {
+    "ar": "فك ترميز الفيديو"
+  },
+  "Video Encode": {
+    "ar": "ترميز الفيديو"
+  },
+  "Zero pad addresses": {
+    "ar": "إكمال العناوين بالأصفار"
+  },
+  "Zeroed": {
+    "ar": "مصفّر"
+  },
+  "end": {
+    "ar": "إنهاء"
+  },
+  "logon session": {
+    "ar": "جلسة تسجيل الدخول"
+  },
+  "(keyword any) 0x%I64x": {
+    "ar": "(أي كلمة أساسية) 0x%I64x"
+  },
+  "IAT index %05x%ls": {
+    "ar": "فهرس IAT %05x%ls"
+  },
+  "LDR flags": {
+    "ar": "أعلام LDR"
+  },
+  "PnP": {
+    "ar": "PnP"
+  },
+  "Update MaxMind License Key": {
+    "ar": "تحديث مفتاح ترخيص MaxMind"
+  },
+  "Vendor ID": {
+    "ar": "معرّف المورّد"
+  },
+  "XFG Hash": {
+    "ar": "تجزئة XFG"
+  },
+  "Windows list": {
+    "ar": "قائمة النوافذ"
+  },
+  "Click Check to continue.": {
+    "ar": "انقر على «تحقق» للمتابعة."
+  },
+  "Click Repair to continue, or click Back if you want to review or change any settings.": {
+    "ar": "انقر على «إصلاح» للمتابعة. لمراجعة الإعدادات أو تغييرها، انقر على «السابق»."
+  },
+  "Click Uninstall to continue with the uninstallation, or click Back if you want to review or change any settings.": {
+    "ar": "انقر على «إلغاء التثبيت» للمتابعة. لمراجعة الإعدادات أو تغييرها، انقر على «السابق»."
+  },
+  "Click Update to continue with the installation, or click Back if you want to review or change any settings.": {
+    "ar": "انقر على «تحديث» للمتابعة. لمراجعة الإعدادات أو تغييرها، انقر على «السابق»."
+  },
+  "Click Next to continue, or Cancel to exit uninstallation.": {
+    "ar": "انقر على «التالي» للمتابعة. انقر على «إلغاء» للخروج من برنامج التثبيت."
+  },
+  "Click Retry to download the channel again.": {
+    "ar": "انقر على «إعادة المحاولة» لتنزيل القناة مجددًا."
+  },
+  "Click Retry to download the update again.": {
+    "ar": "انقر على «إعادة المحاولة» لتنزيل التحديث مجددًا."
+  },
+  "The channel has been successfully downloaded and verified.\r\n\r\nClick Install to continue.": {
+    "ar": "تم تنزيل القناة والتحقق منه بنجاح.\r\n\r\nانقر على «تثبيت» للمتابعة."
+  },
+  "The update has been successfully downloaded and verified.\r\n\r\nClick Install to continue.": {
+    "ar": "تم تنزيل التحديث والتحقق منه بنجاح.\r\n\r\nانقر على «تثبيت» للمتابعة."
+  },
+  "Installation Folder:\r\n\r\nSelect \"Browse\" to continue.": {
+    "ar": "مجلد التثبيت:\r\n\r\nاختر «استعراض» للمتابعة."
+  },
+  "To continue, click Next. If you would like to select a different folder, click Browse.": {
+    "ar": "انقر على «التالي» للمتابعة. لاختيار مجلد آخر، انقر على «استعراض»."
+  },
+  "Unable to delete the environment variable.": {
+    "ar": "تعذّر حذف متغير البيئة."
+  },
+  "Unable to disable UIAccess flag.": {
+    "ar": "تعذّر تعطيل علم UIAccess."
+  },
+  "System Information": {
+    "ar": "معلومات النظام"
+  },
+  "%s\n\nThis sends the request off this machine to a service on the internet.": {
+    "ar": "%s\n\nسيُرسل الطلب من هذا الكمبيوتر إلى خدمة على الإنترنت."
+  },
+  "(shared node %lu)": {
+    "ar": "(العقدة المشتركة %lu)"
+  },
+  ", Attributes: ": {
+    "ar": ", السمات: "
+  },
+  "Automatically denied in ": {
+    "ar": "الرفض التلقائي بعد "
+  },
+  "Average: 0.00 ms": {
+    "ar": "المتوسط: 0.00 ms"
+  },
+  "Clusters per File record segment": {
+    "ar": "الكتل لكل مقطع سجل ملف"
+  },
+  "Confirm Parent Visibility Change": {
+    "ar": "تأكيد تغيير ظهور النوافذ الأصل"
+  },
+  "Creating Windows integration...": {
+    "ar": "جارٍ إنشاء التكامل مع Windows..."
+  },
+  "Default IME highlight color...": {
+    "ar": "لون تمييز IME الافتراضي..."
+  },
+  "Do not create Start Menu shortcuts": {
+    "ar": "عدم إنشاء اختصارات في قائمة ابدأ"
+  },
+  "Download the latest GeoLite database?": {
+    "ar": "هل تريد تنزيل أحدث قاعدة بيانات GeoLite؟"
+  },
+  "Downloading release %s...": {
+    "ar": "جارٍ تنزيل الإصدار %s..."
+  },
+  "Extracting updated files...": {
+    "ar": "جارٍ استخراج الملفات المحدثة..."
+  },
+  "Failed to query": {
+    "ar": "فشل الاستعلام"
+  },
+  "Icon click toggles visibility": {
+    "ar": "النقر على الأيقونة يبدّل الظهور"
+  },
+  "Invalid Start Menu folder": {
+    "ar": "مجلد غير صالح لقائمة ابدأ"
+  },
+  "MFT mirror start": {
+    "ar": "بداية مرآة MFT"
+  },
+  "MFT start": {
+    "ar": "بداية MFT"
+  },
+  "Redirection entry %lu": {
+    "ar": "إدخال إعادة التوجيه %lu"
+  },
+  "Reset fail count after:": {
+    "ar": "إعادة تعيين عدّاد الفشل بعد:"
+  },
+  "Serve agent tools (MCP) for this session": {
+    "ar": "تقديم أدوات الوكيل (MCP) لهذه الجلسة"
+  },
+  "Server running. Pipe: %s%s%u": {
+    "ar": "الخادم قيد التشغيل. الأنبوب: %s%s%u"
+  },
+  "Skip check for updates and search automatically": {
+    "ar": "تخطي فحص التحديثات والبحث تلقائيًا"
+  },
+  "Start when I log on": {
+    "ar": "البدء عند تسجيل الدخول"
+  },
+  "String #": {
+    "ar": "سلسلة نصية #"
+  },
+  "Task Id": {
+    "ar": "معرّف المهمة"
+  },
+  "Terminal Server Listener": {
+    "ar": "مستمع الخادم الطرفي"
+  },
+  "Time until frame rendered": {
+    "ar": "الوقت حتى اكتمال رسم الإطار"
+  },
+  "Unsupported ACE type %u": {
+    "ar": "نوع ACE غير مدعوم: %u"
+  },
+  "Valid from": {
+    "ar": "صالح من"
+  },
+  "Valid to": {
+    "ar": "صالح حتى"
+  },
+  "Window title": {
+    "ar": "عنوان النافذة"
+  },
+  "You will need to provide administrator permission. Click Continue to complete this operation.": {
+    "ar": "يلزم إذن المسؤول. انقر على «متابعة» لإكمال العملية."
+  },
+  "You're running a pre-release build.": {
+    "ar": "أنت تستخدم إصدار بناء تجريبيًا قبل الإصدار النهائي."
+  },
+  "⚙ (System Default)\n%s": {
+    "ar": "⚙ (افتراضي النظام)\n%s"
+  },
+  "in %u h": {
+    "ar": "بعد %u ساعة"
+  },
+  "in %u h %u m": {
+    "ar": "بعد %u ساعة %u دقيقة"
+  },
+  "in %u h %u m %u s": {
+    "ar": "بعد %u ساعة %u دقيقة %u ثانية"
+  },
+  "in %u h %u s": {
+    "ar": "بعد %u ساعة %u ثانية"
+  },
+  "in %u m": {
+    "ar": "بعد %u دقيقة"
+  },
+  "in %u m %u s": {
+    "ar": "بعد %u دقيقة %u ثانية"
+  },
+  "in %u s": {
+    "ar": "بعد %u ثانية"
+  },
+  "What is shared with Hybrid-Analysis": {
+    "ar": "ما تتم مشاركته مع Hybrid-Analysis"
+  },
+  "Where should System Informer be installed?": {
+    "ar": "أين تريد تثبيت System Informer؟"
+  },
+  "Your kernel version is pending review on the development branch. Your kernel will be supported in the next build!": {
+    "ar": "ينتظر إصدار النواة لديك المراجعة في فرع التطوير. سيُدعم في إصدار البناء التالي!"
+  },
+  "There are no capabilities to display.": {
+    "ar": "لا توجد إمكانات أمان لعرضها."
+  },
+  "There are no dynamic relocations to display.": {
+    "ar": "لا توجد إعادات تحديد موقع ديناميكية لعرضها."
+  },
+  "There are no exports to display.": {
+    "ar": "لا توجد تصديرات لعرضها."
+  },
+  "There are no handles to display.": {
+    "ar": "لا توجد مقابض لعرضها."
+  },
+  "There are no imports to display.": {
+    "ar": "لا توجد استيرادات لعرضها."
+  },
+  "There are no memory regions to display.": {
+    "ar": "لا توجد مناطق ذاكرة لعرضها."
+  },
+  "There are no strings to display.": {
+    "ar": "لا توجد سلاسل نصية لعرضها."
+  },
+  "Organi&ze column sets...": {
+    "ar": "تنظيم مجموعات الأعمدة...(&z)"
+  },
+  "Organize Column Sets": {
+    "ar": "تنظيم مجموعات الأعمدة"
+  },
+  "Reset layout": {
+    "ar": "إعادة تعيين التخطيط"
+  },
+  "Restart to advanced options": {
+    "ar": "إعادة التشغيل إلى الخيارات المتقدمة"
+  },
+  "Restart to boot &options": {
+    "ar": "إعادة التشغيل إلى خيارات التمهيد(&o)"
+  },
+  "Restart to boot options": {
+    "ar": "إعادة التشغيل إلى خيارات التمهيد"
+  },
+  "Restart to firmware options": {
+    "ar": "إعادة التشغيل إلى خيارات البرنامج الثابت"
+  },
+  "Restart service after:": {
+    "ar": "إعادة تشغيل الخدمة بعد:"
+  },
+  "Set high": {
+    "ar": "تعيين High"
+  },
+  "Set low": {
+    "ar": "تعيين Low"
+  },
+  "Silo Create": {
+    "ar": "إنشاء Silo"
+  },
+  "Stopping the kernel driver...": {
+    "ar": "جارٍ إيقاف برنامج تشغيل النواة..."
+  },
+  "System Informer has crashed :(": {
+    "ar": "تعطّل System Informer :("
+  },
+  "System Informer has crashed :(\r\n\r\n%s": {
+    "ar": "تعطّل System Informer :(\r\n\r\n%s"
+  },
+  "This kernel version is not yet supported. For the latest kernel support switch to the Canary update channel (Help > Check for updates > Canary > Check).": {
+    "ar": "إصدار النواة هذا غير مدعوم بعد. للحصول على أحدث دعم، انتقل إلى قناة Canary (مساعدة > التحقق من التحديثات > Canary > تحقق)."
+  },
+  "Unable to display window properties.": {
+    "ar": "تعذّر عرض خصائص النافذة."
+  },
+  "Unable to download GeoLite database updates.": {
+    "ar": "تعذّر تنزيل تحديثات قاعدة بيانات GeoLite."
+  },
+  "Unable to enable start as admin.": {
+    "ar": "تعذّر تمكين البدء كمسؤول."
+  },
+  "Unable to enumerate the image resources.": {
+    "ar": "تعذّر تعداد موارد الصورة التنفيذية."
+  },
+  "Unable to restart the application.": {
+    "ar": "تعذّرت إعادة تشغيل التطبيق."
+  },
+  "update and shutdown": {
+    "ar": "التحديث وإيقاف التشغيل"
+  },
+  "%s (%s ago)": {
+    "ar": "%s (قبل %s)"
+  },
+  "%s ago (%s)": {
+    "ar": "قبل %s (%s)"
+  },
+  "&Normal": {
+    "ar": "عادي(&N)"
+  },
+  "&Normal...": {
+    "ar": "عادي...(&N)"
+  },
+  "Core:": {
+    "ar": "النواة:"
+  },
+  "Current": {
+    "ar": "الحالي"
+  },
+  "Current count:": {
+    "ar": "العدد الحالي:"
+  },
+  "Deviation: 0.00 ms": {
+    "ar": "الانحراف: 0.00 ms"
+  },
+  "Disk Drives": {
+    "ar": "محركات الأقراص"
+  },
+  "Normal": {
+    "ar": "عادي"
+  },
+  "Service Control Manager": {
+    "ar": "مدير التحكم بالخدمات"
+  },
+  "System &information": {
+    "ar": "معلومات النظام(&i)"
+  },
+  "System &information\bCtrl+I": {
+    "ar": "معلومات النظام(&i)\bCtrl+I"
+  },
+  "Thread Stacks": {
+    "ar": "مكدسات مؤشرات الترابط"
+  },
+  "Total WS": {
+    "ar": "إجمالي WS"
+  },
+  "Font...": {
+    "ar": "الخط..."
+  },
+  "System calls": {
+    "ar": "استدعاءات النظام"
+  },
+  "Suspended": {
+    "ar": "معلّق"
+  },
+  "\nLimit: ": {
+    "ar": "\nالحد: "
+  },
+  "\nSequence: %I64u": {
+    "ar": "\nالتسلسل: %I64u"
+  },
+  " (Sequence number: ": {
+    "ar": " (رقم التسلسل: "
+  },
+  "Desktop": {
+    "ar": "سطح المكتب"
+  },
+  "Desktop:": {
+    "ar": "سطح المكتب:"
+  },
+  "Desktops": {
+    "ar": "أسطح المكتب"
+  },
+  "Enable toolbar menu bar": {
+    "ar": "تمكين شريط قائمة شريط الأدوات"
+  },
+  "Layout": {
+    "ar": "التخطيط"
+  },
+  "Limit": {
+    "ar": "الحد"
+  },
+  "Object Manager": {
+    "ar": "مدير الكائنات"
+  },
+  "Panel layout": {
+    "ar": "تخطيط اللوحات"
+  },
+  "Process dump": {
+    "ar": "تفريغ العملية"
+  },
+  "Reserved clusters": {
+    "ar": "الكتل المحجوزة"
+  },
+  "&Select all": {
+    "ar": "تحديد الكل(&S)"
+  },
+  "Search box": {
+    "ar": "مربع البحث"
+  },
+  "Search box:": {
+    "ar": "مربع البحث:"
+  },
+  "Select All": {
+    "ar": "تحديد الكل"
+  },
+  "Select all": {
+    "ar": "تحديد الكل"
+  },
+  "&Limited...": {
+    "ar": "محدود...(&L)"
+  },
+  "Command:": {
+    "ar": "الأمر:"
+  },
+  "DPI awareness": {
+    "ar": "إدراك DPI"
+  },
+  "Plugin": {
+    "ar": "إضافة"
+  },
+  "Plugins": {
+    "ar": "الإضافات"
+  },
+  "RAPL Drives": {
+    "ar": "محركات RAPL"
+  },
+  "Recovery": {
+    "ar": "الاسترداد"
+  },
+  "Status": {
+    "ar": "الحالة"
+  },
+  "Status:": {
+    "ar": "الحالة:"
+  },
+  "Terminated": {
+    "ar": "منتهية"
+  },
+  "Terminated ": {
+    "ar": "منتهية "
+  },
+  "Terminated:": {
+    "ar": "منتهية:"
+  },
+  "Current toolbar buttons:": {
+    "ar": "أزرار شريط الأدوات الحالية:"
+  },
+  "Name type": {
+    "ar": "نوع الاسم"
+  },
+  "%s [sequence %I64u, %s]": {
+    "ar": "%s [التسلسل %I64u، %s]"
+  },
+  "A hard restart does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "ar": "لا تؤدي إعادة التشغيل القسرية إلى إيقاف تشغيل Windows بالطريقة المعتادة، وقد تتسبب في تلف الملفات أو عدم استقرار النظام."
+  },
+  "A critical restart forces Windows to restart immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "ar": "تفرض إعادة التشغيل الحرجة إعادة تشغيل Windows فورًا دون إيقاف تشغيله بالطريقة المعتادة، وقد تتسبب في تلف الملفات أو عدم استقرار النظام."
+  },
+  "A hard shutdown does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "ar": "لا يؤدي إيقاف التشغيل القسري إلى إيقاف تشغيل Windows بالطريقة المعتادة، وقد يتسبب في تلف الملفات أو عدم استقرار النظام."
+  },
+  "A critical shutdown forces Windows to shut down immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "ar": "يفرض إيقاف التشغيل الحرج إيقاف تشغيل Windows فورًا دون إيقاف تشغيله بالطريقة المعتادة، وقد يتسبب في تلف الملفات أو عدم استقرار النظام."
+  },
+  "This operation will affect one or more system processes.": {
+    "ar": "ستؤثر هذه العملية في عملية واحدة أو أكثر من عمليات النظام."
+  },
+  "This operation will affect one or more critical processes.": {
+    "ar": "ستؤثر هذه العملية في عملية حرجة واحدة أو أكثر."
+  },
+  "Terminating one or more critical processes will shut down the operating system immediately.": {
+    "ar": "سيؤدي إنهاء عملية حرجة واحدة أو أكثر إلى إيقاف تشغيل نظام التشغيل فورًا."
+  },
+  "%s (process tree)": {
+    "ar": "%s (شجرة العمليات)"
+  },
+  "Unable to set the I/O priority of %s": {
+    "ar": "تعذر تعيين أولوية الإدخال/الإخراج لـ %s"
+  },
+  "Unable to set the priority class of %s": {
+    "ar": "تعذر تعيين فئة الأولوية لـ %s"
+  },
+  "Action in progress": {
+    "ar": "الإجراء قيد التنفيذ"
+  },
+  "Unable to %s %s.": {
+    "ar": "تعذر تنفيذ الإجراء: %s. الهدف: %s."
+  },
+  "the selected service": {
+    "ar": "الخدمة المحددة"
+  },
+  "the selected services": {
+    "ar": "الخدمات المحددة"
+  },
+  "services": {
+    "ar": "الخدمات"
+  },
+  "the selected process": {
+    "ar": "العملية المحددة"
+  },
+  "the selected processes": {
+    "ar": "العمليات المحددة"
+  },
+  "processes": {
+    "ar": "العمليات"
+  },
+  "Completed": {
+    "ar": "اكتمل"
+  },
+  "One or more selected items could not be processed.": {
+    "ar": "تعذرت معالجة عنصر محدد واحد أو أكثر."
+  },
+  "Starting a service might prevent the system from functioning properly.": {
+    "ar": "قد يؤدي بدء تشغيل خدمة إلى تعطيل عمل النظام بصورة سليمة."
+  },
+  "Continuing a service might prevent the system from functioning properly.": {
+    "ar": "قد يؤدي استئناف تشغيل خدمة إلى تعطيل عمل النظام بصورة سليمة."
+  },
+  "Pausing a service might prevent the system from functioning properly.": {
+    "ar": "قد يؤدي إيقاف خدمة مؤقتًا إلى تعطيل عمل النظام بصورة سليمة."
+  },
+  "Stopping a service might prevent the system from functioning properly.": {
+    "ar": "قد يؤدي إيقاف خدمة إلى تعطيل عمل النظام بصورة سليمة."
+  },
+  "Restarting a service might prevent the system from functioning properly.": {
+    "ar": "قد تؤدي إعادة تشغيل خدمة إلى تعطيل عمل النظام بصورة سليمة."
+  },
+  "start": {
+    "ar": "بدء التشغيل"
+  },
+  "continue": {
+    "ar": "متابعة"
+  },
+  "pause": {
+    "ar": "إيقاف مؤقت"
+  },
+  "stop": {
+    "ar": "إيقاف"
+  },
+  "Terminating a process will cause unsaved data to be lost.": {
+    "ar": "سيؤدي إنهاء العملية إلى فقدان البيانات غير المحفوظة."
+  }
+}

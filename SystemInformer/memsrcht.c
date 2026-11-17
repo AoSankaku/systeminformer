@@ -28,8 +28,6 @@
 #define PH_MEMSEARCH_STATE_SEARCHING 1
 #define PH_MEMSEARCH_STATE_FINISHED  2
 
-static CONST PH_STRINGREF EmptyStringsText = PH_STRINGREF_INIT(L"There are no strings to display.");
-static CONST PH_STRINGREF LoadingStringsText = PH_STRINGREF_INIT(L"Loading strings...");
 
 typedef struct _PH_MEMSTRINGS_SETTINGS
 {
@@ -943,7 +941,9 @@ VOID PhpSearchMemoryStrings(
     PhInitializeTreeNewFilterSupport(&Context->FilterSupport, Context->TreeNewHandle, Context->NodeList);
     PhAddTreeNewFilter(&Context->FilterSupport, PhpMemoryStringsTreeFilterCallback, Context);
 
-    TreeNew_SetEmptyText(Context->TreeNewHandle, &LoadingStringsText, 0);
+    PH_STRINGREF loadingText;
+    PhInitializeStringRef(&loadingText, PhTranslate(L"Loading strings..."));
+    TreeNew_SetEmptyText(Context->TreeNewHandle, &loadingText, 0);
     TreeNew_NodesStructured(Context->TreeNewHandle);
     TreeNew_SetRedraw(Context->TreeNewHandle, TRUE);
 
@@ -1412,7 +1412,7 @@ INT_PTR CALLBACK PhpMemoryStringsThreadCountDlgProc(
         {
             WCHAR countString[PH_INT32_STR_LEN_1];
             PhCenterWindow(hwndDlg, GetParent(hwndDlg));
-            SetWindowText(hwndDlg, L"Value (0 = auto / unlimited)");
+            SetWindowText(hwndDlg, PhTranslate(L"Value (0 = auto / unlimited)"));
             PhPrintUInt32(countString, *threadCount);
             PhSetDialogItemText(hwndDlg, IDC_MINIMUMLENGTH, countString);
             PhInitializeWindowTheme(hwndDlg, PhEnableThemeSupport);
@@ -1687,7 +1687,9 @@ INT_PTR CALLBACK PhpMemoryStringsDlgProc(
 
             context->State = PH_MEMSEARCH_STATE_FINISHED;
 
-            TreeNew_SetEmptyText(context->TreeNewHandle, &EmptyStringsText, 0);
+            PH_STRINGREF emptyText;
+            PhInitializeStringRef(&emptyText, PhTranslate(L"There are no strings to display."));
+            TreeNew_SetEmptyText(context->TreeNewHandle, &emptyText, 0);
             TreeNew_NodesStructured(context->TreeNewHandle);
         }
         break;
@@ -1702,10 +1704,10 @@ INT_PTR CALLBACK PhpMemoryStringsDlgProc(
                 PhpAddPendingMemoryStringsNodes(context);
 
                 if (context->State == PH_MEMSEARCH_STATE_SEARCHING)
-                    PhInitFormatS(&format[count++], L"Searching... ");
+                    PhInitFormatS(&format[count++], PhTranslate(L"Searching... "));
 
                 PhInitFormatU(&format[count++], context->StringsCount);
-                PhInitFormatS(&format[count++], L" strings");
+                PhInitFormatS(&format[count++], PhTranslate(L" strings"));
 
                 if (context->State == PH_MEMSEARCH_STATE_FINISHED)
                 {

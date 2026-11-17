@@ -17,5 +17,6 @@
 #include <phnative.h>
 #include <phnativeinl.h>
 #include <phutil.h>
+#include <localization.h>
 
 #endif

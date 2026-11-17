@@ -608,11 +608,11 @@ VOID PvpPeEnumProdHashes(
         PvpPeSetProdIdHashItem(ListViewHandle, PVP_PRODID_HASH_INDEX_XORKEY, string);
     }
 
-    PhSetListViewSubItem(ListViewHandle, PVP_PRODID_HASH_INDEX_CHECKSUMVALID, 1, ProdIdHeader->Valid ? L"True" : L"False");
+    PhSetListViewSubItem(ListViewHandle, PVP_PRODID_HASH_INDEX_CHECKSUMVALID, 1, ProdIdHeader->Valid ? PhTranslate(L"True") : PhTranslate(L"False"));
 
     // PhGetMappedImageProdIdHeader only succeeds after matching both the DanS and Rich tags,
     // so reaching this point means the signature is present. (dmex)
-    PhSetListViewSubItem(ListViewHandle, PVP_PRODID_HASH_INDEX_DANSSIGNATURE, 1, L"True");
+    PhSetListViewSubItem(ListViewHandle, PVP_PRODID_HASH_INDEX_DANSSIGNATURE, 1, PhTranslate(L"True"));
 
     // Compute all four Rich header digests over the same verified span rather than reusing
     // ProdIdHeader->RawHash, which phlib scopes differently (it includes the trailing tag/key). (dmex)
@@ -685,8 +685,8 @@ VOID PvpPeEnumProdEntries(
     }
     else
     {
-        PhSetListViewSubItem(HashListViewHandle, PVP_PRODID_HASH_INDEX_CHECKSUMVALID, 1, L"False");
-        PhSetListViewSubItem(HashListViewHandle, PVP_PRODID_HASH_INDEX_DANSSIGNATURE, 1, L"False");
+        PhSetListViewSubItem(HashListViewHandle, PVP_PRODID_HASH_INDEX_CHECKSUMVALID, 1, PhTranslate(L"False"));
+        PhSetListViewSubItem(HashListViewHandle, PVP_PRODID_HASH_INDEX_DANSSIGNATURE, 1, PhTranslate(L"False"));
     }
 
     //ExtendedListView_SortItems(ListViewHandle);
@@ -760,21 +760,21 @@ INT_PTR CALLBACK PvpPeProdIdDlgProc(
             PhLoadListViewColumnsFromSetting(L"ImageProdIdHashListViewColumns", context->HashListViewHandle);
             PvConfigTreeBorders(context->HashListViewHandle);
 
-            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_XORKEY, L"XOR key", NULL);
-            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_CHECKSUMVALID, L"Checksum valid", NULL);
-            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_DANSSIGNATURE, L"DanS signature present", NULL);
-            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_RICHMD5, L"Rich header MD5 (deobfuscated)", NULL);
-            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_RICHRAWMD5, L"Rich header MD5 (obfuscated)", NULL);
-            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_RICHSHA1, L"Rich header SHA-1 (deobfuscated)", NULL);
-            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_RICHRAWSHA1, L"Rich header SHA-1 (obfuscated)", NULL);
-            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_PRODID, L"ProdID SHA-256 (PE Viewer)", NULL);
-            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_PRODIDCOUNT, L"ProdID count SHA-256 (PE Viewer)", NULL);
-            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_PRODIDVERSION, L"ProdID version SHA-256 (PE Viewer)", NULL);
-            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_PRODIDVERSIONCOUNT, L"ProdID version count SHA-256 (PE Viewer)", NULL);
-            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_SORTEDPRODID, L"Sorted ProdID SHA-256 (PE Viewer)", NULL);
-            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_SORTEDPRODIDCOUNT, L"Sorted ProdID count SHA-256 (PE Viewer)", NULL);
-            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_SORTEDPRODIDVERSION, L"Sorted ProdID version SHA-256 (PE Viewer)", NULL);
-            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_SORTEDPRODIDVERSIONCOUNT, L"Sorted ProdID version count SHA-256 (PE Viewer)", NULL);
+            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_XORKEY, PhTranslate(L"XOR key"), NULL);
+            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_CHECKSUMVALID, PhTranslate(L"Checksum valid"), NULL);
+            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_DANSSIGNATURE, PhTranslate(L"DanS signature present"), NULL);
+            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_RICHMD5, PhTranslate(L"Rich header MD5 (deobfuscated)"), NULL);
+            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_RICHRAWMD5, PhTranslate(L"Rich header MD5 (obfuscated)"), NULL);
+            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_RICHSHA1, PhTranslate(L"Rich header SHA-1 (deobfuscated)"), NULL);
+            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_RICHRAWSHA1, PhTranslate(L"Rich header SHA-1 (obfuscated)"), NULL);
+            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_PRODID, PhTranslate(L"ProdID SHA-256 (PE Viewer)"), NULL);
+            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_PRODIDCOUNT, PhTranslate(L"ProdID count SHA-256 (PE Viewer)"), NULL);
+            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_PRODIDVERSION, PhTranslate(L"ProdID version SHA-256 (PE Viewer)"), NULL);
+            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_PRODIDVERSIONCOUNT, PhTranslate(L"ProdID version count SHA-256 (PE Viewer)"), NULL);
+            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_SORTEDPRODID, PhTranslate(L"Sorted ProdID SHA-256 (PE Viewer)"), NULL);
+            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_SORTEDPRODIDCOUNT, PhTranslate(L"Sorted ProdID count SHA-256 (PE Viewer)"), NULL);
+            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_SORTEDPRODIDVERSION, PhTranslate(L"Sorted ProdID version SHA-256 (PE Viewer)"), NULL);
+            PhAddListViewItem(context->HashListViewHandle, PVP_PRODID_HASH_INDEX_SORTEDPRODIDVERSIONCOUNT, PhTranslate(L"Sorted ProdID version count SHA-256 (PE Viewer)"), NULL);
 
             PhSetListViewStyle(context->ListViewHandle, TRUE, TRUE);
             PhSetControlTheme(context->ListViewHandle, L"explorer");

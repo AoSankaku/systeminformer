@@ -111,7 +111,7 @@ VOID AtpUpdateStatus(
     {
     case AtServerRunning:
         text = PhFormatString(
-            L"Server running. Pipe: %s%s%u",
+            PhTranslate(L"Server running. Pipe: %s%s%u"),
             elevated ? SIMCP_PIPE_PROTECTED_PREFIX : L"",
             SIMCP_PIPE_NAME_PREFIX,
             NtCurrentPeb()->SessionId
@@ -124,7 +124,7 @@ VOID AtpUpdateStatus(
         {
             PPH_STRING message = PhGetStatusMessage(status, 0);
 
-            text = PhFormatString(L"Not started: %s", PhGetStringOrDefault(message, L"unknown error"));
+            text = PhFormatString(PhTranslate(L"Not started: %s"), PhGetStringOrDefault(message, L"unknown error"));
             PhClearReference(&message);
         }
         break;
@@ -265,7 +265,7 @@ VOID AtpApplyMenuChoice(
             if (gated == 1)
                 object = PhCreateString(L"the authorization for this tool");
             else
-                object = PhFormatString(L"the authorization for %u tools", gated);
+                object = PhFormatString(PhTranslate(L"the authorization for %u tools"), gated);
 
             proceed = PhShowConfirmMessage(
                 Context->WindowHandle,
@@ -626,7 +626,7 @@ INT_PTR CALLBACK AtOptionsDlgProc(
             PhAddTreeNewFilter(&context->FilterSupport, AtpToolsFilterCallback, context);
             TreeNew_NodesStructured(treeNew);
 
-            PhCreateSearchControl(WindowHandle, context->SearchHandle, L"Search tools", AtpToolsSearchControlCallback, context);
+            PhCreateSearchControl(WindowHandle, context->SearchHandle, PhTranslate(L"Search tools"), AtpToolsSearchControlCallback, context);
 
             PhInitializeLayoutManager(&context->LayoutManager, WindowHandle);
             PhAddLayoutItem(&context->LayoutManager, GetDlgItem(WindowHandle, IDC_STATUS), NULL, PH_ANCHOR_LEFT | PH_ANCHOR_TOP | PH_ANCHOR_RIGHT);
@@ -1334,7 +1334,7 @@ INT_PTR CALLBACK AtAgentsDlgProc(
     {
     case WM_INITDIALOG:
         {
-            static CONST PH_STRINGREF emptyText = PH_STRINGREF_INIT(L"No agents connected.");
+            PH_STRINGREF emptyText;
             HWND treeNew;
             HWND configTarget;
             ULONG i;
@@ -1346,6 +1346,7 @@ INT_PTR CALLBACK AtAgentsDlgProc(
 
             PhSetControlTheme(treeNew, L"explorer");
             TreeNew_SetCallback(treeNew, AtpAgentsTreeNewCallback, context);
+            PhInitializeStringRef(&emptyText, PhTranslate(L"No agents connected."));
             TreeNew_SetEmptyText(treeNew, &emptyText, 0);
             TreeNew_SetTriState(treeNew, TRUE);
             TreeNew_SetSort(treeNew, AT_AGENT_COLUMN_ID, NoSortOrder);

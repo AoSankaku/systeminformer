@@ -70,7 +70,7 @@ PPH_STRING VirusTotalRelativeTimeString(
     PhLargeIntegerToLocalSystemTime(&timeFields, &time);
     timeString = PhaFormatDateTime(&timeFields);
 
-    return PhFormatString(L"%s ago (%s)", timeRelativeString->Buffer, timeString->Buffer);
+    return PhFormatString(PhTranslate(L"%s ago (%s)"), timeRelativeString->Buffer, timeString->Buffer);
 }
 
 PPH_STRING VirusTotalDateToTime(

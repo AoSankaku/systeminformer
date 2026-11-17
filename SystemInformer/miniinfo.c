@@ -2019,7 +2019,7 @@ BOOLEAN PhMipListSectionTreeNewCallback(
             else
             {
                 getTitleText.Subtitle = PhFormatString(
-                    L"%s (%u processes)",
+                    PhTranslate(L"%s (%u processes)"),
                     processItem->ProcessName->Buffer,
                     node->ProcessGroup->Processes->Count
                     );
@@ -2031,7 +2031,9 @@ BOOLEAN PhMipListSectionTreeNewCallback(
             // Special text for hung windows
             if (node->RepresentativeIsHung)
             {
-                static CONST PH_STRINGREF hungPrefix = PH_STRINGREF_INIT(L"(Not responding) ");
+                PH_STRINGREF hungPrefix;
+
+                PhInitializeStringRef(&hungPrefix, PhTranslate(L"(Not responding) "));
 
                 PhMoveReference(&getTitleText.Title, PhConcatStringRef2(&hungPrefix, &getTitleText.Title->sr));
                 getTitleText.TitleColor = RGB(0xff, 0x00, 0x00);
@@ -2039,7 +2041,9 @@ BOOLEAN PhMipListSectionTreeNewCallback(
 
             if (node->RepresentativeIsTerminated)
             {
-                static CONST PH_STRINGREF terminatedPrefix = PH_STRINGREF_INIT(L"(Terminated) ");
+                PH_STRINGREF terminatedPrefix;
+
+                PhInitializeStringRef(&terminatedPrefix, PhTranslate(L"(Terminated) "));
 
                 PhMoveReference(&getTitleText.Title, PhConcatStringRef2(&terminatedPrefix, &getTitleText.Title->sr));
                 getTitleText.TitleColor = RGB(0xA9, 0xA9, 0xA9);
@@ -2431,7 +2435,7 @@ BOOLEAN PhMipCpuListSectionCallback(
             PH_FORMAT format[3];
 
             // CPU    %.2f%%
-            PhInitFormatS(&format[0], L"CPU    ");
+            PhInitFormatS(&format[0], PhTranslate(L"CPU    "));
             PhInitFormatF(&format[1], (PhCpuUserUsage + PhCpuKernelUsage) * 100, PhMaxPrecisionUnit);
             PhInitFormatC(&format[2], L'%');
 
@@ -2564,7 +2568,7 @@ BOOLEAN PhMipCommitListSectionCallback(
             FLOAT commitFraction = (FLOAT)PhPerfInformation.CommittedPages / PhPerfInformation.CommitLimit;
             PH_FORMAT format[5];
 
-            PhInitFormatS(&format[0], L"Commit    ");
+            PhInitFormatS(&format[0], PhTranslate(L"Commit    "));
             PhInitFormatSize(&format[1], UInt32x32To64(PhPerfInformation.CommittedPages, PAGE_SIZE));
             PhInitFormatS(&format[2], L" (");
             PhInitFormatF(&format[3], commitFraction * 100, PhMaxPrecisionUnit);
@@ -2676,7 +2680,7 @@ BOOLEAN PhMipPhysicalListSectionCallback(
             FLOAT physicalPercent = physicalFraction * 100;
             PH_FORMAT format[5];
 
-            PhInitFormatS(&format[0], L"Physical    ");
+            PhInitFormatS(&format[0], PhTranslate(L"Physical    "));
             PhInitFormatSize(&format[1], UInt32x32To64(physicalUsage, PAGE_SIZE));
             PhInitFormatS(&format[2], L" (");
             PhInitFormatF(&format[3], physicalPercent, PhMaxPrecisionUnit);
@@ -3121,9 +3125,9 @@ VOID PhMipGraphsFormatTooltipCommit(
 {
     PH_FORMAT format[4];
 
-    PhInitFormatS(&format[0], L"Used: ");
+    PhInitFormatS(&format[0], PhTranslate(L"Used: "));
     PhInitFormatSize(&format[1], UInt32x32To64(PhPerfInformation.CommittedPages, PAGE_SIZE));
-    PhInitFormatS(&format[2], L"\nLimit: ");
+    PhInitFormatS(&format[2], PhTranslate(L"\nLimit: "));
     PhInitFormatSize(&format[3], UInt32x32To64(PhPerfInformation.CommitLimit, PAGE_SIZE));
 
     *TooltipText = PhFormat(format, RTL_NUMBER_OF(format), 64);
@@ -3138,9 +3142,9 @@ VOID PhMipGraphsFormatTooltipPhysical(
 
     physicalUsagePages = PhSystemBasicInformation.NumberOfPhysicalPages - PhPerfInformation.AvailablePages;
 
-    PhInitFormatS(&format[0], L"Used: ");
+    PhInitFormatS(&format[0], PhTranslate(L"Used: "));
     PhInitFormatSize(&format[1], UInt32x32To64(physicalUsagePages, PAGE_SIZE));
-    PhInitFormatS(&format[2], L"\nTotal: ");
+    PhInitFormatS(&format[2], PhTranslate(L"\nTotal: "));
     PhInitFormatSize(&format[3], UInt32x32To64(PhSystemBasicInformation.NumberOfPhysicalPages, PAGE_SIZE));
 
     *TooltipText = PhFormat(format, RTL_NUMBER_OF(format), 64);
@@ -3507,6 +3511,7 @@ static BOOLEAN PhMipGraphsTreeNewCallback(
             RECT rect = customDraw->CellRect;
             RECT graphRect;
             RECT textRect;
+            PCWSTR titleText;
             LONG dpiValue;
             LONG graphHeight;
             LONG padding;
@@ -3596,10 +3601,11 @@ static BOOLEAN PhMipGraphsTreeNewCallback(
 
             SetBkMode(hdc, TRANSPARENT);
             SelectFont(hdc, CurrentParameters.Font);
+            titleText = PhTranslate(node->Title.Buffer);
             DrawText(
                 hdc,
-                node->Title.Buffer,
-                (ULONG)node->Title.Length / sizeof(WCHAR),
+                titleText,
+                (ULONG)wcslen(titleText),
                 &textRect,
                 DT_NOPREFIX | DT_VCENTER | DT_SINGLELINE | DT_END_ELLIPSIS
                 );

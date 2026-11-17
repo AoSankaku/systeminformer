@@ -478,7 +478,7 @@ VOID EtAcpiGenericAddress(
     PhInitFormatI64X(&format[2], Address->Address);
     PhInitFormatS(&format[3], L" (");
     PhInitFormatU(&format[4], Address->BitWidth);
-    PhInitFormatS(&format[5], L" bits)");
+    PhInitFormatS(&format[5], PhTranslate(L" bits)"));
     string = PhFormat(format, 6, 40);
     EtAddAcpiItem(Context, Group, Name, PhGetString(string));
     PhDereferenceObject(string);
@@ -732,7 +732,7 @@ VOID EtAcpiMcfg(
         PH_FORMAT format[2];
         PPH_STRING name;
 
-        PhInitFormatS(&format[0], L"Configuration space #");
+        PhInitFormatS(&format[0], PhTranslate(L"Configuration space #"));
         PhInitFormatU(&format[1], number++);
         name = PhFormat(format, 2, 30);
 
@@ -785,9 +785,9 @@ VOID EtAcpiSrat(
             if (entry + sizeof(*proc) <= end) {
                 ULONG proxDomain = proc->ProximityDomainLo | (proc->ProximityDomainHi[0] << 8) | (proc->ProximityDomainHi[1] << 16) | (proc->ProximityDomainHi[2] << 24);
                 PH_FORMAT fmt[4];
-                PhInitFormatS(&fmt[0], L"Processor APIC (Node: ");
+                PhInitFormatS(&fmt[0], PhTranslate(L"Processor APIC (Node: "));
                 PhInitFormatU(&fmt[1], proxDomain);
-                PhInitFormatS(&fmt[2], L", APIC ID: ");
+                PhInitFormatS(&fmt[2], PhTranslate(L", APIC ID: "));
                 PhInitFormatU(&fmt[3], proc->ApicId);
                 PPH_STRING nameStr = PhFormat(fmt, 4, 40);
                 ULONG entryGroup = EtAddAcpiGroup(Context, PhGetString(nameStr));
@@ -805,9 +805,9 @@ VOID EtAcpiSrat(
                 PET_ACPI_SRAT_MEMORY mem = (PET_ACPI_SRAT_MEMORY)entry;
                 if (entry + sizeof(*mem) <= end) {
                     PH_FORMAT fmt[4];
-                    PhInitFormatS(&fmt[0], L"Memory (Node: ");
+                    PhInitFormatS(&fmt[0], PhTranslate(L"Memory (Node: "));
                     PhInitFormatU(&fmt[1], mem->ProximityDomain);
-                    PhInitFormatS(&fmt[2], L", Base: 0x");
+                    PhInitFormatS(&fmt[2], PhTranslate(L", Base: 0x"));
                     PhInitFormatI64X(&fmt[3], mem->BaseAddress);
                     PPH_STRING nameStr = PhFormat(fmt, 4, 50);
                     ULONG entryGroup = EtAddAcpiGroup(Context, PhGetString(nameStr));
@@ -823,7 +823,7 @@ VOID EtAcpiSrat(
         default:
             {
                 PH_FORMAT fmt[2];
-                PhInitFormatS(&fmt[0], L"Unknown SRAT Entry Type ");
+                PhInitFormatS(&fmt[0], PhTranslate(L"Unknown SRAT Entry Type "));
                 PhInitFormatU(&fmt[1], type);
                 PPH_STRING nameStr = PhFormat(fmt, 2, 40);
                 ULONG entryGroup = EtAddAcpiGroup(Context, PhGetString(nameStr));

@@ -140,24 +140,24 @@ VOID PhpFixProcessServicesControls(
         {
         case SERVICE_RUNNING:
             {
-                PhSetWindowText(startButton, L"S&top");
-                PhSetWindowText(pauseButton, L"&Pause");
+                PhSetWindowText(startButton, PhTranslate(L"S&top"));
+                PhSetWindowText(pauseButton, PhTranslate(L"&Pause"));
                 EnableWindow(startButton, ServiceItem->ControlsAccepted & SERVICE_ACCEPT_STOP);
                 EnableWindow(pauseButton, ServiceItem->ControlsAccepted & SERVICE_ACCEPT_PAUSE_CONTINUE);
             }
             break;
         case SERVICE_PAUSED:
             {
-                PhSetWindowText(startButton, L"S&top");
-                PhSetWindowText(pauseButton, L"C&ontinue");
+                PhSetWindowText(startButton, PhTranslate(L"S&top"));
+                PhSetWindowText(pauseButton, PhTranslate(L"C&ontinue"));
                 EnableWindow(startButton, ServiceItem->ControlsAccepted & SERVICE_ACCEPT_STOP);
                 EnableWindow(pauseButton, ServiceItem->ControlsAccepted & SERVICE_ACCEPT_PAUSE_CONTINUE);
             }
             break;
         case SERVICE_STOPPED:
             {
-                PhSetWindowText(startButton, L"&Start");
-                PhSetWindowText(pauseButton, L"&Pause");
+                PhSetWindowText(startButton, PhTranslate(L"&Start"));
+                PhSetWindowText(pauseButton, PhTranslate(L"&Pause"));
                 EnableWindow(startButton, TRUE);
                 EnableWindow(pauseButton, FALSE);
             }
@@ -167,8 +167,8 @@ VOID PhpFixProcessServicesControls(
         case SERVICE_PAUSE_PENDING:
         case SERVICE_STOP_PENDING:
             {
-                PhSetWindowText(startButton, L"&Start");
-                PhSetWindowText(pauseButton, L"&Pause");
+                PhSetWindowText(startButton, PhTranslate(L"&Start"));
+                PhSetWindowText(pauseButton, PhTranslate(L"&Pause"));
                 EnableWindow(startButton, FALSE);
                 EnableWindow(pauseButton, FALSE);
             }
@@ -188,8 +188,8 @@ VOID PhpFixProcessServicesControls(
     }
     else
     {
-        PhSetWindowText(startButton, L"&Start");
-        PhSetWindowText(pauseButton, L"&Pause");
+        PhSetWindowText(startButton, PhTranslate(L"&Start"));
+        PhSetWindowText(pauseButton, PhTranslate(L"&Pause"));
         EnableWindow(startButton, FALSE);
         EnableWindow(pauseButton, FALSE);
         PhSetWindowText(descriptionLabel, L"");

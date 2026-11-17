@@ -26,7 +26,6 @@
 #include <settings.h>
 #include <verify.h>
 
-static CONST PH_STRINGREF EmptyModulesText = PH_STRINGREF_INIT(L"There are no modules to display.");
 
 _Function_class_(PH_CALLBACK_FUNCTION)
 static VOID NTAPI ModuleAddedHandler(
@@ -590,9 +589,9 @@ VOID PhpProcessModulesSave(
     PPH_PROCESS_ITEM processItem;
 
     processItem = PhReferenceProcessItem(ModulesContext->Provider->ProcessId);
-    PhInitFormatS(&format[0], L"System Informer (");
-    PhInitFormatS(&format[1], processItem ? PhGetStringOrDefault(processItem->ProcessName, L"Unknown process") : L"Unknown process");
-    PhInitFormatS(&format[2], L") Modules");
+    PhInitFormatS(&format[0], PhTranslate(L"System Informer ("));
+    PhInitFormatS(&format[1], processItem ? PhGetStringOrDefault(processItem->ProcessName, L"Unknown process") : PhTranslate(L"Unknown process"));
+    PhInitFormatS(&format[2], PhTranslate(L") Modules"));
     PhInitFormatS(&format[3], L".txt");
     if (processItem) PhDereferenceObject(processItem);
 
@@ -1201,12 +1200,14 @@ INT_PTR CALLBACK PhpProcessModulesDlgProc(
 
                 if (NT_SUCCESS(status) || status == STATUS_PARTIAL_COPY) // partial when process exits (dmex)
                 {
-                    TreeNew_SetEmptyText(modulesContext->TreeNewHandle, &EmptyModulesText, 0);
+                    PH_STRINGREF emptyText;
+                    PhInitializeStringRef(&emptyText, PhTranslate(L"There are no modules to display."));
+                    TreeNew_SetEmptyText(modulesContext->TreeNewHandle, &emptyText, 0);
                 }
                 else
                 {
                     message = PhGetStatusMessage(status, 0);
-                    PhMoveReference(&modulesContext->ErrorMessage, PhFormatString(L"Unable to query module information:\n%s", PhGetStringOrDefault(message, L"Unknown error.")));
+                    PhMoveReference(&modulesContext->ErrorMessage, PhFormatString(PhTranslate(L"Unable to query module information:\n%s"), PhGetStringOrDefault(message, L"Unknown error.")));
                     PhClearReference(&message);
                     TreeNew_SetEmptyText(modulesContext->TreeNewHandle, &modulesContext->ErrorMessage->sr, 0);
                 }

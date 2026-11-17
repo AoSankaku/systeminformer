@@ -380,8 +380,8 @@ static VOID PhpRefreshSemaphorePageInfo(
         }
         else
         {
-            PhSetDialogItemText(hwndDlg, IDC_CURRENTCOUNT, L"Unknown");
-            PhSetDialogItemText(hwndDlg, IDC_MAXIMUMCOUNT, L"Unknown");
+            PhSetDialogItemText(hwndDlg, IDC_CURRENTCOUNT, PhTranslate(L"Unknown"));
+            PhSetDialogItemText(hwndDlg, IDC_MAXIMUMCOUNT, PhTranslate(L"Unknown"));
         }
 
         NtClose(semaphoreHandle);
@@ -490,11 +490,11 @@ static VOID PhpRefreshTimerPageInfo(
 
         if (NT_SUCCESS(PhGetTimerBasicInformation(timerHandle, &basicInfo)))
         {
-            PhSetDialogItemText(hwndDlg, IDC_SIGNALED, basicInfo.TimerState ? L"True" : L"False");
+            PhSetDialogItemText(hwndDlg, IDC_SIGNALED, basicInfo.TimerState ? PhTranslate(L"True") : PhTranslate(L"False"));
         }
         else
         {
-            PhSetDialogItemText(hwndDlg, IDC_SIGNALED, L"Unknown");
+            PhSetDialogItemText(hwndDlg, IDC_SIGNALED, PhTranslate(L"Unknown"));
         }
 
         NtClose(timerHandle);
@@ -641,15 +641,15 @@ VOID PhpEnumerateMappingsEntries(
         }
         else if (info->ViewMapType == VIEW_MAP_TYPE_SESSION)
         {
-            lvItemIndex = PhAddListViewItem(Context->ListViewHandle, MAXINT, L"Session", info);
+            lvItemIndex = PhAddListViewItem(Context->ListViewHandle, MAXINT, PhTranslate(L"Session"), info);
         }
         else if (info->ViewMapType == VIEW_MAP_TYPE_SYSTEM_CACHE)
         {
-            lvItemIndex = PhAddListViewItem(Context->ListViewHandle, MAXINT, L"System", info);
+            lvItemIndex = PhAddListViewItem(Context->ListViewHandle, MAXINT, PhTranslate(L"System"), info);
         }
         else
         {
-            lvItemIndex = PhAddListViewItem(Context->ListViewHandle, MAXINT, L"Unknown", info);
+            lvItemIndex = PhAddListViewItem(Context->ListViewHandle, MAXINT, PhTranslate(L"Unknown"), info);
         }
 
         PhPrintPointer(value, info->StartVa);
@@ -1091,7 +1091,7 @@ VOID PhSetSocketListViewItemTimeAgo(
 
     relativeTimeString = PhFormatTimeSpanRelative(Duration);
     absoluteTimeString = PhFormatDateTime(&absoluteTimeFields);
-    itemString = PhFormatString(L"%s ago (%s)", PhGetString(relativeTimeString), PhGetString(absoluteTimeString));
+    itemString = PhFormatString(PhTranslate(L"%s ago (%s)"), PhGetString(relativeTimeString), PhGetString(absoluteTimeString));
     PhDereferenceObject(relativeTimeString);
     PhDereferenceObject(absoluteTimeString);
 

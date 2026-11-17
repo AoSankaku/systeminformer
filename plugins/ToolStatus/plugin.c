@@ -167,9 +167,16 @@ PPH_STRING GetTabIndexBannerText(
     if ((tabInfo = FindTabInfo(TabIndex)) && tabInfo->BannerText)
     {
         if (AppendString)
-            return PhConcatStringRef2(tabInfo->BannerText, AppendString);
+        {
+            PH_STRINGREF bannerText;
+            PH_STRINGREF appendText;
+
+            PhInitializeStringRef(&bannerText, PhTranslate(tabInfo->BannerText->Buffer));
+            PhInitializeStringRef(&appendText, PhTranslate(AppendString->Buffer));
+            return PhConcatStringRef2(&bannerText, &appendText);
+        }
         else
-            return PhCreateString2(tabInfo->BannerText);
+            return PhCreateString(PhTranslate(tabInfo->BannerText->Buffer));
     }
 
     return NULL;

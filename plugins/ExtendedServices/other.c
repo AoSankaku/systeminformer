@@ -583,8 +583,8 @@ INT_PTR CALLBACK EspServiceOtherDlgProc(
                         config.hwndParent = WindowHandle;
                         config.pszWindowTitle = SystemInformer_GetWindowName();
                         config.pszMainIcon = TD_WARNING_ICON;
-                        config.pszMainInstruction = L"Setting service protection will prevent the service from being controlled, modified, or deleted.";
-                        config.pszContent = L"Do you want to continue?";
+                        config.pszMainInstruction = PhTranslate(L"Setting service protection will prevent the service from being controlled, modified, or deleted.");
+                        config.pszContent = PhTranslate(L"Do you want to continue?");
 
                         if (!PhShowTaskDialog(
                             &config,

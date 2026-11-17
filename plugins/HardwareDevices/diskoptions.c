@@ -457,7 +457,7 @@ VOID FindDiskDrives(
                     PH_FORMAT format[7];
 
                     // Disk %lu (%s) [%s]
-                    PhInitFormatS(&format[0], L"Disk ");
+                    PhInitFormatS(&format[0], PhTranslate(L"Disk "));
                     PhInitFormatU(&format[1], diskIndex);
                     PhInitFormatS(&format[2], L" (");
                     PhInitFormatSR(&format[3], diskMountPoints->sr);
@@ -472,7 +472,7 @@ VOID FindDiskDrives(
                     PH_FORMAT format[5];
 
                     // Disk %lu (%s)
-                    PhInitFormatS(&format[0], L"Disk ");
+                    PhInitFormatS(&format[0], PhTranslate(L"Disk "));
                     PhInitFormatU(&format[1], diskIndex);
                     PhInitFormatS(&format[2], L" [");
                     PhInitFormatSR(&format[3], deviceDescription->sr);

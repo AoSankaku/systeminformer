@@ -2485,7 +2485,7 @@ VOID PhAddHandlePermissionsTrustee(
             PhGetStringOrDefault(string, L"N/A"),
             NULL
             );
-        PhSetListViewSubItem(ListViewHandle, index, 1, L"Allow");
+        PhSetListViewSubItem(ListViewHandle, index, 1, PhTranslate(L"Allow"));
     }
 
 
@@ -2589,7 +2589,7 @@ VOID PhUpdateHandlePermissionsOwnerSecurity(
             }
             else
             {
-                PhSetListViewSubItem(Context->ListViewHeader, 0, 1, L"NULL");
+                PhSetListViewSubItem(Context->ListViewHeader, 0, 1, PhTranslate(L"NULL"));
             }
         }
         else
@@ -2690,7 +2690,7 @@ VOID PhUpdateHandlePermissionsGroupSecurity(
             }
             else
             {
-                PhSetListViewSubItem(Context->ListViewHeader, 1, 1, L"NULL");
+                PhSetListViewSubItem(Context->ListViewHeader, 1, 1, PhTranslate(L"NULL"));
             }
         }
         else

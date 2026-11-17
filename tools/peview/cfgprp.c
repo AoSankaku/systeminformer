@@ -50,13 +50,13 @@ VOID PvPeAddListViewCfgFunctionEntry(
     switch (Type)
     {
     case ControlFlowGuardFunction:
-        PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, L"Function");
+        PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, PhTranslate(L"Function"));
         break;
     case ControlFlowGuardTakenIatEntry:
-        PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, L"IATEntry");
+        PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, PhTranslate(L"IATEntry"));
         break;
     case ControlFlowGuardLongJump:
-        PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, L"LongJump");
+        PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, PhTranslate(L"LongJump"));
         break;
     }
 
@@ -109,7 +109,7 @@ VOID PvPeAddListViewCfgFunctionEntry(
         break;
     default:
     case PhsrlInvalid:
-        PhSetListViewSubItem(ListViewHandle, lvItemIndex, 3, L"(unnamed)");
+        PhSetListViewSubItem(ListViewHandle, lvItemIndex, 3, PhTranslate(L"(unnamed)"));
         break;
     }
 

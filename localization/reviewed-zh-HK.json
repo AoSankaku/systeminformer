@@ -1,0 +1,4109 @@
+{
+  "\n\nRevoke grants on the Agents options page, or disconnecting the agent, undoes it.": {
+    "zh-HK": "\n\n在「代理程式」選項頁撤銷授權，或中斷代理程式連線，即可復原此操作。"
+  },
+  "\nBroker: %s (verified)": {
+    "zh-HK": "\n代理程式: %s (已驗證)"
+  },
+  "\nClass: ": {
+    "zh-HK": "\n類別: "
+  },
+  "\nClient: ": {
+    "zh-HK": "\n用戶端: "
+  },
+  "\nClient: a console": {
+    "zh-HK": "\n用戶端: 主控台"
+  },
+  "\nClient: not verified": {
+    "zh-HK": "\n用戶端: 未驗證"
+  },
+  "\nInstance: ": {
+    "zh-HK": "\n執行個體: "
+  },
+  "\nSigner: Trusted (": {
+    "zh-HK": "\n簽署者: 受信任 ("
+  },
+  "\nSigner: not trusted": {
+    "zh-HK": "\n簽署者: 不受信任"
+  },
+  "\nSigner: not verified": {
+    "zh-HK": "\n簽署者: 未驗證"
+  },
+  "\nStart type: %s": {
+    "zh-HK": "\n啟動類型: %s"
+  },
+  "\nState: %s": {
+    "zh-HK": "\n狀態: %s"
+  },
+  " (Arg0: 0x": {
+    "zh-HK": " (Arg0: 0x"
+  },
+  " (Authenticode)": {
+    "zh-HK": " (Authenticode)"
+  },
+  " (None)": {
+    "zh-HK": " (無)"
+  },
+  " (unverified)": {
+    "zh-HK": " (未驗證)"
+  },
+  " (unverified) launched via ": {
+    "zh-HK": " (未驗證) 啟動方式: "
+  },
+  " D1 latency": {
+    "zh-HK": " D1 延遲"
+  },
+  " D2 latency": {
+    "zh-HK": " D2 延遲"
+  },
+  " D3 latency": {
+    "zh-HK": " D3 延遲"
+  },
+  " Referenced handle": {
+    "zh-HK": " 參考的控制代碼"
+  },
+  " String": {
+    "zh-HK": " 字串"
+  },
+  " bytes)": {
+    "zh-HK": " 位元組)"
+  },
+  " mA": {
+    "zh-HK": " mA"
+  },
+  " mV": {
+    "zh-HK": " mV"
+  },
+  " mW*s": {
+    "zh-HK": " mW*s"
+  },
+  " mtCO2e": {
+    "zh-HK": " mtCO2e"
+  },
+  " nJ": {
+    "zh-HK": " nJ"
+  },
+  " seconds.": {
+    "zh-HK": " 秒。"
+  },
+  " strings": {
+    "zh-HK": " 字串"
+  },
+  " uJ": {
+    "zh-HK": " uJ"
+  },
+  "%\nNode ": {
+    "zh-HK": "%\n節點 "
+  },
+  "% (Node ": {
+    "zh-HK": "% (節點 "
+  },
+  "%lu bytes": {
+    "zh-HK": "%lu 位元組"
+  },
+  "%lu frames, symbols loaded": {
+    "zh-HK": "%lu 個堆疊框架，已載入符號"
+  },
+  "%s\r\n\r\nSelect Close to exit setup.": {
+    "zh-HK": "%s\r\n\r\n選擇「關閉」結束安裝程式。"
+  },
+  "%s\r\n\r\nThe folder could not be resolved, or it points to the root of a drive.": {
+    "zh-HK": "%s\r\n\r\n無法解析此資料夾，或它指向磁碟機的根目錄。"
+  },
+  "%s\r\n\r\nUninstalling System Informer will delete this folder and everything in it, including files that were not installed by setup. Continue?": {
+    "zh-HK": "%s\r\n\r\n解除安裝 System Informer 將刪除此資料夾及其所有內容，包括並非由安裝程式安裝的檔案。是否繼續？"
+  },
+  "%s\r\n\r\nUninstalling removes the entire install folder. Choose a dedicated folder, for example C:\\Program Files\\SystemInformer.": {
+    "zh-HK": "%s\r\n\r\n解除安裝時會刪除整個安裝資料夾。請選擇專用資料夾，例如 C:\\Program Files\\SystemInformer。"
+  },
+  "%s\r\n\r\npoints to\r\n\r\n%s\r\n\r\nSystem Informer will be installed into the target folder, and uninstalling will delete the target folder and everything in it. Continue?": {
+    "zh-HK": "%s\r\n\r\n指向\r\n\r\n%s\r\n\r\nSystem Informer 將安裝到目標資料夾，解除安裝時會刪除目標資料夾及其所有內容。是否繼續？"
+  },
+  "%s (%lu entries)": {
+    "zh-HK": "%s (%lu 個項目)"
+  },
+  "%s (%s) (deterministic)": {
+    "zh-HK": "%s (%s) (確定性)"
+  },
+  "%s (0x%lx) (0x%s) (deterministic)": {
+    "zh-HK": "%s (0x%lx) (0x%s) (確定性)"
+  },
+  "%s (Forwarded)": {
+    "zh-HK": "%s (已轉送)"
+  },
+  "%s (deterministic)": {
+    "zh-HK": "%s (確定性)"
+  },
+  "%s (incorrect, %s) (overlay, %s - %s)": {
+    "zh-HK": "%s (錯誤, %s) (覆疊資料, %s - %s)"
+  },
+  "%s Segment%s (ID %lu)": {
+    "zh-HK": "%s 區段%s (ID %lu)"
+  },
+  "%s [Alias: %s]": {
+    "zh-HK": "%s [別名: %s]"
+  },
+  "%s complete.": {
+    "zh-HK": "%s 完成。"
+  },
+  "%s referred the request to %s\n": {
+    "zh-HK": "%s 將要求轉交給 %s\n"
+  },
+  "%s strings found...": {
+    "zh-HK": "找到 %s 個字串..."
+  },
+  "%u bytes": {
+    "zh-HK": "%u 位元組"
+  },
+  "%u epilogues, %u bytes, %u branches (%u byte elems)": {
+    "zh-HK": "%u 個結尾，%u 位元組，%u 個分支 (%u 位元組元素)"
+  },
+  "C&lose": {
+    "zh-HK": "關閉(&L)"
+  },
+  "C&lose\bDel": {
+    "zh-HK": "關閉(&L)\bDel"
+  },
+  "P&roperties": {
+    "zh-HK": "內容(&R)"
+  },
+  "P&roperties\bEnter": {
+    "zh-HK": "內容(&R)\bEnter"
+  },
+  "Pa&ge priority": {
+    "zh-HK": "記憶體分頁優先權(&G)"
+  },
+  "Per&missions": {
+    "zh-HK": "權限(&M)"
+  },
+  "Prope&rties": {
+    "zh-HK": "內容(&R)"
+  },
+  "Prope&rties\bEnter": {
+    "zh-HK": "內容(&R)\bEnter"
+  },
+  "Prope&rties\bShift+Enter": {
+    "zh-HK": "內容(&R)\bShift+Enter"
+  },
+  "R&estart": {
+    "zh-HK": "重新啟動(&E)"
+  },
+  "R&estart (Critical)": {
+    "zh-HK": "重新啟動（關鍵處理程序）(&E)"
+  },
+  "R&estart (Native)": {
+    "zh-HK": "重新啟動（原生）(&E)"
+  },
+  "Res&tart": {
+    "zh-HK": "重新啟動(&T)"
+  },
+  "Res&ume": {
+    "zh-HK": "繼續(&U)"
+  },
+  "S&tatistics": {
+    "zh-HK": "統計資料(&T)"
+  },
+  "S&top": {
+    "zh-HK": "停止(&T)"
+  },
+  "T&erminate": {
+    "zh-HK": "終止(&E)"
+  },
+  "T&erminate\bDel": {
+    "zh-HK": "終止(&E)\bDel"
+  },
+  "&Above normal": {
+    "zh-HK": "高於正常(&A)"
+  },
+  "&Below normal": {
+    "zh-HK": "低於正常(&B)"
+  },
+  "&Below normal (2s)": {
+    "zh-HK": "低於正常 (2s)(&B)"
+  },
+  "&Collapse all": {
+    "zh-HK": "全部摺疊(&C)"
+  },
+  "&Combine memory pages": {
+    "zh-HK": "合併記憶體分頁(&C)"
+  },
+  "&Critical": {
+    "zh-HK": "關鍵(&C)"
+  },
+  "&Custom...": {
+    "zh-HK": "自訂...(&C)"
+  },
+  "&Decommit": {
+    "zh-HK": "取消記憶體認可(&D)"
+  },
+  "&Detach from debugger": {
+    "zh-HK": "從偵錯工具中斷連結(&D)"
+  },
+  "&Disable": {
+    "zh-HK": "停用(&D)"
+  },
+  "&Disconnect": {
+    "zh-HK": "中斷連線(&D)"
+  },
+  "&Empty": {
+    "zh-HK": "清空(&E)"
+  },
+  "&Empty working set...": {
+    "zh-HK": "清空工作集...(&E)"
+  },
+  "&Enable": {
+    "zh-HK": "啟用(&E)"
+  },
+  "&Enable all": {
+    "zh-HK": "全部啟用(&E)"
+  },
+  "&Expand all": {
+    "zh-HK": "全部展開(&E)"
+  },
+  "&Fast (0.5s)": {
+    "zh-HK": "快速 (0.5s)(&F)"
+  },
+  "&Find handles or DLLs...\bCtrl+F": {
+    "zh-HK": "尋找控制代碼或 DLL...(&F)\bCtrl+F"
+  },
+  "&Free": {
+    "zh-HK": "釋放(&F)"
+  },
+  "&Freeze": {
+    "zh-HK": "凍結(&F)"
+  },
+  "&Go to device driver": {
+    "zh-HK": "移至裝置驅動程式(&G)"
+  },
+  "&Go to lower device driver": {
+    "zh-HK": "移至下層裝置驅動程式(&G)"
+  },
+  "&Go to process": {
+    "zh-HK": "移至處理程序(&G)"
+  },
+  "&Go to process\bCtrl+Enter": {
+    "zh-HK": "移至處理程序(&G)\bCtrl+Enter"
+  },
+  "&Go to process\bEnter": {
+    "zh-HK": "移至處理程序(&G)\bEnter"
+  },
+  "&Go to process...": {
+    "zh-HK": "移至處理程序...(&G)"
+  },
+  "&Go to processes": {
+    "zh-HK": "移至處理程序(&G)"
+  },
+  "&Go to thread...": {
+    "zh-HK": "移至執行緒...(&G)"
+  },
+  "&Group processes by application": {
+    "zh-HK": "依應用程式將處理程序分組(&G)"
+  },
+  "&Group services by": {
+    "zh-HK": "服務分組依據(&G)"
+  },
+  "&Hibernate": {
+    "zh-HK": "休眠(&H)"
+  },
+  "&Hide driver services": {
+    "zh-HK": "隱藏驅動程式服務(&H)"
+  },
+  "&Hide processes from other users": {
+    "zh-HK": "隱藏其他使用者的處理程序(&H)"
+  },
+  "&Idle": {
+    "zh-HK": "閒置(&I)"
+  },
+  "&Load order group": {
+    "zh-HK": "載入順序群組(&L)"
+  },
+  "&Lock": {
+    "zh-HK": "鎖定(&L)"
+  },
+  "&Logoff": {
+    "zh-HK": "登出(&L)"
+  },
+  "&Medium": {
+    "zh-HK": "中(&M)"
+  },
+  "&Miscellaneous": {
+    "zh-HK": "其他(&M)"
+  },
+  "&None": {
+    "zh-HK": "無(&N)"
+  },
+  "&Normal (1s)": {
+    "zh-HK": "正常 (1s)(&N)"
+  },
+  "&One graph per row": {
+    "zh-HK": "每列一個圖表(&O)"
+  },
+  "&Opacity": {
+    "zh-HK": "不透明度(&O)"
+  },
+  "&Opaque": {
+    "zh-HK": "不透明(&O)"
+  },
+  "&Open file location": {
+    "zh-HK": "開啟檔案位置(&O)"
+  },
+  "&Pagefiles": {
+    "zh-HK": "分頁檔(&P)"
+  },
+  "&Pause": {
+    "zh-HK": "暫停(&P)"
+  },
+  "&Ping": {
+    "zh-HK": "Ping(&P)"
+  },
+  "&Priority class": {
+    "zh-HK": "優先權類別(&P)"
+  },
+  "&Process monitor": {
+    "zh-HK": "處理程序監察器(&P)"
+  },
+  ".NET assemblies": {
+    "zh-HK": ".NET 組件"
+  },
+  ".NET performance": {
+    "zh-HK": ".NET 效能"
+  },
+  "ACPI Tables": {
+    "zh-HK": "ACPI 資料表"
+  },
+  "API key:": {
+    "zh-HK": "API 金鑰:"
+  },
+  "Above normal": {
+    "zh-HK": "高於正常"
+  },
+  "Acquire": {
+    "zh-HK": "取得"
+  },
+  "Activation context data": {
+    "zh-HK": "啟用內容資料"
+  },
+  "Active columns...": {
+    "zh-HK": "使用中的欄位..."
+  },
+  "Active columns:": {
+    "zh-HK": "使用中的欄位:"
+  },
+  "Active processes": {
+    "zh-HK": "作用中的處理程序"
+  },
+  "Below normal": {
+    "zh-HK": "低於正常"
+  },
+  "Collapse all": {
+    "zh-HK": "全部摺疊"
+  },
+  "Critical": {
+    "zh-HK": "關鍵"
+  },
+  "Custom": {
+    "zh-HK": "自訂"
+  },
+  "Custom...": {
+    "zh-HK": "自訂..."
+  },
+  "Disable": {
+    "zh-HK": "停用"
+  },
+  "Disconnect": {
+    "zh-HK": "中斷連線"
+  },
+  "Enable": {
+    "zh-HK": "啟用"
+  },
+  "Enable all": {
+    "zh-HK": "全部啟用"
+  },
+  "Expand all": {
+    "zh-HK": "全部展開"
+  },
+  "Find Handles or DLLs": {
+    "zh-HK": "尋找控制代碼或 DLL"
+  },
+  "Free": {
+    "zh-HK": "可用"
+  },
+  "Freeze": {
+    "zh-HK": "凍結"
+  },
+  "Go to &process...": {
+    "zh-HK": "移至處理程序...(&P)"
+  },
+  "Go to Process...": {
+    "zh-HK": "移至處理程序..."
+  },
+  "Go to Thread...": {
+    "zh-HK": "移至執行緒..."
+  },
+  "Go to process...": {
+    "zh-HK": "移至處理程序..."
+  },
+  "Go to thread...": {
+    "zh-HK": "移至執行緒..."
+  },
+  "Idle": {
+    "zh-HK": "閒置"
+  },
+  "Medium": {
+    "zh-HK": "中"
+  },
+  "None": {
+    "zh-HK": "無"
+  },
+  "Opaque": {
+    "zh-HK": "不透明"
+  },
+  "Open &file location": {
+    "zh-HK": "開啟檔案位置(&F)"
+  },
+  "Open &file location\bCtrl+Enter": {
+    "zh-HK": "開啟檔案位置(&F)\bCtrl+Enter"
+  },
+  "Open &file location\bEnter": {
+    "zh-HK": "開啟檔案位置(&F)\bEnter"
+  },
+  "Pagefiles": {
+    "zh-HK": "分頁檔"
+  },
+  "Pause": {
+    "zh-HK": "暫停"
+  },
+  "Ping": {
+    "zh-HK": "Ping"
+  },
+  "Priority class": {
+    "zh-HK": "優先權類別"
+  },
+  "Process Monitor": {
+    "zh-HK": "處理程序監察器"
+  },
+  "disable": {
+    "zh-HK": "停用"
+  },
+  "enable": {
+    "zh-HK": "啟用"
+  },
+  "freeze": {
+    "zh-HK": "凍結"
+  },
+  "logoff": {
+    "zh-HK": "登出"
+  },
+  "&Read/Write memory": {
+    "zh-HK": "讀寫記憶體(&R)"
+  },
+  "&Read/Write memory...": {
+    "zh-HK": "讀寫記憶體...(&R)"
+  },
+  "&Registers...": {
+    "zh-HK": "暫存器...(&R)"
+  },
+  "&Removed devices": {
+    "zh-HK": "已移除的裝置(&R)"
+  },
+  "&Reset sort": {
+    "zh-HK": "重設排序(&R)"
+  },
+  "&Run as...": {
+    "zh-HK": "以其他使用者身分執行...(&R)"
+  },
+  "&Search thread stacks": {
+    "zh-HK": "搜尋執行緒堆疊(&S)"
+  },
+  "&Show one graph per CPU": {
+    "zh-HK": "每個 CPU 顯示一個圖表(&S)"
+  },
+  "&Show/Hide System Informer": {
+    "zh-HK": "顯示/隱藏 System Informer(&S)"
+  },
+  "&Slow (5s)": {
+    "zh-HK": "慢速 (5s)(&S)"
+  },
+  "&Svchost group": {
+    "zh-HK": "Svchost 群組(&S)"
+  },
+  "&Thaw": {
+    "zh-HK": "解除凍結(&T)"
+  },
+  "&Traceroute": {
+    "zh-HK": "路由追蹤(&T)"
+  },
+  "&Tray icons": {
+    "zh-HK": "通知區域圖示(&T)"
+  },
+  "&Two graphs per row": {
+    "zh-HK": "每列兩個圖表(&T)"
+  },
+  "&Unload\bDel": {
+    "zh-HK": "卸載(&U)\bDel"
+  },
+  "&Very slow (10s)": {
+    "zh-HK": "非常慢 (10s)(&V)"
+  },
+  "&Whois": {
+    "zh-HK": "Whois(&W)"
+  },
+  "&Zombie processes": {
+    "zh-HK": "殭屍處理程序(&Z)"
+  },
+  "Read/Write memory": {
+    "zh-HK": "讀寫記憶體"
+  },
+  "Registe&rs": {
+    "zh-HK": "暫存器(&R)"
+  },
+  "Reset sort": {
+    "zh-HK": "重設排序"
+  },
+  "Run &as...\bCtrl+Shift+R": {
+    "zh-HK": "以其他使用者身分執行...(&A)\bCtrl+Shift+R"
+  },
+  "Run As": {
+    "zh-HK": "以其他使用者身分執行"
+  },
+  "Thaw": {
+    "zh-HK": "解除凍結"
+  },
+  "Traceroute": {
+    "zh-HK": "路由追蹤"
+  },
+  "Un&load": {
+    "zh-HK": "卸載(&L)"
+  },
+  "Unload": {
+    "zh-HK": "卸載"
+  },
+  "Whois": {
+    "zh-HK": "Whois"
+  },
+  "Zombie Processes": {
+    "zh-HK": "殭屍處理程序"
+  },
+  ") (Arg0: 0x": {
+    "zh-HK": ") (Arg0: 0x"
+  },
+  ", ActiveConsoleId: ": {
+    "zh-HK": ", ActiveConsoleId: "
+  },
+  ", HostSilo: Yes": {
+    "zh-HK": ", HostSilo: 是"
+  },
+  ", ServerActiveConsoleId: ": {
+    "zh-HK": ", ServerActiveConsoleId: "
+  },
+  ", ServerContainerId: ": {
+    "zh-HK": ", ServerContainerId: "
+  },
+  ", ServerHostSilo: Yes": {
+    "zh-HK": ", ServerHostSilo: 是"
+  },
+  ", ServerServiceSessionId: ": {
+    "zh-HK": ", ServerServiceSessionId: "
+  },
+  ", ServerSiloIdentifier: ": {
+    "zh-HK": ", ServerSiloIdentifier: "
+  },
+  ", ServerSiloName: ": {
+    "zh-HK": ", ServerSiloName: "
+  },
+  ", ServiceSessionId: ": {
+    "zh-HK": ", ServiceSessionId: "
+  },
+  ", ShareMode: ": {
+    "zh-HK": ", ShareMode: "
+  },
+  ", SiloIdentifier: ": {
+    "zh-HK": ", SiloIdentifier: "
+  },
+  "%u zombie process(es), %u terminated process(es).": {
+    "zh-HK": "%u 個殭屍處理程序，%u 個已終止處理程序。"
+  },
+  "(Octet string of ": {
+    "zh-HK": "(八位元組字串，長度為 "
+  },
+  "(Repurposed)": {
+    "zh-HK": "(已變更用途)"
+  },
+  ") exited with ": {
+    "zh-HK": ") 已結束，結束狀態為 "
+  },
+  ") exited with 0x": {
+    "zh-HK": ") 已結束，結束狀態為 0x"
+  },
+  ") started by ": {
+    "zh-HK": ") 由下列處理程序啟動: "
+  },
+  ") was created by ": {
+    "zh-HK": ") 由下列處理程序建立: "
+  },
+  ") was stopped": {
+    "zh-HK": ") 已停止"
+  },
+  "); exit status ": {
+    "zh-HK": "); 結束狀態 "
+  },
+  ", Base: 0x": {
+    "zh-HK": ", 基底位址: 0x"
+  },
+  ", Dest PID: ": {
+    "zh-HK": ", 目的 PID: "
+  },
+  ", Dest: ": {
+    "zh-HK": ", 目的地: "
+  },
+  ", Kernel handle: Yes": {
+    "zh-HK": ", 核心控制代碼: 是"
+  },
+  ", Node ": {
+    "zh-HK": ", 節點 "
+  },
+  ", Socket ": {
+    "zh-HK": ", 插槽 "
+  },
+  ", memory-mapped": {
+    "zh-HK": ", 記憶體對應"
+  },
+  "0x0 (real 0x%I32x)": {
+    "zh-HK": "0x0 (實際 0x%I32x)"
+  },
+  ": line ": {
+    "zh-HK": ": 行 "
+  },
+  "; running as %s at %s integrity": {
+    "zh-HK": "; 以 %s 身分執行，完整性層級為 %s"
+  },
+  "A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.": {
+    "zh-HK": "免費、強大的多用途工具，可協助您監察系統資源、偵錯軟件及偵測惡意軟件。"
+  },
+  "A newer build of System Informer is available.": {
+    "zh-HK": "有較新的 System Informer 組建可用。"
+  },
+  "A reboot is required to complete the uninstall.": {
+    "zh-HK": "需要重新啟動才能完成解除安裝。"
+  },
+  "Adapter Details": {
+    "zh-HK": "介面卡詳細資料"
+  },
+  "Advanced": {
+    "zh-HK": "進階"
+  },
+  "Alertable": {
+    "zh-HK": "可警示"
+  },
+  "Alias": {
+    "zh-HK": "別名"
+  },
+  "Allocation base": {
+    "zh-HK": "配置基底位址"
+  },
+  "Allocations (delta)": {
+    "zh-HK": "配置次數差異"
+  },
+  "Allocations (total)": {
+    "zh-HK": "配置總次數"
+  },
+  "Allocs delta": {
+    "zh-HK": "配置次數差異"
+  },
+  "Allow only one instance": {
+    "zh-HK": "僅允許一個執行個體"
+  },
+  "Architecture": {
+    "zh-HK": "架構"
+  },
+  "Attach": {
+    "zh-HK": "附加"
+  },
+  "Attach to Process": {
+    "zh-HK": "附加至處理程序"
+  },
+  "Attached PID": {
+    "zh-HK": "已附加的 PID"
+  },
+  "Attached process": {
+    "zh-HK": "已附加的處理程序"
+  },
+  "Auth rights": {
+    "zh-HK": "驗證權限"
+  },
+  "Authentication package": {
+    "zh-HK": "驗證套件"
+  },
+  "Base Address": {
+    "zh-HK": "基底位址"
+  },
+  "Base address": {
+    "zh-HK": "基底位址"
+  },
+  "Base priority (actual)": {
+    "zh-HK": "基本優先權 (實際)"
+  },
+  "Batch": {
+    "zh-HK": "批次"
+  },
+  "Bitmap": {
+    "zh-HK": "點陣圖"
+  },
+  "Boot Configuration Log": {
+    "zh-HK": "開機組態記錄"
+  },
+  "Bring to &front": {
+    "zh-HK": "移至最上層(&f)"
+  },
+  "Bring to front": {
+    "zh-HK": "移至最上層"
+  },
+  "Brute force": {
+    "zh-HK": "暴力搜尋"
+  },
+  "Bytes (delta)": {
+    "zh-HK": "位元組差異"
+  },
+  "Bytes (total)": {
+    "zh-HK": "位元組總數"
+  },
+  "Bytes delta": {
+    "zh-HK": "位元組差異"
+  },
+  "Bytes per cluster": {
+    "zh-HK": "每個叢集的位元組數"
+  },
+  "Bytes per file record segment": {
+    "zh-HK": "每個檔案記錄區段的位元組數"
+  },
+  "Bytes per sector": {
+    "zh-HK": "每個磁區的位元組數"
+  },
+  "Bytes read": {
+    "zh-HK": "讀取位元組數"
+  },
+  "Bytes received": {
+    "zh-HK": "接收位元組數"
+  },
+  "Bytes sent": {
+    "zh-HK": "傳送位元組數"
+  },
+  "Bytes total": {
+    "zh-HK": "位元組總數"
+  },
+  "Bytes written": {
+    "zh-HK": "寫入位元組數"
+  },
+  "CF Guard": {
+    "zh-HK": "CF Guard"
+  },
+  "CFG bitmap": {
+    "zh-HK": "CFG 點陣圖"
+  },
+  "CFG bitmap...": {
+    "zh-HK": "CFG 點陣圖..."
+  },
+  "CLR Imports": {
+    "zh-HK": "CLR 匯入"
+  },
+  "CLR Table": {
+    "zh-HK": "CLR 資料表"
+  },
+  "CLR Tables": {
+    "zh-HK": "CLR 資料表"
+  },
+  "COM Access Permissions": {
+    "zh-HK": "COM 存取權限"
+  },
+  "COM Launch Permissions": {
+    "zh-HK": "COM 啟動權限"
+  },
+  "COM apartment": {
+    "zh-HK": "COM Apartment"
+  },
+  "COM flags": {
+    "zh-HK": "COM 旗標"
+  },
+  "CPU cores": {
+    "zh-HK": "CPU 核心"
+  },
+  "CSR shared memory": {
+    "zh-HK": "CSR 共用記憶體"
+  },
+  "Cache Latency": {
+    "zh-HK": "快取延遲"
+  },
+  "Cache WS": {
+    "zh-HK": "快取工作集"
+  },
+  "Call VA": {
+    "zh-HK": "呼叫虛擬位址"
+  },
+  "Calls": {
+    "zh-HK": "呼叫次數"
+  },
+  "Cancel Setup?": {
+    "zh-HK": "取消安裝？"
+  },
+  "Changelog": {
+    "zh-HK": "變更記錄"
+  },
+  "Checksum": {
+    "zh-HK": "總和檢查碼"
+  },
+  "Checksum valid": {
+    "zh-HK": "總和檢查碼有效"
+  },
+  "Class": {
+    "zh-HK": "類別"
+  },
+  "Class: ": {
+    "zh-HK": "類別: "
+  },
+  "Clear": {
+    "zh-HK": "清除"
+  },
+  "Clear &list": {
+    "zh-HK": "清除清單(&l)"
+  },
+  "Client": {
+    "zh-HK": "用戶端"
+  },
+  "Client configuration": {
+    "zh-HK": "用戶端組態"
+  },
+  "Code page": {
+    "zh-HK": "字碼頁"
+  },
+  "Collapse": {
+    "zh-HK": "摺疊"
+  },
+  "Collapse services on start": {
+    "zh-HK": "啟動時摺疊服務"
+  },
+  "Commandline": {
+    "zh-HK": "命令列"
+  },
+  "Comment": {
+    "zh-HK": "註解"
+  },
+  "Committed": {
+    "zh-HK": "已認可"
+  },
+  "Compartment ID": {
+    "zh-HK": "區間 ID"
+  },
+  "Completing the System Informer Setup Wizard": {
+    "zh-HK": "完成 System Informer 安裝精靈"
+  },
+  "Compress memory pages": {
+    "zh-HK": "壓縮記憶體分頁"
+  },
+  "Compressed memory: ": {
+    "zh-HK": "壓縮記憶體: "
+  },
+  "Config": {
+    "zh-HK": "組態"
+  },
+  "Contains (case-insensitive)...": {
+    "zh-HK": "包含 (不區分大小寫)..."
+  },
+  "Contention count": {
+    "zh-HK": "競爭次數"
+  },
+  "Context Switches": {
+    "zh-HK": "內容切換次數"
+  },
+  "Context switches": {
+    "zh-HK": "內容切換次數"
+  },
+  "Context switches delta": {
+    "zh-HK": "內容切換差異"
+  },
+  "Cores": {
+    "zh-HK": "核心數"
+  },
+  "Count": {
+    "zh-HK": "數量"
+  },
+  "Count:": {
+    "zh-HK": "數量:"
+  },
+  "Counter": {
+    "zh-HK": "計數器"
+  },
+  "Create desktop shortcut": {
+    "zh-HK": "建立桌面捷徑"
+  },
+  "Create suspended": {
+    "zh-HK": "以暫停狀態建立"
+  },
+  "Creating shortcuts...": {
+    "zh-HK": "正在建立捷徑..."
+  },
+  "Creating uninstall files...": {
+    "zh-HK": "正在建立解除安裝檔案..."
+  },
+  "Credits.": {
+    "zh-HK": "鳴謝。"
+  },
+  "Critical section": {
+    "zh-HK": "臨界區段"
+  },
+  "Current (delta)": {
+    "zh-HK": "目前值差異"
+  },
+  "Current (total)": {
+    "zh-HK": "目前總量"
+  },
+  "Current Power Scheme": {
+    "zh-HK": "目前電源計劃"
+  },
+  "Current instances": {
+    "zh-HK": "目前執行個體"
+  },
+  "Customize...": {
+    "zh-HK": "自訂..."
+  },
+  "Cycles delta": {
+    "zh-HK": "週期差異"
+  },
+  "D3DKMT scheduling priority": {
+    "zh-HK": "D3DKMT 排程優先權"
+  },
+  "AddressSection: %lu, Flags: %s%s%s": {
+    "zh-HK": "位址區段: %lu, 旗標: %s%s%s"
+  },
+  "Affinity controls which CPUs threads are allowed to execute on.": {
+    "zh-HK": "CPU 親和性控制執行緒可在哪些 CPU 上執行。"
+  },
+  "AgentTools: connection %u (%s, client %s) %s on %s%s%s: %s": {
+    "zh-HK": "AgentTools: 連線 %u (%s, 用戶端 %s) %s 於 %s%s%s: %s"
+  },
+  "AgentTools: connection %u (%s, client %s) %s: %s": {
+    "zh-HK": "AgentTools: 連線 %u (%s, 用戶端 %s) %s: %s"
+  },
+  "Altering the integrity label for a process may produce undesirable results, instability or data corruption.": {
+    "zh-HK": "變更處理程序的完整性標籤可能導致非預期結果、不穩定或資料損毀。"
+  },
+  "AppUserModelId:": {
+    "zh-HK": "AppUserModelId:"
+  },
+  "Append /fail=%1% to pass the fail count to the program.": {
+    "zh-HK": "附加 /fail=%1% 可將失敗次數傳遞給程式。"
+  },
+  "Ask before allowing an agent to connect": {
+    "zh-HK": "允許代理程式連線前先詢問"
+  },
+  "Auto-hide main menu (Alt or F10 key toggle)": {
+    "zh-HK": "自動隱藏主選單 (按 Alt 或 F10 切換)"
+  },
+  "Automatically denied in %u seconds.": {
+    "zh-HK": "將於 %u 秒後自動拒絕。"
+  },
+  "Average display latency": {
+    "zh-HK": "平均顯示延遲"
+  },
+  "Base: 0x": {
+    "zh-HK": "基底位址: 0x"
+  },
+  "Blob base: 0x%I64x\r\nBlob length: 0x%I64x": {
+    "zh-HK": "Blob 基底位址: 0x%I64x\r\nBlob 長度: 0x%I64x"
+  },
+  "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)": {
+    "zh-HK": "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)"
+  },
+  "Capture Hypervisor pages": {
+    "zh-HK": "擷取 Hypervisor 記憶體分頁"
+  },
+  "Check for an updated System Informer release?": {
+    "zh-HK": "檢查是否有更新的 System Informer 版本？"
+  },
+  "Checking the canary channel...": {
+    "zh-HK": "正在檢查 Canary 通道..."
+  },
+  "Checking the release channel...": {
+    "zh-HK": "正在檢查發行通道..."
+  },
+  "Choose a Start Menu folder for System Informer shortcuts.": {
+    "zh-HK": "為 System Informer 捷徑選擇開始功能表資料夾。"
+  },
+  "Click Finish to exit Setup.": {
+    "zh-HK": "按一下「完成」結束安裝程式。"
+  },
+  "Click Next to continue, or Cancel to exit setup.": {
+    "zh-HK": "按一下「下一步」繼續，或按一下「取消」結束安裝程式。"
+  },
+  "Click Retry to try again, or Cancel to exit Setup.": {
+    "zh-HK": "按一下「重試」再試一次，或按一下「取消」結束安裝程式。"
+  },
+  "Click close to exit setup.": {
+    "zh-HK": "按一下「關閉」結束安裝程式。"
+  },
+  "Click retry to try again or close to exit setup.": {
+    "zh-HK": "按一下「重試」再試一次，或按一下「關閉」結束安裝程式。"
+  },
+  "Closing handles may cause system instability and data corruption.": {
+    "zh-HK": "關閉控制代碼可能導致系統不穩定和資料損毀。"
+  },
+  "Code range %lu Native": {
+    "zh-HK": "程式碼範圍 %lu 原生"
+  },
+  "Commit is Private Bytes: privately committed memory. It can include memory that is not currently resident in RAM, so it differs from RAM usage. Group rows show the total for the grouped processes.": {
+    "zh-HK": "認可用量是私用位元組數，即私用認可記憶體。它可能包括目前未駐留在 RAM 中的記憶體，因此與 RAM 使用量不同。群組列顯示該組處理程序的總量。"
+  },
+  "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx": {
+    "zh-HK": "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx"
+  },
+  "ContainerId: ": {
+    "zh-HK": "ContainerId: "
+  },
+  "DPCs delta": {
+    "zh-HK": "DPC 次數差異"
+  },
+  "DanS signature present": {
+    "zh-HK": "存在 DanS 簽章"
+  },
+  "De&bug": {
+    "zh-HK": "偵錯(&b)"
+  },
+  "Debu&g console": {
+    "zh-HK": "偵錯主控台(&g)"
+  },
+  "Debug": {
+    "zh-HK": "偵錯"
+  },
+  "Debug Print": {
+    "zh-HK": "偵錯輸出"
+  },
+  "Debugger": {
+    "zh-HK": "偵錯工具"
+  },
+  "Dedicated memory": {
+    "zh-HK": "專用記憶體"
+  },
+  "Dedicated memory:": {
+    "zh-HK": "專用記憶體:"
+  },
+  "Default token": {
+    "zh-HK": "預設權杖"
+  },
+  "Deferred procedure calls": {
+    "zh-HK": "延遲程序呼叫"
+  },
+  "Delegate to client uses the client's prompt. Not required never asks.": {
+    "zh-HK": "「委派給用戶端」使用用戶端的確認提示。「不需要」則永不詢問。"
+  },
+  "Deltas": {
+    "zh-HK": "差異"
+  },
+  "Deselect all": {
+    "zh-HK": "全部取消選取"
+  },
+  "Desktop heap": {
+    "zh-HK": "桌面堆積"
+  },
+  "Detect Unicode": {
+    "zh-HK": "偵測 Unicode"
+  },
+  "Digest": {
+    "zh-HK": "摘要"
+  },
+  "Digest value": {
+    "zh-HK": "摘要值"
+  },
+  "Directories": {
+    "zh-HK": "目錄"
+  },
+  "Disabled": {
+    "zh-HK": "已停用"
+  },
+  "Disabled (modified)": {
+    "zh-HK": "已停用 (已修改)"
+  },
+  "Disabled / Hyper-V": {
+    "zh-HK": "已停用 / Hyper-V"
+  },
+  "Disabled Plugins": {
+    "zh-HK": "已停用的外掛程式"
+  },
+  "Disabled plugins (0)": {
+    "zh-HK": "已停用的外掛程式 (0)"
+  },
+  "Disconnected": {
+    "zh-HK": "已中斷連線"
+  },
+  "Disk reads": {
+    "zh-HK": "磁碟讀取"
+  },
+  "Disk writes": {
+    "zh-HK": "磁碟寫入"
+  },
+  "Don't show this message again": {
+    "zh-HK": "不再顯示此訊息"
+  },
+  "Downloaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s": {
+    "zh-HK": "已下載: ~ / ~ (0%)\r\n速度: ~ KB/s"
+  },
+  "Downloaded: ~ of ~ (~%%)\r\nSpeed: ~/s": {
+    "zh-HK": "已下載: ~ / ~ (~%%)\r\n速度: ~/s"
+  },
+  "Driver": {
+    "zh-HK": "驅動程式"
+  },
+  "Driver Date": {
+    "zh-HK": "驅動程式日期"
+  },
+  "Driver Version": {
+    "zh-HK": "驅動程式版本"
+  },
+  "Driver WS": {
+    "zh-HK": "驅動程式工作集"
+  },
+  "Dynamic Relocations": {
+    "zh-HK": "動態重新定位"
+  },
+  "ELAM Driver": {
+    "zh-HK": "ELAM 驅動程式"
+  },
+  "Elevated:": {
+    "zh-HK": "已提升權限:"
+  },
+  "Elevation": {
+    "zh-HK": "權限提升"
+  },
+  "Empty &all": {
+    "zh-HK": "全部清空(&a)"
+  },
+  "Empty &compression cache": {
+    "zh-HK": "清空壓縮快取(&c)"
+  },
+  "Empty &modified file cache": {
+    "zh-HK": "清空已修改的檔案快取(&m)"
+  },
+  "Empty &modified page list": {
+    "zh-HK": "清空已修改的分頁清單(&m)"
+  },
+  "Empty &priority 0 standby list": {
+    "zh-HK": "清空優先權 0 的待命清單(&p)"
+  },
+  "Empty &registry cache": {
+    "zh-HK": "清空登錄快取(&r)"
+  },
+  "Empty &standby list": {
+    "zh-HK": "清空待命清單(&s)"
+  },
+  "Empty &working sets": {
+    "zh-HK": "清空工作集(&w)"
+  },
+  "Empty system &file cache": {
+    "zh-HK": "清空系統檔案快取(&f)"
+  },
+  "Emptying compression store...": {
+    "zh-HK": "正在清空壓縮存放區..."
+  },
+  "Emptying modified file cache...": {
+    "zh-HK": "正在清空已修改的檔案快取..."
+  },
+  "Emptying modified page list...": {
+    "zh-HK": "正在清空已修改的分頁清單..."
+  },
+  "Emptying priority 0 standby list...": {
+    "zh-HK": "正在清空優先權 0 的待命清單..."
+  },
+  "Emptying registry cache...": {
+    "zh-HK": "正在清空登錄快取..."
+  },
+  "Emptying standby list...": {
+    "zh-HK": "正在清空待命清單..."
+  },
+  "Emptying working sets...": {
+    "zh-HK": "正在清空工作集..."
+  },
+  "Enabled": {
+    "zh-HK": "已啟用"
+  },
+  "Enabled (modified)": {
+    "zh-HK": "已啟用 (已修改)"
+  },
+  "Enclave base address": {
+    "zh-HK": "Enclave 基底位址"
+  },
+  "Enclave size": {
+    "zh-HK": "Enclave 大小"
+  },
+  "Enclave type": {
+    "zh-HK": "Enclave 類型"
+  },
+  "Entries": {
+    "zh-HK": "項目"
+  },
+  "Entries: %u, Size: %s": {
+    "zh-HK": "項目: %u, 大小: %s"
+  },
+  "Entropy": {
+    "zh-HK": "熵"
+  },
+  "Entry count": {
+    "zh-HK": "項目數"
+  },
+  "Enable AVX extensions (experimental)": {
+    "zh-HK": "啟用 AVX 擴充功能 (實驗性)"
+  },
+  "Enable FPS monitoring": {
+    "zh-HK": "啟用 FPS 監察"
+  },
+  "Enable GPU monitoring": {
+    "zh-HK": "啟用 GPU 監察"
+  },
+  "Enable NPU monitoring": {
+    "zh-HK": "啟用 NPU 監察"
+  },
+  "Enable column header totals (experimental)": {
+    "zh-HK": "啟用欄位標頭總計 (實驗性)"
+  },
+  "Enable column remaining space resize": {
+    "zh-HK": "啟用欄寬填滿剩餘空間"
+  },
+  "Enable extended TCP statistics": {
+    "zh-HK": "啟用延伸 TCP 統計"
+  },
+  "Enable initialization delay": {
+    "zh-HK": "啟用初始化延遲"
+  },
+  "Enable legacy properties window": {
+    "zh-HK": "啟用舊版內容視窗"
+  },
+  "Enable low-latency mode (experimental)": {
+    "zh-HK": "啟用低延遲模式 (實驗性)"
+  },
+  "Enable monospace fonts": {
+    "zh-HK": "啟用等寬字型"
+  },
+  "Enable new memory strings dialog": {
+    "zh-HK": "啟用新版記憶體字串對話方塊"
+  },
+  "Enable per-process GPU adapter statistics": {
+    "zh-HK": "啟用每個處理程序的 GPU 介面卡統計"
+  },
+  "Enable process monitor (experimental)": {
+    "zh-HK": "啟用處理程序監察器 (實驗性)"
+  },
+  "Enable streamer mode (disable window capture) (experimental)": {
+    "zh-HK": "啟用直播模式 (停用視窗擷取) (實驗性)"
+  },
+  "Enable tray information window": {
+    "zh-HK": "啟用通知區域資訊視窗"
+  },
+  "Enable undecorated symbols": {
+    "zh-HK": "啟用未裝飾符號"
+  },
+  "Enable view borders": {
+    "zh-HK": "啟用檢視邊框"
+  },
+  "Event Pair": {
+    "zh-HK": "事件配對"
+  },
+  "Examples:\nWdi*\nseclogon": {
+    "zh-HK": "範例:\nWdi*\nseclogon"
+  },
+  "Examples:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*": {
+    "zh-HK": "範例:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*"
+  },
+  "Exception dispatches": {
+    "zh-HK": "例外分派次數"
+  },
+  "Exit code": {
+    "zh-HK": "結束代碼"
+  },
+  "Exit: 0x": {
+    "zh-HK": "結束狀態: 0x"
+  },
+  "Exited": {
+    "zh-HK": "已結束"
+  },
+  "Expired certificate": {
+    "zh-HK": "憑證已過期"
+  },
+  "Exports": {
+    "zh-HK": "匯出"
+  },
+  "Face: %s, Height: %d": {
+    "zh-HK": "字型: %s, 高度: %d"
+  },
+  "Failed to uninstall the device.": {
+    "zh-HK": "無法解除安裝裝置。"
+  },
+  "Fiber": {
+    "zh-HK": "Fiber"
+  },
+  "File index": {
+    "zh-HK": "檔案索引"
+  },
+  "File read bytes": {
+    "zh-HK": "檔案讀取位元組數"
+  },
+  "File trim bytes": {
+    "zh-HK": "檔案修剪位元組數"
+  },
+  "File trim time": {
+    "zh-HK": "檔案修剪時間"
+  },
+  "File write bytes": {
+    "zh-HK": "檔案寫入位元組數"
+  },
+  "Filename": {
+    "zh-HK": "檔案名稱"
+  },
+  "Filter memory": {
+    "zh-HK": "篩選記憶體"
+  },
+  "Filter non-writable": {
+    "zh-HK": "篩除不可寫入的記憶體"
+  },
+  "Filter write-combined memory": {
+    "zh-HK": "篩選寫入合併記憶體"
+  },
+  "Firewall": {
+    "zh-HK": "防火牆"
+  },
+  "Firmware Table": {
+    "zh-HK": "韌體資料表"
+  },
+  "Flags": {
+    "zh-HK": "旗標"
+  },
+  "Flags:": {
+    "zh-HK": "旗標:"
+  },
+  "Flags: %s (0x%lx)": {
+    "zh-HK": "旗標: %s (0x%lx)"
+  },
+  "Form factor": {
+    "zh-HK": "外型規格"
+  },
+  "Free clusters": {
+    "zh-HK": "可用叢集數"
+  },
+  "Free memory: ": {
+    "zh-HK": "可用記憶體: "
+  },
+  "Frees (delta)": {
+    "zh-HK": "釋放次數差異"
+  },
+  "Frees (total)": {
+    "zh-HK": "釋放總次數"
+  },
+  "Frees delta": {
+    "zh-HK": "釋放次數差異"
+  },
+  "FsControlCode: 0x": {
+    "zh-HK": "FsControlCode: 0x"
+  },
+  "GDI shared handle table": {
+    "zh-HK": "GDI 共用控制代碼表"
+  },
+  "GPU %lu node %lu": {
+    "zh-HK": "GPU %lu 節點 %lu"
+  },
+  "GPU %lu node %lu (%s)": {
+    "zh-HK": "GPU %lu 節點 %lu (%s)"
+  },
+  "GPU Adapter Details": {
+    "zh-HK": "GPU 介面卡詳細資料"
+  },
+  "GPU Nodes": {
+    "zh-HK": "GPU 節點"
+  },
+  "GetProcAddress": {
+    "zh-HK": "GetProcAddress"
+  },
+  "Go to &upper device driver": {
+    "zh-HK": "移至上層裝置驅動程式(&u)"
+  },
+  "Granted access (symbolic)": {
+    "zh-HK": "已授予的存取權 (符號)"
+  },
+  "Guid": {
+    "zh-HK": "GUID"
+  },
+  "Guid Name": {
+    "zh-HK": "GUID 名稱"
+  },
+  "Guid: ": {
+    "zh-HK": "GUID: "
+  },
+  "Handle Create (Desktop)": {
+    "zh-HK": "建立控制代碼 (桌面)"
+  },
+  "Handle Create (Process)": {
+    "zh-HK": "建立控制代碼 (處理程序)"
+  },
+  "Handle Create (Thread)": {
+    "zh-HK": "建立控制代碼 (執行緒)"
+  },
+  "Handle Duplicate (Desktop)": {
+    "zh-HK": "複製控制代碼 (桌面)"
+  },
+  "Handle Duplicate (Process)": {
+    "zh-HK": "複製控制代碼 (處理程序)"
+  },
+  "Handle Duplicate (Thread)": {
+    "zh-HK": "複製控制代碼 (執行緒)"
+  },
+  "Handle Statistics": {
+    "zh-HK": "控制代碼統計"
+  },
+  "Handle count": {
+    "zh-HK": "控制代碼數"
+  },
+  "Handle snapshots": {
+    "zh-HK": "控制代碼快照"
+  },
+  "Handler": {
+    "zh-HK": "處理常式"
+  },
+  "Hashes": {
+    "zh-HK": "雜湊"
+  },
+  "Headers": {
+    "zh-HK": "標頭"
+  },
+  "Heap Counters": {
+    "zh-HK": "堆積計數器"
+  },
+  "Heap Size": {
+    "zh-HK": "堆積大小"
+  },
+  "Hide &system processes": {
+    "zh-HK": "隱藏系統處理程序(&s)"
+  },
+  "Hide cmd": {
+    "zh-HK": "隱藏cmd"
+  },
+  "Hide default": {
+    "zh-HK": "隱藏預設項目"
+  },
+  "Hide default namespace": {
+    "zh-HK": "隱藏預設命名空間"
+  },
+  "Hide default services": {
+    "zh-HK": "隱藏預設服務"
+  },
+  "Hide dynamic": {
+    "zh-HK": "隱藏動態項目"
+  },
+  "Hide etw handles": {
+    "zh-HK": "隱藏ETW 控制代碼"
+  },
+  "Hide executable": {
+    "zh-HK": "隱藏可執行項目"
+  },
+  "Hide exports with invalid RVA": {
+    "zh-HK": "隱藏RVA 無效的匯出項目"
+  },
+  "Hide free pages": {
+    "zh-HK": "隱藏可用記憶體分頁"
+  },
+  "Hide guard pages": {
+    "zh-HK": "隱藏防護分頁"
+  },
+  "Hide gui": {
+    "zh-HK": "隱藏GUI"
+  },
+  "Hide inherit handles": {
+    "zh-HK": "隱藏可繼承的控制代碼"
+  },
+  "Hide inline frames": {
+    "zh-HK": "隱藏內嵌堆疊框架"
+  },
+  "Hide knowndlls images": {
+    "zh-HK": "隱藏KnownDlls 映像"
+  },
+  "Hide low image coherency": {
+    "zh-HK": "隱藏映像一致性低的項目"
+  },
+  "Hide mapped": {
+    "zh-HK": "隱藏已對應項目"
+  },
+  "Hide modified": {
+    "zh-HK": "隱藏已修改項目"
+  },
+  "Hide native": {
+    "zh-HK": "隱藏原生項目"
+  },
+  "Hide process": {
+    "zh-HK": "隱藏處理程序"
+  },
+  "Hide protected handles": {
+    "zh-HK": "隱藏受保護的控制代碼"
+  },
+  "Hide readable": {
+    "zh-HK": "隱藏可讀取項目"
+  },
+  "Hide reserved pages": {
+    "zh-HK": "隱藏保留記憶體分頁"
+  },
+  "Hide si&gned processes": {
+    "zh-HK": "隱藏已簽署的處理程序(&g)"
+  },
+  "Hide static": {
+    "zh-HK": "隱藏靜態項目"
+  },
+  "Hide suspended": {
+    "zh-HK": "隱藏已暫停項目"
+  },
+  "Hide system": {
+    "zh-HK": "隱藏系統項目"
+  },
+  "Hide system frames": {
+    "zh-HK": "隱藏系統堆疊框架"
+  },
+  "Hide unnamed handles": {
+    "zh-HK": "隱藏未命名的控制代碼"
+  },
+  "Hide user": {
+    "zh-HK": "隱藏使用者項目"
+  },
+  "Hide user frames": {
+    "zh-HK": "隱藏使用者堆疊框架"
+  },
+  "Hide verified": {
+    "zh-HK": "隱藏已驗證項目"
+  },
+  "Hide writable": {
+    "zh-HK": "隱藏可寫入項目"
+  },
+  "Highlight .NET modules": {
+    "zh-HK": "醒目提示.NET 模組"
+  },
+  "Highlight CFG pages": {
+    "zh-HK": "醒目提示CFG 分頁"
+  },
+  "Highlight cmd": {
+    "zh-HK": "醒目提示cmd"
+  },
+  "Highlight code": {
+    "zh-HK": "醒目提示程式碼"
+  },
+  "Highlight default": {
+    "zh-HK": "醒目提示預設項目"
+  },
+  "Highlight default IME windows": {
+    "zh-HK": "醒目提示預設 IME 視窗"
+  },
+  "Highlight default namespace": {
+    "zh-HK": "醒目提示預設命名空間"
+  },
+  "Highlight delay execution": {
+    "zh-HK": "醒目提示延遲執行項目"
+  },
+  "Highlight dynamic": {
+    "zh-HK": "醒目提示動態項目"
+  },
+  "Highlight executable": {
+    "zh-HK": "醒目提示可執行項目"
+  },
+  "Highlight executable pages": {
+    "zh-HK": "醒目提示可執行分頁"
+  },
+  "Highlight executive": {
+    "zh-HK": "醒目提示Executive 項目"
+  },
+  "Highlight forwarded exports": {
+    "zh-HK": "醒目提示轉送的匯出項目"
+  },
+  "Highlight gui": {
+    "zh-HK": "醒目提示GUI"
+  },
+  "Highlight immersive modules": {
+    "zh-HK": "醒目提示沉浸式模組"
+  },
+  "Highlight inherit handles": {
+    "zh-HK": "醒目提示可繼承的控制代碼"
+  },
+  "Highlight inline frames": {
+    "zh-HK": "醒目提示內嵌堆疊框架"
+  },
+  "Highlight knowndlls images": {
+    "zh-HK": "醒目提示KnownDlls 映像"
+  },
+  "Highlight low image coherency": {
+    "zh-HK": "醒目提示映像一致性低的項目"
+  },
+  "Highlight mapped modules": {
+    "zh-HK": "醒目提示對應模組"
+  },
+  "Highlight message-only windows": {
+    "zh-HK": "醒目提示僅訊息視窗"
+  },
+  "Highlight modified": {
+    "zh-HK": "醒目提示已修改項目"
+  },
+  "Highlight modified/COW pages": {
+    "zh-HK": "醒目提示已修改/COW 分頁"
+  },
+  "Highlight native": {
+    "zh-HK": "醒目提示原生項目"
+  },
+  "Highlight native modules": {
+    "zh-HK": "醒目提示原生模組"
+  },
+  "Highlight ordinal exports": {
+    "zh-HK": "醒目提示依序號匯出項目"
+  },
+  "Highlight private pages": {
+    "zh-HK": "醒目提示私用分頁"
+  },
+  "Highlight process": {
+    "zh-HK": "醒目提示處理程序"
+  },
+  "Highlight protected handles": {
+    "zh-HK": "醒目提示受保護的控制代碼"
+  },
+  "Highlight queue": {
+    "zh-HK": "醒目提示佇列項目"
+  },
+  "Highlight readable": {
+    "zh-HK": "醒目提示可讀取項目"
+  },
+  "Highlight relocated modules": {
+    "zh-HK": "醒目提示已重新定位的模組"
+  },
+  "Highlight suspended": {
+    "zh-HK": "醒目提示已暫停項目"
+  },
+  "Highlight system": {
+    "zh-HK": "醒目提示系統項目"
+  },
+  "Highlight system frames": {
+    "zh-HK": "醒目提示系統堆疊框架"
+  },
+  "Highlight system modules": {
+    "zh-HK": "醒目提示系統模組"
+  },
+  "Highlight system pages": {
+    "zh-HK": "醒目提示系統分頁"
+  },
+  "Highlight untrusted modules": {
+    "zh-HK": "醒目提示不受信任的模組"
+  },
+  "Highlight user": {
+    "zh-HK": "醒目提示使用者項目"
+  },
+  "Highlight user frames": {
+    "zh-HK": "醒目提示使用者堆疊框架"
+  },
+  "Highlight user request": {
+    "zh-HK": "醒目提示使用者要求項目"
+  },
+  "Highlight writable": {
+    "zh-HK": "醒目提示可寫入項目"
+  },
+  "Highlight": {
+    "zh-HK": "醒目提示"
+  },
+  "Highlighting": {
+    "zh-HK": "醒目提示"
+  },
+  "Highlighting duration:": {
+    "zh-HK": "醒目提示持續時間:"
+  },
+  "Home directory": {
+    "zh-HK": "主目錄"
+  },
+  "Home directory drive": {
+    "zh-HK": "主目錄磁碟機"
+  },
+  "Hostname": {
+    "zh-HK": "主機名稱"
+  },
+  "Hyper-V service": {
+    "zh-HK": "Hyper-V 服務"
+  },
+  "I/O deltas": {
+    "zh-HK": "I/O 差異"
+  },
+  "I/O for the selected thread": {
+    "zh-HK": "所選執行緒的 I/O"
+  },
+  "I/O other bytes": {
+    "zh-HK": "I/O 其他位元組數"
+  },
+  "I/O read bytes": {
+    "zh-HK": "I/O 讀取位元組數"
+  },
+  "I/O read+other rate": {
+    "zh-HK": "I/O 讀取與其他速率"
+  },
+  "I/O total bytes": {
+    "zh-HK": "I/O 位元組總數"
+  },
+  "I/O total rate": {
+    "zh-HK": "I/O 總速率"
+  },
+  "I/O write bytes": {
+    "zh-HK": "I/O 寫入位元組數"
+  },
+  "I/O write rate": {
+    "zh-HK": "I/O 寫入速率"
+  },
+  "I/O writes delta": {
+    "zh-HK": "I/O 寫入次數差異"
+  },
+  "IAT %05x reg x%u%ls%ls": {
+    "zh-HK": "IAT %05x reg x%u%ls%ls"
+  },
+  "IAT Slot": {
+    "zh-HK": "IAT 位置"
+  },
+  "IATEntry": {
+    "zh-HK": "IAT 項目"
+  },
+  "Id": {
+    "zh-HK": "ID"
+  },
+  "Id: %lu, ChecksumType: %lu": {
+    "zh-HK": "Id: %lu, ChecksumType: %lu"
+  },
+  "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s": {
+    "zh-HK": "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s"
+  },
+  "Ignore inaccessible memory": {
+    "zh-HK": "忽略無法存取的記憶體"
+  },
+  "Image Load": {
+    "zh-HK": "映像載入"
+  },
+  "Image Verify": {
+    "zh-HK": "映像驗證"
+  },
+  "Impersonation": {
+    "zh-HK": "模擬身分"
+  },
+  "Implicit MTA": {
+    "zh-HK": "隱含 MTA"
+  },
+  "Imports": {
+    "zh-HK": "匯入"
+  },
+  "Inactive columns...": {
+    "zh-HK": "未使用的欄位..."
+  },
+  "Inactive columns:": {
+    "zh-HK": "未使用的欄位:"
+  },
+  "Include usage of collapsed processes": {
+    "zh-HK": "包含已摺疊處理程序的用量"
+  },
+  "Index": {
+    "zh-HK": "索引"
+  },
+  "Index: ": {
+    "zh-HK": "索引: "
+  },
+  "Initialized": {
+    "zh-HK": "已初始化"
+  },
+  "Initializing System Informer kernel driver...": {
+    "zh-HK": "正在初始化 System Informer 核心驅動程式..."
+  },
+  "Initializing kernelbase symbols...": {
+    "zh-HK": "正在初始化 kernelbase 符號..."
+  },
+  "Initializing...": {
+    "zh-HK": "正在初始化..."
+  },
+  "Input": {
+    "zh-HK": "輸入"
+  },
+  "Input Prompt": {
+    "zh-HK": "輸入提示"
+  },
+  "Inspect native image": {
+    "zh-HK": "檢查原生映像"
+  },
+  "Internal state directory:": {
+    "zh-HK": "內部狀態目錄:"
+  },
+  "Internal state key:": {
+    "zh-HK": "內部狀態機碼:"
+  },
+  "Interrupts and DPCs": {
+    "zh-HK": "中斷與 DPC"
+  },
+  "Interrupts delta": {
+    "zh-HK": "中斷次數差異"
+  },
+  "Invalid": {
+    "zh-HK": "無效"
+  },
+  "Invalid hash": {
+    "zh-HK": "無效的雜湊"
+  },
+  "Invalid install location.": {
+    "zh-HK": "無效的安裝位置。"
+  },
+  "IoControlCode: 0x": {
+    "zh-HK": "IoControlCode: 0x"
+  },
+  "Issuer": {
+    "zh-HK": "簽發者"
+  },
+  "Job Object ID": {
+    "zh-HK": "作業物件 ID"
+  },
+  "Kernel time (period)": {
+    "zh-HK": "核心時間 (期間)"
+  },
+  "Key modified time": {
+    "zh-HK": "機碼修改時間"
+  },
+  "Known Bad": {
+    "zh-HK": "已知不安全"
+  },
+  "Known Bad (Boot Critical)": {
+    "zh-HK": "已知不安全 (開機關鍵)"
+  },
+  "Known Good": {
+    "zh-HK": "已知安全"
+  },
+  "KsiOsBuild: ": {
+    "zh-HK": "KsiOsBuild: "
+  },
+  "Large Pool Allocations": {
+    "zh-HK": "大型集區配置"
+  },
+  "Last failed logon": {
+    "zh-HK": "上次失敗的登入"
+  },
+  "Lazy start": {
+    "zh-HK": "延遲啟動"
+  },
+  "Line number": {
+    "zh-HK": "行號"
+  },
+  "Link state": {
+    "zh-HK": "連結狀態"
+  },
+  "Linklocal": {
+    "zh-HK": "連結本機"
+  },
+  "Links": {
+    "zh-HK": "連結"
+  },
+  "Live kernel dump": {
+    "zh-HK": "即時核心傾印"
+  },
+  "Load config": {
+    "zh-HK": "載入組態"
+  },
+  "Load count": {
+    "zh-HK": "載入次數"
+  },
+  "Load module...": {
+    "zh-HK": "載入模組..."
+  },
+  "Load reason": {
+    "zh-HK": "載入原因"
+  },
+  "Load time": {
+    "zh-HK": "載入時間"
+  },
+  "Loading strings...": {
+    "zh-HK": "正在載入字串..."
+  },
+  "Loading symbols...": {
+    "zh-HK": "正在載入符號..."
+  },
+  "Loading...": {
+    "zh-HK": "正在載入..."
+  },
+  "Loadlibrary": {
+    "zh-HK": "Loadlibrary"
+  },
+  "Local address": {
+    "zh-HK": "本機位址"
+  },
+  "Local address class": {
+    "zh-HK": "本機位址類別"
+  },
+  "Local address scope": {
+    "zh-HK": "本機位址範圍"
+  },
+  "Local hostname": {
+    "zh-HK": "本機主機名稱"
+  },
+  "Local port": {
+    "zh-HK": "本機連接埠"
+  },
+  "Local port service": {
+    "zh-HK": "本機連接埠服務"
+  },
+  "Lock the toolbar": {
+    "zh-HK": "鎖定工具列"
+  },
+  "Locked WS": {
+    "zh-HK": "鎖定工作集"
+  },
+  "Locks...": {
+    "zh-HK": "鎖定..."
+  },
+  "Log o&ff": {
+    "zh-HK": "登出(&f)"
+  },
+  "Logging": {
+    "zh-HK": "記錄"
+  },
+  "Logoff time": {
+    "zh-HK": "登出時間"
+  },
+  "Logon type": {
+    "zh-HK": "登入類型"
+  },
+  "LongJump": {
+    "zh-HK": "LongJump"
+  },
+  "Longon script": {
+    "zh-HK": "登入指令碼"
+  },
+  "Loopback": {
+    "zh-HK": "回送"
+  },
+  "Make default...": {
+    "zh-HK": "設為預設..."
+  },
+  "Mapped": {
+    "zh-HK": "已對應"
+  },
+  "Mapped IO": {
+    "zh-HK": "對應 I/O"
+  },
+  "Mapped file": {
+    "zh-HK": "對應檔案"
+  },
+  "Mapped reads": {
+    "zh-HK": "對應讀取"
+  },
+  "Mapped writes": {
+    "zh-HK": "對應寫入"
+  },
+  "Mapped writes delta": {
+    "zh-HK": "對應寫入差異"
+  },
+  "Mappings": {
+    "zh-HK": "對應"
+  },
+  "Max Tracert Hops:": {
+    "zh-HK": "最大路由追蹤躍點數:"
+  },
+  "Max instances": {
+    "zh-HK": "最大執行個體數"
+  },
+  "Maximum working set": {
+    "zh-HK": "最大工作集"
+  },
+  "Memory Bandwidth": {
+    "zh-HK": "記憶體頻寬"
+  },
+  "Memory Frequency": {
+    "zh-HK": "記憶體頻率"
+  },
+  "Memory Lists": {
+    "zh-HK": "記憶體清單"
+  },
+  "Memory Protection": {
+    "zh-HK": "記憶體保護"
+  },
+  "Memory lists": {
+    "zh-HK": "記憶體清單"
+  },
+  "Memory pages combined: ": {
+    "zh-HK": "已合併記憶體分頁: "
+  },
+  "Metadata disk reads": {
+    "zh-HK": "中繼資料磁碟讀取"
+  },
+  "Metadata disk writes": {
+    "zh-HK": "中繼資料磁碟寫入"
+  },
+  "Metadata read bytes": {
+    "zh-HK": "中繼資料讀取位元組數"
+  },
+  "Metadata reads": {
+    "zh-HK": "中繼資料讀取"
+  },
+  "Metadata write bytes": {
+    "zh-HK": "中繼資料寫入位元組數"
+  },
+  "Metadata writes": {
+    "zh-HK": "中繼資料寫入"
+  },
+  "Mft read bytes": {
+    "zh-HK": "MFT 讀取位元組數"
+  },
+  "Mft write bytes": {
+    "zh-HK": "MFT 寫入位元組數"
+  },
+  "Minimum working set": {
+    "zh-HK": "最小工作集"
+  },
+  "Modified pagefile": {
+    "zh-HK": "已修改的分頁檔"
+  },
+  "Monospace...": {
+    "zh-HK": "等寬字型..."
+  },
+  "Multicast": {
+    "zh-HK": "多點傳送"
+  },
+  "Multicast-Linklocal": {
+    "zh-HK": "連結本機多點傳送"
+  },
+  "Mutant": {
+    "zh-HK": "互斥物件"
+  },
+  "NPU Adapter Details": {
+    "zh-HK": "NPU 介面卡詳細資料"
+  },
+  "NPU Nodes": {
+    "zh-HK": "NPU 節點"
+  },
+  "NT Heap (Lookaside)": {
+    "zh-HK": "NT 堆積 (Lookaside)"
+  },
+  "NTFS Reparse Points": {
+    "zh-HK": "NTFS 重新剖析點"
+  },
+  "Named Pipes": {
+    "zh-HK": "具名管道"
+  },
+  "Namespace": {
+    "zh-HK": "命名空間"
+  },
+  "Native image path": {
+    "zh-HK": "原生映像路徑"
+  },
+  "Loading directories from image...": {
+    "zh-HK": "正在從映像載入目錄..."
+  },
+  "Loading dynamic relocations from image...": {
+    "zh-HK": "正在從映像載入動態重新定位..."
+  },
+  "Loading exports from image...": {
+    "zh-HK": "正在從映像載入匯出項目..."
+  },
+  "Loading imports from image...": {
+    "zh-HK": "正在從映像載入匯入項目..."
+  },
+  "Loading resources from image...": {
+    "zh-HK": "正在從映像載入資源..."
+  },
+  "Loading sections from image...": {
+    "zh-HK": "正在從映像載入區段..."
+  },
+  "Loading strings from image...": {
+    "zh-HK": "正在從映像載入字串..."
+  },
+  "Log all events to this file (leave blank to disable this feature):": {
+    "zh-HK": "將所有事件記錄至此檔案 (留空可停用此功能):"
+  },
+  "Memory (Node: ": {
+    "zh-HK": "記憶體 (節點: "
+  },
+  "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu": {
+    "zh-HK": "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu"
+  },
+  "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s": {
+    "zh-HK": "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s"
+  },
+  "MinorFunction: 0x": {
+    "zh-HK": "MinorFunction: 0x"
+  },
+  "Network Stack": {
+    "zh-HK": "網絡堆疊"
+  },
+  "New credentials": {
+    "zh-HK": "新認證"
+  },
+  "No-Execute-Up": {
+    "zh-HK": "禁止向上執行"
+  },
+  "No-Read-Up": {
+    "zh-HK": "禁止向上讀取"
+  },
+  "No-Write-Up": {
+    "zh-HK": "禁止向上寫入"
+  },
+  "Nodes": {
+    "zh-HK": "節點"
+  },
+  "Non-paged allocations (delta)": {
+    "zh-HK": "非分頁集區配置次數差異"
+  },
+  "Non-paged allocations (total)": {
+    "zh-HK": "非分頁集區配置次數總量"
+  },
+  "Non-paged bytes (delta)": {
+    "zh-HK": "非分頁集區位元組數差異"
+  },
+  "Non-paged bytes (total)": {
+    "zh-HK": "非分頁集區位元組數總量"
+  },
+  "Non-paged current (delta)": {
+    "zh-HK": "非分頁集區目前值差異"
+  },
+  "Non-paged current (total)": {
+    "zh-HK": "非分頁集區目前值總量"
+  },
+  "Non-paged frees (delta)": {
+    "zh-HK": "非分頁集區釋放次數差異"
+  },
+  "Non-paged frees (total)": {
+    "zh-HK": "非分頁集區釋放次數總量"
+  },
+  "Nonpaged size": {
+    "zh-HK": "非分頁大小"
+  },
+  "Ntdll handles": {
+    "zh-HK": "Ntdll 控制代碼"
+  },
+  "Objects": {
+    "zh-HK": "物件"
+  },
+  "Offset": {
+    "zh-HK": "位移"
+  },
+  "Offset: ": {
+    "zh-HK": "位移: "
+  },
+  "Only kernel thread stacks": {
+    "zh-HK": "僅核心執行緒堆疊"
+  },
+  "Open &containing folder": {
+    "zh-HK": "開啟所在資料夾(&c)"
+  },
+  "Open &key": {
+    "zh-HK": "開啟登錄機碼(&k)"
+  },
+  "Open &source link": {
+    "zh-HK": "開啟來源連結(&s)"
+  },
+  "Open key": {
+    "zh-HK": "開啟登錄機碼"
+  },
+  "Open native file location": {
+    "zh-HK": "開啟原生檔案位置"
+  },
+  "OpenResult: ": {
+    "zh-HK": "OpenResult: "
+  },
+  "Ordinal/Hint": {
+    "zh-HK": "序號/提示"
+  },
+  "Other bytes": {
+    "zh-HK": "其他位元組數"
+  },
+  "Other bytes delta": {
+    "zh-HK": "其他位元組差異"
+  },
+  "Other bytes:": {
+    "zh-HK": "其他位元組數:"
+  },
+  "Outbound quota": {
+    "zh-HK": "輸出配額"
+  },
+  "Overlay": {
+    "zh-HK": "覆疊資料"
+  },
+  "Overwritten": {
+    "zh-HK": "已覆寫"
+  },
+  "Owner": {
+    "zh-HK": "擁有者"
+  },
+  "Owner:": {
+    "zh-HK": "擁有者:"
+  },
+  "PCR bank:": {
+    "zh-HK": "PCR 暫存器組:"
+  },
+  "PCR state": {
+    "zh-HK": "PCR 狀態"
+  },
+  "PE Viewer": {
+    "zh-HK": "PE 檢視器"
+  },
+  "PE viewer:": {
+    "zh-HK": "PE 檢視器:"
+  },
+  "Package": {
+    "zh-HK": "套件"
+  },
+  "Package:": {
+    "zh-HK": "套件:"
+  },
+  "Package: ": {
+    "zh-HK": "套件: "
+  },
+  "Page faults delta": {
+    "zh-HK": "分頁錯誤差異"
+  },
+  "Page reads delta": {
+    "zh-HK": "分頁讀取差異"
+  },
+  "Paged allocations (delta)": {
+    "zh-HK": "分頁集區配置次數差異"
+  },
+  "Paged allocations (total)": {
+    "zh-HK": "分頁集區配置次數總量"
+  },
+  "Paged bytes (delta)": {
+    "zh-HK": "分頁集區位元組數差異"
+  },
+  "Paged bytes (total)": {
+    "zh-HK": "分頁集區位元組數總量"
+  },
+  "Paged current (delta)": {
+    "zh-HK": "分頁集區目前值差異"
+  },
+  "Paged current (total)": {
+    "zh-HK": "分頁集區目前值總量"
+  },
+  "Paged frees (delta)": {
+    "zh-HK": "分頁集區釋放次數差異"
+  },
+  "Paged frees (total)": {
+    "zh-HK": "分頁集區釋放次數總量"
+  },
+  "Paged size": {
+    "zh-HK": "分頁大小"
+  },
+  "Pagefile writes delta": {
+    "zh-HK": "分頁檔寫入差異"
+  },
+  "Paging": {
+    "zh-HK": "分頁"
+  },
+  "Parent": {
+    "zh-HK": "父物件"
+  },
+  "Parent PID": {
+    "zh-HK": "父處理程序 PID"
+  },
+  "Parent base address": {
+    "zh-HK": "父物件基底位址"
+  },
+  "Parent console PID": {
+    "zh-HK": "父主控台 PID"
+  },
+  "Parent console:": {
+    "zh-HK": "父主控台:"
+  },
+  "Parent:": {
+    "zh-HK": "父物件:"
+  },
+  "Password last set": {
+    "zh-HK": "上次設定密碼時間"
+  },
+  "Paste": {
+    "zh-HK": "貼上"
+  },
+  "Path": {
+    "zh-HK": "路徑"
+  },
+  "Peak": {
+    "zh-HK": "尖峰"
+  },
+  "Peak non-paged pool": {
+    "zh-HK": "非分頁集區尖峰"
+  },
+  "Peak paged pool": {
+    "zh-HK": "分頁集區尖峰"
+  },
+  "Peak private bytes": {
+    "zh-HK": "私用位元組尖峰"
+  },
+  "Peak virtual size": {
+    "zh-HK": "虛擬大小尖峰"
+  },
+  "Peak working set": {
+    "zh-HK": "工作集尖峰"
+  },
+  "Pending IRP": {
+    "zh-HK": "擱置的 IRP"
+  },
+  "Pending...": {
+    "zh-HK": "擱置中..."
+  },
+  "Per-monitor V2": {
+    "zh-HK": "每個監視器 V2"
+  },
+  "Per-monitor aware": {
+    "zh-HK": "每個監視器 DPI 感知"
+  },
+  "Performance": {
+    "zh-HK": "效能"
+  },
+  "Persist tray icon layout": {
+    "zh-HK": "保留通知區域圖示配置"
+  },
+  "Pids": {
+    "zh-HK": "PID"
+  },
+  "Pinging X with X bytes of data:": {
+    "zh-HK": "正在 Ping X，使用 X 位元組資料:"
+  },
+  "Pings lost: 0 (0%)": {
+    "zh-HK": "遺失的 Ping: 0 (0%)"
+  },
+  "Policy": {
+    "zh-HK": "原則"
+  },
+  "Pool Table": {
+    "zh-HK": "集區表"
+  },
+  "Power Policies": {
+    "zh-HK": "電源原則"
+  },
+  "Power throttling": {
+    "zh-HK": "電源節流"
+  },
+  "Present duration": {
+    "zh-HK": "呈現持續時間"
+  },
+  "Present interval": {
+    "zh-HK": "呈現間隔"
+  },
+  "Preshutdown timeout:": {
+    "zh-HK": "關機前置作業逾時:"
+  },
+  "Preview": {
+    "zh-HK": "預覽"
+  },
+  "Principal": {
+    "zh-HK": "安全性主體"
+  },
+  "Priority (symbolic)": {
+    "zh-HK": "優先權 (符號)"
+  },
+  "Private": {
+    "zh-HK": "私用"
+  },
+  "Private WS": {
+    "zh-HK": "私用工作集"
+  },
+  "Private bytes delta": {
+    "zh-HK": "私用位元組差異"
+  },
+  "Process Create": {
+    "zh-HK": "建立處理程序"
+  },
+  "Process Exit": {
+    "zh-HK": "處理程序結束"
+  },
+  "Process Record": {
+    "zh-HK": "處理程序記錄"
+  },
+  "Process activation context data": {
+    "zh-HK": "處理程序啟用內容資料"
+  },
+  "Process handles": {
+    "zh-HK": "處理程序控制代碼"
+  },
+  "Processes in job:": {
+    "zh-HK": "作業中的處理程序:"
+  },
+  "Processing kernel minidump": {
+    "zh-HK": "正在處理核心小型傾印"
+  },
+  "Processing live kernel dump...": {
+    "zh-HK": "正在處理即時核心傾印..."
+  },
+  "Processing stack frames...": {
+    "zh-HK": "正在處理堆疊框架..."
+  },
+  "ProdID": {
+    "zh-HK": "ProdID"
+  },
+  "Program:": {
+    "zh-HK": "程式:"
+  },
+  "Property": {
+    "zh-HK": "屬性"
+  },
+  "Property Editor": {
+    "zh-HK": "屬性編輯器"
+  },
+  "Property Storage": {
+    "zh-HK": "屬性存放區"
+  },
+  "PublicKeyToken:": {
+    "zh-HK": "PublicKeyToken:"
+  },
+  "Queue delta": {
+    "zh-HK": "佇列差異"
+  },
+  "Read": {
+    "zh-HK": "讀取"
+  },
+  "Read bytes": {
+    "zh-HK": "讀取位元組數"
+  },
+  "Read bytes delta": {
+    "zh-HK": "讀取位元組差異"
+  },
+  "Read bytes:": {
+    "zh-HK": "讀取位元組數:"
+  },
+  "Read rate": {
+    "zh-HK": "讀取速率"
+  },
+  "Read rate average": {
+    "zh-HK": "平均讀取速率"
+  },
+  "Read/Write": {
+    "zh-HK": "讀取/寫入"
+  },
+  "Read:": {
+    "zh-HK": "讀取:"
+  },
+  "Reads delta": {
+    "zh-HK": "讀取次數差異"
+  },
+  "Receive bytes": {
+    "zh-HK": "接收位元組數"
+  },
+  "Receive bytes delta": {
+    "zh-HK": "接收位元組差異"
+  },
+  "Receive bytes:": {
+    "zh-HK": "接收位元組數:"
+  },
+  "Receives delta": {
+    "zh-HK": "接收次數差異"
+  },
+  "Recursion count": {
+    "zh-HK": "遞迴次數"
+  },
+  "Reduce working &set": {
+    "zh-HK": "減少工作集(&s)"
+  },
+  "Refresh a&utomatically\bF6": {
+    "zh-HK": "自動重新整理(&u)\bF6"
+  },
+  "Refresh i&nterval": {
+    "zh-HK": "重新整理間隔(&n)"
+  },
+  "Regex (case-insensitive)...": {
+    "zh-HK": "正規表示式 (不區分大小寫)..."
+  },
+  "Regex...": {
+    "zh-HK": "正規表示式..."
+  },
+  "Region base": {
+    "zh-HK": "區域基底位址"
+  },
+  "Register": {
+    "zh-HK": "暫存器"
+  },
+  "Register %u": {
+    "zh-HK": "暫存器 %u"
+  },
+  "Registry": {
+    "zh-HK": "登錄"
+  },
+  "Registry handles": {
+    "zh-HK": "登錄控制代碼"
+  },
+  "Relocations": {
+    "zh-HK": "重新定位"
+  },
+  "Remote clients": {
+    "zh-HK": "遠端用戶端"
+  },
+  "Remote hostname": {
+    "zh-HK": "遠端主機名稱"
+  },
+  "Remote port": {
+    "zh-HK": "遠端連接埠"
+  },
+  "Remote port service": {
+    "zh-HK": "遠端連接埠服務"
+  },
+  "No answer in %u seconds keeps asking each time.": {
+    "zh-HK": "若 %u 秒內未作答，將繼續在每次要求時詢問。"
+  },
+  "Private RAM is the private working set: RAM-resident memory that is not shared. It differs from Private Bytes, which measures private committed memory whether or not it is currently in RAM. Group rows show the total for the grouped processes.": {
+    "zh-HK": "私用 RAM 是私用工作集，即駐留在 RAM 中且不共用的記憶體。它不同於私用位元組數：後者衡量私用認可記憶體，無論該記憶體目前是否位於 RAM 中。群組列顯示組內處理程序的總量。"
+  },
+  "RAM (WS) is the working set: memory currently resident in RAM, including private and shared pages. It differs from Private Bytes (private commit). Shared pages can appear in multiple processes, so process and group totals overlap and do not represent unique system RAM use. Group rows show the same total whether expanded or collapsed.": {
+    "zh-HK": "RAM (WS) 是工作集：目前駐留在 RAM 中的記憶體，包括私用與共用分頁。它不同於私用位元組數 (私用認可用量)。共用分頁可能出現在多個處理程序中，因此處理程序與群組的總量會重疊，不能代表系統中不重複的 RAM 使用量。群組列無論展開或摺疊，顯示的總量均相同。"
+  },
+  "&Reset": {
+    "zh-HK": "重設(&R)"
+  },
+  "Re&set": {
+    "zh-HK": "重設(&s)"
+  },
+  "Removing previous shortcuts...": {
+    "zh-HK": "正在移除舊捷徑..."
+  },
+  "Rename": {
+    "zh-HK": "重新命名"
+  },
+  "Reparse tag": {
+    "zh-HK": "重新剖析標籤"
+  },
+  "Required State Failure": {
+    "zh-HK": "必要狀態檢查失敗"
+  },
+  "Reserved Memory": {
+    "zh-HK": "保留記憶體"
+  },
+  "Reset": {
+    "zh-HK": "重設"
+  },
+  "Reset all to defaults": {
+    "zh-HK": "全部重設為預設值"
+  },
+  "Reset persistent layout": {
+    "zh-HK": "重設已儲存的配置"
+  },
+  "Reset to defaults": {
+    "zh-HK": "重設為預設值"
+  },
+  "Resolve DNS over HTTPS (DoH)": {
+    "zh-HK": "透過 HTTPS 解析 DNS (DoH)"
+  },
+  "Resolve ghost windows to hung windows": {
+    "zh-HK": "將幽靈視窗解析為無回應視窗"
+  },
+  "Resolving symbols...": {
+    "zh-HK": "正在解析符號..."
+  },
+  "Restore default...": {
+    "zh-HK": "還原預設值..."
+  },
+  "Revoke grants": {
+    "zh-HK": "撤銷授權"
+  },
+  "Run as &package...\bCtrl+Shift+P": {
+    "zh-HK": "以套件身分執行...(&p)\bCtrl+Shift+P"
+  },
+  "Run program": {
+    "zh-HK": "執行程式"
+  },
+  "Running": {
+    "zh-HK": "執行中"
+  },
+  "Runtime Debug": {
+    "zh-HK": "執行階段偵錯"
+  },
+  "S&hadow stack...": {
+    "zh-HK": "陰影堆疊...(&h)"
+  },
+  "SEH Handler": {
+    "zh-HK": "SEH 處理常式"
+  },
+  "Sa&ve column set...": {
+    "zh-HK": "儲存欄位集...(&v)"
+  },
+  "Save resource...": {
+    "zh-HK": "儲存資源..."
+  },
+  "Scan memory": {
+    "zh-HK": "掃描記憶體"
+  },
+  "Scanning disabled": {
+    "zh-HK": "掃描已停用"
+  },
+  "Scroll Down": {
+    "zh-HK": "向下捲動"
+  },
+  "Scroll Here": {
+    "zh-HK": "捲動至此處"
+  },
+  "Scroll Right": {
+    "zh-HK": "向右捲動"
+  },
+  "Scroll Up": {
+    "zh-HK": "向上捲動"
+  },
+  "Search Assemblies (Ctrl+K)": {
+    "zh-HK": "搜尋組件 (Ctrl+K)"
+  },
+  "Search Pool Tags (Ctrl+K)": {
+    "zh-HK": "搜尋集區標籤 (Ctrl+K)"
+  },
+  "Search Processes (Ctrl+K)": {
+    "zh-HK": "搜尋處理程序 (Ctrl+K)"
+  },
+  "Search Windows (Ctrl+K)": {
+    "zh-HK": "搜尋視窗 (Ctrl+K)"
+  },
+  "Search disabled": {
+    "zh-HK": "搜尋已停用"
+  },
+  "Search driver update": {
+    "zh-HK": "搜尋驅動程式更新"
+  },
+  "Searching memory strings...": {
+    "zh-HK": "正在搜尋記憶體字串..."
+  },
+  "Section": {
+    "zh-HK": "區段"
+  },
+  "Sections": {
+    "zh-HK": "區段"
+  },
+  "Sections:": {
+    "zh-HK": "區段:"
+  },
+  "Secure Boot Certificates": {
+    "zh-HK": "安全開機憑證"
+  },
+  "Segment Heap": {
+    "zh-HK": "區段堆積"
+  },
+  "Segment Heap (LFH)": {
+    "zh-HK": "區段堆積 (LFH)"
+  },
+  "Segment Heap (Lookaside)": {
+    "zh-HK": "區段堆積 (Lookaside)"
+  },
+  "Select Close to exit setup.": {
+    "zh-HK": "選擇「關閉」結束安裝程式。"
+  },
+  "Select Close to exit.": {
+    "zh-HK": "選擇「關閉」結束。"
+  },
+  "Select a Process": {
+    "zh-HK": "選擇處理程序"
+  },
+  "Selected private bytes: ": {
+    "zh-HK": "所選私用位元組數: "
+  },
+  "Semaphore": {
+    "zh-HK": "號誌"
+  },
+  "Send bytes": {
+    "zh-HK": "傳送位元組數"
+  },
+  "Send bytes delta": {
+    "zh-HK": "傳送位元組差異"
+  },
+  "Send bytes:": {
+    "zh-HK": "傳送位元組數:"
+  },
+  "Sends delta": {
+    "zh-HK": "傳送次數差異"
+  },
+  "Session": {
+    "zh-HK": "工作階段"
+  },
+  "Session ID": {
+    "zh-HK": "工作階段 ID"
+  },
+  "Session ID:": {
+    "zh-HK": "工作階段 ID:"
+  },
+  "Session Properties": {
+    "zh-HK": "工作階段內容"
+  },
+  "Session grants": {
+    "zh-HK": "工作階段授權"
+  },
+  "Session:": {
+    "zh-HK": "工作階段:"
+  },
+  "Setting Editor": {
+    "zh-HK": "設定編輯器"
+  },
+  "Shadow Stack": {
+    "zh-HK": "陰影堆疊"
+  },
+  "Shadow stack": {
+    "zh-HK": "陰影堆疊"
+  },
+  "Shadow stack...": {
+    "zh-HK": "陰影堆疊..."
+  },
+  "Setup Failed": {
+    "zh-HK": "安裝失敗"
+  },
+  "Setup Options": {
+    "zh-HK": "安裝選項"
+  },
+  "Severity": {
+    "zh-HK": "嚴重性"
+  },
+  "Shadow stack (thread %lu)": {
+    "zh-HK": "陰影堆疊 (執行緒 %lu)"
+  },
+  "Shareable WS": {
+    "zh-HK": "可共用工作集"
+  },
+  "Shared WS": {
+    "zh-HK": "共用工作集"
+  },
+  "Shared commit": {
+    "zh-HK": "共用認可用量"
+  },
+  "Shared memory": {
+    "zh-HK": "共用記憶體"
+  },
+  "Shared memory:": {
+    "zh-HK": "共用記憶體:"
+  },
+  "Shared state directory:": {
+    "zh-HK": "共用狀態目錄:"
+  },
+  "Shared state key:": {
+    "zh-HK": "共用狀態機碼:"
+  },
+  "Shortcut Options": {
+    "zh-HK": "捷徑選項"
+  },
+  "Show all-valid (no CFG) ranges": {
+    "zh-HK": "顯示全部有效 (無 CFG) 的範圍"
+  },
+  "Shu&t down": {
+    "zh-HK": "關機(&t)"
+  },
+  "Shu&t down (Critical)": {
+    "zh-HK": "關機 (關鍵)(&t)"
+  },
+  "Shu&t down (Native)": {
+    "zh-HK": "關機 (原生)(&t)"
+  },
+  "Silo": {
+    "zh-HK": "Silo"
+  },
+  "Silo Terminate": {
+    "zh-HK": "終止 Silo"
+  },
+  "Size all columns to fit": {
+    "zh-HK": "自動調整所有欄寬"
+  },
+  "Size column to fit": {
+    "zh-HK": "自動調整欄寬"
+  },
+  "Sizes in bytes": {
+    "zh-HK": "大小 (位元組)"
+  },
+  "Skip .text section": {
+    "zh-HK": "略過 .text 區段"
+  },
+  "Skip high entropy sections": {
+    "zh-HK": "略過高熵區段"
+  },
+  "Skip strings with numbers": {
+    "zh-HK": "略過含數字的字串"
+  },
+  "Skip strings with symbols": {
+    "zh-HK": "略過含符號的字串"
+  },
+  "Socket": {
+    "zh-HK": "插槽"
+  },
+  "Sockets": {
+    "zh-HK": "插槽數"
+  },
+  "Sort &child processes": {
+    "zh-HK": "排序子處理程序(&c)"
+  },
+  "Sort &root processes": {
+    "zh-HK": "排序根處理程序(&r)"
+  },
+  "Stack address": {
+    "zh-HK": "堆疊位址"
+  },
+  "Stack usage": {
+    "zh-HK": "堆疊用量"
+  },
+  "Stack valid": {
+    "zh-HK": "堆疊有效"
+  },
+  "Standby": {
+    "zh-HK": "待命"
+  },
+  "Start address": {
+    "zh-HK": "起始位址"
+  },
+  "Start address (Native)": {
+    "zh-HK": "起始位址 (原生)"
+  },
+  "Start address (symbolic)": {
+    "zh-HK": "起始位址 (符號)"
+  },
+  "Start program when setup exits": {
+    "zh-HK": "安裝程式結束時啟動程式"
+  },
+  "Start t&ype": {
+    "zh-HK": "啟動類型(&y)"
+  },
+  "Start type": {
+    "zh-HK": "啟動類型"
+  },
+  "Start type:": {
+    "zh-HK": "啟動類型:"
+  },
+  "Startup delay (seconds):": {
+    "zh-HK": "啟動延遲 (秒):"
+  },
+  "State": {
+    "zh-HK": "狀態"
+  },
+  "String Search": {
+    "zh-HK": "字串搜尋"
+  },
+  "String/Ordinal": {
+    "zh-HK": "字串/序號"
+  },
+  "Strings": {
+    "zh-HK": "字串"
+  },
+  "Strings...": {
+    "zh-HK": "字串..."
+  },
+  "Subprocesses": {
+    "zh-HK": "子處理程序"
+  },
+  "Superseded": {
+    "zh-HK": "已取代"
+  },
+  "Symbol": {
+    "zh-HK": "符號"
+  },
+  "Symbol path:": {
+    "zh-HK": "符號路徑:"
+  },
+  "Symbols": {
+    "zh-HK": "符號"
+  },
+  "System Informer Setup": {
+    "zh-HK": "System Informer 安裝程式"
+  },
+  "System Informer Setup Wizard failed": {
+    "zh-HK": "System Informer 安裝精靈失敗"
+  },
+  "System Informer has been uninstalled.": {
+    "zh-HK": "System Informer 已解除安裝。"
+  },
+  "System calls delta": {
+    "zh-HK": "系統呼叫差異"
+  },
+  "System file cache emptied: ": {
+    "zh-HK": "已清空系統檔案快取: "
+  },
+  "shut down": {
+    "zh-HK": "關機"
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nFirst target: %s\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "zh-HK": "System Informer: 是否允許已連線的代理程式%s，直到此工作階段結束？\n\n第一個目標: %s\n\n要求者: %s\n\n僅在這是您有意執行的操作時才確認。"
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "zh-HK": "System Informer: 是否允許已連線的代理程式%s，直到此工作階段結束？\n\n要求者: %s\n\n僅在這是您有意執行的操作時才確認。"
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\n%s\n\nRequested by: %s\n\nThis request was made by an AI agent through System Informer. Confirm only if you intended it.": {
+    "zh-HK": "System Informer: 是否允許已連線的代理程式%s%s%s?\n\n%s\n\n要求者: %s\n\n此要求由 AI 代理程式透過 System Informer 提出。 僅在這是您有意執行的操作時才確認。"
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\nRequested by: %s\n\nThis sends the request off this machine to a service on the internet. Confirm only if you intended it.": {
+    "zh-HK": "System Informer: 是否允許已連線的代理程式%s%s%s?\n\n要求者: %s\n\n這會將要求從本機傳送至互聯網上的服務。 僅在這是您有意執行的操作時才確認。"
+  },
+  "Topology": {
+    "zh-HK": "拓撲"
+  },
+  "Total Memory": {
+    "zh-HK": "記憶體總量"
+  },
+  "Total bytes": {
+    "zh-HK": "位元組總數"
+  },
+  "Total clusters": {
+    "zh-HK": "叢集總數"
+  },
+  "Total free": {
+    "zh-HK": "可用總量"
+  },
+  "Total handles found:": {
+    "zh-HK": "找到的控制代碼總數:"
+  },
+  "Total rate": {
+    "zh-HK": "總速率"
+  },
+  "Total rate average": {
+    "zh-HK": "平均總速率"
+  },
+  "Total sectors": {
+    "zh-HK": "磁區總數"
+  },
+  "Transparent tray icons": {
+    "zh-HK": "透明通知區域圖示"
+  },
+  "Tray Icon": {
+    "zh-HK": "通知區域圖示"
+  },
+  "Trigger": {
+    "zh-HK": "觸發程序"
+  },
+  "Triggers": {
+    "zh-HK": "觸發程序"
+  },
+  "UIAccess:": {
+    "zh-HK": "UIAccess:"
+  },
+  "Unable to capture the thread shadow stack.": {
+    "zh-HK": "無法擷取執行緒陰影堆疊。"
+  },
+  "Unable to change service trigger information.": {
+    "zh-HK": "無法變更服務觸發程序資訊。"
+  },
+  "Unable to commit detours transaction.": {
+    "zh-HK": "無法提交 Detours 交易。"
+  },
+  "Unable to create the minidump": {
+    "zh-HK": "無法建立小型傾印"
+  },
+  "Unable to create the minidump.": {
+    "zh-HK": "無法建立小型傾印。"
+  },
+  "Unable to create the search thread": {
+    "zh-HK": "無法建立搜尋執行緒"
+  },
+  "Unable to disconnect the session": {
+    "zh-HK": "無法中斷工作階段連線"
+  },
+  "Unable to duplicate the token.": {
+    "zh-HK": "無法複製權杖。"
+  },
+  "Unable to enumerate process handles": {
+    "zh-HK": "無法列舉處理程序控制代碼"
+  },
+  "Unable to enumerate the CFG bitmap.": {
+    "zh-HK": "無法列舉 CFG 點陣圖。"
+  },
+  "Unable to hibernate the computer.": {
+    "zh-HK": "無法讓電腦休眠。"
+  },
+  "Unable to load the archive file": {
+    "zh-HK": "無法載入封存檔"
+  },
+  "Unable to load the file.": {
+    "zh-HK": "無法載入檔案。"
+  },
+  "Unable to load the pdb file": {
+    "zh-HK": "無法載入 PDB 檔案"
+  },
+  "Unable to load the settings file.": {
+    "zh-HK": "無法載入設定檔。"
+  },
+  "Unable to load the stack.": {
+    "zh-HK": "無法載入堆疊。"
+  },
+  "Unable to locate routines.": {
+    "zh-HK": "無法找到常式。"
+  },
+  "Unable to log off the computer.": {
+    "zh-HK": "無法登出電腦。"
+  },
+  "Unable to logoff the session": {
+    "zh-HK": "無法登出工作階段"
+  },
+  "Unable to open the event": {
+    "zh-HK": "無法開啟事件"
+  },
+  "Unable to open the semaphore": {
+    "zh-HK": "無法開啟號誌"
+  },
+  "Unable to open the thread": {
+    "zh-HK": "無法開啟執行緒"
+  },
+  "Unable to open the thread.": {
+    "zh-HK": "無法開啟執行緒。"
+  },
+  "Unable to open the timer": {
+    "zh-HK": "無法開啟計時器"
+  },
+  "Unable to open the token": {
+    "zh-HK": "無法開啟權杖"
+  },
+  "Unable to open the token.": {
+    "zh-HK": "無法開啟權杖。"
+  },
+  "Unable to query pagefile information.": {
+    "zh-HK": "無法查詢分頁檔資訊。"
+  },
+  "Unable to query process affinity.": {
+    "zh-HK": "無法查詢處理程序 CPU 親和性。"
+  },
+  "Unable to query the current affinity.": {
+    "zh-HK": "無法查詢目前 CPU 親和性。"
+  },
+  "Unable to read memory": {
+    "zh-HK": "無法讀取記憶體"
+  },
+  "Unable to read the mapped image.": {
+    "zh-HK": "無法讀取對應映像。"
+  },
+  "Unable to refresh the stack.": {
+    "zh-HK": "無法重新整理堆疊。"
+  },
+  "Unable to remove the reparse point.": {
+    "zh-HK": "無法移除重新剖析點。"
+  },
+  "Unable to save resource.": {
+    "zh-HK": "無法儲存資源。"
+  },
+  "Unable to save the live kernel dump.": {
+    "zh-HK": "無法儲存即時核心傾印。"
+  },
+  "Unable to shutdown WSL instances.": {
+    "zh-HK": "無法關閉 WSL 執行個體。"
+  },
+  "Unable to terminate the job": {
+    "zh-HK": "無法終止作業"
+  },
+  "Unable to terminate the task.": {
+    "zh-HK": "無法終止工作。"
+  },
+  "Unable to unload the module": {
+    "zh-HK": "無法卸載模組"
+  },
+  "Unable to write memory": {
+    "zh-HK": "無法寫入記憶體"
+  },
+  "Undo": {
+    "zh-HK": "復原"
+  },
+  "Unicast": {
+    "zh-HK": "單點傳送"
+  },
+  "Uninstall complete.": {
+    "zh-HK": "解除安裝完成。"
+  },
+  "Uninstall failed with an error.": {
+    "zh-HK": "解除安裝失敗，發生錯誤。"
+  },
+  "Uninstall failed.": {
+    "zh-HK": "解除安裝失敗。"
+  },
+  "Uninstalling": {
+    "zh-HK": "正在解除安裝"
+  },
+  "Uninstalling System Informer...": {
+    "zh-HK": "正在解除安裝 System Informer..."
+  },
+  "Unloaded Modules": {
+    "zh-HK": "已卸載模組"
+  },
+  "Unsigned": {
+    "zh-HK": "未簽署"
+  },
+  "Untrusted": {
+    "zh-HK": "不受信任"
+  },
+  "Unwind": {
+    "zh-HK": "回溯"
+  },
+  "Update and shut down": {
+    "zh-HK": "更新並關機"
+  },
+  "Uptime": {
+    "zh-HK": "運作時間"
+  },
+  "User time (period)": {
+    "zh-HK": "使用者時間 (期間)"
+  },
+  "Verified signer": {
+    "zh-HK": "已驗證的簽署者"
+  },
+  "Thread Context": {
+    "zh-HK": "執行緒內容"
+  },
+  "Thread Exit": {
+    "zh-HK": "執行緒結束"
+  },
+  "Thread Stack": {
+    "zh-HK": "執行緒堆疊"
+  },
+  "Thread Stack Scan": {
+    "zh-HK": "執行緒堆疊掃描"
+  },
+  "Thread local storage": {
+    "zh-HK": "執行緒區域儲存"
+  },
+  "Thumbprint": {
+    "zh-HK": "指紋"
+  },
+  "Thumbprint (SHA1)": {
+    "zh-HK": "指紋 (SHA1)"
+  },
+  "Time Stamp": {
+    "zh-HK": "時間戳記"
+  },
+  "Time stamp": {
+    "zh-HK": "時間戳記"
+  },
+  "Timeout": {
+    "zh-HK": "逾時"
+  },
+  "Timeout (s):": {
+    "zh-HK": "逾時 (s):"
+  },
+  "Timer": {
+    "zh-HK": "計時器"
+  },
+  "Timestamp": {
+    "zh-HK": "時間戳記"
+  },
+  "Toggle elevation": {
+    "zh-HK": "切換權限提升狀態"
+  },
+  "Volume": {
+    "zh-HK": "磁碟區"
+  },
+  "Volume creation time": {
+    "zh-HK": "磁碟區建立時間"
+  },
+  "Volume file system": {
+    "zh-HK": "磁碟區檔案系統"
+  },
+  "Volume partition identifier(s)": {
+    "zh-HK": "磁碟區分割區識別碼"
+  },
+  "Volume serial number": {
+    "zh-HK": "磁碟區序號"
+  },
+  "Volume trim bytes": {
+    "zh-HK": "磁碟區 TRIM 位元組數"
+  },
+  "Volume trim count": {
+    "zh-HK": "磁碟區 TRIM 次數"
+  },
+  "Volume trim skipped bytes": {
+    "zh-HK": "磁碟區 TRIM 略過位元組數"
+  },
+  "Volume trim skipped count": {
+    "zh-HK": "磁碟區 TRIM 略過次數"
+  },
+  "Volume trim time": {
+    "zh-HK": "磁碟區 TRIM 時間"
+  },
+  "Volume unique identifier": {
+    "zh-HK": "磁碟區唯一識別碼"
+  },
+  "Volume version": {
+    "zh-HK": "磁碟區版本"
+  },
+  "Volume(s)": {
+    "zh-HK": "磁碟區"
+  },
+  "WMI Root Namespace": {
+    "zh-HK": "WMI 根命名空間"
+  },
+  "WS Watch": {
+    "zh-HK": "工作集監視"
+  },
+  "WS watch is enabled.": {
+    "zh-HK": "工作集監視已啟用。"
+  },
+  "Wait Chain Traversal": {
+    "zh-HK": "等候鏈結周遊"
+  },
+  "Waiting exclusive count": {
+    "zh-HK": "獨佔等候數"
+  },
+  "Waiting shared count": {
+    "zh-HK": "共用等候數"
+  },
+  "Welcome to the System Informer Setup Wizard": {
+    "zh-HK": "歡迎使用 System Informer 安裝精靈"
+  },
+  "Welcome to the System Informer Uninstall Wizard": {
+    "zh-HK": "歡迎使用 System Informer 解除安裝精靈"
+  },
+  "Windows Defender Offline Scan": {
+    "zh-HK": "Windows Defender 離線掃描"
+  },
+  "With AVX state context registers": {
+    "zh-HK": "包含 AVX 狀態內容暫存器"
+  },
+  "With full auxiliary state": {
+    "zh-HK": "包含完整輔助狀態"
+  },
+  "With full memory": {
+    "zh-HK": "包含完整記憶體"
+  },
+  "With handle data": {
+    "zh-HK": "包含控制代碼資料"
+  },
+  "With indirectly referenced memory": {
+    "zh-HK": "包含間接參考的記憶體"
+  },
+  "With private read-write memory": {
+    "zh-HK": "包含私用讀寫記憶體"
+  },
+  "With private write-copy memory": {
+    "zh-HK": "包含私用寫入時複製記憶體"
+  },
+  "With process and thread data": {
+    "zh-HK": "包含處理程序與執行緒資料"
+  },
+  "With thread info": {
+    "zh-HK": "包含執行緒資訊"
+  },
+  "With unloaded modules": {
+    "zh-HK": "包含已卸載模組"
+  },
+  "Without auxiliary state": {
+    "zh-HK": "不包含輔助狀態"
+  },
+  "Worker Factory": {
+    "zh-HK": "工作者處理站"
+  },
+  "Worker thread context: Unknown": {
+    "zh-HK": "工作者執行緒內容: 未知"
+  },
+  "Worker thread start: Unknown": {
+    "zh-HK": "工作者執行緒起始位址: 未知"
+  },
+  "Write": {
+    "zh-HK": "寫入"
+  },
+  "Write bytes": {
+    "zh-HK": "寫入位元組數"
+  },
+  "Write bytes delta": {
+    "zh-HK": "寫入位元組差異"
+  },
+  "Write bytes:": {
+    "zh-HK": "寫入位元組數:"
+  },
+  "Write rate": {
+    "zh-HK": "寫入速率"
+  },
+  "Write rate average": {
+    "zh-HK": "平均寫入速率"
+  },
+  "Write:": {
+    "zh-HK": "寫入:"
+  },
+  "Writes": {
+    "zh-HK": "寫入次數"
+  },
+  "Writes delta": {
+    "zh-HK": "寫入次數差異"
+  },
+  "XOR key": {
+    "zh-HK": "XOR 金鑰"
+  },
+  "critical handle(s)": {
+    "zh-HK": "重要控制代碼"
+  },
+  "critical process handle(s)": {
+    "zh-HK": "重要處理程序的控制代碼"
+  },
+  "critical status on the thread": {
+    "zh-HK": "執行緒的重要狀態"
+  },
+  "milliseconds": {
+    "zh-HK": "毫秒"
+  },
+  "process memory": {
+    "zh-HK": "處理程序記憶體"
+  },
+  "the job": {
+    "zh-HK": "作業物件"
+  },
+  "the repase point": {
+    "zh-HK": "重新剖析點"
+  },
+  "the selected handle": {
+    "zh-HK": "所選控制代碼"
+  },
+  "the selected handles": {
+    "zh-HK": "所選控制代碼"
+  },
+  "the window property": {
+    "zh-HK": "視窗屬性"
+  },
+  "write": {
+    "zh-HK": "寫入"
+  },
+  ".NET Core %lu.%lu.%lu.%lu": {
+    "zh-HK": ".NET Core %lu.%lu.%lu.%lu"
+  },
+  ".NET Framework %lu.%lu.%lu.%lu": {
+    "zh-HK": ".NET Framework %lu.%lu.%lu.%lu"
+  },
+  "Add privilege": {
+    "zh-HK": "新增權限"
+  },
+  "CFG export suppression": {
+    "zh-HK": "CFG 匯出抑制"
+  },
+  "CPU history": {
+    "zh-HK": "CPU 使用歷程"
+  },
+  "Characteristics": {
+    "zh-HK": "特性"
+  },
+  "Column Set Name": {
+    "zh-HK": "欄位集名稱"
+  },
+  "Connect to session": {
+    "zh-HK": "連線至工作階段"
+  },
+  "Country": {
+    "zh-HK": "國家/地區"
+  },
+  "Desktop Windows": {
+    "zh-HK": "桌面視窗"
+  },
+  "Display windows for the following desktop:": {
+    "zh-HK": "顯示下列桌面的視窗:"
+  },
+  "Edit entry": {
+    "zh-HK": "編輯項目"
+  },
+  "Edit the value:": {
+    "zh-HK": "編輯值:"
+  },
+  "Enter a custom integrity level:": {
+    "zh-HK": "輸入自訂完整性層級:"
+  },
+  "Enter a name for this column set:": {
+    "zh-HK": "輸入此欄位集的名稱:"
+  },
+  "Enter an address:": {
+    "zh-HK": "輸入位址:"
+  },
+  "Enter an offset:": {
+    "zh-HK": "輸入位移:"
+  },
+  "Enter new Window DPI:": {
+    "zh-HK": "輸入新的視窗 DPI:"
+  },
+  "Enter the filter pattern:": {
+    "zh-HK": "輸入篩選模式:"
+  },
+  "Enter the new value:": {
+    "zh-HK": "輸入新值:"
+  },
+  "Forwarded name": {
+    "zh-HK": "轉送名稱"
+  },
+  "Go to Offset": {
+    "zh-HK": "移至位移"
+  },
+  "Hint": {
+    "zh-HK": "提示"
+  },
+  "I/O history": {
+    "zh-HK": "I/O 歷程"
+  },
+  "Integrity Level": {
+    "zh-HK": "完整性層級"
+  },
+  "New entry": {
+    "zh-HK": "新增項目"
+  },
+  "Ordinal": {
+    "zh-HK": "序號"
+  },
+  "Ordinal name": {
+    "zh-HK": "序號名稱"
+  },
+  "Ping the Hostname or IP Address": {
+    "zh-HK": "Ping 主機名稱或 IP 位址"
+  },
+  "Private bytes history": {
+    "zh-HK": "私用位元組歷程"
+  },
+  "RAW (end)": {
+    "zh-HK": "RAW (結尾)"
+  },
+  "RAW (size)": {
+    "zh-HK": "RAW (大小)"
+  },
+  "RAW (start)": {
+    "zh-HK": "RAW (開頭)"
+  },
+  "RVA (size)": {
+    "zh-HK": "RVA (大小)"
+  },
+  "Read/Write Address": {
+    "zh-HK": "讀寫位址"
+  },
+  "Select a privilege to add:": {
+    "zh-HK": "選擇要新增的權限:"
+  },
+  "Slack space": {
+    "zh-HK": "閒置空間"
+  },
+  "String": {
+    "zh-HK": "字串"
+  },
+  "Symbol name": {
+    "zh-HK": "符號名稱"
+  },
+  "System Idle Process": {
+    "zh-HK": "系統閒置處理程序"
+  },
+  "Timeline": {
+    "zh-HK": "時間軸"
+  },
+  "Tracert the Hostname or IP Address": {
+    "zh-HK": "追蹤主機名稱或 IP 位址的路由"
+  },
+  "Undecorated name": {
+    "zh-HK": "未裝飾名稱"
+  },
+  "Whois the Hostname or IP Address": {
+    "zh-HK": "查詢主機名稱或 IP 位址的 Whois 資訊"
+  },
+  "You can use an IPv4 or IPv6 address as the target or a fully qualified domain name (FQDN) or a website URL as the target.": {
+    "zh-HK": "目標可以是 IPv4 或 IPv6 位址、完整網域名稱 (FQDN) 或網站 URL。"
+  },
+  "Thanks to:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Contributors</a> - thank you for your additions!\n    Donors - thank you for your support!\n\nSystem Informer uses the following components:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> by Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> by Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> by Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> by Michael Clark\n    MD5 code by Jouni Malinen\n    SHA1 code by Filip Navara, based on code by Steve Reid\n": {
+    "zh-HK": "鳴謝:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">貢獻者</a> - 感謝您的貢獻！\n    捐贈者 - 感謝您的支持！\n\nSystem Informer 使用以下組件:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> 作者: Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> 作者: Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> 作者: Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> 作者: Michael Clark\n    MD5 作者: Jouni Malinen\n    SHA1 程式碼由 Filip Navara 撰寫，以 Steve Reid 的程式碼為基礎\n"
+  },
+  "Possible values:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nModifiers:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n": {
+    "zh-HK": "可能的值:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\n修飾詞:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n"
+  },
+  "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s": {
+    "zh-HK": "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s"
+  },
+  "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu": {
+    "zh-HK": "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu"
+  },
+  "accept: application/json": {
+    "zh-HK": "accept: application/json"
+  },
+  "Winsider Seminars & Solutions Inc.": {
+    "zh-HK": "Winsider Seminars & Solutions Inc."
+  },
+  "Copyright (c) Winsider Seminars && Solutions, Inc.": {
+    "zh-HK": "版權 (c) Winsider Seminars && Solutions, Inc."
+  },
+  "Enter a full path, for example C:\\Program Files\\SystemInformer.": {
+    "zh-HK": "輸入完整路徑，例如 C:\\Program Files\\SystemInformer。"
+  },
+  "False": {
+    "zh-HK": "假"
+  },
+  "Hide when minimized": {
+    "zh-HK": "最小化時隱藏"
+  },
+  "No.": {
+    "zh-HK": "編號"
+  },
+  "Release": {
+    "zh-HK": "正式版"
+  },
+  "Resuming a process tree will cause the process and its descendants to be resumed.": {
+    "zh-HK": "繼續處理程序樹狀結構將繼續該處理程序及其所有後代處理程序。"
+  },
+  "Setup has finished installing System Informer on your computer. The application may be launched by selecting the installed shortcuts.": {
+    "zh-HK": "安裝程式已在您的電腦上安裝 System Informer。您可以透過已安裝的捷徑啟動程式。"
+  },
+  "Setup is currently in progress. Cancelling now may leave System Informer partially installed or updated.\r\n\r\nAre you sure you want to cancel?": {
+    "zh-HK": "安裝正在進行。現在取消可能導致 System Informer 僅完成部分安裝或更新。\r\n\r\n確定要取消嗎？"
+  },
+  "Terminated due to job limits": {
+    "zh-HK": "因作業限制而終止"
+  },
+  "Terminating a job will terminate all processes assigned to it.": {
+    "zh-HK": "終止作業將終止指派給它的所有處理程序。"
+  },
+  "The repase point will be permanently deleted.": {
+    "zh-HK": "重新剖析點將永久刪除。"
+  },
+  "True": {
+    "zh-HK": "真"
+  },
+  "Working set watch allows you to monitor page faults that occur in a process. You must enable WS watch for the process to start the monitoring. Once WS watch is enabled, it cannot be disabled.": {
+    "zh-HK": "工作集監視可監察處理程序中發生的分頁錯誤。必須為該處理程序啟用工作集監視才能開始監察。工作集監視一旦啟用就無法停用。"
+  },
+  "algorithm %lu, %lu byte signature": {
+    "zh-HK": "演算法 %lu, %lu 位元組簽章"
+  },
+  "algorithm %lu, RSA %lu-bit (exponent %lu bytes, modulus %lu bytes)": {
+    "zh-HK": "演算法 %lu, RSA %lu 位元 (指數 %lu 位元組，模數 %lu 位元組)"
+  },
+  "false": {
+    "zh-HK": "假"
+  },
+  "true": {
+    "zh-HK": "真"
+  },
+  "•  SHA-256 hashes of scanned images, for reputation lookup": {
+    "zh-HK": "•  已掃描映像的 SHA-256 雜湊，用於信譽查詢"
+  },
+  "🪟 WinDbg (Preview)\n%s": {
+    "zh-HK": "🪟 WinDbg (預覽版)\n%s"
+  },
+  "%u h %u m %u s ago": {
+    "zh-HK": "%u h %u m %u s 前"
+  },
+  "%u h %u m ago": {
+    "zh-HK": "%u h %u m 前"
+  },
+  "%u h %u s ago": {
+    "zh-HK": "%u h %u s 前"
+  },
+  "%u h ago": {
+    "zh-HK": "%u h 前"
+  },
+  "%u m %u s ago": {
+    "zh-HK": "%u m %u s 前"
+  },
+  "%u m ago": {
+    "zh-HK": "%u m 前"
+  },
+  "%u s ago": {
+    "zh-HK": "%u s 前"
+  },
+  "ProdID SHA-256 (PE Viewer)": {
+    "zh-HK": "ProdID SHA-256 (PE 檢視器)"
+  },
+  "ProdID count SHA-256 (PE Viewer)": {
+    "zh-HK": "ProdID 計數 SHA-256 (PE 檢視器)"
+  },
+  "ProdID version SHA-256 (PE Viewer)": {
+    "zh-HK": "ProdID 版本 SHA-256 (PE 檢視器)"
+  },
+  "ProdID version count SHA-256 (PE Viewer)": {
+    "zh-HK": "ProdID 版本 計數 SHA-256 (PE 檢視器)"
+  },
+  "Rich header MD5 (deobfuscated)": {
+    "zh-HK": "Rich 標頭 MD5 (已解除混淆)"
+  },
+  "Rich header MD5 (obfuscated)": {
+    "zh-HK": "Rich 標頭 MD5 (已混淆)"
+  },
+  "Rich header SHA-1 (deobfuscated)": {
+    "zh-HK": "Rich 標頭 SHA-1 (已解除混淆)"
+  },
+  "Rich header SHA-1 (obfuscated)": {
+    "zh-HK": "Rich 標頭 SHA-1 (已混淆)"
+  },
+  "Sorted ProdID SHA-256 (PE Viewer)": {
+    "zh-HK": "已排序 ProdID SHA-256 (PE 檢視器)"
+  },
+  "Sorted ProdID count SHA-256 (PE Viewer)": {
+    "zh-HK": "已排序 ProdID 計數 SHA-256 (PE 檢視器)"
+  },
+  "Sorted ProdID version SHA-256 (PE Viewer)": {
+    "zh-HK": "已排序 ProdID 版本 SHA-256 (PE 檢視器)"
+  },
+  "Sorted ProdID version count SHA-256 (PE Viewer)": {
+    "zh-HK": "已排序 ProdID 版本 計數 SHA-256 (PE 檢視器)"
+  },
+  "Combining memory pages...": {
+    "zh-HK": "結合記憶體頁面..."
+  },
+  "Eco mode for this process": {
+    "zh-HK": "此處理程序的Eco模式"
+  },
+  "Eco mode will lower process priority and improve power efficiency but may cause instability in some processes.": {
+    "zh-HK": "生態模式將降低處理程序優先,提高電力效率,但在某些處理程序中可能會導致不穩定。."
+  },
+  "Enable Services submenu for processes": {
+    "zh-HK": "啟用處理程序的服務子選單"
+  },
+  "Enabling or disabling virtualization for a process may alter its functionality and produce undesirable effects.": {
+    "zh-HK": "允許或阻止一個處理程序的虛擬化可能會改變其功能,併產生不必要的效果。."
+  },
+  "Executing memory command...": {
+    "zh-HK": "執行記憶體命令..."
+  },
+  "Executing memory commands...": {
+    "zh-HK": "執行記憶體命令..."
+  },
+  "Failed to get process start key.": {
+    "zh-HK": "未能找到處理程序開始密鑰."
+  },
+  "Group processes by application (show group totals)": {
+    "zh-HK": "按應用程序進行集體處理程序(顯示集體總數)"
+  },
+  "Highlight alert by thread ID": {
+    "zh-HK": "依執行緒 ID 醒目提示警示"
+  },
+  "Icon processes:": {
+    "zh-HK": "偶像處理程序:"
+  },
+  "If the process ends, the operating system will shut down immediately.": {
+    "zh-HK": "如果這個處理程序結束,操作系統將立即關閉。."
+  },
+  "Image base: 0x%I64x\r\nImage length: 0x%I64x\r\nLink-time address: 0x%I64x\r\nDevice path length: %I64u bytes": {
+    "zh-HK": "映像基址: 0x%I64x\r\n圖像長度: 0x%I64x\r\n鏈接時間地址: 0x%I64x\r\n設備路長: %I64u 位元組"
+  },
+  "Non-existent process (": {
+    "zh-HK": "不存在的處理程序 ("
+  },
+  "Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "zh-HK": "注意：設定即時優先權時，使用者必須具有 SeIncreaseBasePriorityPrivilege 權限，或處理程序必須以系統管理員身分執行。"
+  },
+  "Processes highlighted red are hidden while those highlighted grey have terminated.": {
+    "zh-HK": "突出紅色的處理程序隱藏,而突出灰色的處理程序結束了。."
+  },
+  "Processing memory regions": {
+    "zh-HK": "處理記憶體區域"
+  },
+  "Processing thread ": {
+    "zh-HK": "處理 執行緒 "
+  },
+  "Removing privileges may reduce the functionality of the process, and is permanent for the lifetime of the process.": {
+    "zh-HK": "刪除特權可能會減少處理程序的功能性,並且持續到處理程序的壽命。."
+  },
+  "Removing this flag may reduce the functionality of the process provided it is an accessibility application.": {
+    "zh-HK": "刪除此旗幟可能會減少處理程序的功能性,只要它是一個可訪問性應用程序."
+  },
+  "Select a process from the list below.": {
+    "zh-HK": "從下面的列表中選擇一個處理程序."
+  },
+  "Select a system debugger to use for this process:": {
+    "zh-HK": "選擇一個系統解體器用於此處理程序:"
+  },
+  "Select the default process page priority.": {
+    "zh-HK": "選擇默認處理程序頁面優先."
+  },
+  "Select the default process priority.": {
+    "zh-HK": "選擇默認處理程序優先."
+  },
+  "Select the process activity moderation throttling state.": {
+    "zh-HK": "選擇處理程序活動調節的節流狀態。"
+  },
+  "Selected private bytes: N/A": {
+    "zh-HK": "所選私用位元組數: N/A"
+  },
+  "Show &details for all processes": {
+    "zh-HK": "顯示所有處理程序的詳細信息(&d)"
+  },
+  "Show commit charge instead of physical memory in summary view": {
+    "zh-HK": "在摘要檢視中顯示認可用量而非實體記憶體"
+  },
+  "Some programs may restrict access or ban your account when editing the environment variable(s) of the process.": {
+    "zh-HK": "某些程序可能會在編輯處理程序的環境變量(變量)時限制或禁止您的帳户訪問。."
+  },
+  "Some programs may restrict access or ban your account when editing the memory of the process.": {
+    "zh-HK": "某些程序可能會在編輯處理程序記憶體時限制或禁止您的帳户訪問。."
+  },
+  "Some programs may restrict access or ban your account when loading modules into the process.": {
+    "zh-HK": "某些程序可能會限制或禁止您的帳户訪問,當您將模塊上傳到該處理程序時."
+  },
+  "Suspending a process tree will cause the process and its descendants to be suspended.": {
+    "zh-HK": "暫停一個處理程序樹會導致處理程序和其後代被暫停."
+  },
+  "System Informer has partnered with Hybrid-Analysis to provide automatic reputation analysis for processes, loaded modules, and services.": {
+    "zh-HK": "System Informer 與合作的 Hybrid-Analysis 為處理程序、充電模塊和服務提供自動聲譽分析."
+  },
+  "T&erminated processes": {
+    "zh-HK": "終止的處理程序(&e)"
+  },
+  "Terminating a Zombie process may cause the system to become unstable or crash.": {
+    "zh-HK": "終止一個殭屍處理程序可能會導致系統變得不穩定或崩潰."
+  },
+  "Terminating a process tree will cause the process and its descendants to be terminated.": {
+    "zh-HK": "終止一個處理程序樹會導致處理程序和其後代終止。."
+  },
+  "The IO priority will be applied by Windows even when System Informer isn't currently running. Note: High IO priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "zh-HK": "即使 System Informer 目前未執行，Windows 仍會套用I/O 優先權。 注意：設定高 I/O 優先權時，使用者必須具有 SeIncreaseBasePriorityPrivilege 權限，或處理程序必須以系統管理員身分執行。"
+  },
+  "The process ": {
+    "zh-HK": "這個處理程序 "
+  },
+  "The process continues to run instead of being suspended or terminated by process lifetime management (PLM).": {
+    "zh-HK": "處理程序繼續運行而不是由處理程序終身管理暫停或終止 (PLM)."
+  },
+  "The process does not exist.": {
+    "zh-HK": "這個處理程序不存在."
+  },
+  "The process is in a job, but opening one has no user-mode route: it comes from the System Informer driver, which is not available to this instance (access level: %s).": {
+    "zh-HK": "此處理程序屬於一個作業，但使用者模式無法開啟該作業：必須透過 System Informer 驅動程式，而目前執行個體無法使用該驅動程式 (存取層級: %s)。"
+  },
+  "The process priority will be applied by Windows even when System Informer isn't currently running. Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "zh-HK": "即使 System Informer 目前未執行，Windows 仍會套用處理程序優先權。 注意：設定即時優先權時，使用者必須具有 SeIncreaseBasePriorityPrivilege 權限，或處理程序必須以系統管理員身分執行。"
+  },
+  "The process will be restarted with the same command line, working directory and privileges.": {
+    "zh-HK": "該處理程序將以相同的命令線、工作目錄和特權重新啓動。."
+  },
+  "There are no threads to display.": {
+    "zh-HK": "沒有執行緒顯示."
+  },
+  "Thread Create": {
+    "zh-HK": "創建 執行緒"
+  },
+  "Thread Execute": {
+    "zh-HK": "執行緒 執行"
+  },
+  "Total memory saved: ": {
+    "zh-HK": "全部記憶體保存: "
+  },
+  "Unable to add the process to the job": {
+    "zh-HK": "無法將處理程序添加到工作中"
+  },
+  "Unable to change memory protection": {
+    "zh-HK": "無法改變記憶體保護"
+  },
+  "Unable to change memory protection.": {
+    "zh-HK": "無法改變記憶體保護."
+  },
+  "Unable to change the thread critical status.": {
+    "zh-HK": "無法變更執行緒的重要狀態。"
+  },
+  "Unable to clone the process": {
+    "zh-HK": "無法克隆這個處理程序"
+  },
+  "Unable to create a process structure for the selected process.": {
+    "zh-HK": "無法為所選擇的處理程序創建一個處理程序結構."
+  },
+  "Unable to edit memory": {
+    "zh-HK": "無法編輯記憶體"
+  },
+  "Unable to empty the memory list.": {
+    "zh-HK": "無法空白記憶體列表."
+  },
+  "Unable to enumerate processes": {
+    "zh-HK": "無法列出處理程序"
+  },
+  "Unable to open the process": {
+    "zh-HK": "無法開啓處理程序"
+  },
+  "Unable to open the process.": {
+    "zh-HK": "無法開啓處理程序."
+  },
+  "Unable to query memory information:\n%s": {
+    "zh-HK": "無法查詢記憶體信息:\n%s"
+  },
+  "Unable to query process boost.": {
+    "zh-HK": "無法查詢處理程序增強."
+  },
+  "Unable to query process efficiency mode.": {
+    "zh-HK": "無法查詢處理程序效率模式."
+  },
+  "Unable to query the process.": {
+    "zh-HK": "無法查詢處理程序."
+  },
+  "Unable to query the thread context.": {
+    "zh-HK": "無法查詢 執行緒 背景."
+  },
+  "Unable to terminate the process": {
+    "zh-HK": "無法結束這個處理程序"
+  },
+  "Unknown process": {
+    "zh-HK": "未知的處理程序"
+  },
+  "With full memory info": {
+    "zh-HK": "完整的記憶體信息"
+  },
+  "You can configure processes for which notifications are displayed. Wildcards can be used, and ordering is considered.": {
+    "zh-HK": "您可以設置通知顯示的處理程序. Wildcards 可使用,訂單可考慮."
+  },
+  "an unknown process": {
+    "zh-HK": "一個未知的處理程序"
+  },
+  "critical status on the process": {
+    "zh-HK": "處理程序中的關鍵狀態"
+  },
+  "the memory region": {
+    "zh-HK": "記憶體區"
+  },
+  "the selected process(es)": {
+    "zh-HK": "選擇的處理程序(es))"
+  },
+  "virtualization for the process": {
+    "zh-HK": "虛擬化處理程序"
+  },
+  "A license key and account number are required to download GeoLite database updates and either the key or number are not configured.\n\nGeoLite license keys and accounts are free. If you're unsure how to create keys then please review the documentation here: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nOnce you've created the key you can copy/paste the text into the Options window > NetworkTools settings and System Informer can start downloading GeoLite database updates.\n\nSpecial thanks to MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) for continuing free GeoLite services <3": {
+    "zh-HK": "下載 GeoLite 數據庫更新需要授權金鑰及帳戶編號，目前其中一項尚未設定。\n\nGeoLite 授權金鑰及帳戶皆為免費。如果您不確定如何建立金鑰，請參閱此文件: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\n建立金鑰後，將文字複製貼上至「選項」視窗 > NetworkTools 設定中，System Informer 即可開始下載 GeoLite 數據庫更新。\n\n特別感謝 MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) 持續提供免費的 GeoLite 服務 <3"
+  },
+  "Later requests to %s are confirmed by the connected client instead of by System Informer, which cannot check how the client presents them.": {
+    "zh-HK": "後續的 %s 要求將由已連線的用戶端確認，而非由 System Informer 確認；System Informer 無法檢查用戶端如何呈現這些要求。"
+  },
+  "Unable to query handle information:\n%s": {
+    "zh-HK": "無法查詢控制代碼資訊:\n%s"
+  },
+  "The selected installation directory already contains files and data. If you continue this directory and files will be deleted.\r\n\r\nDo you want to change the directory?": {
+    "zh-HK": "所選安裝目錄中已有檔案和數據。如果繼續，此目錄及其中的檔案將被刪除。\r\n\r\n是否變更目錄？"
+  },
+  "This will install System Informer on your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "zh-HK": "這將在您的電腦上安裝 System Informer。 System Informer 可協助您監察系統資源、偵錯軟件及偵測惡意軟件。"
+  },
+  "This will uninstall System Informer from your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "zh-HK": "這將從您的電腦解除安裝 System Informer。 System Informer 可協助您監察系統資源、偵錯軟件及偵測惡意軟件。"
+  },
+  "Unable to retrieve unload event trace information.": {
+    "zh-HK": "無法取得模組卸載事件追蹤資訊。"
+  },
+  "change the execution required state": {
+    "zh-HK": "變更執行需求狀態"
+  },
+  "•  Files unknown to Hybrid-Analysis are uploaded for full analysis": {
+    "zh-HK": "•  Hybrid-Analysis 尚未收錄的檔案將上傳以進行完整分析"
+  },
+  "Connected agents": {
+    "zh-HK": "連接代理程式"
+  },
+  "Connected agents will be able to use it without anyone being asked.": {
+    "zh-HK": "連接的代理程式將能夠使用它,沒有任何人被要求."
+  },
+  "No agents connected.": {
+    "zh-HK": "沒有連接的代理程式."
+  },
+  "an MCP client that did not identify itself": {
+    "zh-HK": "未提供身分資訊的 MCP 用戶端"
+  },
+  "an unidentified client": {
+    "zh-HK": "未識別身分的用戶端"
+  },
+  "Activity moderation": {
+    "zh-HK": "活動調節"
+  },
+  "Enable cycle-based CPU usage": {
+    "zh-HK": "啟用以週期計算 CPU 使用率"
+  },
+  "Enable fixed graph scaling (experimental)": {
+    "zh-HK": "啟用固定圖表比例 (實驗性)"
+  },
+  "Enable persistent layout": {
+    "zh-HK": "啟用儲存配置"
+  },
+  "Enable start as admin (experimental)": {
+    "zh-HK": "啟用以系統管理員身分啟動 (實驗性)"
+  },
+  "File reads": {
+    "zh-HK": "檔案讀取次數"
+  },
+  "File trim count": {
+    "zh-HK": "檔案 TRIM 次數"
+  },
+  "File writes": {
+    "zh-HK": "檔案寫入次數"
+  },
+  "Hash check failed. Click Retry to download the channel again.": {
+    "zh-HK": "雜湊驗證失敗。按一下「重試」重新下載通道。"
+  },
+  "I/O reads": {
+    "zh-HK": "I/O 讀取次數"
+  },
+  "I/O writes": {
+    "zh-HK": "I/O 寫入次數"
+  },
+  "Once lowered, the integrity level of the token cannot be raised again.": {
+    "zh-HK": "權杖的完整性層級一旦降低，就無法再提高。"
+  },
+  "Read/Write &address...": {
+    "zh-HK": "讀寫位址...(&a)"
+  },
+  "Reads": {
+    "zh-HK": "讀取次數"
+  },
+  "Signature check failed. Click Retry to download the channel again.": {
+    "zh-HK": "簽章驗證失敗。按一下「重試」重新下載通道。"
+  },
+  "Time &critical": {
+    "zh-HK": "時間關鍵(&c)"
+  },
+  "Time critical": {
+    "zh-HK": "時間關鍵"
+  },
+  "The page priority will be applied by Windows even when System Informer isn't currently running.": {
+    "zh-HK": "即使 System Informer 目前未執行，Windows 仍會套用記憶體分頁優先權。"
+  },
+  "Disk    R: ": {
+    "zh-HK": "磁碟    R: "
+  },
+  "Disposition: ": {
+    "zh-HK": "處置結果: "
+  },
+  "Disposition: Created": {
+    "zh-HK": "處置結果: 已建立"
+  },
+  "Disposition: Opened": {
+    "zh-HK": "處置結果: 已開啟"
+  },
+  "Extended character set": {
+    "zh-HK": "延伸字元集"
+  },
+  "Failed logon attempts since": {
+    "zh-HK": "此時間以來的登入失敗次數"
+  },
+  "Flush heaps": {
+    "zh-HK": "排清堆積"
+  },
+  "OpFlags: 0x": {
+    "zh-HK": "OpFlags: 0x"
+  },
+  "Ready to switch to the canary channel?": {
+    "zh-HK": "準備切換至 Canary 通道？"
+  },
+  "Ready to switch to the release channel?": {
+    "zh-HK": "準備切換至正式版通道？"
+  },
+  "Stack parameter #1": {
+    "zh-HK": "堆疊參數 #1"
+  },
+  "Stack parameter #2": {
+    "zh-HK": "堆疊參數 #2"
+  },
+  "Stack parameter #3": {
+    "zh-HK": "堆疊參數 #3"
+  },
+  "Stack parameter #4": {
+    "zh-HK": "堆疊參數 #4"
+  },
+  "Time per frame": {
+    "zh-HK": "每個畫格時間"
+  },
+  "Unable to preview CLR table rows because CLR metadata is unavailable.": {
+    "zh-HK": "無法預覽 CLR 資料表列，因為 CLR 中繼資料無法使用。"
+  },
+  "- Process Hacker was renamed System Informer.\n- Process Hacker does not support Windows 10 or 11.\n- Process Hacker will not be updated.\n- Process Hacker will not be uninstalled.\n\nThis update will now install System Informer.\n\nPlease remember to uninstall Process Hacker. Thanks <3": {
+    "zh-HK": "- Process Hacker 已更名為 System Informer。\n- Process Hacker 不支援 Windows 10 或 11。\n- Process Hacker 將不再更新。\n- Process Hacker 不會被解除安裝。\n\n此次更新將安裝 System Informer。\n\n請記得解除安裝 Process Hacker。謝謝 <3"
+  },
+  "Line %lu": {
+    "zh-HK": "行 %lu"
+  },
+  "Note: FPS monitoring requires either administrative privileges or the current user a member of the \"Performance Log Users\" group.": {
+    "zh-HK": "注意：FPS 監察需要系統管理員權限，或目前使用者屬於「Performance Log Users」群組。"
+  },
+  "Setting handle attributes requires a connection to the kernel driver.": {
+    "zh-HK": "設定控制代碼屬性需要連線至核心驅動程式。"
+  },
+  "%s (%u processes)": {
+    "zh-HK": "%s (%u 個處理程序)"
+  },
+  "&Disable all": {
+    "zh-HK": "全部停用(&D)"
+  },
+  "&Edit columns…": {
+    "zh-HK": "編輯欄位…(&E)"
+  },
+  "Disable all": {
+    "zh-HK": "全部停用"
+  },
+  "Choose Columns": {
+    "zh-HK": "選擇欄位"
+  },
+  "Choose columns...": {
+    "zh-HK": "選擇欄位..."
+  },
+  "Hide column": {
+    "zh-HK": "隱藏欄位"
+  },
+  "Loa&d column set": {
+    "zh-HK": "載入欄位集(&d)"
+  },
+  "New &processes": {
+    "zh-HK": "新處理程序(&p)"
+  },
+  "Allow sandboxed clients (AppContainer or low integrity)": {
+    "zh-HK": "允許 Sandboxed 用戶端端(AppContainer 或低完整性)"
+  },
+  "Adapter": {
+    "zh-HK": "介面卡"
+  },
+  "Adapter ": {
+    "zh-HK": "介面卡 "
+  },
+  "Hide code": {
+    "zh-HK": "隱藏程式碼"
+  },
+  "Windows list": {
+    "zh-HK": "視窗清單"
+  },
+  "A hard restart does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "zh-HK": "強制重新啟動不會依正常程序關閉 Windows，可能導致檔案損毀或系統不穩定。"
+  },
+  "A critical restart forces Windows to restart immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "zh-HK": "緊急重新啟動會略過正常關機程序，立即強制重新啟動 Windows，可能導致檔案損毀或系統不穩定。"
+  },
+  "A hard shutdown does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "zh-HK": "強制關機不會依正常程序關閉 Windows，可能導致檔案損毀或系統不穩定。"
+  },
+  "A critical shutdown forces Windows to shut down immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "zh-HK": "緊急關機會略過正常關機程序，立即強制關閉 Windows，可能導致檔案損毀或系統不穩定。"
+  },
+  "This operation will affect one or more system processes.": {
+    "zh-HK": "此操作將影響一個或多個系統處理程序。"
+  },
+  "This operation will affect one or more critical processes.": {
+    "zh-HK": "此操作將影響一個或多個關鍵處理程序。"
+  },
+  "Terminating one or more critical processes will shut down the operating system immediately.": {
+    "zh-HK": "終止任何關鍵處理程序將導致作業系統立即關機。"
+  },
+  "%s (process tree)": {
+    "zh-HK": "%s（處理程序樹狀結構）"
+  },
+  "Unable to set the I/O priority of %s": {
+    "zh-HK": "無法設定 %s 的 I/O 優先次序"
+  },
+  "Unable to set the priority class of %s": {
+    "zh-HK": "無法設定 %s 的優先次序類別"
+  },
+  "Action in progress": {
+    "zh-HK": "正在執行操作"
+  },
+  "Unable to %s %s.": {
+    "zh-HK": "無法執行此操作（%s / %s）。"
+  },
+  "the selected service": {
+    "zh-HK": "所選服務"
+  },
+  "the selected services": {
+    "zh-HK": "所選服務"
+  },
+  "services": {
+    "zh-HK": "服務"
+  },
+  "the selected process": {
+    "zh-HK": "所選處理程序"
+  },
+  "the selected processes": {
+    "zh-HK": "所選處理程序"
+  },
+  "processes": {
+    "zh-HK": "處理程序"
+  },
+  "Completed": {
+    "zh-HK": "已完成"
+  },
+  "One or more selected items could not be processed.": {
+    "zh-HK": "無法處理一個或多個所選項目。"
+  },
+  "Starting a service might prevent the system from functioning properly.": {
+    "zh-HK": "啟動服務可能導致系統無法正常運作。"
+  },
+  "Continuing a service might prevent the system from functioning properly.": {
+    "zh-HK": "繼續執行服務可能導致系統無法正常運作。"
+  },
+  "Pausing a service might prevent the system from functioning properly.": {
+    "zh-HK": "暫停服務可能導致系統無法正常運作。"
+  },
+  "Stopping a service might prevent the system from functioning properly.": {
+    "zh-HK": "停止服務可能導致系統無法正常運作。"
+  },
+  "Restarting a service might prevent the system from functioning properly.": {
+    "zh-HK": "重新啟動服務可能導致系統無法正常運作。"
+  },
+  "start": {
+    "zh-HK": "啟動"
+  },
+  "continue": {
+    "zh-HK": "繼續執行"
+  },
+  "pause": {
+    "zh-HK": "暫停"
+  },
+  "stop": {
+    "zh-HK": "停止"
+  },
+  "Terminating a process will cause unsaved data to be lost.": {
+    "zh-HK": "終止處理程序將導致未儲存的資料遺失。"
+  }
+}

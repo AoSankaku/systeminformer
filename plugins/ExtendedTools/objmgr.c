@@ -1250,7 +1250,7 @@ NTSTATUS EtpTargetResolverWorkThreadStart(
                     if (NT_SUCCESS(PhGetSemaphoreBasicInformation(objectHandle, &basicInfo)))
                     {
                         entry->TargetIsInfoOnly = TRUE;
-                        entry->Target = PhFormatString(L"Current count: %d/%d", basicInfo.CurrentCount, basicInfo.MaximumCount);
+                        entry->Target = PhFormatString(PhTranslate(L"Current count: %d/%d"), basicInfo.CurrentCount, basicInfo.MaximumCount);
                     }
                 }
             }
@@ -1275,7 +1275,7 @@ NTSTATUS EtpTargetResolverWorkThreadStart(
                             entry->TypeTypeIndex = typeIndex;
                             entry->TargetIsInfoOnly = TRUE;
                             entry->Target = PhFormatString(
-                                L"Index: %d, Objects: %d, Handles: %d",
+                                PhTranslate(L"Index: %d, Objects: %d, Handles: %d"),
                                 objectType->TypeIndex,
                                 objectType->TotalNumberOfObjects,
                                 objectType->TotalNumberOfHandles);
@@ -1522,7 +1522,7 @@ NTSTATUS EtEnumCurrentDirectoryObjects(
     Edit_SetSel(Context->PathControlEdit, -2, -1);
 
     PhPrintUInt32(string, ListView_GetItemCount(Context->ListViewHandle));
-    PhSetWindowText(Context->StatusBarHandle, PH_AUTO_T(PH_STRING, PhFormatString(L"Objects in current directory: %s", string))->Buffer);
+    PhSetWindowText(Context->StatusBarHandle, PH_AUTO_T(PH_STRING, PhFormatString(PhTranslate(L"Objects in current directory: %s"), string))->Buffer);
 
     // Apply current filter and sort
     PPH_STRING curentFilter = PH_AUTO(PhGetWindowText(Context->SearchBoxHandle));
@@ -2777,7 +2777,7 @@ VOID NTAPI EtpObjectManagerSearchControlCallback(
 
     WCHAR string[PH_INT32_STR_LEN_1];
     PhPrintUInt32(string, ListView_GetItemCount(context->ListViewHandle));
-    PhSetWindowText(context->StatusBarHandle, PH_AUTO_T(PH_STRING, PhFormatString(L"Objects in current directory: %s", string))->Buffer);
+    PhSetWindowText(context->StatusBarHandle, PH_AUTO_T(PH_STRING, PhFormatString(PhTranslate(L"Objects in current directory: %s"), string))->Buffer);
 }
 
 VOID NTAPI EtpObjectManagerSortAndSelectOld(
@@ -3126,7 +3126,7 @@ INT_PTR CALLBACK WinObjDlgProc(
             PhCreateSearchControl(
                 hwndDlg,
                 context->SearchBoxHandle,
-                L"Search Objects (Ctrl+K)",
+                PhTranslate(L"Search Objects (Ctrl+K)"),
                 EtpObjectManagerSearchControlCallback,
                 context
                 );

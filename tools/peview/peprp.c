@@ -734,7 +734,7 @@ PPH_STRING PvGetRelativeTimeString(
     PhLargeIntegerToLocalSystemTime(&timeFields, &time);
     timeString = PhaFormatDateTime(&timeFields);
 
-    return PhFormatString(L"%s (%s ago)", timeString->Buffer, timeRelativeString->Buffer);
+    return PhFormatString(PhTranslate(L"%s (%s ago)"), timeString->Buffer, timeRelativeString->Buffer);
 }
 
 _Success_(return == VrTrusted)
@@ -1238,7 +1238,7 @@ VOID PvpSetPeImageTimeStamp(
                 );
 
             PhMoveReference(&string, PhFormatString(
-                L"%s (0x%lx) (0x%s) (deterministic)",
+                PhTranslate(L"%s (0x%lx) (0x%s) (deterministic)"),
                 PhGetStringOrEmpty(string),
                 mappedImage.NtHeaders->FileHeader.TimeDateStamp,
                 reverseTimeStamp->Buffer
@@ -1249,7 +1249,7 @@ VOID PvpSetPeImageTimeStamp(
         else
         {
             PhMoveReference(&string, PhFormatString(
-                L"%s (deterministic)",
+                PhTranslate(L"%s (deterministic)"),
                 PhGetStringOrEmpty(string)
                 ));
         }
@@ -1336,7 +1336,7 @@ VOID PvpSetPeImageSize(
             PhPrintPointer(pointer, UlongToPtr(lastRawDataAddress));
 
             string = PhFormatString(
-                L"%s (incorrect, %s) (overlay, %s - %s)",
+                PhTranslate(L"%s (incorrect, %s) (overlay, %s - %s)"),
                 PhaFormatSize(lastRawDataOffset, ULONG_MAX)->Buffer,
                 PhaFormatSize(PvMappedImage.ViewSize, ULONG_MAX)->Buffer,
                 pointer,
@@ -1393,7 +1393,7 @@ VOID PvpSetPeImageEntropy(
     _In_ HWND ListViewHandle
     )
 {
-    PhSetListViewSubItem(ListViewHandle, PVP_IMAGE_GENERAL_INDEX_ENTROPY, 1, L"Calculating...");
+    PhSetListViewSubItem(ListViewHandle, PVP_IMAGE_GENERAL_INDEX_ENTROPY, 1, PhTranslate(L"Calculating..."));
 
     PhQueueItemWorkQueue(PhGetGlobalWorkQueue(), PvpEntropyImageThreadStart, WindowHandle);
 }
@@ -1486,7 +1486,7 @@ VOID PvpSetPeImageEntryPoint(
     _In_ HWND ListViewHandle
     )
 {
-    PhSetListViewSubItem(ListViewHandle, PVP_IMAGE_GENERAL_INDEX_ENTRYPOINT, 1, L"Resolving...");
+    PhSetListViewSubItem(ListViewHandle, PVP_IMAGE_GENERAL_INDEX_ENTRYPOINT, 1, PhTranslate(L"Resolving..."));
 
     PhQueueItemWorkQueue(PhGetGlobalWorkQueue(), PvpEntryPointImageThreadStart, WindowHandle);
 }
@@ -1506,7 +1506,7 @@ VOID PvpSetPeImageCheckSum(
 
     PPH_STRING string;
 
-    string = PhFormatString(L"0x%I32x (verifying...)", mappedImage.NtHeaders->OptionalHeader.CheckSum); // same for 32-bit and 64-bit images
+    string = PhFormatString(PhTranslate(L"0x%I32x (verifying...)"), mappedImage.NtHeaders->OptionalHeader.CheckSum); // same for 32-bit and 64-bit images
 
     PhSetListViewSubItem(ListViewHandle, PVP_IMAGE_GENERAL_INDEX_CHECKSUM, 1, string->Buffer);
 
@@ -1877,11 +1877,11 @@ VOID PvpSetPeImageFileProperties(
             PhInitFormatI64X(&format[2], internalInfo.IndexNumber.QuadPart);
             PhInitFormatS(&format[3], L")");
 
-            PhInitFormatS(&format[4], L" (MFT record: ");
+            PhInitFormatS(&format[4], PhTranslate(L" (MFT record: "));
             PhInitFormatI64U(&format[5], internalInfo.MftRecordIndex);
             PhInitFormatS(&format[6], L")");
 
-            PhInitFormatS(&format[7], L" (Sequence number: ");
+            PhInitFormatS(&format[7], PhTranslate(L" (Sequence number: "));
             PhInitFormatI64U(&format[8], internalInfo.SequenceNumber);
             PhInitFormatS(&format[9], L")");
 
@@ -2284,7 +2284,7 @@ VOID PvpSetPeImageDebugPdb(
                     hash = PhBufferToHexStringEx((PUCHAR)&codeviewEntry->PdbGuid, sizeof(GUID), FALSE);
 
                     PhMoveReference(&string, PhFormatString(
-                        L"%s (%s) (deterministic)",
+                        PhTranslate(L"%s (%s) (deterministic)"),
                         PhGetStringOrEmpty(string),
                         PhGetStringOrEmpty(hash)
                         ));
@@ -2336,7 +2336,7 @@ VOID PvpSetPeImageDebugVCFeatures(
 
         // Use the same format as dumpbin (dmex)
         vcfeatures = PhFormatString(
-            L"C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)",
+            PhTranslate(L"C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)"),
             debugEntry->CAndCPlusPlusCount,
             debugEntry->GuardStackCount,
             debugEntry->SdlCount,
@@ -3096,7 +3096,7 @@ INT_PTR CALLBACK PvPeGeneralDlgProc(
             if (headerCheckSum == 0)
             {
                 // Some executables, like .NET ones, don't have a check sum.
-                string = PhFormatString(L"0x0 (real 0x%I32x)", realCheckSum);
+                string = PhFormatString(PhTranslate(L"0x0 (real 0x%I32x)"), realCheckSum);
                 PhSetListViewSubItem(context->ListViewHandle, PVP_IMAGE_GENERAL_INDEX_CHECKSUM, 1, string->Buffer);
                 PhDereferenceObject(string);
             }
@@ -3108,7 +3108,7 @@ INT_PTR CALLBACK PvPeGeneralDlgProc(
             }
             else
             {
-                string = PhFormatString(L"0x%I32x (incorrect, real 0x%I32x)", headerCheckSum, realCheckSum);
+                string = PhFormatString(PhTranslate(L"0x%I32x (incorrect, real 0x%I32x)"), headerCheckSum, realCheckSum);
                 PhSetListViewSubItem(context->ListViewHandle, PVP_IMAGE_GENERAL_INDEX_CHECKSUM, 1, string->Buffer);
                 PhDereferenceObject(string);
             }

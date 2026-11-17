@@ -578,7 +578,6 @@ VOID PhRunAsPackageInitializeTree(
     _Inout_ PPH_RUNAS_PACKAGE_CONTEXT Context
     )
 {
-    static CONST PH_STRINGREF PhRunAsPackageLoadingText = PH_STRINGREF_INIT(L"Loading package information...");
 
     Context->NodeList = PhCreateList(20);
     Context->NodeHashtable = PhCreateHashtable(
@@ -604,7 +603,9 @@ VOID PhRunAsPackageInitializeTree(
     PhInitializeTreeNewFilterSupport(&Context->TreeFilterSupport, Context->TreeNewHandle, Context->NodeList);
     Context->TreeFilterEntry = PhAddTreeNewFilter(&Context->TreeFilterSupport, PhRunAsPackageTreeFilterCallback, Context);
 
-    TreeNew_SetEmptyText(Context->TreeNewHandle, &PhRunAsPackageLoadingText, 0);
+    PH_STRINGREF loadingText;
+    PhInitializeStringRef(&loadingText, PhTranslate(L"Loading package information..."));
+    TreeNew_SetEmptyText(Context->TreeNewHandle, &loadingText, 0);
     TreeNew_SetTriState(Context->TreeNewHandle, TRUE);
     TreeNew_SetRedraw(Context->TreeNewHandle, TRUE);
 }

@@ -357,7 +357,7 @@ static BOOL CALLBACK PhpProcessMiniDumpCallback(
             }
 
             // Processing module %s...
-            PhInitFormatS(&format[0], L"Processing module ");
+            PhInitFormatS(&format[0], PhTranslate(L"Processing module "));
             if (baseName)
                 PhInitFormatSR(&format[1], baseName->sr);
             else
@@ -379,7 +379,7 @@ static BOOL CALLBACK PhpProcessMiniDumpCallback(
             PH_FORMAT format[3];
 
             // Processing thread %lu...
-            PhInitFormatS(&format[0], L"Processing thread ");
+            PhInitFormatS(&format[0], PhTranslate(L"Processing thread "));
             PhInitFormatU(&format[1], CallbackInput->Thread.ThreadId);
             PhInitFormatS(&format[2], L"...");
 
@@ -398,7 +398,7 @@ static BOOL CALLBACK PhpProcessMiniDumpCallback(
             //CallbackOutput->Continue = TRUE;
 
             // Processing memory %lu...
-            PhInitFormatS(&format[0], L"Processing memory regions");
+            PhInitFormatS(&format[0], PhTranslate(L"Processing memory regions"));
             //PhInitFormatI64X(&format[1], CallbackOutput->VmRegion.BaseAddress);
             PhInitFormatS(&format[1], L"...");
 
@@ -448,7 +448,7 @@ static BOOL CALLBACK PhpProcessMiniDumpCallback(
             if (!context->EnableKernelSnapshot)
                 break;
 
-            PhInitFormatS(&format[0], L"Processing kernel minidump");
+            PhInitFormatS(&format[0], PhTranslate(L"Processing kernel minidump"));
             PhInitFormatS(&format[1], L"...");
 
             message = PhFormat(format, RTL_NUMBER_OF(format), 0);
@@ -645,8 +645,8 @@ INT_PTR CALLBACK PhpProcessMiniDumpDlgProc(
             PhSetApplicationWindowIcon(hwndDlg);
             PhCenterWindow(hwndDlg, context->ParentWindowHandle);
 
-            PhSetWindowText(hwndDlg, L"Creating the dump file...");
-            PhSetDialogItemText(hwndDlg, IDC_PROGRESSTEXT, L"Creating the dump file...");
+            PhSetWindowText(hwndDlg, PhTranslate(L"Creating the dump file..."));
+            PhSetDialogItemText(hwndDlg, IDC_PROGRESSTEXT, PhTranslate(L"Creating the dump file..."));
             PhSetWindowStyle(GetDlgItem(hwndDlg, IDC_PROGRESS), PBS_MARQUEE, PBS_MARQUEE);
             SendMessage(GetDlgItem(hwndDlg, IDC_PROGRESS), PBM_SETMARQUEE, TRUE, 75);
 
@@ -690,7 +690,7 @@ INT_PTR CALLBACK PhpProcessMiniDumpDlgProc(
                 {
                     // No status message update for 2 seconds.
 
-                    PhSetDialogItemText(hwndDlg, IDC_PROGRESSTEXT, L"Creating the dump file...");
+                    PhSetDialogItemText(hwndDlg, IDC_PROGRESSTEXT, PhTranslate(L"Creating the dump file..."));
 
                     context->LastTickCount = currentTickCount;
                 }
@@ -789,7 +789,7 @@ LRESULT CALLBACK PhpProcessMiniDumpTaskDialogSubclassProc(
             config.pfCallback = PhpProcessMiniDumpErrorPageCallbackProc;
             config.lpCallbackData = (LONG_PTR)context;
             config.pszWindowTitle = PhApplicationName;
-            config.pszMainInstruction = L"Unable to create the minidump.";
+            config.pszMainInstruction = PhTranslate(L"Unable to create the minidump.");
             config.pszContent = PhGetStringOrDefault(context->ErrorMessage, L"Unknown error.");
 
             PhTaskDialogNavigatePage(context->WindowHandle, &config);
@@ -886,8 +886,8 @@ NTSTATUS PhpProcessMiniDumpTaskDialogThread(
     config.pfCallback = PhpProcessMiniDumpTaskDialogCallbackProc;
     config.lpCallbackData = (LONG_PTR)context;
     config.pszWindowTitle = PhApplicationName;
-    config.pszMainInstruction = L"Creating the minidump file...";
-    config.pszContent = L"Creating the minidump file...";
+    config.pszMainInstruction = PhTranslate(L"Creating the minidump file...");
+    config.pszContent = PhTranslate(L"Creating the minidump file...");
     config.cxWidth = 200;
 
     PhShowTaskDialog(&config, NULL, NULL, NULL);

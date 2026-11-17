@@ -952,12 +952,12 @@ VOID EspFixServiceTriggerControls(
         {
         case SERVICE_TRIGGER_TYPE_DEVICE_INTERFACE_ARRIVAL:
             {
-                ComboBox_AddString(subTypeComboBox, L"Custom");
+                ComboBox_AddString(subTypeComboBox, PhTranslate(L"Custom"));
             }
             break;
         case SERVICE_TRIGGER_TYPE_CUSTOM_SYSTEM_STATE_CHANGE:
             {
-                ComboBox_AddString(subTypeComboBox, L"Custom");
+                ComboBox_AddString(subTypeComboBox, PhTranslate(L"Custom"));
             }
             break;
         case SERVICE_TRIGGER_TYPE_CUSTOM:
@@ -965,7 +965,7 @@ VOID EspFixServiceTriggerControls(
                 PETW_PUBLISHER_ENTRY entries;
                 ULONG numberOfEntries;
 
-                ComboBox_AddString(subTypeComboBox, L"Custom");
+                ComboBox_AddString(subTypeComboBox, PhTranslate(L"Custom"));
 
                 // Display a list of publishers.
                 if (NT_SUCCESS(EspEnumerateEtwPublishers(&entries, &numberOfEntries)))
@@ -1125,15 +1125,15 @@ VOID EspFormatTriggerData(
     }
     else if (Data->Type == SERVICE_TRIGGER_DATA_TYPE_LEVEL)
     {
-        *Text = PhFormatString(L"(level) %u", Data->Byte);
+        *Text = PhFormatString(PhTranslate(L"(level) %u"), Data->Byte);
     }
     else if (Data->Type == SERVICE_TRIGGER_DATA_TYPE_KEYWORD_ANY)
     {
-        *Text = PhFormatString(L"(keyword any) 0x%I64x", Data->UInt64);
+        *Text = PhFormatString(PhTranslate(L"(keyword any) 0x%I64x"), Data->UInt64);
     }
     else if (Data->Type == SERVICE_TRIGGER_DATA_TYPE_KEYWORD_ALL)
     {
-        *Text = PhFormatString(L"(keyword all) 0x%I64x", Data->UInt64);
+        *Text = PhFormatString(PhTranslate(L"(keyword all) 0x%I64x"), Data->UInt64);
     }
     else
     {
@@ -1193,8 +1193,8 @@ INT_PTR CALLBACK EspServiceTriggerDlgProc(
                 }
             }
 
-            ComboBox_AddString(actionComboBox, L"Start");
-            ComboBox_AddString(actionComboBox, L"Stop");
+            ComboBox_AddString(actionComboBox, PhTranslate(L"Start"));
+            ComboBox_AddString(actionComboBox, PhTranslate(L"Stop"));
             ComboBox_SetCurSel(actionComboBox, context->EditingInfo->Action == SERVICE_TRIGGER_ACTION_SERVICE_START ? 0 : 1);
 
             EspFixServiceTriggerControls(WindowHandle, context);

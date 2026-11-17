@@ -817,7 +817,18 @@ BOOLEAN PhTnpOnCreate(
     Context->Handle = WindowHandle;
     Context->InstanceHandle = CreateStruct->hInstance;
     Context->Style = CreateStruct->style;
-    Context->ExtendedStyle = CreateStruct->dwExStyle;
+    Context->ExtendedStyle = (CreateStruct->dwExStyle & ~WS_EX_LAYOUTRTL) | WS_EX_NOINHERITLAYOUT;
+
+    if (Context->ExtendedStyle != CreateStruct->dwExStyle)
+    {
+        SetWindowLongPtr(WindowHandle, GWL_EXSTYLE, Context->ExtendedStyle);
+        SetWindowPos(
+            WindowHandle,
+            NULL,
+            0, 0, 0, 0,
+            SWP_NOMOVE | SWP_NOSIZE | SWP_NOZORDER | SWP_NOACTIVATE | SWP_FRAMECHANGED
+            );
+    }
 
     // Prevent the TreeNew parent from erasing/painting over its child headers
     // and scrollbars during invalidation and resize.
@@ -4624,7 +4635,7 @@ LONG PhTnpInsertColumnHeader(
     memset(&item, 0, sizeof(HDITEM));
     item.mask = HDI_WIDTH | HDI_TEXT | HDI_FORMAT | HDI_LPARAM | HDI_ORDER;
     item.cxy = Column->Width;
-    item.pszText = (PWSTR)Column->Text;
+    item.pszText = (PWSTR)PhTranslate(Column->Text);
     item.fmt = 0;
     item.lParam = (LPARAM)Column;
 
@@ -4680,7 +4691,7 @@ VOID PhTnpChangeColumnHeader(
     if (Mask & TN_COLUMN_TEXT)
     {
         item.mask |= HDI_TEXT;
-        item.pszText = (PWSTR)Column->Text;
+        item.pszText = (PWSTR)PhTranslate(Column->Text);
     }
 
     if (Mask & TN_COLUMN_WIDTH)
@@ -5200,7 +5211,7 @@ VOID PhTnpAutoSizeColumnHeader(
             HDC hdc;
             SIZE textSize;
 
-            text = Column->Text;
+            text = PhTranslate(Column->Text);
             textCount = PhCountStringZ(text);
 
             if (hdc = GetDC(Context->Handle))
@@ -9156,7 +9167,7 @@ BOOLEAN PhTnpGetHeaderTooltipText(
     {
         // Determine if the tooltip needs to be shown.
 
-        text = column->Text;
+        text = PhTranslate(column->Text);
         textCount = PhCountStringZ(text);
 
         if (!(hdc = GetDC(Context->Handle)))
@@ -9404,8 +9415,8 @@ BOOLEAN TnHeaderCustomPaint(
                 sdf = HSAS_SORTEDUP;
         }
 
-        textBuffer = column->Text;
-        textLength = (LONG)PhCountStringZ(column->Text);
+        textBuffer = PhTranslate(column->Text);
+        textLength = (LONG)PhCountStringZ(textBuffer);
 
         textRect = CustomDraw->rc;
         textRect.left += Context->HeaderTextPadding;

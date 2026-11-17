@@ -81,31 +81,31 @@ VOID ShowAvailableDialog(
     config.lpCallbackData = (LONG_PTR)Context;
     config.pfCallback = ShowAvailableCallbackProc;
 
-    config.pszWindowTitle = L"System Informer - Updater";
+    config.pszWindowTitle = PhTranslate(L"System Informer - Updater");
     if (Context->SwitchingChannel)
     {
         switch (Context->Channel)
         {
         case PhReleaseChannel:
-            config.pszMainInstruction = L"Would you like to download the Release build?";
+            config.pszMainInstruction = PhTranslate(L"Would you like to download the Release build?");
             break;
         //case PhPreviewChannel:
         //    config.pszMainInstruction = L"Would you like to download the Preview build?";
         //    break;
         case PhCanaryChannel:
-            config.pszMainInstruction = L"Would you like to download the Canary build?";
+            config.pszMainInstruction = PhTranslate(L"Would you like to download the Canary build?");
             break;
         //case PhDeveloperChannel:
         //    config.pszMainInstruction = L"Would you like to download the Developer build?";
         //    break;
         default:
-            config.pszMainInstruction = L"Would you like to download the update?";
+            config.pszMainInstruction = PhTranslate(L"Would you like to download the update?");
             break;
         }
     }
     else
     {
-        config.pszMainInstruction = L"A newer build of System Informer is available.";
+        config.pszMainInstruction = PhTranslate(L"A newer build of System Informer is available.");
     }
 
     config.pszContent = PhaFormatString(

@@ -79,7 +79,7 @@ NTSTATUS CALLBACK SetupProgressThread(
     //
 
     SetupSetProgressMarquee(context, TRUE);
-    SetupSetProgressText(context, L"Creating the installation directory...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Creating the installation directory..."), NULL);
 
     if (!NT_SUCCESS(status = PhCreateDirectoryWin32(&context->SetupInstallPath->sr)))
     {
@@ -93,7 +93,7 @@ NTSTATUS CALLBACK SetupProgressThread(
     // Stop the application.
     //
 
-    SetupSetProgressText(context, L"Stopping System Informer...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Stopping System Informer..."), NULL);
 
     if (!NT_SUCCESS(status = SetupShutdownApplication(context)))
     {
@@ -105,7 +105,7 @@ NTSTATUS CALLBACK SetupProgressThread(
     // Stop the kernel driver.
     //
 
-    SetupSetProgressText(context, L"Stopping the kernel driver...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Stopping the kernel driver..."), NULL);
 
     if (!NT_SUCCESS(status = SetupUninstallDriver(context)))
     {
@@ -117,14 +117,14 @@ NTSTATUS CALLBACK SetupProgressThread(
     // Upgrade the settings file.
     //
 
-    SetupSetProgressText(context, L"Updating settings...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Updating settings..."), NULL);
     SetupUpgradeSettingsFile();
 
     //
     // Convert the settings file.
     //
 
-    SetupSetProgressText(context, L"Converting settings...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Converting settings..."), NULL);
     SetupConvertSettingsFile();
 
     // Remove the previous installation.
@@ -140,7 +140,7 @@ NTSTATUS CALLBACK SetupProgressThread(
     taskMgrDebugger = SetupHasTaskMgrDebuggerIfeo();
     launchTMDebugger = SetupHasLaunchTMDebuggerIfeo();
 
-    SetupSetProgressText(context, L"Removing previous Windows integration...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Removing previous Windows integration..."), NULL);
     SetupDeleteWindowsOptions(Context);
     SetupDeleteAppCompatFlagsLayersEntry();
 
@@ -148,14 +148,14 @@ NTSTATUS CALLBACK SetupProgressThread(
     // Delete all shortcuts for cleanup
     //
 
-    SetupSetProgressText(context, L"Removing previous shortcuts...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Removing previous shortcuts..."), NULL);
     SetupDeleteShortcuts(Context, updateDesktopShortcut, removeStartMenuFolder);
 
     //
     // Create the uninstaller.
     //
 
-    SetupSetProgressText(context, L"Creating uninstall files...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Creating uninstall files..."), NULL);
 
     if (!NT_SUCCESS(status = SetupCreateUninstallFile(context)))
     {
@@ -167,7 +167,7 @@ NTSTATUS CALLBACK SetupProgressThread(
     // Create the ARP uninstall entries.
     //
 
-    SetupSetProgressText(context, L"Creating uninstall registration...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Creating uninstall registration..."), NULL);
 
     if (!NT_SUCCESS(status = SetupCreateUninstallKey(Context)))
     {
@@ -179,14 +179,14 @@ NTSTATUS CALLBACK SetupProgressThread(
     // Create Windows Error Reporting LocalDumps key.
     //
 
-    SetupSetProgressText(context, L"Creating LocalDumps configuration...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Creating LocalDumps configuration..."), NULL);
     SetupCreateLocalDumpsKey();
 
     //
     // Create autorun configuration.
     //
 
-    SetupSetProgressText(context, L"Creating Windows integration...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Creating Windows integration..."), NULL);
     SetupCreateWindowsOptions(Context);
 
     //
@@ -212,7 +212,7 @@ NTSTATUS CALLBACK SetupProgressThread(
     // Create shortcuts.
     //
 
-    SetupSetProgressText(context, L"Creating shortcuts...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Creating shortcuts..."), NULL);
     SetupCreateShortcuts(Context, updateDesktopShortcut);
 
     // Set the default image execution options.
@@ -224,7 +224,7 @@ NTSTATUS CALLBACK SetupProgressThread(
     //
     // Extract the updated files.
     //
-    SetupSetProgressText(context, L"Extracting files...", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Extracting files..."), NULL);
 
     if (!NT_SUCCESS(status = SetupExtractBuild(Context)))
     {
@@ -232,7 +232,13 @@ NTSTATUS CALLBACK SetupProgressThread(
         goto CleanupExit;
     }
 
-    SetupSetProgressText(context, L"Installation complete.", NULL);
+    if (!PhSaveInstallUILanguage(PhGetString(context->SetupInstallPath), context->SetupLanguage))
+    {
+        context->LastStatus = STATUS_UNSUCCESSFUL;
+        goto CleanupExit;
+    }
+
+    SetupSetProgressText(context, PhTranslate(L"Installation complete."), NULL);
     SetupSetProgressValue(context, 100);
     context->SetupProgressActive = FALSE;
     context->SetupCompleted = TRUE;
@@ -240,7 +246,7 @@ NTSTATUS CALLBACK SetupProgressThread(
     return STATUS_SUCCESS;
 
 CleanupExit:
-    SetupSetProgressText(context, L"Installation failed.", NULL);
+    SetupSetProgressText(context, PhTranslate(L"Installation failed."), NULL);
     context->SetupProgressActive = FALSE;
     PostMessage(context->DialogHandle, SETUP_SHOWERROR, 0, 0);
     return STATUS_UNSUCCESSFUL;

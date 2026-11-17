@@ -1,0 +1,634 @@
+﻿// Generated localized templates. Original non-text resources are retained by the including file.
+
+// ja
+LANGUAGE 0x11, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 323, 93
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "更新のオプション"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "更新を自動的に確認",IDC_AUTOCHECKBOX,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,37,142,10
+    COMBOBOX        IDC_UPDATE_INTERVAL,171,35,62,14,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "前回の更新確認: N/A",IDC_TEXT,8,7,309,8
+    LTEXT           "次回の更新確認: N/A",IDC_TEXT2,8,21,309,8
+    CONTROL         "メインウィンドウの前に更新確認ダイアログを表示",IDC_SHOWSTARTPROMPTCHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,51,160,10
+    CONTROL         "更新確認をスキップして自動的に検索",IDC_SKIPWELCOMEPAGECHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,65,169,10
+    CONTROL         "更新確認ダイアログの代わりに通知を表示",IDC_SHOWUPDATENOTIFICATION,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,78,182,10
+END
+
+IDD_TEXT DIALOGEX 0, 0, 346, 176
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "変更履歴"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDCANCEL,289,159,56,14
+    CONTROL         "",IDC_COMMITS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,1,344,156
+END
+
+
+// zh-CN
+LANGUAGE 0x04, 0x02
+IDD_OPTIONS DIALOGEX 0, 0, 323, 93
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "更新选项"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "自动查看更新",IDC_AUTOCHECKBOX,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,37,142,10
+    COMBOBOX        IDC_UPDATE_INTERVAL,171,35,62,14,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "最新更新检查: N/A",IDC_TEXT,8,7,309,8
+    LTEXT           "下一篇 更新检查: N/A",IDC_TEXT2,8,21,309,8
+    CONTROL         "在主窗前立即显示更新",IDC_SHOWSTARTPROMPTCHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,51,160,10
+    CONTROL         "Skip check for updates and search 自动查看更新",IDC_SKIPWELCOMEPAGECHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,65,169,10
+    CONTROL         "显示更新通知而不是更新提示",IDC_SHOWUPDATENOTIFICATION,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,78,182,10
+END
+
+IDD_TEXT DIALOGEX 0, 0, 346, 176
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "更新日志"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDCANCEL,289,159,56,14
+    CONTROL         "",IDC_COMMITS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,1,344,156
+END
+
+
+// zh-TW
+LANGUAGE 0x04, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 323, 93
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "更新選項"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "自動檢視更新",IDC_AUTOCHECKBOX,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,37,142,10
+    COMBOBOX        IDC_UPDATE_INTERVAL,171,35,62,14,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "最新更新檢查: N/A",IDC_TEXT,8,7,309,8
+    LTEXT           "下一篇 更新檢查: N/A",IDC_TEXT2,8,21,309,8
+    CONTROL         "在主窗前立即顯示更新",IDC_SHOWSTARTPROMPTCHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,51,160,10
+    CONTROL         "Skip check for updates and search 自動檢視更新",IDC_SKIPWELCOMEPAGECHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,65,169,10
+    CONTROL         "顯示更新通知而不是更新提示",IDC_SHOWUPDATENOTIFICATION,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,78,182,10
+END
+
+IDD_TEXT DIALOGEX 0, 0, 346, 176
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "變更記錄"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDCANCEL,289,159,56,14
+    CONTROL         "",IDC_COMMITS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,1,344,156
+END
+
+
+// zh-HK
+LANGUAGE 0x04, 0x03
+IDD_OPTIONS DIALOGEX 0, 0, 323, 93
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "更新選項"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "自動查看更新",IDC_AUTOCHECKBOX,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,37,142,10
+    COMBOBOX        IDC_UPDATE_INTERVAL,171,35,62,14,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "最新更新檢查: N/A",IDC_TEXT,8,7,309,8
+    LTEXT           "下一篇 更新檢查: N/A",IDC_TEXT2,8,21,309,8
+    CONTROL         "在主窗前立即顯示更新",IDC_SHOWSTARTPROMPTCHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,51,160,10
+    CONTROL         "Skip check for updates and search 自動查看更新",IDC_SKIPWELCOMEPAGECHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,65,169,10
+    CONTROL         "顯示更新通知而不是更新提示",IDC_SHOWUPDATENOTIFICATION,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,78,182,10
+END
+
+IDD_TEXT DIALOGEX 0, 0, 346, 176
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "變更記錄"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDCANCEL,289,159,56,14
+    CONTROL         "",IDC_COMMITS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,1,344,156
+END
+
+
+// hi
+LANGUAGE 0x39, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 374, 93
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "अपडेटर विकल्प"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "स्वचालित रूप से अद्यतन की जांच करें",IDC_AUTOCHECKBOX,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,37,142,10
+    COMBOBOX        IDC_UPDATE_INTERVAL,199,35,72,14,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "अंतिम अपडेट चेक: N/A",IDC_TEXT,9,7,359,8
+    LTEXT           "अगला update चेक: N/A",IDC_TEXT2,9,21,359,8
+    CONTROL         "मुख्य विंडो से पहले अपडेट पुष्टि दिखाएँ",IDC_SHOWSTARTPROMPTCHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,51,160,10
+    CONTROL         "अपडेट जाँच छोड़ें और स्वतः खोजें",IDC_SKIPWELCOMEPAGECHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,65,169,10
+    CONTROL         "अपडेट पुष्टि संवादों के बजाय सूचनाएँ दिखाएँ।",IDC_SHOWUPDATENOTIFICATION,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,78,182,10
+END
+
+IDD_TEXT DIALOGEX 0, 0, 402, 176
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "बदलावों का विवरण"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDCANCEL,335,159,65,14
+    CONTROL         "",IDC_COMMITS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,1,399,156
+END
+
+
+// es
+LANGUAGE 0x0a, 0x03
+IDD_OPTIONS DIALOGEX 0, 0, 374, 93
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Opciones del actualizador"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Verificar las actualizaciones automáticamente",IDC_AUTOCHECKBOX,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,37,142,10
+    COMBOBOX        IDC_UPDATE_INTERVAL,199,35,72,14,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Última actualización de verificación: N/A",IDC_TEXT,9,7,359,8
+    LTEXT           "Próxima búsqueda de actualizaciones: N/A",IDC_TEXT2,9,21,359,8
+    CONTROL         "Mostrar el aviso de actualización antes de la ventana principal",IDC_SHOWSTARTPROMPTCHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,51,160,10
+    CONTROL         "Omitir la comprobación de actualizaciones y buscar automáticamente",IDC_SKIPWELCOMEPAGECHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,65,169,10
+    CONTROL         "Mostrar notificaciones de actualización en lugar de avisos de actualización",IDC_SHOWUPDATENOTIFICATION,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,78,182,10
+END
+
+IDD_TEXT DIALOGEX 0, 0, 402, 176
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Registro de cambios"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDCANCEL,335,159,65,14
+    CONTROL         "",IDC_COMMITS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,1,399,156
+END
+
+
+// fr
+LANGUAGE 0x0c, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 374, 93
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Options de mise à jour"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Vérifier les mises à jour automatiquement",IDC_AUTOCHECKBOX,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,37,142,10
+    COMBOBOX        IDC_UPDATE_INTERVAL,199,35,72,14,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Dernière mise à jour Check: N/A",IDC_TEXT,9,7,359,8
+    LTEXT           "Prochaine recherche de mise à jour : N/A",IDC_TEXT2,9,21,359,8
+    CONTROL         "Afficher l’invite de mise à jour avant la fenêtre principale",IDC_SHOWSTARTPROMPTCHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,51,160,10
+    CONTROL         "Ignorer l’étape de vérification des mises à jour et rechercher automatiquement",IDC_SKIPWELCOMEPAGECHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,65,169,10
+    CONTROL         "Afficher les notifications d'actualisation au lieu des promptes d'actualisation",IDC_SHOWUPDATENOTIFICATION,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,78,182,10
+END
+
+IDD_TEXT DIALOGEX 0, 0, 402, 176
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Journal des modifications"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDCANCEL,335,159,65,14
+    CONTROL         "",IDC_COMMITS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,1,399,156
+END
+
+
+// de
+LANGUAGE 0x07, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 374, 93
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Updateroptionen"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Überprüfen Sie automatisch Updates",IDC_AUTOCHECKBOX,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,37,142,10
+    COMBOBOX        IDC_UPDATE_INTERVAL,199,35,72,14,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "letzte Aktualisierung Check: N/A",IDC_TEXT,9,7,359,8
+    LTEXT           "Nächste Updatesuche: N/A",IDC_TEXT2,9,21,359,8
+    CONTROL         "Updateabfrage vor dem Hauptfenster anzeigen",IDC_SHOWSTARTPROMPTCHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,51,160,10
+    CONTROL         "Skip-Check für Updates und automatische Suche",IDC_SKIPWELCOMEPAGECHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,65,169,10
+    CONTROL         "Updatebenachrichtigungen statt Updateabfragen anzeigen",IDC_SHOWUPDATENOTIFICATION,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,78,182,10
+END
+
+IDD_TEXT DIALOGEX 0, 0, 402, 176
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Änderungsprotokoll"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDCANCEL,335,159,65,14
+    CONTROL         "",IDC_COMMITS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,1,399,156
+END
+
+
+// pt-BR
+LANGUAGE 0x16, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 374, 93
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Opções do atualizador"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Verifique as atualizações automaticamente",IDC_AUTOCHECKBOX,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,37,142,10
+    COMBOBOX        IDC_UPDATE_INTERVAL,199,35,72,14,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Última atualização Check: N/A",IDC_TEXT,9,7,359,8
+    LTEXT           "Próxima verificação de atualizações: N/A",IDC_TEXT2,9,21,359,8
+    CONTROL         "Mostrar solicitação de atualização antes da janela principal",IDC_SHOWSTARTPROMPTCHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,51,160,10
+    CONTROL         "Skip check for updates e pesquisar automaticamente",IDC_SKIPWELCOMEPAGECHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,65,169,10
+    CONTROL         "Mostrar notificações de atualização em vez de promptes de atualização",IDC_SHOWUPDATENOTIFICATION,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,78,182,10
+END
+
+IDD_TEXT DIALOGEX 0, 0, 402, 176
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Registro de alterações"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDCANCEL,335,159,65,14
+    CONTROL         "",IDC_COMMITS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,1,399,156
+END
+
+
+// pt-PT
+LANGUAGE 0x16, 0x02
+IDD_OPTIONS DIALOGEX 0, 0, 374, 93
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Opções do atualizador"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Verifique as atualizações automaticamente",IDC_AUTOCHECKBOX,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,37,142,10
+    COMBOBOX        IDC_UPDATE_INTERVAL,199,35,72,14,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Última atualização Check: N/A",IDC_TEXT,9,7,359,8
+    LTEXT           "Próxima procura de atualizações: N/A",IDC_TEXT2,9,21,359,8
+    CONTROL         "Mostrar pedido de atualização antes da janela principal",IDC_SHOWSTARTPROMPTCHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,51,160,10
+    CONTROL         "Skip check for updates e pesquisar automaticamente",IDC_SKIPWELCOMEPAGECHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,65,169,10
+    CONTROL         "Mostrar notificações de atualização em vez de promptes de atualização",IDC_SHOWUPDATENOTIFICATION,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,78,182,10
+END
+
+IDD_TEXT DIALOGEX 0, 0, 402, 176
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Registo de alterações"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDCANCEL,335,159,65,14
+    CONTROL         "",IDC_COMMITS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,1,399,156
+END
+
+
+// ru
+LANGUAGE 0x19, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 374, 93
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Параметры обновления"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Проверьте обновления автоматически",IDC_AUTOCHECKBOX,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,37,142,10
+    COMBOBOX        IDC_UPDATE_INTERVAL,199,35,72,14,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Последнее обновление проверяет: N/A",IDC_TEXT,9,7,359,8
+    LTEXT           "Следующая запись Update Check: N/A",IDC_TEXT2,9,21,359,8
+    CONTROL         "Показывать запрос обновления до главного окна",IDC_SHOWSTARTPROMPTCHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,51,160,10
+    CONTROL         "Пропускать проверку обновлений и искать автоматически",IDC_SKIPWELCOMEPAGECHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,65,169,10
+    CONTROL         "Показывать уведомления об обновлениях вместо запросов подтверждения.",IDC_SHOWUPDATENOTIFICATION,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,78,182,10
+END
+
+IDD_TEXT DIALOGEX 0, 0, 402, 176
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "История изменений"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDCANCEL,335,159,65,14
+    CONTROL         "",IDC_COMMITS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,1,399,156
+END
+
+
+// ar
+LANGUAGE 0x01, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 374, 93
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "خيارات التحديث"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "تحقق من التحديثات تلقائيًا",IDC_AUTOCHECKBOX,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,37,142,10
+    COMBOBOX        IDC_UPDATE_INTERVAL,199,35,72,14,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "آخر تحديث التحقق: N/A",IDC_TEXT,9,7,359,8
+    LTEXT           "التالي تحديث التحقق: N/A",IDC_TEXT2,9,21,359,8
+    CONTROL         "إظهار طلب التحديث قبل النافذة الرئيسية",IDC_SHOWSTARTPROMPTCHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,51,160,10
+    CONTROL         "تخطي فحص التحديثات والبحث تلقائيًا",IDC_SKIPWELCOMEPAGECHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,65,169,10
+    CONTROL         "عرض إشعارات التحديث بدلاً من مربعات طلب التأكيد.",IDC_SHOWUPDATENOTIFICATION,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,78,182,10
+END
+
+IDD_TEXT DIALOGEX 0, 0, 402, 176
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "سجل التغييرات"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDCANCEL,335,159,65,14
+    CONTROL         "",IDC_COMMITS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,1,399,156
+END
+
+
+// id
+LANGUAGE 0x21, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 374, 93
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Upgrade Opsi"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Periksa update secara otomatis",IDC_AUTOCHECKBOX,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,37,142,10
+    COMBOBOX        IDC_UPDATE_INTERVAL,199,35,72,14,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Update terakhir check: N/A",IDC_TEXT,9,7,359,8
+    LTEXT           "Update selanjutnya check: N/A",IDC_TEXT2,9,21,359,8
+    CONTROL         "Menampilkan update segera di depan jendela utama",IDC_SHOWSTARTPROMPTCHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,51,160,10
+    CONTROL         "Periksa untuk update dan cari secara otomatis",IDC_SKIPWELCOMEPAGECHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,65,169,10
+    CONTROL         "Tampilkan pemberitahuan update bukannya update prompt",IDC_SHOWUPDATENOTIFICATION,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,78,182,10
+END
+
+IDD_TEXT DIALOGEX 0, 0, 402, 176
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Catatan perubahan"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDCANCEL,335,159,65,14
+    CONTROL         "",IDC_COMMITS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,1,399,156
+END
+
+
+// ko
+LANGUAGE 0x12, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 323, 93
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "업데이트 옵션"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "자동으로 업데이트를 확인합니다",IDC_AUTOCHECKBOX,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,37,142,10
+    COMBOBOX        IDC_UPDATE_INTERVAL,171,35,62,14,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "최신 업데이트 체크: N/A",IDC_TEXT,8,7,309,8
+    LTEXT           "다음 업데이트 체크: N/A",IDC_TEXT2,8,21,309,8
+    CONTROL         "주요 창 앞에서 즉시 업데이트를 표시합니다",IDC_SHOWSTARTPROMPTCHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,51,160,10
+    CONTROL         "스키 업데이트를 확인하고 자동으로 검색",IDC_SKIPWELCOMEPAGECHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,65,169,10
+    CONTROL         "업데이트 촉진 대신 업데이트 알림을 표시",IDC_SHOWUPDATENOTIFICATION,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,78,182,10
+END
+
+IDD_TEXT DIALOGEX 0, 0, 346, 176
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "변경 내역"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDCANCEL,289,159,56,14
+    CONTROL         "",IDC_COMMITS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,1,344,156
+END
+
+
+// vi
+LANGUAGE 0x2a, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 374, 93
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Update tùy chọn"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Kiểm tra bản cập nhật tự động",IDC_AUTOCHECKBOX,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,37,142,10
+    COMBOBOX        IDC_UPDATE_INTERVAL,199,35,72,14,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "update check mới nhất: N/A",IDC_TEXT,9,7,359,8
+    LTEXT           "update check tiếp theo: N/A",IDC_TEXT2,9,21,359,8
+    CONTROL         "Hiển thị bản cập nhật ngay trước cửa sổ chính",IDC_SHOWSTARTPROMPTCHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,51,160,10
+    CONTROL         "Skip check for updates and search automatically (Hãy kiểm tra để cập nhật và tìm kiếm tự động)",IDC_SKIPWELCOMEPAGECHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,65,169,10
+    CONTROL         "Hiển thị thông báo cập nhật thay vì cập nhật nhanh",IDC_SHOWUPDATENOTIFICATION,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,78,182,10
+END
+
+IDD_TEXT DIALOGEX 0, 0, 402, 176
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Nhật ký thay đổi"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDCANCEL,335,159,65,14
+    CONTROL         "",IDC_COMMITS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,1,399,156
+END
+
+
+// tr
+LANGUAGE 0x1f, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 374, 93
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Güncelleyici seçenekleri"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Güncellemeleri otomatik olarak kontrol edin",IDC_AUTOCHECKBOX,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,37,142,10
+    COMBOBOX        IDC_UPDATE_INTERVAL,199,35,72,14,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Son güncelleme kontrolü: N/A",IDC_TEXT,9,7,359,8
+    LTEXT           "Sonraki Güncelleştirme Kontrolü: N/A",IDC_TEXT2,9,21,359,8
+    CONTROL         "Ana pencereden önce güncelleme istemini göster",IDC_SHOWSTARTPROMPTCHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,51,160,10
+    CONTROL         "Güncelleme denetimini atla ve otomatik ara",IDC_SKIPWELCOMEPAGECHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,65,169,10
+    CONTROL         "Güncelleme onay iletişim kutuları yerine bildirimleri göster.",IDC_SHOWUPDATENOTIFICATION,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,78,182,10
+END
+
+IDD_TEXT DIALOGEX 0, 0, 402, 176
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Değişiklik günlüğü"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDCANCEL,335,159,65,14
+    CONTROL         "",IDC_COMMITS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,1,399,156
+END
+
+
+// it
+LANGUAGE 0x10, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 374, 93
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Opzioni aggiornamento"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Controlla gli aggiornamenti automaticamente",IDC_AUTOCHECKBOX,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,37,142,10
+    COMBOBOX        IDC_UPDATE_INTERVAL,199,35,72,14,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Ultimo aggiornamento check: N/A",IDC_TEXT,9,7,359,8
+    LTEXT           "Prossima ricerca aggiornamenti: N/A",IDC_TEXT2,9,21,359,8
+    CONTROL         "Mostra la richiesta di aggiornamento prima della finestra principale",IDC_SHOWSTARTPROMPTCHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,51,160,10
+    CONTROL         "Skip check per gli aggiornamenti e la ricerca automatica",IDC_SKIPWELCOMEPAGECHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,65,169,10
+    CONTROL         "Visualizza le notifiche di aggiornamento invece di prompt di aggiornamento",IDC_SHOWUPDATENOTIFICATION,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,78,182,10
+END
+
+IDD_TEXT DIALOGEX 0, 0, 402, 176
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Registro modifiche"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDCANCEL,335,159,65,14
+    CONTROL         "",IDC_COMMITS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,1,399,156
+END
+
+
+// pl
+LANGUAGE 0x15, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 374, 93
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Opcje aktualizacji"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Sprawdź aktualizacje automatycznie",IDC_AUTOCHECKBOX,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,37,142,10
+    COMBOBOX        IDC_UPDATE_INTERVAL,199,35,72,14,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Ostatnia aktualizacja sprawdza: N/A",IDC_TEXT,9,7,359,8
+    LTEXT           "Następny Aktualizacja Check: N/A",IDC_TEXT2,9,21,359,8
+    CONTROL         "Pokazuj okno aktualizacji przed oknem głównym",IDC_SHOWSTARTPROMPTCHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,51,160,10
+    CONTROL         "Pomijaj sprawdzanie aktualizacji i wyszukuj automatycznie",IDC_SKIPWELCOMEPAGECHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,65,169,10
+    CONTROL         "Pokazuj powiadomienia o aktualizacji zamiast okien potwierdzenia.",IDC_SHOWUPDATENOTIFICATION,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,78,182,10
+END
+
+IDD_TEXT DIALOGEX 0, 0, 402, 176
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Lista zmian"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDCANCEL,335,159,65,14
+    CONTROL         "",IDC_COMMITS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,1,399,156
+END
+
+
+// cs
+LANGUAGE 0x05, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 374, 93
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Možnosti aktualizace"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Zkontrolujte aktualizace automaticky",IDC_AUTOCHECKBOX,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,37,142,10
+    COMBOBOX        IDC_UPDATE_INTERVAL,199,35,72,14,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Poslední aktualizace Check: N/A",IDC_TEXT,9,7,359,8
+    LTEXT           "Další aktualizace kontroly: N/A",IDC_TEXT2,9,21,359,8
+    CONTROL         "Zobrazit dialog aktualizace před hlavním oknem",IDC_SHOWSTARTPROMPTCHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,51,160,10
+    CONTROL         "Přeskočit kontrolu aktualizací a automaticky hledat",IDC_SKIPWELCOMEPAGECHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,65,169,10
+    CONTROL         "Zobrazovat oznámení o aktualizaci místo potvrzovacích dialogů.",IDC_SHOWUPDATENOTIFICATION,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,78,182,10
+END
+
+IDD_TEXT DIALOGEX 0, 0, 402, 176
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Seznam změn"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDCANCEL,335,159,65,14
+    CONTROL         "",IDC_COMMITS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,1,399,156
+END
+
+
+// ms
+LANGUAGE 0x3e, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 374, 93
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Kemas kini pilihan"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Periksa kemas kini secara automatik",IDC_AUTOCHECKBOX,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,37,142,10
+    COMBOBOX        IDC_UPDATE_INTERVAL,199,35,72,14,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Update terkini check: N/A",IDC_TEXT,9,7,359,8
+    LTEXT           "Update yang seterusnya: N/A",IDC_TEXT2,9,21,359,8
+    CONTROL         "Tunjukkan kemas kini segera sebelum tetingkap utama",IDC_SHOWSTARTPROMPTCHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,51,160,10
+    CONTROL         "Skip check untuk update dan carian secara automatik",IDC_SKIPWELCOMEPAGECHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,65,169,10
+    CONTROL         "Tunjukkan pemberitahuan kemas kini bukannya prompt kemas kini",IDC_SHOWUPDATENOTIFICATION,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,78,182,10
+END
+
+IDD_TEXT DIALOGEX 0, 0, 402, 176
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Log perubahan"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDCANCEL,335,159,65,14
+    CONTROL         "",IDC_COMMITS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,1,399,156
+END
+
+
+// ro
+LANGUAGE 0x18, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 374, 93
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Opțiunile actualizatorului"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Verificați în mod automat actualizările",IDC_AUTOCHECKBOX,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,37,142,10
+    COMBOBOX        IDC_UPDATE_INTERVAL,199,35,72,14,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Ultima actualizare verifică: N/A",IDC_TEXT,9,7,359,8
+    LTEXT           "Următoarea verificare a actualizărilor: N/A",IDC_TEXT2,9,21,359,8
+    CONTROL         "Afișează solicitarea de actualizare înaintea ferestrei principale",IDC_SHOWSTARTPROMPTCHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,51,160,10
+    CONTROL         "Omite verificarea actualizărilor și caută automat",IDC_SKIPWELCOMEPAGECHECK,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,65,169,10
+    CONTROL         "Afișează notificările de actualizare în loc de prompturile de actualizare",IDC_SHOWUPDATENOTIFICATION,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,7,78,182,10
+END
+
+IDD_TEXT DIALOGEX 0, 0, 402, 176
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU | WS_THICKFRAME
+CAPTION "Jurnal de modificări"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "OK",IDCANCEL,335,159,65,14
+    CONTROL         "",IDC_COMMITS,"SysListView32",LVS_REPORT | LVS_ALIGNLEFT | WS_BORDER | WS_TABSTOP,1,1,399,156
+END
+
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US

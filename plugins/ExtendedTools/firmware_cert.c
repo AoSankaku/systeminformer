@@ -744,11 +744,11 @@ VOID EtFwCertEnumerate(
             PhAddItemList(Context->Buffers, buffer);
             count = EtFwCertParseVariable(Context, variable, buffer, length);
 
-            groupText = PhFormatString(L"%s (%lu entries)", variable->Name, count);
+            groupText = PhFormatString(PhTranslate(L"%s (%lu entries)"), variable->Name, count);
         }
         else
         {
-            groupText = PhFormatString(L"%s (not present)", variable->Name);
+            groupText = PhFormatString(PhTranslate(L"%s (not present)"), variable->Name);
         }
 
         PhAddListViewGroup(Context->ListViewHandle, variable->GroupId, PhGetString(groupText));
@@ -814,30 +814,30 @@ INT_PTR CALLBACK EtFwCertGeneralDlgProc(
 
         typeName = EtFwCertSignatureTypeToString(&entry->SignatureType);
 
-        PhAddListViewItem(listViewHandle, MAXINT, L"Variable", NULL);
+        PhAddListViewItem(listViewHandle, MAXINT, PhTranslate(L"Variable"), NULL);
         PhSetListViewSubItem(listViewHandle, index++, 1, entry->VariableName);
-        PhAddListViewItem(listViewHandle, MAXINT, L"Signature type", NULL);
+        PhAddListViewItem(listViewHandle, MAXINT, PhTranslate(L"Signature type"), NULL);
         PhSetListViewSubItem(listViewHandle, index++, 1, typeName ? typeName : PH_AUTO_T(PH_STRING, PhFormatGuid(&entry->SignatureType))->Buffer);
-        PhAddListViewItem(listViewHandle, MAXINT, L"Signature owner", NULL);
+        PhAddListViewItem(listViewHandle, MAXINT, PhTranslate(L"Signature owner"), NULL);
         PhSetListViewSubItem(listViewHandle, index++, 1, PhGetStringOrEmpty(entry->OwnerGuidString));
-        PhAddListViewItem(listViewHandle, MAXINT, entry->IsCertificate ? L"Subject" : L"Value", NULL);
+        PhAddListViewItem(listViewHandle, MAXINT, entry->IsCertificate ? PhTranslate(L"Subject") : PhTranslate(L"Value"), NULL);
         PhSetListViewSubItem(listViewHandle, index++, 1, PhGetStringOrEmpty(entry->Subject));
 
         if (entry->IsCertificate)
         {
-            PhAddListViewItem(listViewHandle, MAXINT, L"Issuer", NULL);
+            PhAddListViewItem(listViewHandle, MAXINT, PhTranslate(L"Issuer"), NULL);
             PhSetListViewSubItem(listViewHandle, index++, 1, PhGetStringOrEmpty(entry->Issuer));
-            PhAddListViewItem(listViewHandle, MAXINT, L"Valid from", NULL);
+            PhAddListViewItem(listViewHandle, MAXINT, PhTranslate(L"Valid from"), NULL);
             PhSetListViewSubItem(listViewHandle, index++, 1, PhGetStringOrEmpty(entry->NotBefore));
-            PhAddListViewItem(listViewHandle, MAXINT, L"Valid to", NULL);
+            PhAddListViewItem(listViewHandle, MAXINT, PhTranslate(L"Valid to"), NULL);
             PhSetListViewSubItem(listViewHandle, index++, 1, PhGetStringOrEmpty(entry->NotAfter));
-            PhAddListViewItem(listViewHandle, MAXINT, L"Serial number", NULL);
+            PhAddListViewItem(listViewHandle, MAXINT, PhTranslate(L"Serial number"), NULL);
             PhSetListViewSubItem(listViewHandle, index++, 1, PhGetStringOrEmpty(entry->Serial));
-            PhAddListViewItem(listViewHandle, MAXINT, L"Thumbprint (SHA1)", NULL);
+            PhAddListViewItem(listViewHandle, MAXINT, PhTranslate(L"Thumbprint (SHA1)"), NULL);
             PhSetListViewSubItem(listViewHandle, index++, 1, PhGetStringOrEmpty(entry->Thumbprint));
         }
 
-        PhAddListViewItem(listViewHandle, MAXINT, L"Data length", NULL);
+        PhAddListViewItem(listViewHandle, MAXINT, PhTranslate(L"Data length"), NULL);
         PhSetListViewSubItem(listViewHandle, index++, 1, PH_AUTO_T(PH_STRING, PhFormatSize(entry->DataLength, ULONG_MAX))->Buffer);
 
         return TRUE;

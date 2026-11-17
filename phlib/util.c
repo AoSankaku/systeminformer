@@ -1087,27 +1087,67 @@ LONG PhShowMessage(
     PPH_STRING message;
 
     va_start(argptr, Format);
-    message = PhFormatString_V(Format, argptr);
+    message = PhFormatString_V(PhTranslate(Format), argptr);
     va_end(argptr);
 
     if (!message)
         return INT_ERROR;
 
+    if (PhIsUILanguageRTL())
+        Type |= MB_RTLREADING | MB_RIGHT;
     result = MessageBox(WindowHandle, message->Buffer, PhApplicationName, Type);
     PhDereferenceObject(message);
 
     return result;
 }
 
-static const PH_FLAG_MAPPING PhShowMessageTaskDialogButtonFlagMappings[] =
+static ULONG PhpInitializeTranslatedTaskDialogButtons(
+    _In_ ULONG Buttons,
+    _Out_writes_(6) TASKDIALOG_BUTTON DialogButtons[6]
+    )
 {
-    { TD_OK_BUTTON, TDCBF_OK_BUTTON },
-    { TD_YES_BUTTON, TDCBF_YES_BUTTON },
-    { TD_NO_BUTTON, TDCBF_NO_BUTTON },
-    { TD_CANCEL_BUTTON, TDCBF_CANCEL_BUTTON },
-    { TD_RETRY_BUTTON, TDCBF_RETRY_BUTTON },
-    { TD_CLOSE_BUTTON, TDCBF_CLOSE_BUTTON },
-};
+    ULONG count = 0;
+
+    if (Buttons & TD_OK_BUTTON)
+    {
+        DialogButtons[count].nButtonID = IDOK;
+        DialogButtons[count++].pszButtonText = PhTranslate(L"OK");
+    }
+    if (Buttons & TD_YES_BUTTON)
+    {
+        DialogButtons[count].nButtonID = IDYES;
+        DialogButtons[count++].pszButtonText = PhTranslate(L"Yes");
+    }
+    if (Buttons & TD_NO_BUTTON)
+    {
+        DialogButtons[count].nButtonID = IDNO;
+        DialogButtons[count++].pszButtonText = PhTranslate(L"No");
+    }
+    if (Buttons & TD_RETRY_BUTTON)
+    {
+        DialogButtons[count].nButtonID = IDRETRY;
+        DialogButtons[count++].pszButtonText = PhTranslate(L"Retry");
+    }
+    if (Buttons & TD_CANCEL_BUTTON)
+    {
+        DialogButtons[count].nButtonID = IDCANCEL;
+        DialogButtons[count++].pszButtonText = PhTranslate(L"Cancel");
+    }
+    if (Buttons & TD_CLOSE_BUTTON)
+    {
+        DialogButtons[count].nButtonID = IDCLOSE;
+        DialogButtons[count++].pszButtonText = PhTranslate(L"Close");
+    }
+
+    return count;
+}
+
+static BOOLEAN PhpPrepareTaskDialogConfig(
+    _In_ PTASKDIALOGCONFIG Source,
+    _Out_ PTASKDIALOGCONFIG Destination,
+    _Outptr_result_maybenull_ TASKDIALOG_BUTTON** Buttons,
+    _Outptr_result_maybenull_ TASKDIALOG_BUTTON** RadioButtons
+    );
 
 /**
  * Displays a task dialog-style message box.
@@ -1128,43 +1168,38 @@ LONG PhShowMessage2(
     ...
     )
 {
-    ULONG result;
+    LONG result;
+    HRESULT status;
     va_list argptr;
     PPH_STRING message;
     TASKDIALOGCONFIG config;
-    ULONG buttonsFlags;
+    TASKDIALOG_BUTTON dialogButtons[6];
+    ULONG dialogButtonCount;
 
     va_start(argptr, Format);
-    message = PhFormatString_V(Format, argptr);
+    message = PhFormatString_V(PhTranslate(Format), argptr);
     va_end(argptr);
 
     if (!message)
         return INT_ERROR;
 
-    buttonsFlags = 0;
-    PhMapFlags1(
-        &buttonsFlags,
-        Buttons,
-        PhShowMessageTaskDialogButtonFlagMappings,
-        ARRAYSIZE(PhShowMessageTaskDialogButtonFlagMappings)
-        );
+    dialogButtonCount = PhpInitializeTranslatedTaskDialogButtons(Buttons, dialogButtons);
 
     memset(&config, 0, sizeof(TASKDIALOGCONFIG));
     config.cbSize = sizeof(TASKDIALOGCONFIG);
-    config.dwFlags = TDF_ALLOW_DIALOG_CANCELLATION | ((WindowHandle && IsWindowVisible(WindowHandle) && !IsMinimized(WindowHandle)) ? TDF_POSITION_RELATIVE_TO_WINDOW : 0);
-    config.dwCommonButtons = buttonsFlags;
+    config.dwFlags = TDF_ALLOW_DIALOG_CANCELLATION | (PhIsUILanguageRTL() ? TDF_RTL_LAYOUT : 0) | ((WindowHandle && IsWindowVisible(WindowHandle) && !IsMinimized(WindowHandle)) ? TDF_POSITION_RELATIVE_TO_WINDOW : 0);
+    config.dwCommonButtons = 0;
+    config.cButtons = dialogButtonCount;
+    config.pButtons = dialogButtonCount ? dialogButtons : NULL;
     config.hwndParent = WindowHandle;
     config.pszWindowTitle = PhApplicationName;
     config.pszMainIcon = Icon;
-    config.pszMainInstruction = Title;
+    config.pszMainInstruction = Title ? PhTranslate(Title) : NULL;
     config.pszContent = message->Buffer;
 
-    if (PhShowTaskDialog(
-        &config,
-        &result,
-        NULL,
-        NULL
-        ))
+    status = TaskDialogIndirect(&config, &result, NULL, NULL);
+
+    if (HR_SUCCESS(status))
     {
         PhDereferenceObject(message);
         return result;
@@ -1200,11 +1235,13 @@ BOOLEAN PhpShowMessageOneTime(
     _In_ va_list ArgPtr
     )
 {
-    ULONG result;
+    LONG result;
+    HRESULT status;
     PPH_STRING message;
     TASKDIALOGCONFIG config;
-    BOOLEAN checked = FALSE;
-    ULONG buttonsFlags;
+    BOOL checked = FALSE;
+    TASKDIALOG_BUTTON dialogButtons[6];
+    ULONG dialogButtonCount;
 
     if (Result)
         *Result = INT_ERROR;
@@ -1212,37 +1249,30 @@ BOOLEAN PhpShowMessageOneTime(
     if (Checked)
         *Checked = FALSE;
 
-    message = PhFormatString_V(Format, ArgPtr);
+    message = PhFormatString_V(PhTranslate(Format), ArgPtr);
 
     if (!message)
         return FALSE;
 
-    buttonsFlags = 0;
-    PhMapFlags1(
-        &buttonsFlags,
-        Buttons,
-        PhShowMessageTaskDialogButtonFlagMappings,
-        ARRAYSIZE(PhShowMessageTaskDialogButtonFlagMappings)
-        );
+    dialogButtonCount = PhpInitializeTranslatedTaskDialogButtons(Buttons, dialogButtons);
 
     memset(&config, 0, sizeof(TASKDIALOGCONFIG));
     config.cbSize = sizeof(TASKDIALOGCONFIG);
-    config.dwFlags = TDF_ALLOW_DIALOG_CANCELLATION | ((WindowHandle && IsWindowVisible(WindowHandle) && !IsMinimized(WindowHandle)) ? TDF_POSITION_RELATIVE_TO_WINDOW : 0);
-    config.dwCommonButtons = buttonsFlags;
+    config.dwFlags = TDF_ALLOW_DIALOG_CANCELLATION | (PhIsUILanguageRTL() ? TDF_RTL_LAYOUT : 0) | ((WindowHandle && IsWindowVisible(WindowHandle) && !IsMinimized(WindowHandle)) ? TDF_POSITION_RELATIVE_TO_WINDOW : 0);
+    config.dwCommonButtons = 0;
+    config.cButtons = dialogButtonCount;
+    config.pButtons = dialogButtonCount ? dialogButtons : NULL;
     config.hwndParent = WindowHandle;
     config.pszWindowTitle = PhApplicationName;
     config.pszMainIcon = Icon;
-    config.pszMainInstruction = Title;
+    config.pszMainInstruction = Title ? PhTranslate(Title) : NULL;
     config.pszContent = PhGetString(message);
-    config.pszVerificationText = L"Don't show this message again";
+    config.pszVerificationText = PhTranslate(L"Don't show this message again");
     config.cxWidth = 200;
 
-    if (PhShowTaskDialog(
-        &config,
-        &result,
-        NULL,
-        &checked
-        ))
+    status = TaskDialogIndirect(&config, &result, NULL, &checked);
+
+    if (HR_SUCCESS(status))
     {
         PhDereferenceObject(message);
 
@@ -1342,13 +1372,25 @@ BOOLEAN PhShowTaskDialog(
     LONG button;
     LONG radio;
     BOOL selected;
+    TASKDIALOGCONFIG config;
+    TASKDIALOG_BUTTON* buttons = NULL;
+    TASKDIALOG_BUTTON* radioButtons = NULL;
+
+    if (!Config)
+        return FALSE;
+
+    if (!PhpPrepareTaskDialogConfig(Config, &config, &buttons, &radioButtons))
+        return FALSE;
 
     status = TaskDialogIndirect(
-        Config,
+        &config,
         &button,
         &radio,
         &selected
         );
+
+    if (buttons) PhFree(buttons);
+    if (radioButtons) PhFree(radioButtons);
 
     if (HR_SUCCESS(status))
     {
@@ -1359,6 +1401,134 @@ BOOLEAN PhShowTaskDialog(
     }
 
     return FALSE; // PhDosErrorToNtStatus(HRESULT_CODE(status));
+}
+
+static BOOLEAN PhpPrepareTaskDialogConfig(
+    _In_ PTASKDIALOGCONFIG Source,
+    _Out_ PTASKDIALOGCONFIG Destination,
+    _Outptr_result_maybenull_ TASKDIALOG_BUTTON** Buttons,
+    _Outptr_result_maybenull_ TASKDIALOG_BUTTON** RadioButtons
+    )
+{
+    TASKDIALOG_BUTTON standardButtons[6];
+    ULONG standardButtonCount;
+    ULONG buttonCount;
+
+    *Buttons = NULL;
+    *RadioButtons = NULL;
+    *Destination = *Source;
+
+    if (PhIsUILanguageRTL())
+        Destination->dwFlags |= TDF_RTL_LAYOUT;
+
+    Destination->pszWindowTitle = Destination->pszWindowTitle ? PhTranslate(Destination->pszWindowTitle) : NULL;
+    Destination->pszMainInstruction = Destination->pszMainInstruction ? PhTranslate(Destination->pszMainInstruction) : NULL;
+    Destination->pszContent = Destination->pszContent ? PhTranslate(Destination->pszContent) : NULL;
+    Destination->pszExpandedInformation = Destination->pszExpandedInformation ? PhTranslate(Destination->pszExpandedInformation) : NULL;
+    Destination->pszFooter = Destination->pszFooter ? PhTranslate(Destination->pszFooter) : NULL;
+    Destination->pszVerificationText = Destination->pszVerificationText ? PhTranslate(Destination->pszVerificationText) : NULL;
+    Destination->pszExpandedControlText = Destination->pszExpandedControlText ? PhTranslate(Destination->pszExpandedControlText) : NULL;
+    Destination->pszCollapsedControlText = Destination->pszCollapsedControlText ? PhTranslate(Destination->pszCollapsedControlText) : NULL;
+
+    standardButtonCount = PhpInitializeTranslatedTaskDialogButtons(Destination->dwCommonButtons, standardButtons);
+    if (Destination->cButtons > MAXULONG - standardButtonCount ||
+        (Destination->cButtons && !Destination->pButtons))
+    {
+        return FALSE;
+    }
+
+    buttonCount = Destination->cButtons + standardButtonCount;
+
+    if (buttonCount > MAXULONG / sizeof(TASKDIALOG_BUTTON))
+        return FALSE;
+
+    if (buttonCount)
+    {
+        *Buttons = PhAllocateZero(buttonCount * sizeof(TASKDIALOG_BUTTON));
+        if (!*Buttons)
+            return FALSE;
+
+        if (Destination->cButtons)
+        {
+            memcpy(*Buttons, Destination->pButtons, Destination->cButtons * sizeof(TASKDIALOG_BUTTON));
+
+            for (ULONG i = 0; i < Destination->cButtons; i++)
+            {
+                if ((*Buttons)[i].pszButtonText)
+                    (*Buttons)[i].pszButtonText = PhTranslate((*Buttons)[i].pszButtonText);
+            }
+        }
+
+        if (standardButtonCount)
+        {
+            memcpy(
+                *Buttons + Destination->cButtons,
+                standardButtons,
+                standardButtonCount * sizeof(TASKDIALOG_BUTTON)
+                );
+        }
+
+        Destination->cButtons = buttonCount;
+        Destination->pButtons = *Buttons;
+        Destination->dwCommonButtons = 0;
+    }
+
+    if (Destination->cRadioButtons)
+    {
+        if (!Destination->pRadioButtons || Destination->cRadioButtons > MAXULONG / sizeof(TASKDIALOG_BUTTON))
+        {
+            if (*Buttons)
+            {
+                PhFree(*Buttons);
+                *Buttons = NULL;
+            }
+            return FALSE;
+        }
+
+        *RadioButtons = PhAllocateCopy((PVOID)Destination->pRadioButtons, Destination->cRadioButtons * sizeof(TASKDIALOG_BUTTON));
+        if (!*RadioButtons)
+        {
+            if (*Buttons)
+            {
+                PhFree(*Buttons);
+                *Buttons = NULL;
+            }
+            return FALSE;
+        }
+
+        for (ULONG i = 0; i < Destination->cRadioButtons; i++)
+        {
+            if ((*RadioButtons)[i].pszButtonText)
+                (*RadioButtons)[i].pszButtonText = PhTranslate((*RadioButtons)[i].pszButtonText);
+        }
+
+        Destination->pRadioButtons = *RadioButtons;
+    }
+
+    return TRUE;
+}
+
+VOID NTAPI PhTaskDialogNavigatePage(
+    _In_ HWND WindowHandle,
+    _In_ PTASKDIALOGCONFIG Config
+    )
+{
+    TASKDIALOGCONFIG translatedConfig;
+    TASKDIALOG_BUTTON* buttons = NULL;
+    TASKDIALOG_BUTTON* radioButtons = NULL;
+
+    assert(HandleToUlong(NtCurrentThreadId()) == GetWindowThreadProcessId(WindowHandle, NULL));
+
+    if (!Config)
+        return;
+
+    if (!PhpPrepareTaskDialogConfig(Config, &translatedConfig, &buttons, &radioButtons))
+        return;
+
+    SendMessage(WindowHandle, WM_USER + 101, 0, (LPARAM)&translatedConfig);
+
+    if (buttons) PhFree(buttons);
+    if (radioButtons) PhFree(radioButtons);
 }
 
 /**
@@ -1539,7 +1709,7 @@ BOOLEAN PhShowContinueStatus(
     if (Message && statusMessage)
         result = PhShowMessage2(WindowHandle, TD_OK_BUTTON | TD_CLOSE_BUTTON, TD_ERROR_ICON, Message, L"%s", PhGetString(statusMessage));
     else if (Message)
-        result = PhShowMessage2(WindowHandle, TD_OK_BUTTON | TD_CANCEL_BUTTON, TD_ERROR_ICON, L"Unable to perform the operation.", L"%s", Message);
+        result = PhShowMessage2(WindowHandle, TD_OK_BUTTON | TD_CANCEL_BUTTON, TD_ERROR_ICON, L"Unable to perform the operation.", L"%s", PhTranslate(Message));
     else if (statusMessage)
         result = PhShowMessage2(WindowHandle, TD_OK_BUTTON | TD_CANCEL_BUTTON, TD_ERROR_ICON, L"Unable to perform the operation.", L"%s", PhGetString(statusMessage));
     else
@@ -1568,28 +1738,26 @@ BOOLEAN PhShowConfirmMessage(
     _In_ BOOLEAN Warning
     )
 {
-    PPH_STRING verbString;
-    PPH_STRING verb;
     PPH_STRING verbCaps;
-    PPH_STRING action;
-    PPH_STRING mainInstruction;
-    PPH_STRING content = NULL;
+    PPH_STRING content;
     BOOLEAN result;
 
-    // Make sure the verb is all lowercase.
-    verbString = PhCreateString(Verb);
-    verb = PhLowerString(verbString);
+    verbCaps = PhCreateString(PhTranslate(Verb));
+    if (wcscmp(PhGetUILanguage(), L"en") == 0 && verbCaps->Length > 0)
+        verbCaps->Buffer[0] = PhUpcaseUnicodeChar(verbCaps->Buffer[0]);
 
-    // "terminate" -> "Terminate"
-    verbCaps = PhDuplicateString(verb);
-    if (verbCaps->Length > 0) verbCaps->Buffer[0] = PhUpcaseUnicodeChar(verbCaps->Buffer[0]);
-
-    // "terminate", "the process" -> "terminate the process"
-    action = PhConcatStrings(3, verb->Buffer, L" ", Object);
-    mainInstruction = PhConcatStrings(3, L"Do you want to ", action->Buffer, L"?");
+    // Separate labels avoid assembling an English sentence around a localized
+    // verb and a possibly dynamic process/service name.
+    content = PhFormatString(L"%s: %s\r\n%s: %s",
+        PhTranslate(L"Action"), PhTranslate(Verb),
+        PhTranslate(L"Target"), PhTranslate(Object));
 
     if (Message)
-        content = PhConcatStrings2(Message, L" Are you sure you want to continue?");
+    {
+        PPH_STRING warning = PhConcatStrings(3, content->Buffer, L"\r\n\r\n", PhTranslate(Message));
+        PhDereferenceObject(content);
+        content = warning;
+    }
 
     {
         ULONG button;
@@ -1600,11 +1768,11 @@ BOOLEAN PhShowConfirmMessage(
         config.cbSize = sizeof(TASKDIALOGCONFIG);
         config.hwndParent = WindowHandle;
         config.hInstance = NtCurrentImageBase();
-        config.dwFlags = TDF_ALLOW_DIALOG_CANCELLATION | ((WindowHandle && IsWindowVisible(WindowHandle) && !IsMinimized(WindowHandle)) ? TDF_POSITION_RELATIVE_TO_WINDOW : 0);
+        config.dwFlags = TDF_ALLOW_DIALOG_CANCELLATION | (PhIsUILanguageRTL() ? TDF_RTL_LAYOUT : 0) | ((WindowHandle && IsWindowVisible(WindowHandle) && !IsMinimized(WindowHandle)) ? TDF_POSITION_RELATIVE_TO_WINDOW : 0);
         config.pszWindowTitle = PhApplicationName;
         config.pszMainIcon = Warning ? TD_WARNING_ICON : TD_INFORMATION_ICON;
-        config.pszMainInstruction = mainInstruction->Buffer;
-        if (content) config.pszContent = content->Buffer;
+        config.pszMainInstruction = PhTranslate(L"Do you want to continue?");
+        config.pszContent = content->Buffer;
 
         buttons[0].nButtonID = IDYES;
         buttons[0].pszButtonText = verbCaps->Buffer;
@@ -1630,21 +1798,17 @@ BOOLEAN PhShowConfirmMessage(
         else if (PhShowMessage(
             WindowHandle,
             MB_YESNO | MB_ICONWARNING | MB_DEFBUTTON2,
-            L"Are you sure you want to %s?",
-            action->Buffer
+            L"%s\r\n\r\n%s",
+            PhTranslate(L"Do you want to continue?"),
+            content->Buffer
             ) == IDYES)
         {
             result = TRUE;
         }
     }
 
-    if (content)
-        PhDereferenceObject(content);
-    PhDereferenceObject(mainInstruction);
-    PhDereferenceObject(action);
+    PhDereferenceObject(content);
     PhDereferenceObject(verbCaps);
-    PhDereferenceObject(verb);
-    PhDereferenceObject(verbString);
 
     return result;
 }

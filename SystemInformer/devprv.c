@@ -3600,19 +3600,19 @@ PPH_STRING PhpDevSysPowerPowerDataString(
     {
         PhInitFormatS(&format[count++], L", ");
         PhInitFormatU(&format[count++], PowerData->PD_D1Latency);
-        PhInitFormatS(&format[count++], L" D1 latency");
+        PhInitFormatS(&format[count++], PhTranslate(L" D1 latency"));
     }
     if (PowerData->PD_D2Latency)
     {
         PhInitFormatS(&format[count++], L", ");
         PhInitFormatU(&format[count++], PowerData->PD_D2Latency);
-        PhInitFormatS(&format[count++], L" D2 latency");
+        PhInitFormatS(&format[count++], PhTranslate(L" D2 latency"));
     }
     if (PowerData->PD_D2Latency)
     {
         PhInitFormatS(&format[count++], L", ");
         PhInitFormatU(&format[count++], PowerData->PD_D3Latency);
-        PhInitFormatS(&format[count++], L" D3 latency");
+        PhInitFormatS(&format[count++], PhTranslate(L" D3 latency"));
     }
     PhInitFormatS(&format[count++], L", S0->");
     PhInitFormatSR(&format[count++], *PhpDevPowerStateString(PowerData->PD_PowerStateMapping[PowerSystemWorking]));
@@ -3634,7 +3634,7 @@ PPH_STRING PhpDevSysPowerPowerDataString(
     PhInitFormatS(&format[count++], L"))");
     if (PowerData->PD_DeepestSystemWake != PowerSystemUnspecified)
     {
-        PhInitFormatS(&format[count++], L", Deepest wake ");
+        PhInitFormatS(&format[count++], PhTranslate(L", Deepest wake "));
         PhInitFormatSR(&format[count++], *PhpDevSysPowerStateString(PowerData->PD_DeepestSystemWake));
     }
 

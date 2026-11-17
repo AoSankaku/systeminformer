@@ -178,3 +178,5 @@ END
 /////////////////////////////////////////////////////////////////////////////
 #endif    // not APSTUDIO_INVOKED
 
+
+#include "../../localization/generated/resources/plugins_ExtendedNotifications_ExtendedNotifications.rc"

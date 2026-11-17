@@ -1521,6 +1521,11 @@
         }
       ]
     },
+    "Language": {
+      "type": "string",
+      "enum": ["", "ja", "en", "zh-CN", "zh-TW", "zh-HK", "hi", "es", "fr", "de", "pt-BR", "pt-PT", "ru", "ar", "id", "ko", "vi", "tr", "it", "pl", "cs", "ms", "ro"],
+      "description": "Application display language. Empty uses the installation language, then the Windows display language. Changes take effect after restarting."
+    },
     "Font": {
       "type": "string",
       "description": "Setting: Configures the main application font."

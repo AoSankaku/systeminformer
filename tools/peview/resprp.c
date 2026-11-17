@@ -12,8 +12,6 @@
 #include <peview.h>
 #include <pvresources.h>
 
-static PH_STRINGREF EmptyResourcesText = PH_STRINGREF_INIT(L"There are no resources to display.");
-static PH_STRINGREF LoadingResourcesText = PH_STRINGREF_INIT(L"Loading resources from image...");
 
 _Function_class_(PH_HASHTABLE_EQUAL_FUNCTION)
 BOOLEAN PvResourcesNodeHashtableCompareFunction(
@@ -533,7 +531,9 @@ INT_PTR CALLBACK PvPeResourcesDlgProc(
             PhLoadSettingsResourcesList(context);
             PvConfigTreeBorders(context->TreeNewHandle);
 
-            TreeNew_SetEmptyText(context->TreeNewHandle, &LoadingResourcesText, 0);
+            PH_STRINGREF loadingText;
+            PhInitializeStringRef(&loadingText, PhTranslate(L"Loading resources from image..."));
+            TreeNew_SetEmptyText(context->TreeNewHandle, &loadingText, 0);
 
             PhInitializeLayoutManager(&context->LayoutManager, hwndDlg);
             PhAddLayoutItem(&context->LayoutManager, context->SearchHandle, NULL, PH_ANCHOR_TOP | PH_ANCHOR_RIGHT);
@@ -599,7 +599,9 @@ INT_PTR CALLBACK PvPeResourcesDlgProc(
         {
             PvAddPendingResourcesNodes(context);
 
-            TreeNew_SetEmptyText(context->TreeNewHandle, &EmptyResourcesText, 0);
+            PH_STRINGREF emptyText;
+            PhInitializeStringRef(&emptyText, PhTranslate(L"There are no resources to display."));
+            TreeNew_SetEmptyText(context->TreeNewHandle, &emptyText, 0);
 
             TreeNew_NodesStructured(context->TreeNewHandle);
         }

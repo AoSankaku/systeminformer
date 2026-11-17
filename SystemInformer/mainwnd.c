@@ -117,7 +117,8 @@ BOOLEAN PhMainWndInitialization(
 
     // Initialize the window.
 
-    PhMainWndHandle = CreateWindow(
+    PhMainWndHandle = CreateWindowEx(
+        PhIsUILanguageRTL() ? WS_EX_LAYOUTRTL : 0,
         MAKEINTATOM(windowAtom),
         NULL,
         WS_OVERLAPPEDWINDOW | (PhEnableDeferredLayout ? WS_CLIPCHILDREN : 0),
@@ -1306,7 +1307,7 @@ VOID PhMwpOnCommand(
             PVOID fileDialog = PhCreateSaveFileDialog();
             PH_FORMAT format[3];
 
-            PhInitFormatS(&format[0], L"System Informer ");
+            PhInitFormatS(&format[0], PhTranslate(L"System Informer "));
             PhInitFormatSR(&format[1], CurrentPage->Name);
             PhInitFormatS(&format[2], L".txt");
 

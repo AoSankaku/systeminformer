@@ -1,0 +1,3332 @@
+{
+  "\n\nRevoke grants on the Agents options page, or disconnecting the agent, undoes it.": {
+    "ko": "\n\n에이전트 옵션 페이지에서 권한 부여를 취소하거나 에이전트 연결을 끊으면 이 작업이 취소됩니다."
+  },
+  "\nBroker: %s (verified)": {
+    "ko": "\n브로커: %s (확인됨)"
+  },
+  "\nClient: ": {
+    "ko": "\n클라이언트: "
+  },
+  "\nClient: a console": {
+    "ko": "\n클라이언트: 콘솔"
+  },
+  "\nClient: not verified": {
+    "ko": "\n클라이언트: 확인되지 않음"
+  },
+  "\nInstance: ": {
+    "ko": "\n인스턴스: "
+  },
+  "\nSigner: not trusted": {
+    "ko": "\n서명자: 신뢰할 수 없음"
+  },
+  "\nState: %s": {
+    "ko": "\n상태: %s"
+  },
+  " (Arg0: 0x": {
+    "ko": " (Arg0: 0x"
+  },
+  " (Authenticode)": {
+    "ko": " (Authenticode)"
+  },
+  " (None)": {
+    "ko": " (없음)"
+  },
+  " (unverified)": {
+    "ko": " (확인되지 않음)"
+  },
+  " (unverified) launched via ": {
+    "ko": " (확인되지 않음) 실행 경로: "
+  },
+  " D1 latency": {
+    "ko": " D1 지연 시간"
+  },
+  " D2 latency": {
+    "ko": " D2 지연 시간"
+  },
+  " D3 latency": {
+    "ko": " D3 지연 시간"
+  },
+  " Referenced handle": {
+    "ko": " 참조된 핸들"
+  },
+  " String": {
+    "ko": " 문자열"
+  },
+  " mA": {
+    "ko": " mA"
+  },
+  " mV": {
+    "ko": " mV"
+  },
+  " mW*s": {
+    "ko": " mW*s"
+  },
+  " mtCO2e": {
+    "ko": " mtCO2e"
+  },
+  " nJ": {
+    "ko": " nJ"
+  },
+  " seconds.": {
+    "ko": " 초."
+  },
+  " strings": {
+    "ko": " 문자열"
+  },
+  " uJ": {
+    "ko": " uJ"
+  },
+  "%lu frames, symbols loaded": {
+    "ko": "%lu 프레임, 기호 로드됨"
+  },
+  "%s\r\n\r\nSelect Close to exit setup.": {
+    "ko": "%s\r\n\r\n닫기를 선택하여 설치 프로그램을 종료하세요."
+  },
+  "%s\r\n\r\nThe folder could not be resolved, or it points to the root of a drive.": {
+    "ko": "%s\r\n\r\n폴더를 확인할 수 없거나 드라이브 루트 디렉터리를 가리킵니다."
+  },
+  "%s\r\n\r\nUninstalling System Informer will delete this folder and everything in it, including files that were not installed by setup. Continue?": {
+    "ko": "%s\r\n\r\nSystem Informer를 제거하면 설치 프로그램이 설치하지 않은 파일을 포함하여 이 폴더와 모든 내용이 삭제됩니다. 계속하시겠습니까?"
+  },
+  "%s\r\n\r\nUninstalling removes the entire install folder. Choose a dedicated folder, for example C:\\Program Files\\SystemInformer.": {
+    "ko": "%s\r\n\r\n제거 시 전체 설치 폴더가 삭제됩니다. C:\\Program Files\\SystemInformer 같은 전용 폴더를 선택하세요."
+  },
+  "%s\r\n\r\npoints to\r\n\r\n%s\r\n\r\nSystem Informer will be installed into the target folder, and uninstalling will delete the target folder and everything in it. Continue?": {
+    "ko": "%s\r\n\r\n다음을 가리킵니다\r\n\r\n%s\r\n\r\nSystem Informer는 대상 폴더에 설치되며, 제거 시 대상 폴더와 모든 내용이 삭제됩니다. 계속하시겠습니까?"
+  },
+  "%s (%lu entries)": {
+    "ko": "%s (%lu개 항목)"
+  },
+  "%s (Forwarded)": {
+    "ko": "%s (전달됨)"
+  },
+  "%s [Alias: %s]": {
+    "ko": "%s [별칭: %s]"
+  },
+  "%s complete.": {
+    "ko": "%s 완료."
+  },
+  "%s referred the request to %s\n": {
+    "ko": "%s에서 %s(으)로 요청을 전달했습니다\n"
+  },
+  "%s strings found...": {
+    "ko": "%s개 문자열 발견..."
+  },
+  "%u epilogues, %u bytes, %u branches (%u byte elems)": {
+    "ko": "%u 에필로그, %u 바이트, %u 분기 (%u바이트 요소)"
+  },
+  "C&lose": {
+    "ko": "닫기(&L)"
+  },
+  "C&lose\bDel": {
+    "ko": "닫기(&L)\bDel"
+  },
+  "P&roperties": {
+    "ko": "속성(&R)"
+  },
+  "P&roperties\bEnter": {
+    "ko": "속성(&R)\bEnter"
+  },
+  "Pa&ge priority": {
+    "ko": "메모리 페이지 우선 순위(&G)"
+  },
+  "Per&missions": {
+    "ko": "사용 권한(&M)"
+  },
+  "Prope&rties": {
+    "ko": "속성(&R)"
+  },
+  "Prope&rties\bEnter": {
+    "ko": "속성(&R)\bEnter"
+  },
+  "Prope&rties\bShift+Enter": {
+    "ko": "속성(&R)\bShift+Enter"
+  },
+  "R&estart": {
+    "ko": "다시 시작(&E)"
+  },
+  "R&estart (Critical)": {
+    "ko": "다시 시작 (중요 프로세스)(&E)"
+  },
+  "R&estart (Native)": {
+    "ko": "다시 시작 (네이티브)(&E)"
+  },
+  "Res&tart": {
+    "ko": "다시 시작(&T)"
+  },
+  "Res&ume": {
+    "ko": "재개(&U)"
+  },
+  "S&tatistics": {
+    "ko": "통계(&T)"
+  },
+  "S&top": {
+    "ko": "중지(&T)"
+  },
+  "T&erminate": {
+    "ko": "종료(&E)"
+  },
+  "T&erminate\bDel": {
+    "ko": "종료(&E)\bDel"
+  },
+  "&Above normal": {
+    "ko": "보통 이상(&A)"
+  },
+  "&Below normal": {
+    "ko": "보통 이하(&B)"
+  },
+  "&Below normal (2s)": {
+    "ko": "보통 이하 (2s)(&B)"
+  },
+  "&Collapse all": {
+    "ko": "모두 축소(&C)"
+  },
+  "&Combine memory pages": {
+    "ko": "메모리 페이지 결합(&C)"
+  },
+  "&Critical": {
+    "ko": "중요(&C)"
+  },
+  "&Custom...": {
+    "ko": "사용자 지정...(&C)"
+  },
+  "&Decommit": {
+    "ko": "메모리 커밋 해제(&D)"
+  },
+  "&Detach from debugger": {
+    "ko": "디버거에서 분리(&D)"
+  },
+  "&Disable": {
+    "ko": "사용 안 함(&D)"
+  },
+  "&Disconnect": {
+    "ko": "연결 끊기(&D)"
+  },
+  "&Empty": {
+    "ko": "비우기(&E)"
+  },
+  "&Empty working set...": {
+    "ko": "작업 집합 비우기...(&E)"
+  },
+  "&Enable": {
+    "ko": "사용(&E)"
+  },
+  "&Enable all": {
+    "ko": "모두 사용(&E)"
+  },
+  "&Fast (0.5s)": {
+    "ko": "빠르게 (0.5s)(&F)"
+  },
+  "&Free": {
+    "ko": "해제(&F)"
+  },
+  "&Freeze": {
+    "ko": "동결(&F)"
+  },
+  "&Go to lower device driver": {
+    "ko": "하위 장치 드라이버로 이동(&G)"
+  },
+  "&Go to process": {
+    "ko": "프로세스로 이동(&G)"
+  },
+  "&Go to process\bCtrl+Enter": {
+    "ko": "프로세스로 이동(&G)\bCtrl+Enter"
+  },
+  "&Go to process\bEnter": {
+    "ko": "프로세스로 이동(&G)\bEnter"
+  },
+  "&Go to process...": {
+    "ko": "프로세스로 이동...(&G)"
+  },
+  "&Go to processes": {
+    "ko": "프로세스로 이동(&G)"
+  },
+  "&Go to thread...": {
+    "ko": "스레드로 이동...(&G)"
+  },
+  "&Group processes by application": {
+    "ko": "응용 프로그램별로 프로세스 그룹화(&G)"
+  },
+  "&Group services by": {
+    "ko": "서비스 그룹화 기준(&G)"
+  },
+  "&Hibernate": {
+    "ko": "최대 절전 모드(&H)"
+  },
+  "&Hide driver services": {
+    "ko": "드라이버 서비스 숨기기(&H)"
+  },
+  "&Hide processes from other users": {
+    "ko": "다른 사용자의 프로세스 숨기기(&H)"
+  },
+  "&Idle": {
+    "ko": "유휴(&I)"
+  },
+  "&Load order group": {
+    "ko": "로드 순서 그룹(&L)"
+  },
+  "&Lock": {
+    "ko": "잠금(&L)"
+  },
+  "&Logoff": {
+    "ko": "로그오프(&L)"
+  },
+  "&Miscellaneous": {
+    "ko": "기타(&M)"
+  },
+  "&None": {
+    "ko": "없음(&N)"
+  },
+  "&Normal (1s)": {
+    "ko": "보통 (1s)(&N)"
+  },
+  "&One graph per row": {
+    "ko": "행마다 그래프 하나(&O)"
+  },
+  "&Opacity": {
+    "ko": "불투명도(&O)"
+  },
+  "&Opaque": {
+    "ko": "불투명(&O)"
+  },
+  "&Open file location": {
+    "ko": "파일 위치 열기(&O)"
+  },
+  "&Pagefiles": {
+    "ko": "페이징 파일(&P)"
+  },
+  "&Pause": {
+    "ko": "일시 중지(&P)"
+  },
+  "&Ping": {
+    "ko": "Ping(&P)"
+  },
+  "&Process monitor": {
+    "ko": "프로세스 모니터(&P)"
+  },
+  ".NET assemblies": {
+    "ko": ".NET 어셈블리"
+  },
+  ".NET performance": {
+    "ko": ".NET 성능"
+  },
+  "API key:": {
+    "ko": "API 키:"
+  },
+  "Above normal": {
+    "ko": "보통 이상"
+  },
+  "Acquire": {
+    "ko": "획득"
+  },
+  "Active columns...": {
+    "ko": "활성 열..."
+  },
+  "Active columns:": {
+    "ko": "활성 열:"
+  },
+  "Active processes": {
+    "ko": "활성 프로세스"
+  },
+  "Below normal": {
+    "ko": "보통 이하"
+  },
+  "Collapse all": {
+    "ko": "모두 축소"
+  },
+  "Critical": {
+    "ko": "중요"
+  },
+  "Custom": {
+    "ko": "사용자 지정"
+  },
+  "Custom...": {
+    "ko": "사용자 지정..."
+  },
+  "Disable": {
+    "ko": "사용 안 함"
+  },
+  "Disconnect": {
+    "ko": "연결 끊기"
+  },
+  "Enable": {
+    "ko": "사용"
+  },
+  "Enable all": {
+    "ko": "모두 사용"
+  },
+  "Free": {
+    "ko": "사용 가능"
+  },
+  "Freeze": {
+    "ko": "동결"
+  },
+  "Go to &process...": {
+    "ko": "프로세스로 이동...(&P)"
+  },
+  "Go to Process...": {
+    "ko": "프로세스로 이동..."
+  },
+  "Go to Thread...": {
+    "ko": "스레드로 이동..."
+  },
+  "Go to process...": {
+    "ko": "프로세스로 이동..."
+  },
+  "Go to thread...": {
+    "ko": "스레드로 이동..."
+  },
+  "Idle": {
+    "ko": "유휴"
+  },
+  "None": {
+    "ko": "없음"
+  },
+  "Opaque": {
+    "ko": "불투명"
+  },
+  "Open &file location": {
+    "ko": "파일 위치 열기(&F)"
+  },
+  "Open &file location\bCtrl+Enter": {
+    "ko": "파일 위치 열기(&F)\bCtrl+Enter"
+  },
+  "Open &file location\bEnter": {
+    "ko": "파일 위치 열기(&F)\bEnter"
+  },
+  "Pagefiles": {
+    "ko": "페이징 파일"
+  },
+  "Pause": {
+    "ko": "일시 중지"
+  },
+  "Ping": {
+    "ko": "Ping"
+  },
+  "Process Monitor": {
+    "ko": "프로세스 모니터"
+  },
+  "disable": {
+    "ko": "사용 안 함"
+  },
+  "enable": {
+    "ko": "사용"
+  },
+  "freeze": {
+    "ko": "동결"
+  },
+  "logoff": {
+    "ko": "로그오프"
+  },
+  "&Read/Write memory": {
+    "ko": "메모리 읽기/쓰기(&R)"
+  },
+  "&Read/Write memory...": {
+    "ko": "메모리 읽기/쓰기...(&R)"
+  },
+  "&Registers...": {
+    "ko": "레지스터...(&R)"
+  },
+  "&Removed devices": {
+    "ko": "제거된 장치(&R)"
+  },
+  "&Reset sort": {
+    "ko": "정렬 초기화(&R)"
+  },
+  "&Run as...": {
+    "ko": "다른 사용자로 실행...(&R)"
+  },
+  "&Search thread stacks": {
+    "ko": "스레드 스택 검색(&S)"
+  },
+  "&Show one graph per CPU": {
+    "ko": "CPU마다 그래프 하나 표시(&S)"
+  },
+  "&Show/Hide System Informer": {
+    "ko": "System Informer 표시/숨기기(&S)"
+  },
+  "&Slow (5s)": {
+    "ko": "느리게 (5s)(&S)"
+  },
+  "&Svchost group": {
+    "ko": "Svchost 그룹(&S)"
+  },
+  "&Thaw": {
+    "ko": "동결 해제(&T)"
+  },
+  "&Traceroute": {
+    "ko": "경로 추적(&T)"
+  },
+  "&Tray icons": {
+    "ko": "알림 영역 아이콘(&T)"
+  },
+  "&Two graphs per row": {
+    "ko": "행마다 그래프 두 개(&T)"
+  },
+  "&Unload\bDel": {
+    "ko": "언로드(&U)\bDel"
+  },
+  "&Very slow (10s)": {
+    "ko": "매우 느리게 (10s)(&V)"
+  },
+  "&Whois": {
+    "ko": "Whois(&W)"
+  },
+  "&Zombie processes": {
+    "ko": "좀비 프로세스(&Z)"
+  },
+  "Read/Write memory": {
+    "ko": "메모리 읽기/쓰기"
+  },
+  "Registe&rs": {
+    "ko": "레지스터(&R)"
+  },
+  "Reset sort": {
+    "ko": "정렬 초기화"
+  },
+  "Run &as...\bCtrl+Shift+R": {
+    "ko": "다른 사용자로 실행...(&A)\bCtrl+Shift+R"
+  },
+  "Run As": {
+    "ko": "다른 사용자로 실행"
+  },
+  "Thaw": {
+    "ko": "동결 해제"
+  },
+  "Traceroute": {
+    "ko": "경로 추적"
+  },
+  "Un&load": {
+    "ko": "언로드(&L)"
+  },
+  "Unload": {
+    "ko": "언로드"
+  },
+  "Whois": {
+    "ko": "Whois"
+  },
+  ") (Arg0: 0x": {
+    "ko": ") (Arg0: 0x"
+  },
+  ", ActiveConsoleId: ": {
+    "ko": ", ActiveConsoleId: "
+  },
+  ", HostSilo: Yes": {
+    "ko": ", HostSilo: 예"
+  },
+  ", ServerActiveConsoleId: ": {
+    "ko": ", ServerActiveConsoleId: "
+  },
+  ", ServerContainerId: ": {
+    "ko": ", ServerContainerId: "
+  },
+  ", ServerHostSilo: Yes": {
+    "ko": ", ServerHostSilo: 예"
+  },
+  ", ServerServiceSessionId: ": {
+    "ko": ", ServerServiceSessionId: "
+  },
+  ", ServerSiloIdentifier: ": {
+    "ko": ", ServerSiloIdentifier: "
+  },
+  ", ServerSiloName: ": {
+    "ko": ", ServerSiloName: "
+  },
+  ", ServiceSessionId: ": {
+    "ko": ", ServiceSessionId: "
+  },
+  ", ShareMode: ": {
+    "ko": ", ShareMode: "
+  },
+  ", SiloIdentifier: ": {
+    "ko": ", SiloIdentifier: "
+  },
+  "%u zombie process(es), %u terminated process(es).": {
+    "ko": "좀비 프로세스 %u개, 종료된 프로세스 %u개."
+  },
+  "(Octet string of ": {
+    "ko": "(옥텟 문자열, 길이 "
+  },
+  "(Repurposed)": {
+    "ko": "(용도 변경됨)"
+  },
+  ") exited with ": {
+    "ko": ") 종료됨, 종료 상태: "
+  },
+  ") exited with 0x": {
+    "ko": ") 종료됨, 종료 상태: 0x"
+  },
+  ") started by ": {
+    "ko": ") 다음 프로세스에서 시작됨: "
+  },
+  ") was created by ": {
+    "ko": ") 다음 프로세스에서 생성됨: "
+  },
+  "); exit status ": {
+    "ko": "); 종료 상태 "
+  },
+  ", Base: 0x": {
+    "ko": ", 기준 주소: 0x"
+  },
+  ", Dest PID: ": {
+    "ko": ", 대상 PID: "
+  },
+  ", Dest: ": {
+    "ko": ", 대상: "
+  },
+  ", Kernel handle: Yes": {
+    "ko": ", 커널 핸들: 예"
+  },
+  "0x0 (real 0x%I32x)": {
+    "ko": "0x0 (실제 0x%I32x)"
+  },
+  "; running as %s at %s integrity": {
+    "ko": "; %s(으)로 실행 중, 무결성 수준 %s"
+  },
+  "A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.": {
+    "ko": "시스템 리소스 모니터링, 소프트웨어 디버깅 및 맬웨어 탐지를 도와주는 강력한 무료 다목적 도구입니다."
+  },
+  "A newer build of System Informer is available.": {
+    "ko": "System Informer의 새 빌드를 사용할 수 있습니다."
+  },
+  "A reboot is required to complete the uninstall.": {
+    "ko": "제거를 완료하려면 다시 부팅해야 합니다."
+  },
+  "Advanced": {
+    "ko": "고급"
+  },
+  "Alertable": {
+    "ko": "경고 가능"
+  },
+  "Alias": {
+    "ko": "별칭"
+  },
+  "Allocation base": {
+    "ko": "할당 기준 주소"
+  },
+  "Allocations (delta)": {
+    "ko": "할당 횟수 변화량"
+  },
+  "Allocations (total)": {
+    "ko": "총 할당 횟수"
+  },
+  "Allocs delta": {
+    "ko": "할당 횟수 변화량"
+  },
+  "Allow only one instance": {
+    "ko": "인스턴스 하나만 허용"
+  },
+  "Architecture": {
+    "ko": "아키텍처"
+  },
+  "Attach": {
+    "ko": "연결"
+  },
+  "Attach to Process": {
+    "ko": "프로세스에 연결"
+  },
+  "Attached PID": {
+    "ko": "연결된 PID"
+  },
+  "Attached process": {
+    "ko": "연결된 프로세스"
+  },
+  "Auth rights": {
+    "ko": "인증 권한"
+  },
+  "Authentication package": {
+    "ko": "인증 패키지"
+  },
+  "Base priority (actual)": {
+    "ko": "기본 우선 순위 (실제)"
+  },
+  "Bitmap": {
+    "ko": "비트맵"
+  },
+  "Bring to &front": {
+    "ko": "맨 앞으로 가져오기(&f)"
+  },
+  "Bring to front": {
+    "ko": "맨 앞으로 가져오기"
+  },
+  "Brute force": {
+    "ko": "무차별 대입"
+  },
+  "Bytes (delta)": {
+    "ko": "바이트 변화량"
+  },
+  "Bytes (total)": {
+    "ko": "총 바이트"
+  },
+  "Bytes delta": {
+    "ko": "바이트 변화량"
+  },
+  "Bytes per cluster": {
+    "ko": "클러스터당 바이트"
+  },
+  "Bytes per file record segment": {
+    "ko": "파일 레코드 세그먼트당 바이트"
+  },
+  "Bytes per sector": {
+    "ko": "섹터당 바이트"
+  },
+  "Bytes read": {
+    "ko": "읽은 바이트"
+  },
+  "Bytes sent": {
+    "ko": "보낸 바이트"
+  },
+  "Bytes written": {
+    "ko": "쓴 바이트"
+  },
+  "CF Guard": {
+    "ko": "CF Guard"
+  },
+  "CFG bitmap": {
+    "ko": "CFG 비트맵"
+  },
+  "CFG bitmap...": {
+    "ko": "CFG 비트맵..."
+  },
+  "CLR Imports": {
+    "ko": "CLR 가져오기"
+  },
+  "COM Launch Permissions": {
+    "ko": "COM 시작 권한"
+  },
+  "COM apartment": {
+    "ko": "COM 아파트먼트"
+  },
+  "COM flags": {
+    "ko": "COM 플래그"
+  },
+  "CSR shared memory": {
+    "ko": "CSR 공유 메모리"
+  },
+  "Cache Latency": {
+    "ko": "캐시 지연 시간"
+  },
+  "Call VA": {
+    "ko": "호출 가상 주소"
+  },
+  "Calls": {
+    "ko": "호출 횟수"
+  },
+  "Cancel Setup?": {
+    "ko": "설치를 취소하시겠습니까?"
+  },
+  "Changelog": {
+    "ko": "변경 내역"
+  },
+  "Checksum": {
+    "ko": "체크섬"
+  },
+  "Checksum valid": {
+    "ko": "체크섬 유효"
+  },
+  "Clear": {
+    "ko": "지우기"
+  },
+  "Clear &list": {
+    "ko": "목록 지우기(&l)"
+  },
+  "Client": {
+    "ko": "클라이언트"
+  },
+  "Client configuration": {
+    "ko": "클라이언트 구성"
+  },
+  "Collapse": {
+    "ko": "축소"
+  },
+  "Collapse services on start": {
+    "ko": "시작 시 서비스 축소"
+  },
+  "Commandline": {
+    "ko": "명령줄"
+  },
+  "Comment": {
+    "ko": "주석"
+  },
+  "Committed": {
+    "ko": "커밋됨"
+  },
+  "Compartment ID": {
+    "ko": "컴파트먼트 ID"
+  },
+  "Completing the System Informer Setup Wizard": {
+    "ko": "System Informer 설치 마법사 완료"
+  },
+  "Compress memory pages": {
+    "ko": "메모리 페이지 압축"
+  },
+  "Config": {
+    "ko": "구성"
+  },
+  "Contains (case-insensitive)...": {
+    "ko": "포함 (대/소문자 구분 안 함)..."
+  },
+  "Contention count": {
+    "ko": "경합 횟수"
+  },
+  "Context switches delta": {
+    "ko": "컨텍스트 전환 변화량"
+  },
+  "Counter": {
+    "ko": "카운터"
+  },
+  "Create desktop shortcut": {
+    "ko": "바탕 화면 바로 가기 만들기"
+  },
+  "Create suspended": {
+    "ko": "일시 중단 상태로 생성"
+  },
+  "Creating shortcuts...": {
+    "ko": "바로 가기 만드는 중..."
+  },
+  "Critical section": {
+    "ko": "임계 구역"
+  },
+  "Current (delta)": {
+    "ko": "현재 값 변화량"
+  },
+  "Current (total)": {
+    "ko": "현재 합계"
+  },
+  "Current Power Scheme": {
+    "ko": "현재 전원 구성표"
+  },
+  "Current instances": {
+    "ko": "현재 인스턴스"
+  },
+  "Customize...": {
+    "ko": "사용자 지정..."
+  },
+  "Cycles delta": {
+    "ko": "사이클 변화량"
+  },
+  "D3DKMT scheduling priority": {
+    "ko": "D3DKMT 스케줄링 우선 순위"
+  },
+  "AddressSection: %lu, Flags: %s%s%s": {
+    "ko": "주소 섹션: %lu, 플래그: %s%s%s"
+  },
+  "Affinity controls which CPUs threads are allowed to execute on.": {
+    "ko": "선호도는 스레드가 실행될 수 있는 CPU를 제어합니다."
+  },
+  "AgentTools: connection %u (%s, client %s) %s on %s%s%s: %s": {
+    "ko": "AgentTools: 연결 %u (%s, 클라이언트 %s) %s 대상 %s%s%s: %s"
+  },
+  "AgentTools: connection %u (%s, client %s) %s: %s": {
+    "ko": "AgentTools: 연결 %u (%s, 클라이언트 %s) %s: %s"
+  },
+  "Altering the integrity label for a process may produce undesirable results, instability or data corruption.": {
+    "ko": "프로세스의 무결성 레이블을 변경하면 원치 않는 결과, 불안정성 또는 데이터 손상이 발생할 수 있습니다."
+  },
+  "AppUserModelId:": {
+    "ko": "AppUserModelId:"
+  },
+  "Append /fail=%1% to pass the fail count to the program.": {
+    "ko": "/fail=%1%를 추가하여 실패 횟수를 프로그램에 전달합니다."
+  },
+  "Auto-hide main menu (Alt or F10 key toggle)": {
+    "ko": "주 메뉴 자동 숨기기 (Alt 또는 F10 키로 전환)"
+  },
+  "Automatically denied in %u seconds.": {
+    "ko": "%u초 후 자동으로 거부됩니다."
+  },
+  "Average display latency": {
+    "ko": "평균 표시 지연 시간"
+  },
+  "Base: 0x": {
+    "ko": "기준 주소: 0x"
+  },
+  "Blob base: 0x%I64x\r\nBlob length: 0x%I64x": {
+    "ko": "Blob 기준 주소: 0x%I64x\r\nBlob 길이: 0x%I64x"
+  },
+  "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)": {
+    "ko": "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)"
+  },
+  "Check for an updated System Informer release?": {
+    "ko": "System Informer의 새 릴리스를 확인하시겠습니까?"
+  },
+  "Checking the canary channel...": {
+    "ko": "Canary 채널 확인 중..."
+  },
+  "Choose a Start Menu folder for System Informer shortcuts.": {
+    "ko": "System Informer 바로 가기의 시작 메뉴 폴더를 선택하세요."
+  },
+  "Click Finish to exit Setup.": {
+    "ko": "마침을 클릭하여 설치 프로그램을 종료하세요."
+  },
+  "Click Next to continue, or Cancel to exit setup.": {
+    "ko": "다음을 클릭하여 계속하거나 취소를 클릭하여 설치 프로그램을 종료하세요."
+  },
+  "Click Retry to try again, or Cancel to exit Setup.": {
+    "ko": "다시 시도를 클릭하여 다시 시도하거나 취소를 클릭하여 설치 프로그램을 종료하세요."
+  },
+  "Click close to exit setup.": {
+    "ko": "닫기를 클릭하여 설치 프로그램을 종료하세요."
+  },
+  "Click retry to try again or close to exit setup.": {
+    "ko": "다시 시도를 클릭하여 다시 시도하거나 닫기를 클릭하여 설치 프로그램을 종료하세요."
+  },
+  "Closing handles may cause system instability and data corruption.": {
+    "ko": "핸들을 닫으면 시스템 불안정성 및 데이터 손상이 발생할 수 있습니다."
+  },
+  "Code range %lu Native": {
+    "ko": "코드 범위 %lu 네이티브"
+  },
+  "Commit is Private Bytes: privately committed memory. It can include memory that is not currently resident in RAM, so it differs from RAM usage. Group rows show the total for the grouped processes.": {
+    "ko": "커밋은 Private Bytes, 즉 비공개로 커밋된 메모리입니다. 현재 RAM에 상주하지 않는 메모리도 포함할 수 있으므로 RAM 사용량과 다릅니다. 그룹 행에는 그룹에 속한 프로세스의 합계가 표시됩니다."
+  },
+  "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx": {
+    "ko": "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx"
+  },
+  "ContainerId: ": {
+    "ko": "ContainerId: "
+  },
+  "DPCs delta": {
+    "ko": "DPC 변화량"
+  },
+  "DanS signature present": {
+    "ko": "DanS 서명 있음"
+  },
+  "De&bug": {
+    "ko": "디버그(&b)"
+  },
+  "Debu&g console": {
+    "ko": "디버그 콘솔(&g)"
+  },
+  "Debug": {
+    "ko": "디버그"
+  },
+  "Debug Print": {
+    "ko": "디버그 출력"
+  },
+  "Dedicated memory": {
+    "ko": "전용 메모리"
+  },
+  "Dedicated memory:": {
+    "ko": "전용 메모리:"
+  },
+  "Deferred procedure calls": {
+    "ko": "지연 프로시저 호출"
+  },
+  "Delegate to client uses the client's prompt. Not required never asks.": {
+    "ko": "클라이언트에 위임은 클라이언트의 확인 메시지를 사용합니다. 필요 없음은 절대 묻지 않습니다."
+  },
+  "Deselect all": {
+    "ko": "모두 선택 해제"
+  },
+  "Desktop heap": {
+    "ko": "데스크톱 힙"
+  },
+  "Detect Unicode": {
+    "ko": "Unicode 감지"
+  },
+  "Digest": {
+    "ko": "다이제스트"
+  },
+  "Digest value": {
+    "ko": "다이제스트 값"
+  },
+  "Directories": {
+    "ko": "디렉터리"
+  },
+  "Disabled": {
+    "ko": "사용 안 함"
+  },
+  "Disabled (modified)": {
+    "ko": "사용 안 함 (수정됨)"
+  },
+  "Disabled / Hyper-V": {
+    "ko": "사용 안 함 / Hyper-V"
+  },
+  "Disabled Plugins": {
+    "ko": "사용 안 함 플러그인"
+  },
+  "Disabled plugins (0)": {
+    "ko": "사용 안 함 플러그인 (0)"
+  },
+  "Disk writes": {
+    "ko": "디스크 쓰기"
+  },
+  "Downloaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s": {
+    "ko": "다운로드됨: ~ / ~ (0%)\r\n속도: ~ KB/s"
+  },
+  "Downloaded: ~ of ~ (~%%)\r\nSpeed: ~/s": {
+    "ko": "다운로드됨: ~ / ~ (~%%)\r\n속도: ~/s"
+  },
+  "Driver": {
+    "ko": "드라이버"
+  },
+  "Driver Date": {
+    "ko": "드라이버 날짜"
+  },
+  "Driver WS": {
+    "ko": "드라이버 작업 집합"
+  },
+  "Dynamic Relocations": {
+    "ko": "동적 재배치"
+  },
+  "ELAM Driver": {
+    "ko": "ELAM 드라이버"
+  },
+  "Elevated:": {
+    "ko": "권한 상승됨:"
+  },
+  "Elevation": {
+    "ko": "권한 상승"
+  },
+  "Empty &all": {
+    "ko": "모두 비우기(&a)"
+  },
+  "Empty &compression cache": {
+    "ko": "압축 캐시 비우기(&c)"
+  },
+  "Empty &modified file cache": {
+    "ko": "수정된 파일 캐시 비우기(&m)"
+  },
+  "Empty &modified page list": {
+    "ko": "수정된 페이지 목록 비우기(&m)"
+  },
+  "Empty &priority 0 standby list": {
+    "ko": "우선 순위 0 대기 목록 비우기(&p)"
+  },
+  "Empty &registry cache": {
+    "ko": "레지스트리 캐시 비우기(&r)"
+  },
+  "Empty &standby list": {
+    "ko": "대기 목록 비우기(&s)"
+  },
+  "Empty &working sets": {
+    "ko": "작업 집합 비우기(&w)"
+  },
+  "Empty system &file cache": {
+    "ko": "시스템 파일 캐시 비우기(&f)"
+  },
+  "Emptying compression store...": {
+    "ko": "압축 저장소 비우는 중..."
+  },
+  "Emptying modified file cache...": {
+    "ko": "수정된 파일 캐시 비우는 중..."
+  },
+  "Emptying modified page list...": {
+    "ko": "수정된 페이지 목록 비우는 중..."
+  },
+  "Emptying priority 0 standby list...": {
+    "ko": "우선 순위 0 대기 목록 비우는 중..."
+  },
+  "Emptying registry cache...": {
+    "ko": "레지스트리 캐시 비우는 중..."
+  },
+  "Emptying standby list...": {
+    "ko": "대기 목록 비우는 중..."
+  },
+  "Emptying working sets...": {
+    "ko": "작업 집합 비우는 중..."
+  },
+  "Enabled": {
+    "ko": "사용"
+  },
+  "Enabled (modified)": {
+    "ko": "사용 (수정됨)"
+  },
+  "Entries": {
+    "ko": "항목"
+  },
+  "Entries: %u, Size: %s": {
+    "ko": "항목: %u, 크기: %s"
+  },
+  "Entry count": {
+    "ko": "항목 수"
+  },
+  "Enable AVX extensions (experimental)": {
+    "ko": "AVX 확장 사용 (실험적)"
+  },
+  "Enable FPS monitoring": {
+    "ko": "FPS 모니터링 사용"
+  },
+  "Enable GPU monitoring": {
+    "ko": "GPU 모니터링 사용"
+  },
+  "Enable NPU monitoring": {
+    "ko": "NPU 모니터링 사용"
+  },
+  "Enable column header totals (experimental)": {
+    "ko": "열 머리글 합계 사용 (실험적)"
+  },
+  "Enable column remaining space resize": {
+    "ko": "남은 공간에 맞춰 열 크기 조정"
+  },
+  "Enable extended TCP statistics": {
+    "ko": "확장 TCP 통계 사용"
+  },
+  "Enable initialization delay": {
+    "ko": "초기화 지연 사용"
+  },
+  "Enable legacy properties window": {
+    "ko": "이전 속성 창 사용"
+  },
+  "Enable low-latency mode (experimental)": {
+    "ko": "저지연 모드 사용 (실험적)"
+  },
+  "Enable monospace fonts": {
+    "ko": "고정 폭 글꼴 사용"
+  },
+  "Enable new memory strings dialog": {
+    "ko": "새 메모리 문자열 대화 상자 사용"
+  },
+  "Enable per-process GPU adapter statistics": {
+    "ko": "프로세스별 GPU 어댑터 통계 사용"
+  },
+  "Enable process monitor (experimental)": {
+    "ko": "프로세스 모니터 사용 (실험적)"
+  },
+  "Enable streamer mode (disable window capture) (experimental)": {
+    "ko": "스트리머 모드 사용 (창 캡처 차단) (실험적)"
+  },
+  "Enable tray information window": {
+    "ko": "알림 영역 정보 창 사용"
+  },
+  "Enable undecorated symbols": {
+    "ko": "장식 해제된 기호 사용"
+  },
+  "Enable view borders": {
+    "ko": "보기 테두리 사용"
+  },
+  "Event Pair": {
+    "ko": "이벤트 쌍"
+  },
+  "Examples:\nWdi*\nseclogon": {
+    "ko": "예:\nWdi*\nseclogon"
+  },
+  "Examples:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*": {
+    "ko": "예:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*"
+  },
+  "Exception dispatches": {
+    "ko": "예외 디스패치"
+  },
+  "Exit code": {
+    "ko": "종료 코드"
+  },
+  "Exit: 0x": {
+    "ko": "종료 상태: 0x"
+  },
+  "Exited": {
+    "ko": "종료됨"
+  },
+  "Expired certificate": {
+    "ko": "만료된 인증서"
+  },
+  "Exports": {
+    "ko": "내보내기"
+  },
+  "Face: %s, Height: %d": {
+    "ko": "글꼴: %s, 높이: %d"
+  },
+  "Fiber": {
+    "ko": "파이버"
+  },
+  "File write bytes": {
+    "ko": "파일 쓰기 바이트"
+  },
+  "Filename": {
+    "ko": "파일 이름"
+  },
+  "Filter memory": {
+    "ko": "메모리 필터링"
+  },
+  "Filter non-writable": {
+    "ko": "쓰기 불가능 메모리 필터링"
+  },
+  "Filter write-combined memory": {
+    "ko": "쓰기 결합 메모리 필터링"
+  },
+  "Firewall": {
+    "ko": "방화벽"
+  },
+  "Flags": {
+    "ko": "플래그"
+  },
+  "Flags:": {
+    "ko": "플래그:"
+  },
+  "Flags: %s (0x%lx)": {
+    "ko": "플래그: %s (0x%lx)"
+  },
+  "Form factor": {
+    "ko": "폼 팩터"
+  },
+  "Free clusters": {
+    "ko": "사용 가능한 클러스터"
+  },
+  "Free memory: ": {
+    "ko": "사용 가능한 메모리: "
+  },
+  "Frees (delta)": {
+    "ko": "해제 횟수 변화량"
+  },
+  "Frees (total)": {
+    "ko": "총 해제 횟수"
+  },
+  "Frees delta": {
+    "ko": "해제 횟수 변화량"
+  },
+  "FsControlCode: 0x": {
+    "ko": "FsControlCode: 0x"
+  },
+  "GDI shared handle table": {
+    "ko": "GDI 공유 핸들 테이블"
+  },
+  "GetProcAddress": {
+    "ko": "GetProcAddress"
+  },
+  "Go to &upper device driver": {
+    "ko": "상위 장치 드라이버로 이동(&u)"
+  },
+  "Granted access (symbolic)": {
+    "ko": "부여된 액세스 (기호)"
+  },
+  "Guid": {
+    "ko": "GUID"
+  },
+  "Guid Name": {
+    "ko": "GUID 이름"
+  },
+  "Guid: ": {
+    "ko": "GUID: "
+  },
+  "Handle Create (Desktop)": {
+    "ko": "핸들 생성 (데스크톱)"
+  },
+  "Handle Create (Process)": {
+    "ko": "핸들 생성 (프로세스)"
+  },
+  "Handle Create (Thread)": {
+    "ko": "핸들 생성 (스레드)"
+  },
+  "Handle Duplicate (Desktop)": {
+    "ko": "핸들 복제 (데스크톱)"
+  },
+  "Handle Duplicate (Process)": {
+    "ko": "핸들 복제 (프로세스)"
+  },
+  "Handle Duplicate (Thread)": {
+    "ko": "핸들 복제 (스레드)"
+  },
+  "Handle Statistics": {
+    "ko": "핸들 통계"
+  },
+  "Handle count": {
+    "ko": "핸들 수"
+  },
+  "Handle snapshots": {
+    "ko": "핸들 스냅샷"
+  },
+  "Handler": {
+    "ko": "처리기"
+  },
+  "Hashes": {
+    "ko": "해시"
+  },
+  "Headers": {
+    "ko": "헤더"
+  },
+  "Heap Counters": {
+    "ko": "힙 카운터"
+  },
+  "Heap Size": {
+    "ko": "힙 크기"
+  },
+  "Hide &system processes": {
+    "ko": "시스템 프로세스 숨기기(&s)"
+  },
+  "Hide cmd": {
+    "ko": "cmd 숨기기"
+  },
+  "Hide default": {
+    "ko": "기본 항목 숨기기"
+  },
+  "Hide default namespace": {
+    "ko": "기본 네임스페이스 숨기기"
+  },
+  "Hide default services": {
+    "ko": "기본 서비스 숨기기"
+  },
+  "Hide dynamic": {
+    "ko": "동적 항목 숨기기"
+  },
+  "Hide etw handles": {
+    "ko": "ETW 핸들 숨기기"
+  },
+  "Hide executable": {
+    "ko": "실행 가능 항목 숨기기"
+  },
+  "Hide exports with invalid RVA": {
+    "ko": "RVA가 잘못된 내보내기 숨기기"
+  },
+  "Hide free pages": {
+    "ko": "사용 가능한 페이지 숨기기"
+  },
+  "Hide guard pages": {
+    "ko": "가드 페이지 숨기기"
+  },
+  "Hide gui": {
+    "ko": "GUI 숨기기"
+  },
+  "Hide inherit handles": {
+    "ko": "상속 가능한 핸들 숨기기"
+  },
+  "Hide knowndlls images": {
+    "ko": "KnownDlls 이미지 숨기기"
+  },
+  "Hide low image coherency": {
+    "ko": "이미지 일관성이 낮은 항목 숨기기"
+  },
+  "Hide mapped": {
+    "ko": "매핑된 항목 숨기기"
+  },
+  "Hide modified": {
+    "ko": "수정된 항목 숨기기"
+  },
+  "Hide native": {
+    "ko": "네이티브 항목 숨기기"
+  },
+  "Hide process": {
+    "ko": "프로세스 숨기기"
+  },
+  "Hide protected handles": {
+    "ko": "보호된 핸들 숨기기"
+  },
+  "Hide readable": {
+    "ko": "읽기 가능한 항목 숨기기"
+  },
+  "Hide reserved pages": {
+    "ko": "예약된 페이지 숨기기"
+  },
+  "Hide si&gned processes": {
+    "ko": "서명된 프로세스 숨기기(&g)"
+  },
+  "Hide static": {
+    "ko": "정적 항목 숨기기"
+  },
+  "Hide suspended": {
+    "ko": "일시 중단된 항목 숨기기"
+  },
+  "Hide system": {
+    "ko": "시스템 항목 숨기기"
+  },
+  "Hide system frames": {
+    "ko": "시스템 프레임 숨기기"
+  },
+  "Hide unnamed handles": {
+    "ko": "이름 없는 핸들 숨기기"
+  },
+  "Hide user": {
+    "ko": "사용자 항목 숨기기"
+  },
+  "Hide verified": {
+    "ko": "확인된 항목 숨기기"
+  },
+  "Hide writable": {
+    "ko": "쓰기 가능한 항목 숨기기"
+  },
+  "Highlight .NET modules": {
+    "ko": ".NET 모듈 강조"
+  },
+  "Highlight CFG pages": {
+    "ko": "CFG 페이지 강조"
+  },
+  "Highlight cmd": {
+    "ko": "cmd 강조"
+  },
+  "Highlight default": {
+    "ko": "기본 항목 강조"
+  },
+  "Highlight default IME windows": {
+    "ko": "기본 IME 창 강조"
+  },
+  "Highlight default namespace": {
+    "ko": "기본 네임스페이스 강조"
+  },
+  "Highlight delay execution": {
+    "ko": "실행 지연 항목 강조"
+  },
+  "Highlight dynamic": {
+    "ko": "동적 항목 강조"
+  },
+  "Highlight executable": {
+    "ko": "실행 가능 항목 강조"
+  },
+  "Highlight executable pages": {
+    "ko": "실행 가능 페이지 강조"
+  },
+  "Highlight executive": {
+    "ko": "Executive 항목 강조"
+  },
+  "Highlight forwarded exports": {
+    "ko": "전달된 내보내기 강조"
+  },
+  "Highlight gui": {
+    "ko": "GUI 강조"
+  },
+  "Highlight immersive modules": {
+    "ko": "몰입형 모듈 강조"
+  },
+  "Highlight inherit handles": {
+    "ko": "상속 가능한 핸들 강조"
+  },
+  "Highlight inline frames": {
+    "ko": "인라인 프레임 강조"
+  },
+  "Highlight knowndlls images": {
+    "ko": "KnownDlls 이미지 강조"
+  },
+  "Highlight low image coherency": {
+    "ko": "이미지 일관성이 낮은 항목 강조"
+  },
+  "Highlight mapped modules": {
+    "ko": "매핑된 모듈 강조"
+  },
+  "Highlight message-only windows": {
+    "ko": "메시지 전용 창 강조"
+  },
+  "Highlight modified": {
+    "ko": "수정된 항목 강조"
+  },
+  "Highlight modified/COW pages": {
+    "ko": "수정된/COW 페이지 강조"
+  },
+  "Highlight native": {
+    "ko": "네이티브 항목 강조"
+  },
+  "Highlight native modules": {
+    "ko": "네이티브 모듈 강조"
+  },
+  "Highlight ordinal exports": {
+    "ko": "서수 내보내기 강조"
+  },
+  "Highlight private pages": {
+    "ko": "비공개 페이지 강조"
+  },
+  "Highlight process": {
+    "ko": "프로세스 강조"
+  },
+  "Highlight protected handles": {
+    "ko": "보호된 핸들 강조"
+  },
+  "Highlight queue": {
+    "ko": "큐 항목 강조"
+  },
+  "Highlight readable": {
+    "ko": "읽기 가능한 항목 강조"
+  },
+  "Highlight relocated modules": {
+    "ko": "재배치된 모듈 강조"
+  },
+  "Highlight suspended": {
+    "ko": "일시 중단된 항목 강조"
+  },
+  "Highlight system": {
+    "ko": "시스템 항목 강조"
+  },
+  "Highlight system frames": {
+    "ko": "시스템 프레임 강조"
+  },
+  "Highlight system modules": {
+    "ko": "시스템 모듈 강조"
+  },
+  "Highlight system pages": {
+    "ko": "시스템 페이지 강조"
+  },
+  "Highlight untrusted modules": {
+    "ko": "신뢰할 수 없는 모듈 강조"
+  },
+  "Highlight user": {
+    "ko": "사용자 항목 강조"
+  },
+  "Highlight user frames": {
+    "ko": "사용자 프레임 강조"
+  },
+  "Highlight user request": {
+    "ko": "사용자 요청 항목 강조"
+  },
+  "Highlight writable": {
+    "ko": "쓰기 가능한 항목 강조"
+  },
+  "Highlighting duration:": {
+    "ko": "강조 지속 시간:"
+  },
+  "I/O for the selected thread": {
+    "ko": "선택한 스레드의 I/O"
+  },
+  "I/O read+other rate": {
+    "ko": "I/O 읽기+기타 속도"
+  },
+  "I/O total rate": {
+    "ko": "I/O 총 속도"
+  },
+  "I/O write bytes": {
+    "ko": "I/O 쓴 바이트"
+  },
+  "I/O write rate": {
+    "ko": "I/O 쓰기 속도"
+  },
+  "I/O writes delta": {
+    "ko": "I/O 쓰기 변화량"
+  },
+  "IAT %05x reg x%u%ls%ls": {
+    "ko": "IAT %05x reg x%u%ls%ls"
+  },
+  "Id": {
+    "ko": "ID"
+  },
+  "Id: %lu, ChecksumType: %lu": {
+    "ko": "Id: %lu, ChecksumType: %lu"
+  },
+  "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s": {
+    "ko": "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s"
+  },
+  "Ignore inaccessible memory": {
+    "ko": "액세스할 수 없는 메모리 무시"
+  },
+  "Image Load": {
+    "ko": "이미지 로드"
+  },
+  "Impersonation": {
+    "ko": "가장"
+  },
+  "Implicit MTA": {
+    "ko": "암시적 MTA"
+  },
+  "Imports": {
+    "ko": "가져오기"
+  },
+  "Inactive columns...": {
+    "ko": "비활성 열..."
+  },
+  "Inactive columns:": {
+    "ko": "비활성 열:"
+  },
+  "Include usage of collapsed processes": {
+    "ko": "축소된 프로세스의 사용량 포함"
+  },
+  "Initialized": {
+    "ko": "초기화됨"
+  },
+  "Initializing System Informer kernel driver...": {
+    "ko": "System Informer 커널 드라이버 초기화 중..."
+  },
+  "Initializing kernelbase symbols...": {
+    "ko": "kernelbase 기호 초기화 중..."
+  },
+  "Initializing...": {
+    "ko": "초기화 중..."
+  },
+  "Input Prompt": {
+    "ko": "입력 프롬프트"
+  },
+  "Inspect native image": {
+    "ko": "네이티브 이미지 검사"
+  },
+  "Internal state directory:": {
+    "ko": "내부 상태 디렉터리:"
+  },
+  "Internal state key:": {
+    "ko": "내부 상태 키:"
+  },
+  "Interrupts and DPCs": {
+    "ko": "인터럽트 및 DPC"
+  },
+  "Interrupts delta": {
+    "ko": "인터럽트 변화량"
+  },
+  "Invalid": {
+    "ko": "잘못됨"
+  },
+  "Invalid hash": {
+    "ko": "잘못된 해시"
+  },
+  "Invalid install location.": {
+    "ko": "잘못된 설치 위치입니다."
+  },
+  "IoControlCode: 0x": {
+    "ko": "IoControlCode: 0x"
+  },
+  "Issuer": {
+    "ko": "발급자"
+  },
+  "Job Object ID": {
+    "ko": "작업 개체 ID"
+  },
+  "Kernel time (period)": {
+    "ko": "커널 시간 (기간)"
+  },
+  "Key modified time": {
+    "ko": "키 수정 시간"
+  },
+  "Known Bad": {
+    "ko": "알려진 위험"
+  },
+  "Known Bad (Boot Critical)": {
+    "ko": "알려진 위험 (부팅에 중요)"
+  },
+  "Known Good": {
+    "ko": "알려진 정상"
+  },
+  "KsiOsBuild: ": {
+    "ko": "KsiOsBuild: "
+  },
+  "Large Pool Allocations": {
+    "ko": "대규모 풀 할당"
+  },
+  "Lazy start": {
+    "ko": "지연 시작"
+  },
+  "Link state": {
+    "ko": "링크 상태"
+  },
+  "Linklocal": {
+    "ko": "링크 로컬"
+  },
+  "Links": {
+    "ko": "링크"
+  },
+  "Live kernel dump": {
+    "ko": "라이브 커널 덤프"
+  },
+  "Load config": {
+    "ko": "로드 구성"
+  },
+  "Load count": {
+    "ko": "로드 횟수"
+  },
+  "Load module...": {
+    "ko": "모듈 로드..."
+  },
+  "Load reason": {
+    "ko": "로드 이유"
+  },
+  "Load time": {
+    "ko": "로드 시간"
+  },
+  "Loading strings...": {
+    "ko": "문자열 로드 중..."
+  },
+  "Loading symbols...": {
+    "ko": "기호 로드 중..."
+  },
+  "Loading...": {
+    "ko": "로드 중..."
+  },
+  "Loadlibrary": {
+    "ko": "Loadlibrary"
+  },
+  "Local address": {
+    "ko": "로컬 주소"
+  },
+  "Local address class": {
+    "ko": "로컬 주소 클래스"
+  },
+  "Local address scope": {
+    "ko": "로컬 주소 범위"
+  },
+  "Local port": {
+    "ko": "로컬 포트"
+  },
+  "Local port service": {
+    "ko": "로컬 포트 서비스"
+  },
+  "Lock the toolbar": {
+    "ko": "도구 모음 잠금"
+  },
+  "Locked WS": {
+    "ko": "잠긴 작업 집합"
+  },
+  "Locks...": {
+    "ko": "잠금..."
+  },
+  "Log o&ff": {
+    "ko": "로그오프(&f)"
+  },
+  "Logging": {
+    "ko": "로깅"
+  },
+  "Logoff time": {
+    "ko": "로그오프 시간"
+  },
+  "Logon type": {
+    "ko": "로그온 유형"
+  },
+  "LongJump": {
+    "ko": "LongJump"
+  },
+  "Longon script": {
+    "ko": "로그온 스크립트"
+  },
+  "Loopback": {
+    "ko": "루프백"
+  },
+  "Make default...": {
+    "ko": "기본값으로 설정..."
+  },
+  "Mapped": {
+    "ko": "매핑됨"
+  },
+  "Mapped IO": {
+    "ko": "매핑된 I/O"
+  },
+  "Mapped file": {
+    "ko": "매핑된 파일"
+  },
+  "Mapped reads": {
+    "ko": "매핑된 읽기"
+  },
+  "Mapped writes": {
+    "ko": "매핑된 쓰기"
+  },
+  "Mapped writes delta": {
+    "ko": "매핑된 쓰기 변화량"
+  },
+  "Mappings": {
+    "ko": "매핑"
+  },
+  "Max Tracert Hops:": {
+    "ko": "최대 경로 추적 홉 수:"
+  },
+  "Max instances": {
+    "ko": "최대 인스턴스 수"
+  },
+  "Memory Bandwidth": {
+    "ko": "메모리 대역폭"
+  },
+  "Metadata disk writes": {
+    "ko": "메타데이터 디스크 쓰기"
+  },
+  "Metadata write bytes": {
+    "ko": "메타데이터 쓴 바이트"
+  },
+  "Metadata writes": {
+    "ko": "메타데이터 쓰기"
+  },
+  "Mft write bytes": {
+    "ko": "MFT 쓴 바이트"
+  },
+  "Modified pagefile": {
+    "ko": "수정된 페이징 파일"
+  },
+  "Monospace...": {
+    "ko": "고정 폭..."
+  },
+  "Multicast": {
+    "ko": "멀티캐스트"
+  },
+  "Multicast-Linklocal": {
+    "ko": "링크 로컬 멀티캐스트"
+  },
+  "Mutant": {
+    "ko": "뮤턴트"
+  },
+  "NT Heap (Lookaside)": {
+    "ko": "NT 힙 (Lookaside)"
+  },
+  "NTFS Reparse Points": {
+    "ko": "NTFS 재분석 지점"
+  },
+  "Named Pipes": {
+    "ko": "명명된 파이프"
+  },
+  "Namespace": {
+    "ko": "네임스페이스"
+  },
+  "Native image path": {
+    "ko": "네이티브 이미지 경로"
+  },
+  "Loading directories from image...": {
+    "ko": "이미지에서 디렉터리 로드 중..."
+  },
+  "Loading dynamic relocations from image...": {
+    "ko": "이미지에서 동적 재배치 로드 중..."
+  },
+  "Loading exports from image...": {
+    "ko": "이미지에서 내보내기 로드 중..."
+  },
+  "Loading imports from image...": {
+    "ko": "이미지에서 가져오기 로드 중..."
+  },
+  "Loading resources from image...": {
+    "ko": "이미지에서 리소스 로드 중..."
+  },
+  "Loading sections from image...": {
+    "ko": "이미지에서 섹션 로드 중..."
+  },
+  "Loading strings from image...": {
+    "ko": "이미지에서 문자열 로드 중..."
+  },
+  "Log all events to this file (leave blank to disable this feature):": {
+    "ko": "모든 이벤트를 이 파일에 기록 (이 기능을 사용하지 않으려면 비워 두세요):"
+  },
+  "Memory (Node: ": {
+    "ko": "메모리 (노드: "
+  },
+  "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu": {
+    "ko": "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu"
+  },
+  "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s": {
+    "ko": "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s"
+  },
+  "MinorFunction: 0x": {
+    "ko": "MinorFunction: 0x"
+  },
+  "Network Stack": {
+    "ko": "네트워크 스택"
+  },
+  "New credentials": {
+    "ko": "새 자격 증명"
+  },
+  "No-Execute-Up": {
+    "ko": "상위 수준 실행 금지"
+  },
+  "No-Read-Up": {
+    "ko": "상위 수준 읽기 금지"
+  },
+  "No-Write-Up": {
+    "ko": "상위 수준 쓰기 금지"
+  },
+  "Non-paged allocations (delta)": {
+    "ko": "비페이징 풀 할당 횟수 변화량"
+  },
+  "Non-paged allocations (total)": {
+    "ko": "비페이징 풀 할당 횟수 합계"
+  },
+  "Non-paged bytes (delta)": {
+    "ko": "비페이징 풀 바이트 변화량"
+  },
+  "Non-paged bytes (total)": {
+    "ko": "비페이징 풀 바이트 합계"
+  },
+  "Non-paged current (delta)": {
+    "ko": "비페이징 풀 현재 값 변화량"
+  },
+  "Non-paged current (total)": {
+    "ko": "비페이징 풀 현재 값 합계"
+  },
+  "Non-paged frees (delta)": {
+    "ko": "비페이징 풀 해제 횟수 변화량"
+  },
+  "Non-paged frees (total)": {
+    "ko": "비페이징 풀 해제 횟수 합계"
+  },
+  "Nonpaged size": {
+    "ko": "비페이징 크기"
+  },
+  "Ntdll handles": {
+    "ko": "Ntdll 핸들"
+  },
+  "Only kernel thread stacks": {
+    "ko": "커널 스레드 스택만"
+  },
+  "Open &containing folder": {
+    "ko": "포함된 폴더 열기(&c)"
+  },
+  "Open &key": {
+    "ko": "레지스트리 키 열기(&k)"
+  },
+  "Open &source link": {
+    "ko": "원본 링크 열기(&s)"
+  },
+  "Open key": {
+    "ko": "레지스트리 키 열기"
+  },
+  "Open native file location": {
+    "ko": "네이티브 파일 위치 열기"
+  },
+  "OpenResult: ": {
+    "ko": "OpenResult: "
+  },
+  "Ordinal/Hint": {
+    "ko": "서수/힌트"
+  },
+  "Outbound quota": {
+    "ko": "아웃바운드 할당량"
+  },
+  "Overwritten": {
+    "ko": "덮어씀"
+  },
+  "PCR bank:": {
+    "ko": "PCR 뱅크:"
+  },
+  "PCR state": {
+    "ko": "PCR 상태"
+  },
+  "PE Viewer": {
+    "ko": "PE 뷰어"
+  },
+  "PE viewer:": {
+    "ko": "PE 뷰어:"
+  },
+  "Page faults delta": {
+    "ko": "페이지 폴트 변화량"
+  },
+  "Paged allocations (delta)": {
+    "ko": "페이징 풀 할당 횟수 변화량"
+  },
+  "Paged allocations (total)": {
+    "ko": "페이징 풀 할당 횟수 합계"
+  },
+  "Paged bytes (delta)": {
+    "ko": "페이징 풀 바이트 변화량"
+  },
+  "Paged bytes (total)": {
+    "ko": "페이징 풀 바이트 합계"
+  },
+  "Paged current (delta)": {
+    "ko": "페이징 풀 현재 값 변화량"
+  },
+  "Paged current (total)": {
+    "ko": "페이징 풀 현재 값 합계"
+  },
+  "Paged frees (delta)": {
+    "ko": "페이징 풀 해제 횟수 변화량"
+  },
+  "Paged frees (total)": {
+    "ko": "페이징 풀 해제 횟수 합계"
+  },
+  "Paged size": {
+    "ko": "페이징 크기"
+  },
+  "Pagefile writes delta": {
+    "ko": "페이지 파일 쓰기 변화량"
+  },
+  "Paging": {
+    "ko": "페이징"
+  },
+  "Parent": {
+    "ko": "부모 개체"
+  },
+  "Parent PID": {
+    "ko": "부모 PID"
+  },
+  "Parent base address": {
+    "ko": "부모 기준 주소"
+  },
+  "Parent:": {
+    "ko": "부모 개체:"
+  },
+  "Password last set": {
+    "ko": "마지막 암호 설정 시간"
+  },
+  "Paste": {
+    "ko": "붙여넣기"
+  },
+  "Path": {
+    "ko": "경로"
+  },
+  "Peak non-paged pool": {
+    "ko": "최대 비페이징 풀"
+  },
+  "Peak paged pool": {
+    "ko": "최대 페이징 풀"
+  },
+  "Peak virtual size": {
+    "ko": "최대 가상 크기"
+  },
+  "Pending IRP": {
+    "ko": "보류 중 IRP"
+  },
+  "Pending...": {
+    "ko": "보류 중..."
+  },
+  "Per-monitor V2": {
+    "ko": "모니터별 V2"
+  },
+  "Per-monitor aware": {
+    "ko": "모니터별 DPI 인식"
+  },
+  "Performance": {
+    "ko": "성능"
+  },
+  "Persist tray icon layout": {
+    "ko": "알림 영역 아이콘 배치 유지"
+  },
+  "Pids": {
+    "ko": "PID"
+  },
+  "Pings lost: 0 (0%)": {
+    "ko": "손실된 Ping: 0 (0%)"
+  },
+  "Pool Table": {
+    "ko": "풀 테이블"
+  },
+  "Power Policies": {
+    "ko": "전원 정책"
+  },
+  "Power throttling": {
+    "ko": "전원 제한"
+  },
+  "Present duration": {
+    "ko": "표시 지속 시간"
+  },
+  "Present interval": {
+    "ko": "표시 간격"
+  },
+  "Preshutdown timeout:": {
+    "ko": "종료 전 시간 제한:"
+  },
+  "Preview": {
+    "ko": "미리 보기"
+  },
+  "Principal": {
+    "ko": "보안 주체"
+  },
+  "Private": {
+    "ko": "비공개"
+  },
+  "Private WS": {
+    "ko": "전용 작업 집합"
+  },
+  "Process Exit": {
+    "ko": "프로세스 종료"
+  },
+  "Process activation context data": {
+    "ko": "프로세스 활성화 컨텍스트 데이터"
+  },
+  "Process handles": {
+    "ko": "프로세스 핸들"
+  },
+  "Processes in job:": {
+    "ko": "작업 개체 내 프로세스:"
+  },
+  "Processing kernel minidump": {
+    "ko": "커널 미니덤프 처리 중"
+  },
+  "Processing live kernel dump...": {
+    "ko": "라이브 커널 덤프 처리 중..."
+  },
+  "ProdID": {
+    "ko": "ProdID"
+  },
+  "Property": {
+    "ko": "속성"
+  },
+  "Property Editor": {
+    "ko": "속성 편집기"
+  },
+  "Property Storage": {
+    "ko": "속성 저장소"
+  },
+  "PublicKeyToken:": {
+    "ko": "PublicKeyToken:"
+  },
+  "Queue delta": {
+    "ko": "큐 변화량"
+  },
+  "Read/Write": {
+    "ko": "읽기/쓰기"
+  },
+  "Reads delta": {
+    "ko": "읽기 횟수 변화량"
+  },
+  "Receives delta": {
+    "ko": "수신 횟수 변화량"
+  },
+  "Recursion count": {
+    "ko": "재귀 횟수"
+  },
+  "Refresh a&utomatically\bF6": {
+    "ko": "자동 새로 고침(&u)\bF6"
+  },
+  "Refresh i&nterval": {
+    "ko": "새로 고침 간격(&n)"
+  },
+  "Regex (case-insensitive)...": {
+    "ko": "정규식 (대/소문자 구분 안 함)..."
+  },
+  "Regex...": {
+    "ko": "정규식..."
+  },
+  "Region base": {
+    "ko": "영역 기준 주소"
+  },
+  "Register": {
+    "ko": "레지스터"
+  },
+  "Register %u": {
+    "ko": "레지스터 %u"
+  },
+  "Registry": {
+    "ko": "레지스트리"
+  },
+  "Registry handles": {
+    "ko": "레지스트리 핸들"
+  },
+  "Relocations": {
+    "ko": "재배치"
+  },
+  "Remote clients": {
+    "ko": "원격 클라이언트"
+  },
+  "Remote port": {
+    "ko": "원격 포트"
+  },
+  "Remote port service": {
+    "ko": "원격 포트 서비스"
+  },
+  "No answer in %u seconds keeps asking each time.": {
+    "ko": "%u초 이내에 응답하지 않으면 매번 계속 묻습니다."
+  },
+  "Private RAM is the private working set: RAM-resident memory that is not shared. It differs from Private Bytes, which measures private committed memory whether or not it is currently in RAM. Group rows show the total for the grouped processes.": {
+    "ko": "전용 RAM은 공유되지 않고 RAM에 상주하는 메모리인 전용 작업 집합입니다. 현재 RAM에 있는지와 관계없이 비공개로 커밋된 메모리를 측정하는 Private Bytes와 다릅니다. 그룹 행에는 그룹에 속한 프로세스의 합계가 표시됩니다."
+  },
+  "RAM (WS) is the working set: memory currently resident in RAM, including private and shared pages. It differs from Private Bytes (private commit). Shared pages can appear in multiple processes, so process and group totals overlap and do not represent unique system RAM use. Group rows show the same total whether expanded or collapsed.": {
+    "ko": "RAM (WS)은 전용 및 공유 페이지를 포함하여 현재 RAM에 상주하는 메모리인 작업 집합입니다. Private Bytes (전용 커밋)와 다릅니다. 공유 페이지는 여러 프로세스에 나타날 수 있으므로 프로세스 및 그룹 합계는 중복되며 시스템 RAM의 고유 사용량을 나타내지 않습니다. 그룹 행은 확장 또는 축소 여부와 관계없이 같은 합계를 표시합니다."
+  },
+  "Removing previous shortcuts...": {
+    "ko": "이전 바로 가기 제거 중..."
+  },
+  "Rename": {
+    "ko": "이름 바꾸기"
+  },
+  "Reparse tag": {
+    "ko": "재분석 태그"
+  },
+  "Required State Failure": {
+    "ko": "필수 상태 실패"
+  },
+  "Reserved Memory": {
+    "ko": "예약된 메모리"
+  },
+  "Reset all to defaults": {
+    "ko": "모두 기본값으로 초기화"
+  },
+  "Reset to defaults": {
+    "ko": "기본값으로 초기화"
+  },
+  "Resolve DNS over HTTPS (DoH)": {
+    "ko": "HTTPS를 통한 DNS 확인 (DoH)"
+  },
+  "Resolve ghost windows to hung windows": {
+    "ko": "고스트 창을 응답 없는 창으로 확인"
+  },
+  "Resolving symbols...": {
+    "ko": "기호 확인 중..."
+  },
+  "Restore default...": {
+    "ko": "기본값 복원..."
+  },
+  "Revoke grants": {
+    "ko": "권한 부여 취소"
+  },
+  "Running": {
+    "ko": "실행 중"
+  },
+  "Runtime Debug": {
+    "ko": "런타임 디버그"
+  },
+  "S&hadow stack...": {
+    "ko": "섀도 스택...(&h)"
+  },
+  "SEH Handler": {
+    "ko": "SEH 처리기"
+  },
+  "Sa&ve column set...": {
+    "ko": "열 집합 저장...(&v)"
+  },
+  "Scan memory": {
+    "ko": "메모리 스캔"
+  },
+  "Scanning disabled": {
+    "ko": "스캔 사용 안 함"
+  },
+  "Search Assemblies (Ctrl+K)": {
+    "ko": "어셈블리 검색 (Ctrl+K)"
+  },
+  "Search Pool Tags (Ctrl+K)": {
+    "ko": "풀 태그 검색 (Ctrl+K)"
+  },
+  "Search Processes (Ctrl+K)": {
+    "ko": "프로세스 검색 (Ctrl+K)"
+  },
+  "Search Windows (Ctrl+K)": {
+    "ko": "창 검색 (Ctrl+K)"
+  },
+  "Search disabled": {
+    "ko": "검색 사용 안 함"
+  },
+  "Searching memory strings...": {
+    "ko": "메모리 문자열 검색 중..."
+  },
+  "Secure Boot Certificates": {
+    "ko": "보안 부팅 인증서"
+  },
+  "Segment Heap": {
+    "ko": "세그먼트 힙"
+  },
+  "Segment Heap (LFH)": {
+    "ko": "세그먼트 힙 (LFH)"
+  },
+  "Segment Heap (Lookaside)": {
+    "ko": "세그먼트 힙 (Lookaside)"
+  },
+  "Select Close to exit setup.": {
+    "ko": "닫기를 선택하여 설치 프로그램을 종료하세요."
+  },
+  "Select Close to exit.": {
+    "ko": "닫기를 선택하여 종료하세요."
+  },
+  "Send bytes delta": {
+    "ko": "보낸 바이트 변화량"
+  },
+  "Sends delta": {
+    "ko": "전송 횟수 변화량"
+  },
+  "Session Properties": {
+    "ko": "세션 속성"
+  },
+  "Session grants": {
+    "ko": "세션 권한 부여"
+  },
+  "Shadow Stack": {
+    "ko": "섀도 스택"
+  },
+  "Shadow stack": {
+    "ko": "섀도 스택"
+  },
+  "Shadow stack...": {
+    "ko": "섀도 스택..."
+  },
+  "Setup Options": {
+    "ko": "설치 옵션"
+  },
+  "Severity": {
+    "ko": "심각도"
+  },
+  "Shadow stack (thread %lu)": {
+    "ko": "섀도 스택 (스레드 %lu)"
+  },
+  "Shareable WS": {
+    "ko": "공유 가능 작업 집합"
+  },
+  "Shared WS": {
+    "ko": "공유 작업 집합"
+  },
+  "Shared commit": {
+    "ko": "공유 커밋"
+  },
+  "Shared memory": {
+    "ko": "공유 메모리"
+  },
+  "Shared memory:": {
+    "ko": "공유 메모리:"
+  },
+  "Shared state directory:": {
+    "ko": "공유 상태 디렉터리:"
+  },
+  "Shared state key:": {
+    "ko": "공유 상태 키:"
+  },
+  "Shortcut Options": {
+    "ko": "바로 가기 옵션"
+  },
+  "Show all-valid (no CFG) ranges": {
+    "ko": "전체 유효 (CFG 없음) 범위 표시"
+  },
+  "Shu&t down": {
+    "ko": "시스템 종료(&t)"
+  },
+  "Shu&t down (Critical)": {
+    "ko": "시스템 종료 (중요)(&t)"
+  },
+  "Shu&t down (Native)": {
+    "ko": "시스템 종료 (네이티브)(&t)"
+  },
+  "Silo": {
+    "ko": "사일로"
+  },
+  "Silo Terminate": {
+    "ko": "사일로 종료"
+  },
+  "Size all columns to fit": {
+    "ko": "모든 열 너비 자동 맞춤"
+  },
+  "Size column to fit": {
+    "ko": "열 너비 자동 맞춤"
+  },
+  "Skip .text section": {
+    "ko": ".text 섹션 건너뛰기"
+  },
+  "Skip strings with numbers": {
+    "ko": "숫자가 있는 문자열 건너뛰기"
+  },
+  "Skip strings with symbols": {
+    "ko": "기호가 있는 문자열 건너뛰기"
+  },
+  "Sort &child processes": {
+    "ko": "자식 프로세스 정렬(&c)"
+  },
+  "Sort &root processes": {
+    "ko": "루트 프로세스 정렬(&r)"
+  },
+  "Stack address": {
+    "ko": "스택 주소"
+  },
+  "Stack usage": {
+    "ko": "스택 사용량"
+  },
+  "Stack valid": {
+    "ko": "스택 유효"
+  },
+  "Standby": {
+    "ko": "대기"
+  },
+  "Start address (Native)": {
+    "ko": "시작 주소 (네이티브)"
+  },
+  "Start address (symbolic)": {
+    "ko": "시작 주소 (기호)"
+  },
+  "Start program when setup exits": {
+    "ko": "설치 프로그램 종료 시 프로그램 시작"
+  },
+  "Startup delay (seconds):": {
+    "ko": "시작 지연 (초):"
+  },
+  "State": {
+    "ko": "상태"
+  },
+  "String Search": {
+    "ko": "문자열 검색"
+  },
+  "String/Ordinal": {
+    "ko": "문자열/서수"
+  },
+  "Strings": {
+    "ko": "문자열"
+  },
+  "Strings...": {
+    "ko": "문자열..."
+  },
+  "Subprocesses": {
+    "ko": "하위 프로세스"
+  },
+  "Superseded": {
+    "ko": "대체됨"
+  },
+  "Symbol": {
+    "ko": "기호"
+  },
+  "Symbol path:": {
+    "ko": "기호 경로:"
+  },
+  "Symbols": {
+    "ko": "기호"
+  },
+  "System Informer Setup": {
+    "ko": "System Informer 설치 프로그램"
+  },
+  "System Informer Setup Wizard failed": {
+    "ko": "System Informer 설치 마법사 실패"
+  },
+  "System Informer has been uninstalled.": {
+    "ko": "System Informer가 제거되었습니다."
+  },
+  "System calls delta": {
+    "ko": "시스템 호출 변화량"
+  },
+  "System file cache emptied: ": {
+    "ko": "비운 시스템 파일 캐시: "
+  },
+  "shut down": {
+    "ko": "시스템 종료"
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nFirst target: %s\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "ko": "System Informer: 연결된 에이전트의 %s 작업을 이 세션이 끝날 때까지 허용하시겠습니까?\n\n첫 대상: %s\n\n요청자: %s\n\n의도한 작업인 경우에만 확인하세요."
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "ko": "System Informer: 연결된 에이전트의 %s 작업을 이 세션이 끝날 때까지 허용하시겠습니까?\n\n요청자: %s\n\n의도한 작업인 경우에만 확인하세요."
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\n%s\n\nRequested by: %s\n\nThis request was made by an AI agent through System Informer. Confirm only if you intended it.": {
+    "ko": "System Informer: 연결된 에이전트의 %s%s%s 작업을 허용하시겠습니까?\n\n%s\n\n요청자: %s\n\n이 요청은 AI 에이전트가 System Informer를 통해 보냈습니다. 의도한 작업인 경우에만 확인하세요."
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\nRequested by: %s\n\nThis sends the request off this machine to a service on the internet. Confirm only if you intended it.": {
+    "ko": "System Informer: 연결된 에이전트의 %s%s%s 작업을 허용하시겠습니까?\n\n요청자: %s\n\n이 요청은 이 컴퓨터를 벗어나 인터넷의 서비스로 전송됩니다. 의도한 작업인 경우에만 확인하세요."
+  },
+  "Topology": {
+    "ko": "토폴로지"
+  },
+  "Total Memory": {
+    "ko": "총 메모리"
+  },
+  "Total free": {
+    "ko": "총 여유 공간"
+  },
+  "Total handles found:": {
+    "ko": "찾은 총 핸들 수:"
+  },
+  "Total rate": {
+    "ko": "총 속도"
+  },
+  "Total rate average": {
+    "ko": "평균 총 속도"
+  },
+  "Total sectors": {
+    "ko": "총 섹터 수"
+  },
+  "Tray Icon": {
+    "ko": "알림 영역 아이콘"
+  },
+  "Triggers": {
+    "ko": "트리거"
+  },
+  "UIAccess:": {
+    "ko": "UIAccess:"
+  },
+  "Unable to capture the thread shadow stack.": {
+    "ko": "스레드 섀도 스택을 캡처할 수 없습니다."
+  },
+  "Unable to commit detours transaction.": {
+    "ko": "Detours 트랜잭션을 커밋할 수 없습니다."
+  },
+  "Unable to create the minidump": {
+    "ko": "미니덤프를 만들 수 없음"
+  },
+  "Unable to create the minidump.": {
+    "ko": "미니덤프를 만들 수 없습니다."
+  },
+  "Unable to create the search thread": {
+    "ko": "검색 스레드를 만들 수 없음"
+  },
+  "Unable to enumerate the CFG bitmap.": {
+    "ko": "CFG 비트맵을 열거할 수 없습니다."
+  },
+  "Unable to hibernate the computer.": {
+    "ko": "컴퓨터를 최대 절전 모드로 전환할 수 없습니다."
+  },
+  "Unable to load the archive file": {
+    "ko": "압축 파일을 로드할 수 없음"
+  },
+  "Unable to load the file.": {
+    "ko": "파일을 로드할 수 없습니다."
+  },
+  "Unable to load the pdb file": {
+    "ko": "PDB 파일을 로드할 수 없음"
+  },
+  "Unable to load the settings file.": {
+    "ko": "설정 파일을 로드할 수 없습니다."
+  },
+  "Unable to load the stack.": {
+    "ko": "스택을 로드할 수 없습니다."
+  },
+  "Unable to locate routines.": {
+    "ko": "루틴을 찾을 수 없습니다."
+  },
+  "Unable to log off the computer.": {
+    "ko": "컴퓨터에서 로그오프할 수 없습니다."
+  },
+  "Unable to logoff the session": {
+    "ko": "세션에서 로그오프할 수 없음"
+  },
+  "Unable to open the thread": {
+    "ko": "스레드를 열 수 없음"
+  },
+  "Unable to open the thread.": {
+    "ko": "스레드를 열 수 없습니다."
+  },
+  "Unable to query pagefile information.": {
+    "ko": "페이징 파일 정보를 조회할 수 없습니다."
+  },
+  "Unable to query process affinity.": {
+    "ko": "프로세스 선호도를 조회할 수 없습니다."
+  },
+  "Unable to query the current affinity.": {
+    "ko": "현재 CPU 선호도를 조회할 수 없습니다."
+  },
+  "Unable to read memory": {
+    "ko": "메모리를 읽을 수 없음"
+  },
+  "Unable to read the mapped image.": {
+    "ko": "매핑된 이미지를 읽을 수 없습니다."
+  },
+  "Unable to refresh the stack.": {
+    "ko": "스택을 새로 고칠 수 없습니다."
+  },
+  "Unable to remove the reparse point.": {
+    "ko": "재분석 지점을 제거할 수 없습니다."
+  },
+  "Unable to save resource.": {
+    "ko": "리소스를 저장할 수 없습니다."
+  },
+  "Unable to save the live kernel dump.": {
+    "ko": "라이브 커널 덤프를 저장할 수 없습니다."
+  },
+  "Unable to shutdown WSL instances.": {
+    "ko": "WSL 인스턴스를 종료할 수 없습니다."
+  },
+  "Unable to terminate the job": {
+    "ko": "작업 개체를 종료할 수 없음"
+  },
+  "Unable to terminate the task.": {
+    "ko": "작업을 종료할 수 없습니다."
+  },
+  "Unable to unload the module": {
+    "ko": "모듈을 언로드할 수 없음"
+  },
+  "Unable to write memory": {
+    "ko": "메모리에 쓸 수 없음"
+  },
+  "Undo": {
+    "ko": "실행 취소"
+  },
+  "Unicast": {
+    "ko": "유니캐스트"
+  },
+  "Uninstall complete.": {
+    "ko": "제거 완료."
+  },
+  "Uninstall failed with an error.": {
+    "ko": "오류로 인해 제거하지 못했습니다."
+  },
+  "Uninstall failed.": {
+    "ko": "제거 실패."
+  },
+  "Unloaded Modules": {
+    "ko": "언로드된 모듈"
+  },
+  "Unsigned": {
+    "ko": "서명되지 않음"
+  },
+  "Untrusted": {
+    "ko": "신뢰할 수 없음"
+  },
+  "Unwind": {
+    "ko": "스택 해제"
+  },
+  "Update and shut down": {
+    "ko": "업데이트 및 시스템 종료"
+  },
+  "Uptime": {
+    "ko": "가동 시간"
+  },
+  "User time (period)": {
+    "ko": "사용자 시간 (기간)"
+  },
+  "Thread Context": {
+    "ko": "스레드 컨텍스트"
+  },
+  "Thread Exit": {
+    "ko": "스레드 종료"
+  },
+  "Thread Stack": {
+    "ko": "스레드 스택"
+  },
+  "Thread Stack Scan": {
+    "ko": "스레드 스택 검색"
+  },
+  "Thread local storage": {
+    "ko": "스레드 로컬 저장소"
+  },
+  "Thumbprint": {
+    "ko": "지문"
+  },
+  "Thumbprint (SHA1)": {
+    "ko": "지문 (SHA1)"
+  },
+  "Timeout": {
+    "ko": "시간 초과"
+  },
+  "Timeout (s):": {
+    "ko": "제한 시간 (s):"
+  },
+  "Timestamp": {
+    "ko": "타임스탬프"
+  },
+  "Toggle elevation": {
+    "ko": "권한 상승 전환"
+  },
+  "Volume partition identifier(s)": {
+    "ko": "볼륨 파티션 식별자"
+  },
+  "Volume serial number": {
+    "ko": "볼륨 일련 번호"
+  },
+  "Volume trim bytes": {
+    "ko": "볼륨 TRIM 바이트"
+  },
+  "Volume trim count": {
+    "ko": "볼륨 TRIM 횟수"
+  },
+  "Volume trim skipped bytes": {
+    "ko": "볼륨 TRIM 건너뛴 바이트"
+  },
+  "Volume trim skipped count": {
+    "ko": "볼륨 TRIM 건너뛴 횟수"
+  },
+  "Volume trim time": {
+    "ko": "볼륨 TRIM 시간"
+  },
+  "Volume unique identifier": {
+    "ko": "볼륨 고유 식별자"
+  },
+  "Volume(s)": {
+    "ko": "볼륨"
+  },
+  "WMI Root Namespace": {
+    "ko": "WMI 루트 네임스페이스"
+  },
+  "WS Watch": {
+    "ko": "작업 집합 감시"
+  },
+  "WS watch is enabled.": {
+    "ko": "작업 집합 감시가 활성화되었습니다."
+  },
+  "Wait Chain Traversal": {
+    "ko": "대기 체인 탐색"
+  },
+  "Waiting exclusive count": {
+    "ko": "배타적 대기 수"
+  },
+  "Waiting shared count": {
+    "ko": "공유 대기 수"
+  },
+  "Welcome to the System Informer Setup Wizard": {
+    "ko": "System Informer 설치 마법사에 오신 것을 환영합니다"
+  },
+  "Welcome to the System Informer Uninstall Wizard": {
+    "ko": "System Informer 제거 마법사에 오신 것을 환영합니다"
+  },
+  "Windows Defender Offline Scan": {
+    "ko": "Windows Defender 오프라인 검사"
+  },
+  "With AVX state context registers": {
+    "ko": "AVX 상태 컨텍스트 레지스터 포함"
+  },
+  "With full auxiliary state": {
+    "ko": "전체 보조 상태 포함"
+  },
+  "With full memory": {
+    "ko": "전체 메모리 포함"
+  },
+  "With handle data": {
+    "ko": "핸들 데이터 포함"
+  },
+  "With private read-write memory": {
+    "ko": "전용 읽기/쓰기 메모리 포함"
+  },
+  "With private write-copy memory": {
+    "ko": "전용 쓰기 복사 메모리 포함"
+  },
+  "With process and thread data": {
+    "ko": "프로세스 및 스레드 데이터 포함"
+  },
+  "With thread info": {
+    "ko": "스레드 정보 포함"
+  },
+  "With unloaded modules": {
+    "ko": "언로드된 모듈 포함"
+  },
+  "Without auxiliary state": {
+    "ko": "보조 상태 제외"
+  },
+  "Worker Factory": {
+    "ko": "작업자 팩터리"
+  },
+  "Worker thread context: Unknown": {
+    "ko": "작업자 스레드 컨텍스트: 알 수 없음"
+  },
+  "Worker thread start: Unknown": {
+    "ko": "작업자 스레드 시작: 알 수 없음"
+  },
+  "Write": {
+    "ko": "쓰기"
+  },
+  "Write bytes": {
+    "ko": "쓴 바이트"
+  },
+  "Write bytes delta": {
+    "ko": "쓴 바이트 변화량"
+  },
+  "Write bytes:": {
+    "ko": "쓴 바이트:"
+  },
+  "Write rate": {
+    "ko": "쓰기 속도"
+  },
+  "Write:": {
+    "ko": "쓰기:"
+  },
+  "Writes": {
+    "ko": "쓰기 횟수"
+  },
+  "Writes delta": {
+    "ko": "쓰기 횟수 변화량"
+  },
+  "XOR key": {
+    "ko": "XOR 키"
+  },
+  "critical handle(s)": {
+    "ko": "중요 핸들"
+  },
+  "critical process handle(s)": {
+    "ko": "중요 프로세스 핸들"
+  },
+  "critical status on the thread": {
+    "ko": "스레드의 중요 상태"
+  },
+  "the job": {
+    "ko": "작업 개체"
+  },
+  "the repase point": {
+    "ko": "재분석 지점"
+  },
+  "the selected handle": {
+    "ko": "선택한 핸들"
+  },
+  "the window property": {
+    "ko": "창 속성"
+  },
+  "write": {
+    "ko": "쓰기"
+  },
+  ".NET Core %lu.%lu.%lu.%lu": {
+    "ko": ".NET Core %lu.%lu.%lu.%lu"
+  },
+  ".NET Framework %lu.%lu.%lu.%lu": {
+    "ko": ".NET Framework %lu.%lu.%lu.%lu"
+  },
+  "Add privilege": {
+    "ko": "권한 추가"
+  },
+  "CFG export suppression": {
+    "ko": "CFG 내보내기 억제"
+  },
+  "CPU history": {
+    "ko": "CPU 사용 기록"
+  },
+  "Characteristics": {
+    "ko": "특성"
+  },
+  "Column Set Name": {
+    "ko": "열 집합 이름"
+  },
+  "Connect to session": {
+    "ko": "세션에 연결"
+  },
+  "Country": {
+    "ko": "국가/지역"
+  },
+  "Desktop Windows": {
+    "ko": "데스크톱 창"
+  },
+  "Display windows for the following desktop:": {
+    "ko": "다음 데스크톱의 창 표시:"
+  },
+  "Edit entry": {
+    "ko": "항목 편집"
+  },
+  "Edit the value:": {
+    "ko": "값 편집:"
+  },
+  "Enter a custom integrity level:": {
+    "ko": "사용자 지정 무결성 수준 입력:"
+  },
+  "Enter a name for this column set:": {
+    "ko": "이 열 집합의 이름 입력:"
+  },
+  "Enter an address:": {
+    "ko": "주소 입력:"
+  },
+  "Enter an offset:": {
+    "ko": "오프셋 입력:"
+  },
+  "Enter new Window DPI:": {
+    "ko": "새 창 DPI 입력:"
+  },
+  "Enter the filter pattern:": {
+    "ko": "필터 패턴 입력:"
+  },
+  "Enter the new value:": {
+    "ko": "새 값 입력:"
+  },
+  "Forwarded name": {
+    "ko": "전달된 이름"
+  },
+  "Go to Offset": {
+    "ko": "오프셋으로 이동"
+  },
+  "Hint": {
+    "ko": "힌트"
+  },
+  "I/O history": {
+    "ko": "I/O 기록"
+  },
+  "Integrity Level": {
+    "ko": "무결성 수준"
+  },
+  "New entry": {
+    "ko": "새 항목"
+  },
+  "Ordinal": {
+    "ko": "서수"
+  },
+  "Ordinal name": {
+    "ko": "서수 이름"
+  },
+  "Ping the Hostname or IP Address": {
+    "ko": "호스트 이름 또는 IP 주소 Ping"
+  },
+  "Private bytes history": {
+    "ko": "전용 바이트 기록"
+  },
+  "RAW (end)": {
+    "ko": "RAW (끝)"
+  },
+  "RAW (size)": {
+    "ko": "RAW (크기)"
+  },
+  "RAW (start)": {
+    "ko": "RAW (시작)"
+  },
+  "RVA (size)": {
+    "ko": "RVA (크기)"
+  },
+  "Read/Write Address": {
+    "ko": "주소 읽기/쓰기"
+  },
+  "Select a privilege to add:": {
+    "ko": "추가할 권한 선택:"
+  },
+  "Slack space": {
+    "ko": "슬랙 공간"
+  },
+  "String": {
+    "ko": "문자열"
+  },
+  "Symbol name": {
+    "ko": "기호 이름"
+  },
+  "System Idle Process": {
+    "ko": "시스템 유휴 프로세스"
+  },
+  "Timeline": {
+    "ko": "타임라인"
+  },
+  "Tracert the Hostname or IP Address": {
+    "ko": "호스트 이름 또는 IP 주소 경로 추적"
+  },
+  "Undecorated name": {
+    "ko": "장식 해제된 이름"
+  },
+  "Whois the Hostname or IP Address": {
+    "ko": "호스트 이름 또는 IP 주소 Whois 조회"
+  },
+  "You can use an IPv4 or IPv6 address as the target or a fully qualified domain name (FQDN) or a website URL as the target.": {
+    "ko": "대상으로 IPv4 또는 IPv6 주소, 정규화된 도메인 이름 (FQDN) 또는 웹사이트 URL을 사용할 수 있습니다."
+  },
+  "Thanks to:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Contributors</a> - thank you for your additions!\n    Donors - thank you for your support!\n\nSystem Informer uses the following components:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> by Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> by Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> by Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> by Michael Clark\n    MD5 code by Jouni Malinen\n    SHA1 code by Filip Navara, based on code by Steve Reid\n": {
+    "ko": "감사:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">기여자</a> - 기여해 주셔서 감사합니다!\n    기부자 - 지원해 주셔서 감사합니다!\n\nSystem Informer는 다음 구성 요소를 사용합니다:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> 작성자: Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> 작성자: Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> 작성자: Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> 작성자: Michael Clark\n    MD5 작성자: Jouni Malinen\n    SHA1 코드는 Steve Reid의 코드를 기반으로 Filip Navara가 작성\n"
+  },
+  "Possible values:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nModifiers:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n": {
+    "ko": "가능한 값:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\n수정자:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n"
+  },
+  "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s": {
+    "ko": "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s"
+  },
+  "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu": {
+    "ko": "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu"
+  },
+  "accept: application/json": {
+    "ko": "accept: application/json"
+  },
+  "Winsider Seminars & Solutions Inc.": {
+    "ko": "Winsider Seminars & Solutions Inc."
+  },
+  "Copyright (c) Winsider Seminars && Solutions, Inc.": {
+    "ko": "저작권 (c) Winsider Seminars && Solutions, Inc."
+  },
+  "Enter a full path, for example C:\\Program Files\\SystemInformer.": {
+    "ko": "전체 경로를 입력하세요. 예: C:\\Program Files\\SystemInformer."
+  },
+  "False": {
+    "ko": "거짓"
+  },
+  "No.": {
+    "ko": "번호"
+  },
+  "Resuming a process tree will cause the process and its descendants to be resumed.": {
+    "ko": "프로세스 트리를 재개하면 해당 프로세스와 모든 하위 프로세스가 재개됩니다."
+  },
+  "Setup has finished installing System Informer on your computer. The application may be launched by selecting the installed shortcuts.": {
+    "ko": "컴퓨터에 System Informer 설치가 완료되었습니다. 설치된 바로 가기를 선택하여 응용 프로그램을 실행할 수 있습니다."
+  },
+  "Setup is currently in progress. Cancelling now may leave System Informer partially installed or updated.\r\n\r\nAre you sure you want to cancel?": {
+    "ko": "설치가 진행 중입니다. 지금 취소하면 System Informer가 일부만 설치되거나 업데이트될 수 있습니다.\r\n\r\n취소하시겠습니까?"
+  },
+  "Terminated due to job limits": {
+    "ko": "작업 개체 제한으로 종료됨"
+  },
+  "Terminating a job will terminate all processes assigned to it.": {
+    "ko": "작업 개체를 종료하면 여기에 할당된 모든 프로세스가 종료됩니다."
+  },
+  "The repase point will be permanently deleted.": {
+    "ko": "재분석 지점이 영구적으로 삭제됩니다."
+  },
+  "True": {
+    "ko": "참"
+  },
+  "Working set watch allows you to monitor page faults that occur in a process. You must enable WS watch for the process to start the monitoring. Once WS watch is enabled, it cannot be disabled.": {
+    "ko": "작업 집합 감시를 통해 프로세스에서 발생하는 페이지 폴트를 모니터링할 수 있습니다. 모니터링을 시작하려면 해당 프로세스의 작업 집합 감시를 활성화해야 합니다. 활성화한 후에는 비활성화할 수 없습니다."
+  },
+  "algorithm %lu, RSA %lu-bit (exponent %lu bytes, modulus %lu bytes)": {
+    "ko": "알고리즘 %lu, RSA %lu비트 (지수 %lu바이트, 모듈러스 %lu바이트)"
+  },
+  "false": {
+    "ko": "거짓"
+  },
+  "true": {
+    "ko": "참"
+  },
+  "🪟 WinDbg (Preview)\n%s": {
+    "ko": "🪟 WinDbg (미리 보기)\n%s"
+  },
+  "%u h %u m %u s ago": {
+    "ko": "%u h %u m %u s 전"
+  },
+  "%u h %u s ago": {
+    "ko": "%u h %u s 전"
+  },
+  "%u h ago": {
+    "ko": "%u h 전"
+  },
+  "%u m %u s ago": {
+    "ko": "%u m %u s 전"
+  },
+  "%u s ago": {
+    "ko": "%u s 전"
+  },
+  "ProdID SHA-256 (PE Viewer)": {
+    "ko": "ProdID SHA-256 (PE 뷰어)"
+  },
+  "ProdID count SHA-256 (PE Viewer)": {
+    "ko": "ProdID 개수 SHA-256 (PE 뷰어)"
+  },
+  "ProdID version SHA-256 (PE Viewer)": {
+    "ko": "ProdID 버전 SHA-256 (PE 뷰어)"
+  },
+  "ProdID version count SHA-256 (PE Viewer)": {
+    "ko": "ProdID 버전 개수 SHA-256 (PE 뷰어)"
+  },
+  "Rich header MD5 (deobfuscated)": {
+    "ko": "Rich 헤더 MD5 (난독화 해제됨)"
+  },
+  "Rich header MD5 (obfuscated)": {
+    "ko": "Rich 헤더 MD5 (난독화됨)"
+  },
+  "Rich header SHA-1 (deobfuscated)": {
+    "ko": "Rich 헤더 SHA-1 (난독화 해제됨)"
+  },
+  "Rich header SHA-1 (obfuscated)": {
+    "ko": "Rich 헤더 SHA-1 (난독화됨)"
+  },
+  "Sorted ProdID SHA-256 (PE Viewer)": {
+    "ko": "정렬된 ProdID SHA-256 (PE 뷰어)"
+  },
+  "Sorted ProdID count SHA-256 (PE Viewer)": {
+    "ko": "정렬된 ProdID 개수 SHA-256 (PE 뷰어)"
+  },
+  "Sorted ProdID version SHA-256 (PE Viewer)": {
+    "ko": "정렬된 ProdID 버전 SHA-256 (PE 뷰어)"
+  },
+  "Sorted ProdID version count SHA-256 (PE Viewer)": {
+    "ko": "정렬된 ProdID 버전 개수 SHA-256 (PE 뷰어)"
+  },
+  "Highlight alert by thread ID": {
+    "ko": "스레드 ID별 경고 강조"
+  },
+  "Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "ko": "참고: 실시간 우선 순위를 사용하려면 사용자에게 SeIncreaseBasePriorityPrivilege 권한이 있거나 프로세스가 관리자 권한으로 실행되어야 합니다."
+  },
+  "Processes highlighted red are hidden while those highlighted grey have terminated.": {
+    "ko": "빨간색으로 강조된 프로세스는 숨겨져 있으며 회색으로 강조된 프로세스는 종료되었습니다."
+  },
+  "Processing thread ": {
+    "ko": "스레드 처리 "
+  },
+  "Select the process activity moderation throttling state.": {
+    "ko": "프로세스 활동 조절 제한 상태를 선택하세요."
+  },
+  "Show commit charge instead of physical memory in summary view": {
+    "ko": "요약 보기에서 실제 메모리 대신 커밋 사용량 표시"
+  },
+  "The IO priority will be applied by Windows even when System Informer isn't currently running. Note: High IO priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "ko": "System Informer가 실행 중이 아니어도 Windows에서 I/O 우선 순위를 적용합니다. 참고: 높은 I/O 우선 순위를 사용하려면 사용자에게 SeIncreaseBasePriorityPrivilege 권한이 있거나 프로세스가 관리자 권한으로 실행되어야 합니다."
+  },
+  "The process is in a job, but opening one has no user-mode route: it comes from the System Informer driver, which is not available to this instance (access level: %s).": {
+    "ko": "이 프로세스는 작업 개체에 속하지만 사용자 모드에서는 해당 작업 개체를 열 수 없습니다. System Informer 드라이버가 필요하나 이 인스턴스에서 드라이버를 사용할 수 없습니다 (액세스 수준: %s)."
+  },
+  "The process priority will be applied by Windows even when System Informer isn't currently running. Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "ko": "System Informer가 실행 중이 아니어도 Windows에서 프로세스 우선 순위를 적용합니다. 참고: 실시간 우선 순위를 사용하려면 사용자에게 SeIncreaseBasePriorityPrivilege 권한이 있거나 프로세스가 관리자 권한으로 실행되어야 합니다."
+  },
+  "Unable to change memory protection": {
+    "ko": "메모리 보호를 변경할 수 없음"
+  },
+  "Unable to change memory protection.": {
+    "ko": "메모리 보호를 변경할 수 없음."
+  },
+  "Unable to change the thread critical status.": {
+    "ko": "스레드의 중요 상태를 변경할 수 없습니다."
+  },
+  "Unable to query the thread context.": {
+    "ko": "스레드 컨텍스트를 묻지 못한다."
+  },
+  "A license key and account number are required to download GeoLite database updates and either the key or number are not configured.\n\nGeoLite license keys and accounts are free. If you're unsure how to create keys then please review the documentation here: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nOnce you've created the key you can copy/paste the text into the Options window > NetworkTools settings and System Informer can start downloading GeoLite database updates.\n\nSpecial thanks to MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) for continuing free GeoLite services <3": {
+    "ko": "GeoLite 데이터베이스 업데이트를 다운로드하려면 라이선스 키와 계정 번호가 필요하며, 현재 둘 중 하나가 설정되지 않았습니다.\n\nGeoLite 라이선스 키와 계정은 무료입니다. 키 생성 방법은 다음 문서를 참고하세요: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\n키를 생성한 후 옵션 창 > NetworkTools 설정에 복사하여 붙여넣으면 System Informer가 GeoLite 데이터베이스 업데이트를 다운로드할 수 있습니다.\n\n무료 GeoLite 서비스를 계속 제공하는 MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>)에 감사드립니다 <3"
+  },
+  "Later requests to %s are confirmed by the connected client instead of by System Informer, which cannot check how the client presents them.": {
+    "ko": "이후 %s 요청은 System Informer 대신 연결된 클라이언트에서 확인합니다. System Informer는 클라이언트가 요청을 어떻게 표시하는지 검사할 수 없습니다."
+  },
+  "Unable to query handle information:\n%s": {
+    "ko": "핸들 정보를 조회할 수 없음:\n%s"
+  },
+  "The selected installation directory already contains files and data. If you continue this directory and files will be deleted.\r\n\r\nDo you want to change the directory?": {
+    "ko": "선택한 설치 디렉터리에 이미 파일과 데이터가 있습니다. 계속하면 이 디렉터리와 파일이 삭제됩니다.\r\n\r\n디렉터리를 변경하시겠습니까?"
+  },
+  "This will install System Informer on your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "ko": "컴퓨터에 System Informer를 설치합니다. System Informer는 시스템 리소스 모니터링, 소프트웨어 디버깅 및 맬웨어 탐지를 도와줍니다."
+  },
+  "This will uninstall System Informer from your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "ko": "컴퓨터에서 System Informer를 제거합니다. System Informer는 시스템 리소스 모니터링, 소프트웨어 디버깅 및 맬웨어 탐지를 도와줍니다."
+  },
+  "Unable to retrieve unload event trace information.": {
+    "ko": "모듈 언로드 이벤트 추적 정보를 가져올 수 없습니다."
+  },
+  "change the execution required state": {
+    "ko": "실행 필요 상태 변경"
+  },
+  "•  Files unknown to Hybrid-Analysis are uploaded for full analysis": {
+    "ko": "•  Hybrid-Analysis에 알려지지 않은 파일은 전체 분석을 위해 업로드됩니다"
+  },
+  "an MCP client that did not identify itself": {
+    "ko": "신원을 밝히지 않은 MCP 클라이언트"
+  },
+  "an unidentified client": {
+    "ko": "신원이 확인되지 않은 클라이언트"
+  },
+  "Activity moderation": {
+    "ko": "활동 조절"
+  },
+  "Enable cycle-based CPU usage": {
+    "ko": "주기 기반 CPU 사용률 사용"
+  },
+  "Enable start as admin (experimental)": {
+    "ko": "관리자 권한으로 시작 사용 (실험적)"
+  },
+  "File trim count": {
+    "ko": "파일 TRIM 횟수"
+  },
+  "File writes": {
+    "ko": "파일 쓰기 횟수"
+  },
+  "Hash check failed. Click Retry to download the channel again.": {
+    "ko": "해시 검증에 실패했습니다. 다시 시도를 클릭하여 채널을 다시 다운로드하세요."
+  },
+  "I/O writes": {
+    "ko": "I/O 쓰기 횟수"
+  },
+  "Read/Write &address...": {
+    "ko": "주소 읽기/쓰기...(&a)"
+  },
+  "Reads": {
+    "ko": "읽기 횟수"
+  },
+  "Signature check failed. Click Retry to download the channel again.": {
+    "ko": "서명 검증에 실패했습니다. 다시 시도를 클릭하여 채널을 다시 다운로드하세요."
+  },
+  "Time &critical": {
+    "ko": "시간 중요(&c)"
+  },
+  "Time critical": {
+    "ko": "시간 중요"
+  },
+  "The page priority will be applied by Windows even when System Informer isn't currently running.": {
+    "ko": "System Informer가 실행 중이 아니어도 Windows에서 페이지 우선 순위를 적용합니다."
+  },
+  "Disk    R: ": {
+    "ko": "디스크    R: "
+  },
+  "Disposition: ": {
+    "ko": "처리 결과: "
+  },
+  "Disposition: Created": {
+    "ko": "처리 결과: 생성됨"
+  },
+  "Disposition: Opened": {
+    "ko": "처리 결과: 열림"
+  },
+  "Extended character set": {
+    "ko": "확장 문자 집합"
+  },
+  "Failed logon attempts since": {
+    "ko": "이후 실패한 로그온 시도"
+  },
+  "Flush heaps": {
+    "ko": "힙 플러시"
+  },
+  "OpFlags: 0x": {
+    "ko": "OpFlags: 0x"
+  },
+  "Ready to switch to the canary channel?": {
+    "ko": "Canary 채널로 전환하시겠습니까?"
+  },
+  "Stack parameter #1": {
+    "ko": "스택 매개 변수 #1"
+  },
+  "Stack parameter #2": {
+    "ko": "스택 매개 변수 #2"
+  },
+  "Stack parameter #3": {
+    "ko": "스택 매개 변수 #3"
+  },
+  "Stack parameter #4": {
+    "ko": "스택 매개 변수 #4"
+  },
+  "Time per frame": {
+    "ko": "프레임당 시간"
+  },
+  "Unable to preview CLR table rows because CLR metadata is unavailable.": {
+    "ko": "CLR 메타데이터가 없어 CLR 테이블 행을 미리 볼 수 없습니다."
+  },
+  "- Process Hacker was renamed System Informer.\n- Process Hacker does not support Windows 10 or 11.\n- Process Hacker will not be updated.\n- Process Hacker will not be uninstalled.\n\nThis update will now install System Informer.\n\nPlease remember to uninstall Process Hacker. Thanks <3": {
+    "ko": "- Process Hacker는 System Informer로 이름이 바뀌었습니다.\n- Process Hacker는 Windows 10 또는 11을 지원하지 않습니다.\n- Process Hacker는 더 이상 업데이트되지 않습니다.\n- Process Hacker는 제거되지 않습니다.\n\n이 업데이트는 System Informer를 설치합니다.\n\nProcess Hacker를 제거해 주세요. 감사합니다 <3"
+  },
+  "Note: FPS monitoring requires either administrative privileges or the current user a member of the \"Performance Log Users\" group.": {
+    "ko": "참고: FPS 모니터링에는 관리자 권한이 있거나 현재 사용자가 \"Performance Log Users\" 그룹의 구성원이어야 합니다."
+  },
+  "Setting handle attributes requires a connection to the kernel driver.": {
+    "ko": "핸들 특성을 설정하려면 커널 드라이버에 연결해야 합니다."
+  },
+  "&Disable all": {
+    "ko": "모두 사용 안 함(&D)"
+  },
+  "&Edit columns…": {
+    "ko": "열 편집…(&E)"
+  },
+  "Disable all": {
+    "ko": "모두 사용 안 함"
+  },
+  "Choose Columns": {
+    "ko": "열 선택"
+  },
+  "Choose columns...": {
+    "ko": "열 선택..."
+  },
+  "Hide column": {
+    "ko": "열 숨기기"
+  },
+  "Hide parameters": {
+    "ko": "매개 변수 숨기기"
+  },
+  "Loa&d column set": {
+    "ko": "열 집합 로드(&d)"
+  },
+  "New &processes": {
+    "ko": "새 프로세스(&p)"
+  },
+  "Allow sandboxed clients (AppContainer or low integrity)": {
+    "ko": "샌드박스 클라이언트 허용 (AppContainer 또는 낮은 무결성))"
+  },
+  "Hide code": {
+    "ko": "코드 숨기기"
+  },
+  "&Inherit": {
+    "ko": "상속(&I)"
+  },
+  "&Window": {
+    "ko": "창(&W)"
+  },
+  "Inherit": {
+    "ko": "상속"
+  },
+  "Window": {
+    "ko": "창"
+  },
+  "\nLauncher: %s (self-reported)": {
+    "ko": "\n실행기: %s (자체 보고)"
+  },
+  " (Antimalware)": {
+    "ko": " (맬웨어 방지)"
+  },
+  "%s\r\n\r\nThis folder is a link to %s, which is a protected folder.": {
+    "ko": "%s\r\n\r\n이 폴더는 보호된 폴더인 %s에 대한 링크입니다."
+  },
+  "AppDomain: ": {
+    "ko": "AppDomain: "
+  },
+  "Contains...": {
+    "ko": "포함..."
+  },
+  "Interrupts": {
+    "ko": "인터럽트"
+  },
+  "Latency": {
+    "ko": "지연 시간"
+  },
+  "Launcher": {
+    "ko": "실행기"
+  },
+  "Logon ID": {
+    "ko": "로그온 ID"
+  },
+  "Logon domain": {
+    "ko": "로그온 도메인"
+  },
+  "NTFS SecurityID": {
+    "ko": "NTFS SecurityID"
+  },
+  "Scan exclusions": {
+    "ko": "스캔 제외 항목"
+  },
+  "Unable to create the window property.": {
+    "ko": "창 속성을 만들 수 없습니다."
+  },
+  "Unable to determine whether the thread is waiting.": {
+    "ko": "스레드이 기다리고 있는지 확인할 수 없습니다."
+  },
+  "&About": {
+    "ko": "정보(&A)"
+  },
+  "About": {
+    "ko": "정보"
+  },
+  "Keep enabled": {
+    "ko": "사용 유지"
+  },
+  "Windows list": {
+    "ko": "창 목록"
+  },
+  "⚙ (System Default)\n%s": {
+    "ko": "⚙ (시스템 기본값)\n%s"
+  },
+  "Deviation: 0.00 ms": {
+    "ko": "편차: 0.00 ms"
+  },
+  "Granted: ": {
+    "ko": "부여됨: "
+  },
+  "Thread Stacks": {
+    "ko": "스레드 스택"
+  },
+  " (Audit)": {
+    "ko": " (감사)"
+  },
+  "Resources exhausted": {
+    "ko": "리소스 소진"
+  },
+  "\nSequence: %I64u": {
+    "ko": "\n시퀀스: %I64u"
+  },
+  "%s [sequence %I64u, %s]": {
+    "ko": "%s [시퀀스 %I64u, %s]"
+  },
+  "Auditing": {
+    "ko": "감사"
+  },
+  "Creating the minidump file...": {
+    "ko": "미니덤프 파일 만드는 중..."
+  },
+  "Include nonessential Hypervisor pages": {
+    "ko": "필수가 아닌 하이퍼바이저 페이지 포함"
+  },
+  "A hard restart does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "ko": "하드 재시작은 Windows를 정상적인 절차로 종료하지 않으므로 파일 손상이나 시스템 불안정을 일으킬 수 있습니다."
+  },
+  "A critical restart forces Windows to restart immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "ko": "긴급 재시작은 정상 종료 절차 없이 Windows를 즉시 강제로 다시 시작하므로 파일 손상이나 시스템 불안정을 일으킬 수 있습니다."
+  },
+  "A hard shutdown does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "ko": "하드 종료는 Windows를 정상적인 절차로 종료하지 않으므로 파일 손상이나 시스템 불안정을 일으킬 수 있습니다."
+  },
+  "A critical shutdown forces Windows to shut down immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "ko": "긴급 종료는 정상 종료 절차 없이 Windows를 즉시 강제로 종료하므로 파일 손상이나 시스템 불안정을 일으킬 수 있습니다."
+  },
+  "This operation will affect one or more system processes.": {
+    "ko": "이 작업은 하나 이상의 시스템 프로세스에 영향을 줍니다."
+  },
+  "This operation will affect one or more critical processes.": {
+    "ko": "이 작업은 하나 이상의 중요 프로세스에 영향을 줍니다."
+  },
+  "Terminating one or more critical processes will shut down the operating system immediately.": {
+    "ko": "중요 프로세스를 하나라도 종료하면 운영 체제가 즉시 종료됩니다."
+  },
+  "%s (process tree)": {
+    "ko": "%s(프로세스 트리)"
+  },
+  "Unable to set the I/O priority of %s": {
+    "ko": "%s의 I/O 우선 순위를 설정할 수 없습니다"
+  },
+  "Unable to set the priority class of %s": {
+    "ko": "%s의 우선 순위 클래스를 설정할 수 없습니다"
+  },
+  "Action in progress": {
+    "ko": "작업 진행 중"
+  },
+  "Unable to %s %s.": {
+    "ko": "작업을 수행할 수 없습니다(%s / %s)."
+  },
+  "the selected service": {
+    "ko": "선택한 서비스"
+  },
+  "the selected services": {
+    "ko": "선택한 서비스"
+  },
+  "services": {
+    "ko": "서비스"
+  },
+  "the selected process": {
+    "ko": "선택한 프로세스"
+  },
+  "the selected processes": {
+    "ko": "선택한 프로세스"
+  },
+  "processes": {
+    "ko": "프로세스"
+  },
+  "Completed": {
+    "ko": "완료"
+  },
+  "One or more selected items could not be processed.": {
+    "ko": "선택한 항목 중 하나 이상을 처리할 수 없습니다."
+  },
+  "Starting a service might prevent the system from functioning properly.": {
+    "ko": "서비스를 시작하면 시스템이 제대로 작동하지 않을 수 있습니다."
+  },
+  "Continuing a service might prevent the system from functioning properly.": {
+    "ko": "서비스를 계속 실행하면 시스템이 제대로 작동하지 않을 수 있습니다."
+  },
+  "Pausing a service might prevent the system from functioning properly.": {
+    "ko": "서비스를 일시 중지하면 시스템이 제대로 작동하지 않을 수 있습니다."
+  },
+  "Stopping a service might prevent the system from functioning properly.": {
+    "ko": "서비스를 중지하면 시스템이 제대로 작동하지 않을 수 있습니다."
+  },
+  "Restarting a service might prevent the system from functioning properly.": {
+    "ko": "서비스를 다시 시작하면 시스템이 제대로 작동하지 않을 수 있습니다."
+  },
+  "start": {
+    "ko": "시작"
+  },
+  "continue": {
+    "ko": "계속 실행"
+  },
+  "pause": {
+    "ko": "일시 중지"
+  },
+  "stop": {
+    "ko": "중지"
+  },
+  "Terminating a process will cause unsaved data to be lost.": {
+    "ko": "프로세스를 종료하면 저장하지 않은 데이터가 손실됩니다."
+  }
+}

@@ -13,8 +13,6 @@
 #include <peview.h>
 #include "colmgr.h"
 
-static PH_STRINGREF EmptyExportsText = PH_STRINGREF_INIT(L"There are no exports to display.");
-static PH_STRINGREF LoadingExportsText = PH_STRINGREF_INIT(L"Loading exports from image...");
 
 #define EXPORT_MENU_ITEM_HIGHLIGHT_FORWARDED 1
 #define EXPORT_MENU_ITEM_HIGHLIGHT_ORDINAL 2
@@ -468,7 +466,9 @@ INT_PTR CALLBACK PvPeExportsDlgProc(
             PhLoadSettingsExportList(context);
             PvConfigTreeBorders(context->TreeNewHandle);
 
-            TreeNew_SetEmptyText(context->TreeNewHandle, &LoadingExportsText, 0);
+            PH_STRINGREF loadingText;
+            PhInitializeStringRef(&loadingText, PhTranslate(L"Loading exports from image..."));
+            TreeNew_SetEmptyText(context->TreeNewHandle, &loadingText, 0);
 
             PhInitializeLayoutManager(&context->LayoutManager, hwndDlg);
             PhAddLayoutItem(&context->LayoutManager, context->SearchHandle, NULL, PH_ANCHOR_TOP | PH_ANCHOR_RIGHT);
@@ -577,7 +577,9 @@ INT_PTR CALLBACK PvPeExportsDlgProc(
         {
             PvAddPendingExportNodes(context);
 
-            TreeNew_SetEmptyText(context->TreeNewHandle, &EmptyExportsText, 0);
+            PH_STRINGREF emptyText;
+            PhInitializeStringRef(&emptyText, PhTranslate(L"There are no exports to display."));
+            TreeNew_SetEmptyText(context->TreeNewHandle, &emptyText, 0);
 
             TreeNew_NodesStructured(context->TreeNewHandle);
         }

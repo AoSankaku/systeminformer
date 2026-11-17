@@ -43,6 +43,7 @@ $bundle = Join-Path $projectRoot "bin/distribution/$($name -replace '\.exe$', ''
 $bundlePlugins = Join-Path $bundle 'plugins'
 [System.IO.Directory]::CreateDirectory($bundlePlugins) | Out-Null
 $files = @(@{ Source = $executable; Destination = (Join-Path $bundle $name) })
+$files += @{ Source = (Join-Path $buildDirectory 'peview.exe'); Destination = (Join-Path $bundle 'peview.exe') }
 foreach ($plugin in $plugins) {
     $files += @{ Source = (Join-Path $buildDirectory "plugins/$plugin.dll"); Destination = (Join-Path $bundlePlugins "$plugin.dll") }
 }
@@ -63,6 +64,11 @@ Executable: $name
 Includes all 12 default plugins. The optional kernel driver is not included.
 Corresponding source: repository root, three directories above this bundle.
 
+Application, plugin and PEview resources include 22 interface languages.
+Choose Options > General > Language and restart to change the interface.
+The default follows language.txt from an installation, or the Windows display
+language when no installation language has been recorded.
+
 Only same-executable children are grouped; Code and Zoom launched by Explorer
 remain independent applications. Group rows keep their combined usage and sorting
 value when expanded, so expanding/collapsing a group does not make it jump.
@@ -71,8 +77,11 @@ Also disable Sort child processes to use a completely flat sorted list.
 
 同じ実行ファイルの子プロセスだけをまとめ、展開・折りたたみ時とも合計使用量を保ちます。
 Explorer が起動した Code や Zoom などの別アプリは、独立した行に表示します。
-View > Processes > 同じアプリのプロセスをまとめる をオフにすると従来の表示に戻せます。
+View > Processes > Group processes by application をオフにすると従来の表示に戻せます。
 完全な個別表示にする場合は Sort child processes もオフにしてください。
+
+本体・プラグイン・PEview の表示は22言語に対応しています。
+オプション > 全般 > 言語 で選択し、再起動すると反映されます。
 "@ | Set-Content -LiteralPath (Join-Path $bundle 'BUILD-INFO.txt') -Encoding utf8
 
 Write-Output $bundle

@@ -200,9 +200,9 @@ VOID PvpSetWslmageVersionInfo(
     _In_ HWND WindowHandle
     )
 {
-    PhSetDialogItemText(WindowHandle, IDC_NAME, L"Loading...");
-    PhSetDialogItemText(WindowHandle, IDC_COMPANYNAME, L"Loading...");
-    PhSetDialogItemText(WindowHandle, IDC_VERSION, L"Loading...");
+    PhSetDialogItemText(WindowHandle, IDC_NAME, PhTranslate(L"Loading..."));
+    PhSetDialogItemText(WindowHandle, IDC_COMPANYNAME, PhTranslate(L"Loading..."));
+    PhSetDialogItemText(WindowHandle, IDC_VERSION, PhTranslate(L"Loading..."));
 
     PhCreateThread2(PvpQueryWslImageThreadStart, WindowHandle);
 

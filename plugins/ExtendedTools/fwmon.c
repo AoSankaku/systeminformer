@@ -1531,38 +1531,32 @@ BOOLEAN EtFwLookupAddressClass(
 
             if (IN4_IS_ADDR_UNSPECIFIED(inAddr))
             {
-                static const PH_STRINGREF string = PH_STRINGREF_INIT(L"Unspecified");
-                *ClassString = string;
+                PhInitializeStringRef(ClassString, PhTranslate(L"Unspecified"));
                 return TRUE;
             }
             else if (IN4_IS_ADDR_LOOPBACK(inAddr))
             {
-                static const PH_STRINGREF string = PH_STRINGREF_INIT(L"Loopback");
-                *ClassString = string;
+                PhInitializeStringRef(ClassString, PhTranslate(L"Loopback"));
                 return TRUE;
             }
             else if (IN4_IS_ADDR_BROADCAST(inAddr))
             {
-                static const PH_STRINGREF string = PH_STRINGREF_INIT(L"Broadcast");
-                *ClassString = string;
+                PhInitializeStringRef(ClassString, PhTranslate(L"Broadcast"));
                 return TRUE;
             }
             else if (IN4_IS_ADDR_MULTICAST(inAddr))
             {
-                static const PH_STRINGREF string = PH_STRINGREF_INIT(L"Multicast");
-                *ClassString = string;
+                PhInitializeStringRef(ClassString, PhTranslate(L"Multicast"));
                 return TRUE;
             }
             else if (IN4_IS_ADDR_LINKLOCAL(inAddr))
             {
-                static const PH_STRINGREF string = PH_STRINGREF_INIT(L"Linklocal");
-                *ClassString = string;
+                PhInitializeStringRef(ClassString, PhTranslate(L"Linklocal"));
                 return TRUE;
             }
             else if (IN4_IS_ADDR_MC_LINKLOCAL(inAddr))
             {
-                static const PH_STRINGREF string = PH_STRINGREF_INIT(L"Multicast-Linklocal");
-                *ClassString = string;
+                PhInitializeStringRef(ClassString, PhTranslate(L"Multicast-Linklocal"));
                 return TRUE;
             }
             else if (IN4_IS_ADDR_RFC1918(inAddr))
@@ -1573,8 +1567,7 @@ BOOLEAN EtFwLookupAddressClass(
             }
             else
             {
-                static const PH_STRINGREF string = PH_STRINGREF_INIT(L"Unicast");
-                *ClassString = string;
+                PhInitializeStringRef(ClassString, PhTranslate(L"Unicast"));
                 return TRUE;
             }
         }
@@ -1585,38 +1578,32 @@ BOOLEAN EtFwLookupAddressClass(
 
             if (IN6_IS_ADDR_UNSPECIFIED(inAddr6))
             {
-                static const PH_STRINGREF string = PH_STRINGREF_INIT(L"Unspecified");
-                *ClassString = string;
+                PhInitializeStringRef(ClassString, PhTranslate(L"Unspecified"));
                 return TRUE;
             }
             else if (IN6_IS_ADDR_LOOPBACK(inAddr6))
             {
-                static const PH_STRINGREF string = PH_STRINGREF_INIT(L"Loopback");
-                *ClassString = string;
+                PhInitializeStringRef(ClassString, PhTranslate(L"Loopback"));
                 return TRUE;
             }
             else if (IN6_IS_ADDR_MULTICAST(inAddr6))
             {
-                static const PH_STRINGREF string = PH_STRINGREF_INIT(L"Multicast");
-                *ClassString = string;
+                PhInitializeStringRef(ClassString, PhTranslate(L"Multicast"));
                 return TRUE;
             }
             else if (IN6_IS_ADDR_LINKLOCAL(inAddr6))
             {
-                static const PH_STRINGREF string = PH_STRINGREF_INIT(L"Linklocal");
-                *ClassString = string;
+                PhInitializeStringRef(ClassString, PhTranslate(L"Linklocal"));
                 return TRUE;
             }
             else if (IN6_IS_ADDR_MC_LINKLOCAL(inAddr6))
             {
-                static const PH_STRINGREF string = PH_STRINGREF_INIT(L"Multicast-Linklocal");
-                *ClassString = string;
+                PhInitializeStringRef(ClassString, PhTranslate(L"Multicast-Linklocal"));
                 return TRUE;
             }
             else
             {
-                static const PH_STRINGREF string = PH_STRINGREF_INIT(L"Unicast");
-                *ClassString = string;
+                PhInitializeStringRef(ClassString, PhTranslate(L"Unicast"));
                 return TRUE;
             }
         }

@@ -443,3 +443,5 @@ END
 /////////////////////////////////////////////////////////////////////////////
 
 
+
+#include "../../localization/generated/resources/plugins_HardwareDevices_HardwareDevices.rc"

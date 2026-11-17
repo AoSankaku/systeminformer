@@ -950,7 +950,7 @@ LONG CALLBACK PhpUnhandledExceptionCallback(
         config.dwFlags = TDF_ALLOW_DIALOG_CANCELLATION | TDF_USE_COMMAND_LINKS | TDF_EXPAND_FOOTER_AREA;
         config.pszWindowTitle = PhApplicationName;
         config.pszMainIcon = TD_ERROR_ICON;
-        config.pszMainInstruction = L"System Informer has crashed :(";
+        config.pszMainInstruction = PhTranslate(L"System Informer has crashed :(");
         config.cButtons = RTL_NUMBER_OF(buttons);
         config.pButtons = buttons;
         config.nDefaultButton = 106;
@@ -1486,6 +1486,16 @@ VOID PhInitializeAppSettings(
     PhSettingsInitialization();
     PhAddDefaultSettings();
 
+    // Initialize before settings-error dialogs, then apply the user's override after loading.
+    {
+        PPH_STRING applicationDirectory = PhGetApplicationDirectoryWin32();
+        PCWSTR language = applicationDirectory ? PhGetInstallUILanguage(applicationDirectory->Buffer) : NULL;
+
+        PhSetUILanguage(PhInstanceHandle, language ? language : PhGetDefaultUILanguage());
+        if (applicationDirectory)
+            PhDereferenceObject(applicationDirectory);
+    }
+
     if (!PhStartupParameters.NoSettings)
     {
         // There are three possible locations for the settings file:
@@ -1561,6 +1571,14 @@ VOID PhInitializeAppSettings(
         {
             PhShowStatus(NULL, L"Unable to load the settings file.", status, 0);
         }
+    }
+
+    {
+        PPH_STRING language = PhGetStringSetting(SETTING_LANGUAGE);
+
+        if (!PhIsNullOrEmptyString(language))
+            PhSetUILanguage(PhInstanceHandle, language->Buffer);
+        PhDereferenceObject(language);
     }
 
     PhUpdateCachedSettings();

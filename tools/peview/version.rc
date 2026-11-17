@@ -1,4 +1,6 @@
 // Microsoft Visual C++ generated resource script.
+
+#include "../../localization/generated/catalogs.rc"
 //
 
 #include "resource.h"

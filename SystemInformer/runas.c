@@ -1585,11 +1585,11 @@ INT_PTR CALLBACK PhpRunAsDlgProc(
                 }
             }
 
-            ComboBox_AddString(context->TypeComboBoxWindowHandle, L"Batch");
-            ComboBox_AddString(context->TypeComboBoxWindowHandle, L"Interactive");
-            ComboBox_AddString(context->TypeComboBoxWindowHandle, L"Network");
-            ComboBox_AddString(context->TypeComboBoxWindowHandle, L"New credentials");
-            ComboBox_AddString(context->TypeComboBoxWindowHandle, L"Service");
+            ComboBox_AddString(context->TypeComboBoxWindowHandle, PhTranslate(L"Batch"));
+            ComboBox_AddString(context->TypeComboBoxWindowHandle, PhTranslate(L"Interactive"));
+            ComboBox_AddString(context->TypeComboBoxWindowHandle, PhTranslate(L"Network"));
+            ComboBox_AddString(context->TypeComboBoxWindowHandle, PhTranslate(L"New credentials"));
+            ComboBox_AddString(context->TypeComboBoxWindowHandle, PhTranslate(L"Service"));
             PhSelectComboBoxString(context->TypeComboBoxWindowHandle, L"Interactive", FALSE);
 
             PhpAddProgramsToComboBox(context->ProgramComboBoxWindowHandle);
@@ -2334,7 +2334,7 @@ PPH_STRING PhFormatRunAsCommand(
     // L"\"%s\" -ras \"%s\""
     PhInitFormatS(&format[0], L"\"");
     PhInitFormatSR(&format[1], fileName->sr);
-    PhInitFormatS(&format[2], L"\" -ras \"");
+    PhInitFormatS(&format[2], PhTranslate(L"\" -ras \""));
     PhInitFormatS(&format[3], Parameters->ServiceName);
     PhInitFormatS(&format[4], L"\"");
 

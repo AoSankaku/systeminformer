@@ -1755,7 +1755,7 @@ VOID EtSMBIOSOemString(
         if (!NT_SUCCESS(PhGetSMBIOSString(EnumHandle, i + 1, &string)))
             break;
 
-        PhInitFormatS(&format[0], L"String #");
+        PhInitFormatS(&format[0], PhTranslate(L"String #"));
         PhInitFormatU(&format[1], i + 1);
 
         name = PhFormat(format, 2, 10);
@@ -1789,7 +1789,7 @@ VOID EtSMBIOSSystemConfigurationOption(
         if (!NT_SUCCESS(PhGetSMBIOSString(EnumHandle, i + 1, &string)))
             break;
 
-        PhInitFormatS(&format[0], L"String #");
+        PhInitFormatS(&format[0], PhTranslate(L"String #"));
         PhInitFormatU(&format[1], i + 1);
 
         name = PhFormat(format, 2, 10);
@@ -2804,7 +2804,7 @@ VOID EtSMBIOSVoltageProbe(
         PPH_STRING string;
 
         PhInitFormatF(&format[0], (FLOAT)Entry->VoltageProbe.Resolution / 10, 1);
-        PhInitFormatS(&format[1], L" mV");
+        PhInitFormatS(&format[1], PhTranslate(L" mV"));
         string = PhFormat(format, 2, 10);
         EtAddSMBIOSItem(Context, group, L"Resolution", PhGetString(string));
         PhDereferenceObject(string);
@@ -3099,7 +3099,7 @@ VOID EtSMBIOSElectricalCurrentProbe(
         PPH_STRING string;
 
         PhInitFormatF(&format[0], (FLOAT)Entry->ElectricalCurrentProbe.Resolution / 10, 1);
-        PhInitFormatS(&format[1], L" mA");
+        PhInitFormatS(&format[1], PhTranslate(L" mA"));
 
         string = PhFormat(format, 2, 10);
         EtAddSMBIOSItem(Context, group, L"Resolution", PhGetString(string));
@@ -3114,7 +3114,7 @@ VOID EtSMBIOSElectricalCurrentProbe(
 
         PhInitFormatS(&format[0], L"+/- ");
         PhInitFormatU(&format[1], Entry->ElectricalCurrentProbe.Tolerance);
-        PhInitFormatS(&format[2], L" mA");
+        PhInitFormatS(&format[2], PhTranslate(L" mA"));
 
         string = PhFormat(format, 3, 10);
         EtAddSMBIOSItem(Context, group, L"Resolution", PhGetString(string));
@@ -3370,15 +3370,15 @@ VOID EtSMBIOSMemoryChannel(
             PH_FORMAT format[3];
             PPH_STRING name;
 
-            PhInitFormatS(&format[0], L"Channel #");
+            PhInitFormatS(&format[0], PhTranslate(L"Channel #"));
             PhInitFormatU(&format[1], i + 1);
-            PhInitFormatS(&format[2], L" handle");
+            PhInitFormatS(&format[2], PhTranslate(L" handle"));
 
             name = PhFormat(format, 3, 20);
             ET_SMBIOS_UINT32IX(PhGetString(name), Entry->MemoryChannel.Entries[i].Handle);
             PhDereferenceObject(name);
 
-            PhInitFormatS(&format[2], L" load");
+            PhInitFormatS(&format[2], PhTranslate(L" load"));
             name = PhFormat(format, 3, 20);
             ET_SMBIOS_UINT32(PhGetString(name), Entry->MemoryChannel.Entries[i].Load);
             PhDereferenceObject(name);
@@ -3445,9 +3445,9 @@ VOID EtSMBIOSIPMIDevice(
 
         PhInitFormatI64X(&format[0], Entry->IPMIDevice.BaseAddress & ~1ULL);
         if (Entry->IPMIDevice.BaseAddress & 1)
-            PhInitFormatS(&format[1], L", I/O space");
+            PhInitFormatS(&format[1], PhTranslate(L", I/O space"));
         else
-            PhInitFormatS(&format[1], L", memory-mapped");
+            PhInitFormatS(&format[1], PhTranslate(L", memory-mapped"));
 
         string = PhFormat(format, 2, 20);
         EtAddSMBIOSItem(Context, group, L"Base address", PhGetString(string));
@@ -3598,14 +3598,14 @@ VOID EtSMBIOSAdditionalInformation(
             PhInitFormatC(&format[0], L'#');
             PhInitFormatU(&format[1], i + 1);
 
-            PhInitFormatS(&format[2], L" Referenced handle");
+            PhInitFormatS(&format[2], PhTranslate(L" Referenced handle"));
             name = PhFormat(format, 3, 20);
             ET_SMBIOS_UINT32IX(PhGetString(name), entry->ReferencedHandle);
             PhDereferenceObject(name);
 
             if (entry->String != SMBIOS_INVALID_STRING)
             {
-                PhInitFormatS(&format[2], L" String");
+                PhInitFormatS(&format[2], PhTranslate(L" String"));
                 name = PhFormat(format, 3, 20);
                 ET_SMBIOS_STRING(PhGetString(name), entry->String);
                 PhDereferenceObject(name);
@@ -3619,7 +3619,7 @@ VOID EtSMBIOSAdditionalInformation(
                 length = entry->Length - FIELD_OFFSET(SMBIOS_ADDITIONAL_ENTRY, Value);
                 value = PhBufferToHexString(entry->Value, length);
 
-                PhInitFormatS(&format[2], L" Value");
+                PhInitFormatS(&format[2], PhTranslate(L" Value"));
                 name = PhFormat(format, 3, 20);
                 EtAddSMBIOSItem(Context, group, PhGetString(name), PhGetString(value));
                 PhDereferenceObject(name);
@@ -3763,7 +3763,7 @@ VOID EtSMBIOSMCHInterface(
         PhInitFormatC(&format[0], L'#');
         PhInitFormatU(&format[1], i + 1);
 
-        PhInitFormatS(&format[2], L" Protocol type");
+        PhInitFormatS(&format[2], PhTranslate(L" Protocol type"));
         name = PhFormat(format, 3, 20);
         ET_SMBIOS_ENUM(PhGetString(name), record->Type, protocolTypes);
         PhDereferenceObject(name);
@@ -3775,7 +3775,7 @@ VOID EtSMBIOSMCHInterface(
             // TODO format data by protocol type instead of hex buffer
             data = PhBufferToHexString(record->Data, record->Length);
 
-            PhInitFormatS(&format[2], L" Data");
+            PhInitFormatS(&format[2], PhTranslate(L" Data"));
             name = PhFormat(format, 3, 20);
             EtAddSMBIOSItem(Context, group, PhGetString(name), PhGetString(data));
             PhDereferenceObject(name);
@@ -3914,7 +3914,7 @@ VOID EtSMBIOSProcessorAdditional(
             PhInitFormatC(&format[0], L'#');
             PhInitFormatU(&format[1], ++count);
 
-            PhInitFormatS(&format[2], L" Type");
+            PhInitFormatS(&format[2], PhTranslate(L" Type"));
             name = PhFormat(format, 3, 20);
             ET_SMBIOS_ENUM(PhGetString(name), block->Type, types);
             PhDereferenceObject(name);
@@ -3926,7 +3926,7 @@ VOID EtSMBIOSProcessorAdditional(
                 // TODO format data by processor type instead of hex buffer
                 data = PhBufferToHexString(block->Data, block->Length);
 
-                PhInitFormatS(&format[2], L" Data");
+                PhInitFormatS(&format[2], PhTranslate(L" Data"));
                 name = PhFormat(format, 3, 20);
                 EtAddSMBIOSItem(Context, group, PhGetString(name), PhGetString(data));
                 PhDereferenceObject(name);
@@ -4086,7 +4086,7 @@ VOID EtSMBIOSUndefinedType(
         PH_FORMAT format[2];
         PPH_STRING type;
 
-        PhInitFormatS(&format[0], L"Type ");
+        PhInitFormatS(&format[0], PhTranslate(L"Type "));
         PhInitFormatU(&format[1], Entry->Header.Type);
         type = PhFormat(format, 2, 10);
 

@@ -1797,8 +1797,8 @@ VOID AtpGetProcessJob(
             PPH_STRING message;
 
             message = PhFormatString(
-                L"The process is in a job, but opening one has no user-mode route: it comes from the "
-                L"System Informer driver, which is not available to this instance (access level: %s).",
+                PhTranslate(L"The process is in a job, but opening one has no user-mode route: it comes from the "
+                L"System Informer driver, which is not available to this instance (access level: %s)."),
                 AtKphLevelString(KsiLevel())
                 );
 
@@ -2108,7 +2108,7 @@ VOID AtpListHiddenProcesses(
     {
         PPH_STRING operation;
 
-        operation = PhFormatString(L"The %s scan",
+        operation = PhFormatString(PhTranslate(L"The %s scan"),
             PhGetStringOrDefault(methodName, L"brute_force"));
         AtSetToolStatusError(Result, status, PhGetString(operation));
         PhDereferenceObject(operation);

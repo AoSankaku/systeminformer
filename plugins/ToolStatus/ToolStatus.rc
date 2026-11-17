@@ -246,3 +246,5 @@ IDI_LIGHTBULB_OFF       ICON                    "resources\\lightbulb_off.ico"
 /////////////////////////////////////////////////////////////////////////////
 #endif    // not APSTUDIO_INVOKED
 
+
+#include "../../localization/generated/resources/plugins_ToolStatus_ToolStatus.rc"

@@ -230,7 +230,7 @@ PPH_STRING PvpPeClrGetMvid(
                 hash = PhBufferToHexStringEx(PTR_ADD_OFFSET(ClrMetaData, streamHeader->Offset), sizeof(GUID), FALSE);
 
                 guidMvidString = PhFormatString(
-                    L"%s (%s) (deterministic)",
+                    PhTranslate(L"%s (%s) (deterministic)"),
                     PhGetStringOrEmpty(string),
                     PhGetStringOrEmpty(hash)
                     );

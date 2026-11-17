@@ -463,7 +463,7 @@ HRESULT CALLBACK TaskDialogBootstrapCallback(
                             config.dwCommonButtons = TDCBF_CLOSE_BUTTON;
                             config.pszMainIcon = TD_ERROR_ICON;
                             config.pszWindowTitle = SystemInformer_GetWindowName();
-                            config.pszMainInstruction = L"Unable to update the IFEO key for priority.";
+                            config.pszMainInstruction = PhTranslate(L"Unable to update the IFEO key for priority.");
                             config.cxWidth = 200;
 
                             if (context->StatusMessage = PhGetStatusMessage(status, 0))
@@ -506,7 +506,7 @@ HRESULT CALLBACK TaskDialogBootstrapCallback(
                             config.dwCommonButtons = TDCBF_CLOSE_BUTTON;
                             config.pszMainIcon = TD_ERROR_ICON;
                             config.pszWindowTitle = SystemInformer_GetWindowName();
-                            config.pszMainInstruction = L"Unable to update the IFEO key for priority.";
+                            config.pszMainInstruction = PhTranslate(L"Unable to update the IFEO key for priority.");
                             config.cxWidth = 200;
 
                             if (context->StatusMessage = PhGetStatusMessage(status, 0))
@@ -549,7 +549,7 @@ HRESULT CALLBACK TaskDialogBootstrapCallback(
                             config.dwCommonButtons = TDCBF_CLOSE_BUTTON;
                             config.pszMainIcon = TD_ERROR_ICON;
                             config.pszWindowTitle = SystemInformer_GetWindowName();
-                            config.pszMainInstruction = L"Unable to update the IFEO key for priority.";
+                            config.pszMainInstruction = PhTranslate(L"Unable to update the IFEO key for priority.");
                             config.cxWidth = 200;
 
                             if (context->StatusMessage = PhGetStatusMessage(status, 0))
@@ -612,9 +612,9 @@ VOID ShowProcessPriorityDialog(
     config.dwFlags = TDF_USE_HICON_MAIN | TDF_ALLOW_DIALOG_CANCELLATION | TDF_CAN_BE_MINIMIZED | TDF_ENABLE_HYPERLINKS | TDF_POSITION_RELATIVE_TO_WINDOW;
     config.hMainIcon = PhGetApplicationIcon(FALSE, PhGetWindowDpi(MenuItem->OwnerWindow));
     config.pszWindowTitle = PhGetString(FileName);
-    config.pszMainInstruction = L"Select the default process priority.";
-    config.pszContent = L"The process priority will be applied by Windows even when System Informer isn't currently running. "
-    L"Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.";
+    config.pszMainInstruction = PhTranslate(L"Select the default process priority.");
+    config.pszContent = PhTranslate(L"The process priority will be applied by Windows even when System Informer isn't currently running. "
+    L"Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.");
     config.nDefaultButton = IDCANCEL;
     config.pRadioButtons = TaskDialogRadioButtonArray;
     config.cRadioButtons = RTL_NUMBER_OF(TaskDialogRadioButtonArray);
@@ -695,9 +695,9 @@ VOID ShowProcessIoPriorityDialog(
     config.dwFlags = TDF_USE_HICON_MAIN | TDF_ALLOW_DIALOG_CANCELLATION | TDF_CAN_BE_MINIMIZED | TDF_ENABLE_HYPERLINKS | TDF_POSITION_RELATIVE_TO_WINDOW;
     config.hMainIcon = PhGetApplicationIcon(FALSE, PhGetWindowDpi(MenuItem->OwnerWindow));
     config.pszWindowTitle = PhGetString(FileName);
-    config.pszMainInstruction = L"Select the default process IO priority.";
-    config.pszContent = L"The IO priority will be applied by Windows even when System Informer isn't currently running. "
-    L"Note: High IO priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.";
+    config.pszMainInstruction = PhTranslate(L"Select the default process IO priority.");
+    config.pszContent = PhTranslate(L"The IO priority will be applied by Windows even when System Informer isn't currently running. "
+    L"Note: High IO priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.");
     config.nDefaultButton = IDCANCEL;
     config.pRadioButtons = TaskDialogRadioButtonArray;
     config.cRadioButtons = RTL_NUMBER_OF(TaskDialogRadioButtonArray);
@@ -773,8 +773,8 @@ VOID ShowProcessPagePriorityDialog(
     config.dwFlags = TDF_USE_HICON_MAIN | TDF_ALLOW_DIALOG_CANCELLATION | TDF_CAN_BE_MINIMIZED | TDF_ENABLE_HYPERLINKS | TDF_POSITION_RELATIVE_TO_WINDOW;
     config.hMainIcon = PhGetApplicationIcon(FALSE, PhGetWindowDpi(MenuItem->OwnerWindow));
     config.pszWindowTitle = PhGetString(FileName);
-    config.pszMainInstruction = L"Select the default process page priority.";
-    config.pszContent = L"The page priority will be applied by Windows even when System Informer isn't currently running.";
+    config.pszMainInstruction = PhTranslate(L"Select the default process page priority.");
+    config.pszContent = PhTranslate(L"The page priority will be applied by Windows even when System Informer isn't currently running.");
     config.nDefaultButton = IDCANCEL;
     config.pRadioButtons = TaskDialogRadioButtonArray;
     config.cRadioButtons = RTL_NUMBER_OF(TaskDialogRadioButtonArray);
@@ -865,9 +865,9 @@ VOID ShowProcessD3DKMTPriorityDialog(
         config.cbSize = sizeof(TASKDIALOGCONFIG);
         config.dwFlags = TDF_USE_HICON_MAIN | TDF_ALLOW_DIALOG_CANCELLATION | TDF_CAN_BE_MINIMIZED | TDF_ENABLE_HYPERLINKS | TDF_POSITION_RELATIVE_TO_WINDOW;
         config.hMainIcon = PhGetApplicationIcon(FALSE, PhGetWindowDpi(MenuItem->OwnerWindow));
-        config.pszWindowTitle = L"D3DKMT scheduling priority";
-        config.pszMainInstruction = L"Select the graphics scheduling priority.";
-        config.pszContent = L"Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.";
+        config.pszWindowTitle = PhTranslate(L"D3DKMT scheduling priority");
+        config.pszMainInstruction = PhTranslate(L"Select the graphics scheduling priority.");
+        config.pszContent = PhTranslate(L"Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.");
         config.nDefaultButton = IDCANCEL;
         config.nDefaultRadioButton = priorityClass;
         config.pRadioButtons = TaskDialogRadioButtonArray;

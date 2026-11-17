@@ -618,9 +618,9 @@ NTSTATUS AtpResolveTargetParameter(
             }
 
             if (hasGroup)
-                text = PhFormatString(L"group %I64u mask 0x%I64x", group, mask);
+                text = PhFormatString(PhTranslate(L"group %I64u mask 0x%I64x"), group, mask);
             else
-                text = PhFormatString(L"mask 0x%I64x", mask);
+                text = PhFormatString(PhTranslate(L"mask 0x%I64x"), mask);
         }
         break;
     case AtActionSetDeviceEnabled:
@@ -677,12 +677,12 @@ NTSTATUS AtpResolveTargetParameter(
 
                 // The window is named in the approval as well as the change: the process alone
                 // does not say which of its windows this is about.
-                text = PhFormatString(L"window 0x%I64x %s", handleValue, value->Buffer);
+                text = PhFormatString(PhTranslate(L"window 0x%I64x %s"), handleValue, value->Buffer);
                 PhClearReference(&value);
             }
             else
             {
-                text = PhFormatString(L"window 0x%I64x", handleValue);
+                text = PhFormatString(PhTranslate(L"window 0x%I64x"), handleValue);
             }
         }
         break;
@@ -699,7 +699,7 @@ NTSTATUS AtpResolveTargetParameter(
                 return STATUS_INVALID_PARAMETER;
             }
 
-            text = PhFormatString(L"page priority %I64u (%s)", pagePriority,
+            text = PhFormatString(PhTranslate(L"page priority %I64u (%s)"), pagePriority,
                 AtPagePriorityString((ULONG)pagePriority));
         }
         break;
@@ -844,7 +844,7 @@ PPH_STRING AtpFormatProcessHeadline(
     )
 {
     return PhFormatString(
-        L"%s (PID %lu)",
+        PhTranslate(L"%s (PID %lu)"),
         PhGetStringOrDefault(ProcessItem->ProcessName, L"(unnamed)"),
         HandleToUlong(ProcessItem->ProcessId)
         );
@@ -866,27 +866,27 @@ PPH_STRING AtFormatTargetHeadline(
         result = PhReferenceObject(process);
         break;
     case AtTargetThread:
-        result = PhFormatString(L"thread %lu of %s", HandleToUlong(Target->ThreadId), PhGetString(process));
+        result = PhFormatString(PhTranslate(L"thread %lu of %s"), HandleToUlong(Target->ThreadId), PhGetString(process));
         break;
     case AtTargetService:
         if (Target->ServiceItem->DisplayName && !PhEqualString(Target->ServiceItem->DisplayName, Target->ServiceItem->Name, TRUE))
-            result = PhFormatString(L"service %s (%s)", PhGetString(Target->ServiceItem->Name), PhGetString(Target->ServiceItem->DisplayName));
+            result = PhFormatString(PhTranslate(L"service %s (%s)"), PhGetString(Target->ServiceItem->Name), PhGetString(Target->ServiceItem->DisplayName));
         else
-            result = PhFormatString(L"service %s", PhGetString(Target->ServiceItem->Name));
+            result = PhFormatString(PhTranslate(L"service %s"), PhGetString(Target->ServiceItem->Name));
         break;
     case AtTargetHandle:
         result = PhFormatString(
-            L"handle 0x%Ix (%s) in %s",
+            PhTranslate(L"handle 0x%Ix (%s) in %s"),
             (ULONG_PTR)Target->HandleValue,
             PhGetStringOrDefault(Target->HandleTypeName, L"unknown type"),
             PhGetString(process)
             );
         break;
     case AtTargetConnection:
-        result = PhFormatString(L"connection %s of %s", PhGetString(Target->ConnectionText), PhGetString(process));
+        result = PhFormatString(PhTranslate(L"connection %s of %s"), PhGetString(Target->ConnectionText), PhGetString(process));
         break;
     case AtTargetDevice:
-        result = PhFormatString(L"device %s", PhGetString(Target->DeviceName));
+        result = PhFormatString(PhTranslate(L"device %s"), PhGetString(Target->DeviceName));
         break;
     default:
         result = PhCreateString(L"(no target)");
@@ -921,25 +921,25 @@ VOID AtpAppendProcessDescription(
     _In_ PPH_PROCESS_ITEM ProcessItem
     )
 {
-    PhAppendFormatStringBuilder(Builder, L"\nSequence: %I64u", ProcessItem->ProcessSequenceNumber);
-    AtpAppendDisplayValue(Builder, L"\nImage: ", PhGetStringOrDefault(ProcessItem->FileName, L"(unknown)"));
+    PhAppendFormatStringBuilder(Builder, PhTranslate(L"\nSequence: %I64u"), ProcessItem->ProcessSequenceNumber);
+    AtpAppendDisplayValue(Builder, PhTranslate(L"\nImage: "), PhGetStringOrDefault(ProcessItem->FileName, PhTranslate(L"(unknown)")));
 
     if (ProcessItem->VerifyResult == VrTrusted)
     {
-        AtpAppendDisplayValue(Builder, L"\nSigner: Trusted (", PhGetStringOrDefault(ProcessItem->VerifySignerName, L"unknown"));
+        AtpAppendDisplayValue(Builder, PhTranslate(L"\nSigner: Trusted ("), PhGetStringOrDefault(ProcessItem->VerifySignerName, PhTranslate(L"unknown")));
         PhAppendStringBuilder2(Builder, L")");
     }
     else if (ProcessItem->VerifyResult == VrUnknown)
     {
-        PhAppendStringBuilder2(Builder, L"\nSigner: not verified");
+        PhAppendStringBuilder2(Builder, PhTranslate(L"\nSigner: not verified"));
     }
     else
     {
-        PhAppendStringBuilder2(Builder, L"\nSigner: not trusted");
+        PhAppendStringBuilder2(Builder, PhTranslate(L"\nSigner: not trusted"));
     }
 
     if (ProcessItem->UserName)
-        AtpAppendDisplayValue(Builder, L"\nUser: ", PhGetString(ProcessItem->UserName));
+        AtpAppendDisplayValue(Builder, PhTranslate(L"\nUser: "), PhGetString(ProcessItem->UserName));
 }
 
 PPH_STRING AtFormatTargetDescription(
@@ -961,46 +961,46 @@ PPH_STRING AtFormatTargetDescription(
         {
             PPH_SERVICE_ITEM serviceItem = Target->ServiceItem;
 
-            PhAppendFormatStringBuilder(&builder, L"\nState: %s", PhGetServiceStateString(serviceItem->State)->Buffer);
-            PhAppendFormatStringBuilder(&builder, L"\nStart type: %s", PhGetServiceStartTypeString(serviceItem->StartType)->Buffer);
-            AtpAppendDisplayValue(&builder, L"\nImage: ", PhGetStringOrDefault(serviceItem->FileName, L"(unknown)"));
+            PhAppendFormatStringBuilder(&builder, PhTranslate(L"\nState: %s"), PhTranslate(PhGetServiceStateString(serviceItem->State)->Buffer));
+            PhAppendFormatStringBuilder(&builder, PhTranslate(L"\nStart type: %s"), PhTranslate(PhGetServiceStartTypeString(serviceItem->StartType)->Buffer));
+            AtpAppendDisplayValue(&builder, PhTranslate(L"\nImage: "), PhGetStringOrDefault(serviceItem->FileName, PhTranslate(L"(unknown)")));
 
             if (serviceItem->VerifyResult == VrTrusted)
             {
-                AtpAppendDisplayValue(&builder, L"\nSigner: Trusted (", PhGetStringOrDefault(serviceItem->VerifySignerName, L"unknown"));
+                AtpAppendDisplayValue(&builder, PhTranslate(L"\nSigner: Trusted ("), PhGetStringOrDefault(serviceItem->VerifySignerName, PhTranslate(L"unknown")));
                 PhAppendStringBuilder2(&builder, L")");
             }
             else if (serviceItem->VerifyResult == VrUnknown)
             {
-                PhAppendStringBuilder2(&builder, L"\nSigner: not verified");
+                PhAppendStringBuilder2(&builder, PhTranslate(L"\nSigner: not verified"));
             }
             else
             {
-                PhAppendStringBuilder2(&builder, L"\nSigner: not trusted");
+                PhAppendStringBuilder2(&builder, PhTranslate(L"\nSigner: not trusted"));
             }
 
             if (serviceItem->ProcessId)
-                PhAppendFormatStringBuilder(&builder, L"\nPID: %lu", HandleToUlong(serviceItem->ProcessId));
+                PhAppendFormatStringBuilder(&builder, PhTranslate(L"\nPID: %lu"), HandleToUlong(serviceItem->ProcessId));
         }
         break;
     case AtTargetHandle:
         {
-            AtpAppendDisplayValue(&builder, L"\nObject: ", PhGetStringOrDefault(Target->HandleObjectName, L"(unnamed)"));
+            AtpAppendDisplayValue(&builder, PhTranslate(L"\nObject: "), PhGetStringOrDefault(Target->HandleObjectName, PhTranslate(L"(unnamed)")));
             AtpAppendProcessDescription(&builder, Target->ProcessItem);
         }
         break;
     case AtTargetConnection:
         {
-            PhAppendFormatStringBuilder(&builder, L"\nState: %s", PhGetTcpStateName(Target->NetworkItem->State)->Buffer);
+            PhAppendFormatStringBuilder(&builder, PhTranslate(L"\nState: %s"), PhTranslate(PhGetTcpStateName(Target->NetworkItem->State)->Buffer));
             AtpAppendProcessDescription(&builder, Target->ProcessItem);
         }
         break;
     case AtTargetDevice:
         {
             if (Target->DeviceClass)
-                AtpAppendDisplayValue(&builder, L"\nClass: ", PhGetString(Target->DeviceClass));
+                AtpAppendDisplayValue(&builder, PhTranslate(L"\nClass: "), PhGetString(Target->DeviceClass));
 
-            AtpAppendDisplayValue(&builder, L"\nInstance: ", PhGetString(Target->DeviceInstanceId));
+            AtpAppendDisplayValue(&builder, PhTranslate(L"\nInstance: "), PhGetString(Target->DeviceInstanceId));
         }
         break;
     default:
@@ -1026,7 +1026,7 @@ PPH_STRING AtFormatTargetAudit(
     if (Target->ProcessItem)
     {
         result = PhFormatString(
-            L"%s [sequence %I64u, %s]",
+            PhTranslate(L"%s [sequence %I64u, %s]"),
             PhGetString(headline),
             Target->ProcessItem->ProcessSequenceNumber,
             PhGetStringOrDefault(Target->ProcessItem->FileName, L"unknown image")

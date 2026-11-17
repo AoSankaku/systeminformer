@@ -332,7 +332,7 @@ PPH_STRING NetworkPingLabelYFunction(
         PH_FORMAT format[2];
 
         PhInitFormatF(&format[0], value, 2); // (USHORT)PhGetIntegerSetting(L"MaxPrecisionUnit"));
-        PhInitFormatS(&format[1], L" ms");
+        PhInitFormatS(&format[1], PhTranslate(L" ms"));
 
         return PhFormat(format, RTL_NUMBER_OF(format), 0);
     }
@@ -625,7 +625,7 @@ INT_PTR CALLBACK NetworkPingWndProc(
 
                             // %.2f ms
                             PhInitFormatF(&format[0], context->CurrentPingMs, 2);
-                            PhInitFormatS(&format[1], L" ms");
+                            PhInitFormatS(&format[1], PhTranslate(L" ms"));
 
                             PhMoveReference(&context->PingGraphState.Text, PhFormat(format, RTL_NUMBER_OF(format), 0));
 
@@ -658,7 +658,7 @@ INT_PTR CALLBACK NetworkPingWndProc(
 
                                 // %.2f ms\n%s
                                 PhInitFormatF(&format[0], pingMs, 2);
-                                PhInitFormatS(&format[1], L" ms\n");
+                                PhInitFormatS(&format[1], PhTranslate(L" ms\n"));
                                 PhInitFormatSR(&format[2], PH_AUTO_T(PH_STRING, PhGetStatisticsTimeString(NULL, getTooltipText->Index))->sr);
 
                                 PhMoveReference(&context->PingGraphState.TooltipText, PhFormat(format, RTL_NUMBER_OF(format), 0));

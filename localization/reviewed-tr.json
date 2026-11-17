@@ -1,0 +1,4811 @@
+{
+  "\n\nRevoke grants on the Agents options page, or disconnecting the agent, undoes it.": {
+    "tr": "\n\nAracılar seçenekleri sayfasında izinleri iptal etmek veya aracının bağlantısını kesmek bu işlemi geri alır."
+  },
+  "\nBroker: %s (verified)": {
+    "tr": "\nAracı: %s (doğrulandı)"
+  },
+  "\nClient: ": {
+    "tr": "\nİstemci: "
+  },
+  "\nClient: a console": {
+    "tr": "\nİstemci: konsol"
+  },
+  "\nClient: not verified": {
+    "tr": "\nİstemci: doğrulanmamış"
+  },
+  "\nInstance: ": {
+    "tr": "\nÖrnek: "
+  },
+  "\nSigner: Trusted (": {
+    "tr": "\nİmzalayan: güvenilir ("
+  },
+  "\nSigner: not trusted": {
+    "tr": "\nİmzalayan: güvenilmiyor"
+  },
+  "\nSigner: not verified": {
+    "tr": "\nİmzalayan: doğrulanmamış"
+  },
+  "\nStart type: %s": {
+    "tr": "\nBaşlangıç türü: %s"
+  },
+  "\nState: %s": {
+    "tr": "\nDurum: %s"
+  },
+  " (Arg0: 0x": {
+    "tr": " (Arg0: 0x"
+  },
+  " (Authenticode)": {
+    "tr": " (Authenticode)"
+  },
+  " (unverified)": {
+    "tr": " (doğrulanmamış)"
+  },
+  " (unverified) launched via ": {
+    "tr": " (doğrulanmamış), başlatan: "
+  },
+  " D1 latency": {
+    "tr": " D1 gecikmesi"
+  },
+  " D2 latency": {
+    "tr": " D2 gecikmesi"
+  },
+  " D3 latency": {
+    "tr": " D3 gecikmesi"
+  },
+  " Referenced handle": {
+    "tr": " Başvurulan tanıtıcı"
+  },
+  " String": {
+    "tr": " Dize"
+  },
+  " bytes)": {
+    "tr": " bayt)"
+  },
+  " mA": {
+    "tr": " mA"
+  },
+  " mV": {
+    "tr": " mV"
+  },
+  " mW*s": {
+    "tr": " mW*s"
+  },
+  " mtCO2e": {
+    "tr": " mtCO2e"
+  },
+  " nJ": {
+    "tr": " nJ"
+  },
+  " strings": {
+    "tr": " dize"
+  },
+  " uJ": {
+    "tr": " uJ"
+  },
+  "%\nNode ": {
+    "tr": "%\nDüğüm "
+  },
+  "% (Node ": {
+    "tr": "% (Düğüm "
+  },
+  "%lu bytes": {
+    "tr": "%lu bayt"
+  },
+  "%lu frames, symbols loaded": {
+    "tr": "%lu çerçeve, simgeler yüklendi"
+  },
+  "%s\r\n\r\nSelect Close to exit setup.": {
+    "tr": "%s\r\n\r\nKurulumdan çıkmak için Kapat'ı seçin."
+  },
+  "%s\r\n\r\nThe folder could not be resolved, or it points to the root of a drive.": {
+    "tr": "%s\r\n\r\nKlasörün yolu çözümlenemedi veya klasör bir sürücünün kök dizinine işaret ediyor."
+  },
+  "%s\r\n\r\nUninstalling System Informer will delete this folder and everything in it, including files that were not installed by setup. Continue?": {
+    "tr": "%s\r\n\r\nSystem Informer kaldırıldığında, kurulumun yüklemediği dosyalar da dahil olmak üzere bu klasör ve tüm içeriği silinir. Devam edilsin mi?"
+  },
+  "%s\r\n\r\nUninstalling removes the entire install folder. Choose a dedicated folder, for example C:\\Program Files\\SystemInformer.": {
+    "tr": "%s\r\n\r\nKaldırma işlemi tüm kurulum klasörünü siler. C:\\Program Files\\SystemInformer gibi ayrı bir klasör seçin."
+  },
+  "%s\r\n\r\npoints to\r\n\r\n%s\r\n\r\nSystem Informer will be installed into the target folder, and uninstalling will delete the target folder and everything in it. Continue?": {
+    "tr": "%s\r\n\r\nşuraya işaret ediyor:\r\n\r\n%s\r\n\r\nSystem Informer hedef klasöre yüklenecek. Kaldırma işlemi hedef klasörü ve tüm içeriğini silecek. Devam edilsin mi?"
+  },
+  "%s (%lu entries)": {
+    "tr": "%s (%lu girdi)"
+  },
+  "%s (%s) (deterministic)": {
+    "tr": "%s (%s) (belirlenimci)"
+  },
+  "%s (0x%lx) (0x%s) (deterministic)": {
+    "tr": "%s (0x%lx) (0x%s) (belirlenimci)"
+  },
+  "%s (Forwarded)": {
+    "tr": "%s (yönlendirildi)"
+  },
+  "%s (deterministic)": {
+    "tr": "%s (belirlenimci)"
+  },
+  "%s (incorrect, %s) (overlay, %s - %s)": {
+    "tr": "%s (yanlış, %s) (yer paylaşımı, %s - %s)"
+  },
+  "%s [Alias: %s]": {
+    "tr": "%s [Diğer ad: %s]"
+  },
+  "%s complete.": {
+    "tr": "%s tamamlandı."
+  },
+  "%s referred the request to %s\n": {
+    "tr": "%s, isteği %s adresine yönlendirdi\n"
+  },
+  "%s strings found...": {
+    "tr": "%s dize bulundu..."
+  },
+  "%u bytes": {
+    "tr": "%u bayt"
+  },
+  "%u epilogues, %u bytes, %u branches (%u byte elems)": {
+    "tr": "%u epilog, %u bayt, %u dal (%u baytlık öğeler)"
+  },
+  "&Above normal": {
+    "tr": "Normalin üzerinde(&A)"
+  },
+  "&Below normal": {
+    "tr": "Normalin altında(&B)"
+  },
+  "&Below normal (2s)": {
+    "tr": "Normalin altında (2s)(&B)"
+  },
+  "&Collapse all": {
+    "tr": "Tümünü daralt(&C)"
+  },
+  "&Critical": {
+    "tr": "Kritik(&C)"
+  },
+  "&Custom...": {
+    "tr": "Özel...(&C)"
+  },
+  "&Decommit": {
+    "tr": "Bellek ayırmayı geri al(&D)"
+  },
+  "&Detach from debugger": {
+    "tr": "Hata ayıklayıcıdan ayır(&D)"
+  },
+  "&Disable": {
+    "tr": "Devre dışı bırak(&D)"
+  },
+  "&Disconnect": {
+    "tr": "Bağlantıyı kes(&D)"
+  },
+  "&Empty": {
+    "tr": "Boşalt(&E)"
+  },
+  "&Empty working set...": {
+    "tr": "Çalışma kümesini boşalt...(&E)"
+  },
+  "&Enable": {
+    "tr": "Etkinleştir(&E)"
+  },
+  "&Enable all": {
+    "tr": "Tümünü etkinleştir(&E)"
+  },
+  "&Expand all": {
+    "tr": "Tümünü genişlet(&E)"
+  },
+  "&Fast (0.5s)": {
+    "tr": "Hızlı (0.5s)(&F)"
+  },
+  "&Find handles or DLLs...\bCtrl+F": {
+    "tr": "Tanıtıcı veya DLL bul...(&F)\bCtrl+F"
+  },
+  "&Free": {
+    "tr": "Serbest bırak(&F)"
+  },
+  "&Freeze": {
+    "tr": "Dondur(&F)"
+  },
+  "&Go to device driver": {
+    "tr": "Aygıt sürücüsüne git(&G)"
+  },
+  "&Go to lower device driver": {
+    "tr": "Alt aygıt sürücüsüne git(&G)"
+  },
+  "&Go to process": {
+    "tr": "İşleme git(&G)"
+  },
+  "&Go to process\bCtrl+Enter": {
+    "tr": "İşleme git(&G)\bCtrl+Enter"
+  },
+  "&Go to process\bEnter": {
+    "tr": "İşleme git(&G)\bEnter"
+  },
+  "&Go to process...": {
+    "tr": "İşleme git...(&G)"
+  },
+  "&Go to thread...": {
+    "tr": "İş parçacığına git...(&G)"
+  },
+  "&Group processes by application": {
+    "tr": "İşlemleri uygulamaya göre grupla(&G)"
+  },
+  "&Group services by": {
+    "tr": "Hizmetleri şuna göre grupla(&G)"
+  },
+  "&Hibernate": {
+    "tr": "Hazırda beklet(&H)"
+  },
+  "&Hide driver services": {
+    "tr": "Sürücü hizmetlerini gizle(&H)"
+  },
+  "&Hide processes from other users": {
+    "tr": "Diğer kullanıcıların işlemlerini gizle(&H)"
+  },
+  "&Idle": {
+    "tr": "Boşta(&I)"
+  },
+  "&Load order group": {
+    "tr": "Yükleme sırası grubu(&L)"
+  },
+  "&Lock": {
+    "tr": "Kilitle(&L)"
+  },
+  "&Logoff": {
+    "tr": "Oturumu kapat(&L)"
+  },
+  "&Medium": {
+    "tr": "Orta(&M)"
+  },
+  "&Miscellaneous": {
+    "tr": "Çeşitli(&M)"
+  },
+  "&None": {
+    "tr": "Yok(&N)"
+  },
+  "&Normal (1s)": {
+    "tr": "Normal (1s)(&N)"
+  },
+  "&One graph per row": {
+    "tr": "Satır başına bir grafik(&O)"
+  },
+  "&Opacity": {
+    "tr": "Opaklık(&O)"
+  },
+  "&Opaque": {
+    "tr": "Opak(&O)"
+  },
+  "&Open file location": {
+    "tr": "Dosya konumunu aç(&O)"
+  },
+  "&Pagefiles": {
+    "tr": "Disk belleği dosyaları(&P)"
+  },
+  "&Pause": {
+    "tr": "Duraklat(&P)"
+  },
+  ".NET assemblies": {
+    "tr": ".NET derlemeleri"
+  },
+  ".NET performance": {
+    "tr": ".NET performansı"
+  },
+  "ACPI Tables": {
+    "tr": "ACPI tabloları"
+  },
+  "Above normal": {
+    "tr": "Normalin üzerinde"
+  },
+  "Acquire": {
+    "tr": "Edin"
+  },
+  "Activation context data": {
+    "tr": "Etkinleştirme bağlamı verileri"
+  },
+  "Active columns...": {
+    "tr": "Etkin sütunlar..."
+  },
+  "Active columns:": {
+    "tr": "Etkin sütunlar:"
+  },
+  "Below normal": {
+    "tr": "Normalin altında"
+  },
+  "Collapse all": {
+    "tr": "Tümünü daralt"
+  },
+  "Critical": {
+    "tr": "Kritik"
+  },
+  "Custom": {
+    "tr": "Özel"
+  },
+  "Custom...": {
+    "tr": "Özel..."
+  },
+  "Disable": {
+    "tr": "Devre dışı bırak"
+  },
+  "Disconnect": {
+    "tr": "Bağlantıyı kes"
+  },
+  "Enable": {
+    "tr": "Etkinleştir"
+  },
+  "Enable all": {
+    "tr": "Tümünü etkinleştir"
+  },
+  "Expand all": {
+    "tr": "Tümünü genişlet"
+  },
+  "Find Handles or DLLs": {
+    "tr": "Tanıtıcı veya DLL bul"
+  },
+  "Free": {
+    "tr": "Boş"
+  },
+  "Freeze": {
+    "tr": "Dondur"
+  },
+  "Go to &process...": {
+    "tr": "İşleme git...(&p)"
+  },
+  "Go to Process...": {
+    "tr": "İşleme git..."
+  },
+  "Go to Thread...": {
+    "tr": "İş parçacığına git..."
+  },
+  "Go to process...": {
+    "tr": "İşleme git..."
+  },
+  "Go to thread...": {
+    "tr": "İş parçacığına git..."
+  },
+  "Idle": {
+    "tr": "Boşta"
+  },
+  "Medium": {
+    "tr": "Orta"
+  },
+  "None": {
+    "tr": "Yok"
+  },
+  "Opaque": {
+    "tr": "Opak"
+  },
+  "Open &file location": {
+    "tr": "Dosya konumunu aç(&f)"
+  },
+  "Open &file location\bCtrl+Enter": {
+    "tr": "Dosya konumunu aç(&f)\bCtrl+Enter"
+  },
+  "Open &file location\bEnter": {
+    "tr": "Dosya konumunu aç(&f)\bEnter"
+  },
+  "Pagefiles": {
+    "tr": "Disk belleği dosyaları"
+  },
+  "Pause": {
+    "tr": "Duraklat"
+  },
+  "disable": {
+    "tr": "Devre dışı bırak"
+  },
+  "enable": {
+    "tr": "Etkinleştir"
+  },
+  "freeze": {
+    "tr": "Dondur"
+  },
+  "logoff": {
+    "tr": "Oturumu kapat"
+  },
+  "&Read/Write memory": {
+    "tr": "Bellek oku/yaz(&R)"
+  },
+  "&Read/Write memory...": {
+    "tr": "Bellek oku/yaz...(&R)"
+  },
+  "&Registers...": {
+    "tr": "Yazmaçlar...(&R)"
+  },
+  "&Reset sort": {
+    "tr": "Sıralamayı sıfırla(&R)"
+  },
+  "&Run as...": {
+    "tr": "Farklı çalıştır...(&R)"
+  },
+  "&Search thread stacks": {
+    "tr": "İş parçacığı yığınlarını ara(&S)"
+  },
+  "&Show one graph per CPU": {
+    "tr": "Her CPU için bir grafik göster(&S)"
+  },
+  "&Show/Hide System Informer": {
+    "tr": "System Informer göster/gizle(&S)"
+  },
+  "&Slow (5s)": {
+    "tr": "Yavaş (5s)(&S)"
+  },
+  "&Thaw": {
+    "tr": "Dondurmayı kaldır(&T)"
+  },
+  "&Traceroute": {
+    "tr": "Rota izleme(&T)"
+  },
+  "&Tray icons": {
+    "tr": "Sistem tepsisi simgeleri(&T)"
+  },
+  "&Two graphs per row": {
+    "tr": "Satır başına iki grafik(&T)"
+  },
+  "&Unload\bDel": {
+    "tr": "Modülü kaldır(&U)\bDel"
+  },
+  "&Very slow (10s)": {
+    "tr": "Çok yavaş (10s)(&V)"
+  },
+  "&Whois": {
+    "tr": "Whois(&W)"
+  },
+  "Read/Write memory": {
+    "tr": "Bellek oku/yaz"
+  },
+  "Registe&rs": {
+    "tr": "Yazmaçlar(&r)"
+  },
+  "Reset sort": {
+    "tr": "Sıralamayı sıfırla"
+  },
+  "Run &as...\bCtrl+Shift+R": {
+    "tr": "Farklı çalıştır...(&a)\bCtrl+Shift+R"
+  },
+  "Run As": {
+    "tr": "Farklı çalıştır"
+  },
+  "Thaw": {
+    "tr": "Dondurmayı kaldır"
+  },
+  "Traceroute": {
+    "tr": "Rota izleme"
+  },
+  "Un&load": {
+    "tr": "Modülü kaldır(&l)"
+  },
+  "Unload": {
+    "tr": "Modülü kaldır"
+  },
+  "Whois": {
+    "tr": "Whois"
+  },
+  ") (Arg0: 0x": {
+    "tr": ") (Arg0: 0x"
+  },
+  ", ActiveConsoleId: ": {
+    "tr": ", ActiveConsoleId: "
+  },
+  ", HostSilo: Yes": {
+    "tr": ", HostSilo: Evet"
+  },
+  ", ServerActiveConsoleId: ": {
+    "tr": ", ServerActiveConsoleId: "
+  },
+  ", ServerContainerId: ": {
+    "tr": ", ServerContainerId: "
+  },
+  ", ServerHostSilo: Yes": {
+    "tr": ", ServerHostSilo: Evet"
+  },
+  ", ServerServiceSessionId: ": {
+    "tr": ", ServerServiceSessionId: "
+  },
+  ", ServerSiloIdentifier: ": {
+    "tr": ", ServerSiloIdentifier: "
+  },
+  ", ServerSiloName: ": {
+    "tr": ", ServerSiloName: "
+  },
+  ", ServiceSessionId: ": {
+    "tr": ", ServiceSessionId: "
+  },
+  ", ShareMode: ": {
+    "tr": ", ShareMode: "
+  },
+  ", SiloIdentifier: ": {
+    "tr": ", SiloIdentifier: "
+  },
+  "%u zombie process(es), %u terminated process(es).": {
+    "tr": "%u zombi işlem, %u sonlandırılmış işlem."
+  },
+  "(Octet string of ": {
+    "tr": "(Oktet dizesi, uzunluk: "
+  },
+  "(Repurposed)": {
+    "tr": "(Yeniden kullanıldı)"
+  },
+  ", Dest PID: ": {
+    "tr": ", Hedef PID: "
+  },
+  ", Dest: ": {
+    "tr": ", Hedef: "
+  },
+  ", Kernel handle: Yes": {
+    "tr": ", Çekirdek tanıtıcısı: Evet"
+  },
+  ", Node ": {
+    "tr": ", Düğüm "
+  },
+  ", Socket ": {
+    "tr": ", Soket "
+  },
+  "0x0 (real 0x%I32x)": {
+    "tr": "0x0 (gerçek 0x%I32x)"
+  },
+  "; running as %s at %s integrity": {
+    "tr": "; kullanıcı: %s, bütünlük düzeyi: %s"
+  },
+  "A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.": {
+    "tr": "Sistem kaynaklarını izlemeye, yazılımlarda hata ayıklamaya ve kötü amaçlı yazılımları tespit etmeye yardımcı olan ücretsiz, güçlü ve çok amaçlı bir araç."
+  },
+  "A newer build of System Informer is available.": {
+    "tr": "Daha yeni bir System Informer derlemesi var."
+  },
+  "A reboot is required to complete the uninstall.": {
+    "tr": "Kaldırmayı tamamlamak için yeniden başlatma gerekiyor."
+  },
+  "Adapter Details": {
+    "tr": "Bağdaştırıcı ayrıntıları"
+  },
+  "Alertable": {
+    "tr": "Uyarılabilir"
+  },
+  "Alias": {
+    "tr": "Diğer ad"
+  },
+  "Allocation base": {
+    "tr": "Ayırma tabanı"
+  },
+  "Allocations (delta)": {
+    "tr": "Ayırma (Δ)"
+  },
+  "Allocations (total)": {
+    "tr": "Ayırma (toplam)"
+  },
+  "Allocs delta": {
+    "tr": "Ayırma Δ"
+  },
+  "Allow only one instance": {
+    "tr": "Yalnızca bir örneğe izin ver"
+  },
+  "Architecture": {
+    "tr": "Mimari"
+  },
+  "Attach": {
+    "tr": "Ekle"
+  },
+  "Attach to Process": {
+    "tr": "İşleme ekle"
+  },
+  "Attached PID": {
+    "tr": "Eklenilen PID"
+  },
+  "Auth rights": {
+    "tr": "Yetkilendirme hakları"
+  },
+  "Authentication package": {
+    "tr": "Kimlik doğrulama paketi"
+  },
+  "Base priority (actual)": {
+    "tr": "Temel öncelik (gerçek)"
+  },
+  "Bitmap": {
+    "tr": "Bit eşlem"
+  },
+  "Boot Configuration Log": {
+    "tr": "Önyükleme yapılandırma günlüğü"
+  },
+  "Bring to &front": {
+    "tr": "Öne getir(&f)"
+  },
+  "Bring to front": {
+    "tr": "Öne getir"
+  },
+  "Brute force": {
+    "tr": "Kaba kuvvet"
+  },
+  "Bytes (delta)": {
+    "tr": "Bayt (Δ)"
+  },
+  "Bytes (total)": {
+    "tr": "Bayt (toplam)"
+  },
+  "Bytes delta": {
+    "tr": "Bayt Δ"
+  },
+  "Bytes per cluster": {
+    "tr": "Küme başına bayt"
+  },
+  "Bytes per file record segment": {
+    "tr": "Dosya kayıt kesimi başına bayt"
+  },
+  "Bytes per sector": {
+    "tr": "Sektör başına bayt"
+  },
+  "Bytes read": {
+    "tr": "Okunan bayt"
+  },
+  "Bytes received": {
+    "tr": "Alınan bayt"
+  },
+  "Bytes sent": {
+    "tr": "Gönderilen bayt"
+  },
+  "Bytes total": {
+    "tr": "Toplam bayt"
+  },
+  "Bytes written": {
+    "tr": "Yazılan bayt"
+  },
+  "CF Guard": {
+    "tr": "CF Guard"
+  },
+  "CFG bitmap": {
+    "tr": "CFG bit eşlemi"
+  },
+  "CFG bitmap...": {
+    "tr": "CFG bit eşlemi..."
+  },
+  "CLR Imports": {
+    "tr": "CLR içe aktarımları"
+  },
+  "CLR Table": {
+    "tr": "CLR tablosu"
+  },
+  "CLR Tables": {
+    "tr": "CLR tabloları"
+  },
+  "COM Launch Permissions": {
+    "tr": "COM başlatma izinleri"
+  },
+  "COM apartment": {
+    "tr": "COM dairesi"
+  },
+  "COM flags": {
+    "tr": "COM bayrakları"
+  },
+  "CPU cores": {
+    "tr": "CPU çekirdekleri"
+  },
+  "Cache Latency": {
+    "tr": "Önbellek gecikmesi"
+  },
+  "Cache WS": {
+    "tr": "Önbellek WS"
+  },
+  "Call VA": {
+    "tr": "Çağrı sanal adresi"
+  },
+  "Calls": {
+    "tr": "Çağrılar"
+  },
+  "Cancel Setup?": {
+    "tr": "Kurulum iptal edilsin mi?"
+  },
+  "Changelog": {
+    "tr": "Değişiklik günlüğü"
+  },
+  "Checksum": {
+    "tr": "Sağlama toplamı"
+  },
+  "Checksum valid": {
+    "tr": "Sağlama toplamı geçerli"
+  },
+  "Clear": {
+    "tr": "Temizle"
+  },
+  "Clear &list": {
+    "tr": "Listeyi temizle(&l)"
+  },
+  "Client": {
+    "tr": "İstemci"
+  },
+  "Collapse": {
+    "tr": "Daralt"
+  },
+  "Collapse services on start": {
+    "tr": "Başlangıçta hizmetleri daralt"
+  },
+  "Commandline": {
+    "tr": "Komut satırı"
+  },
+  "Comment": {
+    "tr": "Açıklama"
+  },
+  "Committed": {
+    "tr": "Ayrıldı"
+  },
+  "Compartment ID": {
+    "tr": "Ağ bölmesi kimliği"
+  },
+  "Compress memory pages": {
+    "tr": "Bellek sayfalarını sıkıştır"
+  },
+  "Config": {
+    "tr": "Yapılandırma"
+  },
+  "Contains (case-insensitive)...": {
+    "tr": "İçerir (büyük/küçük harf duyarsız)..."
+  },
+  "Contention count": {
+    "tr": "Çekişme sayısı"
+  },
+  "Context Switches": {
+    "tr": "Bağlam geçişleri"
+  },
+  "Context switches": {
+    "tr": "Bağlam geçişleri"
+  },
+  "Context switches delta": {
+    "tr": "Bağlam geçişleri Δ"
+  },
+  "Cores": {
+    "tr": "Çekirdekler"
+  },
+  "Count": {
+    "tr": "Sayı"
+  },
+  "Count:": {
+    "tr": "Sayı:"
+  },
+  "Counter": {
+    "tr": "Sayaç"
+  },
+  "Create desktop shortcut": {
+    "tr": "Masaüstü kısayolu oluştur"
+  },
+  "Create suspended": {
+    "tr": "Askıya alınmış olarak oluştur"
+  },
+  "Creating shortcuts...": {
+    "tr": "Kısayollar oluşturuluyor..."
+  },
+  "Creating uninstall files...": {
+    "tr": "Kaldırma dosyaları oluşturuluyor..."
+  },
+  "Critical section": {
+    "tr": "Kritik bölüm"
+  },
+  "Current (delta)": {
+    "tr": "Geçerli (Δ)"
+  },
+  "Current (total)": {
+    "tr": "Geçerli (toplam)"
+  },
+  "Current Power Scheme": {
+    "tr": "Geçerli güç planı"
+  },
+  "Current instances": {
+    "tr": "Geçerli örnekler"
+  },
+  "Customize...": {
+    "tr": "Özelleştir..."
+  },
+  "D3DKMT scheduling priority": {
+    "tr": "D3DKMT zamanlama önceliği"
+  },
+  "AddressSection: %lu, Flags: %s%s%s": {
+    "tr": "AddressSection: %lu, Flags: %s%s%s"
+  },
+  "Affinity controls which CPUs threads are allowed to execute on.": {
+    "tr": "Benzeşim, iş parçacıklarının hangi CPU'larda çalışabileceğini belirler."
+  },
+  "AgentTools: connection %u (%s, client %s) %s on %s%s%s: %s": {
+    "tr": "AgentTools: bağlantı %u (%s, istemci %s), eylem %s, hedef %s%s%s: %s"
+  },
+  "AgentTools: connection %u (%s, client %s) %s: %s": {
+    "tr": "AgentTools: bağlantı %u (%s, istemci %s), eylem %s: %s"
+  },
+  "Altering the integrity label for a process may produce undesirable results, instability or data corruption.": {
+    "tr": "Bir işlemin bütünlük etiketini değiştirmek istenmeyen davranışlara, kararsızlığa veya veri bozulmasına neden olabilir."
+  },
+  "AppUserModelId:": {
+    "tr": "AppUserModelId:"
+  },
+  "Append /fail=%1% to pass the fail count to the program.": {
+    "tr": "Hata sayısını programa iletmek için /fail=%1% ekleyin."
+  },
+  "Ask before allowing an agent to connect": {
+    "tr": "Aracı bağlantısına izin vermeden önce sor"
+  },
+  "Auto-hide main menu (Alt or F10 key toggle)": {
+    "tr": "Ana menüyü otomatik gizle (Alt veya F10 ile aç/kapat)"
+  },
+  "Automatically denied in %u seconds.": {
+    "tr": "%u saniye sonra otomatik reddedilecek."
+  },
+  "Blob base: 0x%I64x\r\nBlob length: 0x%I64x": {
+    "tr": "Veri bloğunun taban adresi: 0x%I64x\r\nVeri bloğunun uzunluğu: 0x%I64x"
+  },
+  "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)": {
+    "tr": "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)"
+  },
+  "Capture Hypervisor pages": {
+    "tr": "Hiper yönetici sayfalarını yakala"
+  },
+  "Check for an updated System Informer release?": {
+    "tr": "Yeni System Informer sürümü denetlensin mi?"
+  },
+  "Checking the canary channel...": {
+    "tr": "Canary kanalı denetleniyor..."
+  },
+  "Checking the release channel...": {
+    "tr": "Yayın kanalı denetleniyor..."
+  },
+  "Click Finish to exit Setup.": {
+    "tr": "Kurulumdan çıkmak için Bitir seçeneğine tıklayın."
+  },
+  "Click Next to continue, or Cancel to exit setup.": {
+    "tr": "Devam etmek için İleri seçeneğine tıklayın. Kurulumdan çıkmak için İptal seçeneğine tıklayın."
+  },
+  "Click Retry to try again, or Cancel to exit Setup.": {
+    "tr": "Tekrar denemek için Yeniden dene seçeneğine tıklayın. Kurulumdan çıkmak için İptal seçeneğine tıklayın."
+  },
+  "Click close to exit setup.": {
+    "tr": "Kurulumdan çıkmak için Kapat seçeneğine tıklayın."
+  },
+  "Click retry to try again or close to exit setup.": {
+    "tr": "Tekrar denemek için Yeniden dene seçeneğine tıklayın. Kurulumdan çıkmak için Kapat seçeneğine tıklayın."
+  },
+  "Closing handles may cause system instability and data corruption.": {
+    "tr": "Tanıtıcıların kapatılması sistem kararsızlığına ve veri bozulmasına neden olabilir."
+  },
+  "Commit is Private Bytes: privately committed memory. It can include memory that is not currently resident in RAM, so it differs from RAM usage. Group rows show the total for the grouped processes.": {
+    "tr": "Commit, Private Bytes değeridir: özel olarak ayrılmış bellektir. Şu anda RAM'de bulunmayan belleği de içerebilir; bu yüzden RAM kullanımından farklıdır. Grup satırları, gruptaki işlemlerin toplamını gösterir."
+  },
+  "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx": {
+    "tr": "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx"
+  },
+  "ContainerId: ": {
+    "tr": "ContainerId: "
+  },
+  "DanS signature present": {
+    "tr": "DanS imzası mevcut"
+  },
+  "De&bug": {
+    "tr": "Hata ayıkla(&b)"
+  },
+  "Debu&g console": {
+    "tr": "Hata ayıklama konsolu(&g)"
+  },
+  "Debug": {
+    "tr": "Hata ayıkla"
+  },
+  "Debug Print": {
+    "tr": "Hata ayıklama çıktısı"
+  },
+  "Debugger": {
+    "tr": "Hata ayıklayıcı"
+  },
+  "Dedicated memory": {
+    "tr": "Ayrılmış bellek"
+  },
+  "Dedicated memory:": {
+    "tr": "Ayrılmış bellek:"
+  },
+  "Default token": {
+    "tr": "Varsayılan belirteç"
+  },
+  "Deferred procedure calls": {
+    "tr": "Ertelenmiş yordam çağrıları"
+  },
+  "Delegate to client uses the client's prompt. Not required never asks.": {
+    "tr": "İstemciye devret seçeneğinde onayı istemci ister. Gerekli değil seçeneği hiçbir zaman sormaz."
+  },
+  "Deltas": {
+    "tr": "Değişimler"
+  },
+  "Deselect all": {
+    "tr": "Tüm seçimi kaldır"
+  },
+  "Desktop heap": {
+    "tr": "Masaüstü yığını"
+  },
+  "Detect Unicode": {
+    "tr": "Unicode algıla"
+  },
+  "Digest": {
+    "tr": "Özet"
+  },
+  "Digest value": {
+    "tr": "Özet değeri"
+  },
+  "Directories": {
+    "tr": "Dizinler"
+  },
+  "Disabled": {
+    "tr": "Devre dışı"
+  },
+  "Disabled (modified)": {
+    "tr": "Devre dışı (değiştirildi)"
+  },
+  "Disabled / Hyper-V": {
+    "tr": "Devre dışı / Hyper-V"
+  },
+  "Disabled Plugins": {
+    "tr": "Devre dışı eklentiler"
+  },
+  "Disabled plugins (0)": {
+    "tr": "Devre dışı eklentiler (0)"
+  },
+  "Disconnected": {
+    "tr": "Bağlantı kesildi"
+  },
+  "Downloaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s": {
+    "tr": "İndirildi: ~ / ~ (0%)\r\nHız: ~ KB/s"
+  },
+  "Downloaded: ~ of ~ (~%%)\r\nSpeed: ~/s": {
+    "tr": "İndirildi: ~ / ~ (~%%)\r\nHız: ~/s"
+  },
+  "Driver Date": {
+    "tr": "Sürücü tarihi"
+  },
+  "Driver Version": {
+    "tr": "Sürücü sürümü"
+  },
+  "Driver WS": {
+    "tr": "Sürücü çalışma kümesi"
+  },
+  "Dynamic Relocations": {
+    "tr": "Dinamik yeniden konumlandırmalar"
+  },
+  "ELAM Driver": {
+    "tr": "ELAM sürücüsü"
+  },
+  "Elevated:": {
+    "tr": "Yükseltilmiş:"
+  },
+  "Elevation": {
+    "tr": "Ayrıcalık yükseltme"
+  },
+  "Empty &compression cache": {
+    "tr": "sıkıştırma önbelleği boşalt(&c)"
+  },
+  "Empty &modified file cache": {
+    "tr": "değiştirilmiş dosya önbelleği boşalt(&m)"
+  },
+  "Empty &modified page list": {
+    "tr": "değiştirilmiş sayfa listesi boşalt(&m)"
+  },
+  "Empty &priority 0 standby list": {
+    "tr": "öncelik 0 bekleme listesi boşalt(&p)"
+  },
+  "Empty &registry cache": {
+    "tr": "kayıt defteri önbelleği boşalt(&r)"
+  },
+  "Empty &standby list": {
+    "tr": "bekleme listesi boşalt(&s)"
+  },
+  "Empty &working sets": {
+    "tr": "çalışma kümeleri boşalt(&w)"
+  },
+  "Empty system &file cache": {
+    "tr": "sistem dosyası önbelleği boşalt(&f)"
+  },
+  "Emptying compression store...": {
+    "tr": "sıkıştırma deposu boşaltılıyor..."
+  },
+  "Emptying modified file cache...": {
+    "tr": "değiştirilmiş dosya önbelleği boşaltılıyor..."
+  },
+  "Emptying modified page list...": {
+    "tr": "değiştirilmiş sayfa listesi boşaltılıyor..."
+  },
+  "Emptying priority 0 standby list...": {
+    "tr": "öncelik 0 bekleme listesi boşaltılıyor..."
+  },
+  "Emptying registry cache...": {
+    "tr": "kayıt defteri önbelleği boşaltılıyor..."
+  },
+  "Emptying standby list...": {
+    "tr": "bekleme listesi boşaltılıyor..."
+  },
+  "Emptying working sets...": {
+    "tr": "çalışma kümeleri boşaltılıyor..."
+  },
+  "Enabled": {
+    "tr": "Etkin"
+  },
+  "Enabled (modified)": {
+    "tr": "Etkin (değiştirildi)"
+  },
+  "Enclave size": {
+    "tr": "Enklav boyutu"
+  },
+  "Enclave type": {
+    "tr": "Enklav türü"
+  },
+  "Entries": {
+    "tr": "Girdiler"
+  },
+  "Entries: %u, Size: %s": {
+    "tr": "Girdi: %u, boyut: %s"
+  },
+  "Entry count": {
+    "tr": "Girdi sayısı"
+  },
+  "Enable AVX extensions (experimental)": {
+    "tr": "AVX uzantıları etkinleştir (deneysel)"
+  },
+  "Enable FPS monitoring": {
+    "tr": "FPS izleme etkinleştir"
+  },
+  "Enable GPU monitoring": {
+    "tr": "GPU izleme etkinleştir"
+  },
+  "Enable NPU monitoring": {
+    "tr": "NPU izleme etkinleştir"
+  },
+  "Enable column header totals (experimental)": {
+    "tr": "sütun başlıklarında toplamlar etkinleştir (deneysel)"
+  },
+  "Enable column remaining space resize": {
+    "tr": "sütunları kalan alana sığdırma etkinleştir"
+  },
+  "Enable extended TCP statistics": {
+    "tr": "genişletilmiş TCP istatistikleri etkinleştir"
+  },
+  "Enable initialization delay": {
+    "tr": "başlatma gecikmesi etkinleştir"
+  },
+  "Enable legacy properties window": {
+    "tr": "eski özellikler penceresi etkinleştir"
+  },
+  "Enable low-latency mode (experimental)": {
+    "tr": "düşük gecikme modu etkinleştir (deneysel)"
+  },
+  "Enable monospace fonts": {
+    "tr": "eş aralıklı yazı tipleri etkinleştir"
+  },
+  "Enable new memory strings dialog": {
+    "tr": "yeni bellek dizeleri iletişim kutusu etkinleştir"
+  },
+  "Enable per-process GPU adapter statistics": {
+    "tr": "işlem başına GPU bağdaştırıcısı istatistikleri etkinleştir"
+  },
+  "Enable process monitor (experimental)": {
+    "tr": "işlem izleyici etkinleştir (deneysel)"
+  },
+  "Enable streamer mode (disable window capture) (experimental)": {
+    "tr": "Yayıncı modu (pencere yakalamayı engelle) (deneysel)"
+  },
+  "Enable tray information window": {
+    "tr": "sistem tepsisi bilgi penceresi etkinleştir"
+  },
+  "Enable undecorated symbols": {
+    "tr": "süslemesiz simge adları etkinleştir"
+  },
+  "Enable view borders": {
+    "tr": "görünüm kenarlıkları etkinleştir"
+  },
+  "Event Pair": {
+    "tr": "Olay çifti"
+  },
+  "Examples:\nWdi*\nseclogon": {
+    "tr": "Örnekler:\nWdi*\nseclogon"
+  },
+  "Examples:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*": {
+    "tr": "Örnekler:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*"
+  },
+  "Exception dispatches": {
+    "tr": "Özel durum gönderimleri"
+  },
+  "Exited": {
+    "tr": "Çıkıldı"
+  },
+  "Expired certificate": {
+    "tr": "Süresi dolmuş sertifika"
+  },
+  "Exports": {
+    "tr": "Dışa aktarımlar"
+  },
+  "Face: %s, Height: %d": {
+    "tr": "Yazı tipi: %s, yükseklik: %d"
+  },
+  "Fiber": {
+    "tr": "Fiber"
+  },
+  "File read bytes": {
+    "tr": "Dosya okuma baytı"
+  },
+  "File trim bytes": {
+    "tr": "Dosya TRIM baytı"
+  },
+  "File trim time": {
+    "tr": "Dosya TRIM süresi"
+  },
+  "File write bytes": {
+    "tr": "Dosya yazma baytı"
+  },
+  "Filename": {
+    "tr": "Dosya adı"
+  },
+  "Filter non-writable": {
+    "tr": "Yazılamayan bölgeleri filtrele"
+  },
+  "Filter write-combined memory": {
+    "tr": "Birleştirilmiş yazma belleğini filtrele"
+  },
+  "Firewall": {
+    "tr": "Güvenlik duvarı"
+  },
+  "Firmware Table": {
+    "tr": "Üretici yazılımı tablosu"
+  },
+  "Flags": {
+    "tr": "Bayraklar"
+  },
+  "Flags:": {
+    "tr": "Bayraklar:"
+  },
+  "Flags: %s (0x%lx)": {
+    "tr": "Bayraklar: %s (0x%lx)"
+  },
+  "Form factor": {
+    "tr": "Biçim faktörü"
+  },
+  "Free clusters": {
+    "tr": "Boş kümeler"
+  },
+  "Free memory: ": {
+    "tr": "Boş bellek: "
+  },
+  "Frees (delta)": {
+    "tr": "Serbest bırakma (Δ)"
+  },
+  "Frees (total)": {
+    "tr": "Serbest bırakma (toplam)"
+  },
+  "Frees delta": {
+    "tr": "Serbest bırakma Δ"
+  },
+  "FsControlCode: 0x": {
+    "tr": "FsControlCode: 0x"
+  },
+  "GDI shared handle table": {
+    "tr": "GDI paylaşılan tanıtıcı tablosu"
+  },
+  "GPU Adapter Details": {
+    "tr": "GPU bağdaştırıcısı ayrıntıları"
+  },
+  "GPU Nodes": {
+    "tr": "GPU düğümleri"
+  },
+  "GetProcAddress": {
+    "tr": "GetProcAddress"
+  },
+  "Go to &upper device driver": {
+    "tr": "Üst aygıt sürücüsüne git(&u)"
+  },
+  "Granted access (symbolic)": {
+    "tr": "Verilen erişim (simgesel)"
+  },
+  "Guid": {
+    "tr": "GUID"
+  },
+  "Guid Name": {
+    "tr": "GUID adı"
+  },
+  "Guid: ": {
+    "tr": "GUID: "
+  },
+  "Handle Create (Desktop)": {
+    "tr": "Tanıtıcı oluşturma (masaüstü)"
+  },
+  "Handle Create (Process)": {
+    "tr": "Tanıtıcı oluşturma (işlem)"
+  },
+  "Handle Create (Thread)": {
+    "tr": "Tanıtıcı oluşturma (iş parçacığı)"
+  },
+  "Handle Duplicate (Desktop)": {
+    "tr": "Tanıtıcı çoğaltma (masaüstü)"
+  },
+  "Handle Duplicate (Process)": {
+    "tr": "Tanıtıcı çoğaltma (işlem)"
+  },
+  "Handle Duplicate (Thread)": {
+    "tr": "Tanıtıcı çoğaltma (iş parçacığı)"
+  },
+  "Handle Statistics": {
+    "tr": "Tanıtıcı istatistikleri"
+  },
+  "Handle count": {
+    "tr": "Tanıtıcı sayısı"
+  },
+  "Handle snapshots": {
+    "tr": "Tanıtıcı anlık görüntüleri"
+  },
+  "Handler": {
+    "tr": "İşleyici"
+  },
+  "Hashes": {
+    "tr": "Karmalar"
+  },
+  "Heap Counters": {
+    "tr": "Öbek sayaçları"
+  },
+  "Heap Size": {
+    "tr": "Öbek boyutu"
+  },
+  "Hide &system processes": {
+    "tr": "sistem işlemlerini gizle(&s)"
+  },
+  "Hide cmd": {
+    "tr": "CMD'yi gizle"
+  },
+  "Hide default": {
+    "tr": "varsayılan öğeleri gizle"
+  },
+  "Hide default namespace": {
+    "tr": "varsayılan ad alanını gizle"
+  },
+  "Hide default services": {
+    "tr": "varsayılan hizmetleri gizle"
+  },
+  "Hide dynamic": {
+    "tr": "dinamik öğeleri gizle"
+  },
+  "Hide etw handles": {
+    "tr": "ETW tanıtıcılarını gizle"
+  },
+  "Hide executable": {
+    "tr": "yürütülebilir öğeleri gizle"
+  },
+  "Hide exports with invalid RVA": {
+    "tr": "geçersiz RVA içeren dışa aktarımları gizle"
+  },
+  "Hide free pages": {
+    "tr": "boş sayfaları gizle"
+  },
+  "Hide guard pages": {
+    "tr": "koruma sayfalarını gizle"
+  },
+  "Hide gui": {
+    "tr": "GUI'yi gizle"
+  },
+  "Hide inherit handles": {
+    "tr": "devralınabilir tanıtıcıları gizle"
+  },
+  "Hide inline frames": {
+    "tr": "satır içi çerçeveleri gizle"
+  },
+  "Hide knowndlls images": {
+    "tr": "KnownDLLs imajlarını gizle"
+  },
+  "Hide low image coherency": {
+    "tr": "düşük tutarlılıklı imajları gizle"
+  },
+  "Hide mapped": {
+    "tr": "eşlenmiş öğeleri gizle"
+  },
+  "Hide modified": {
+    "tr": "değiştirilmiş öğeleri gizle"
+  },
+  "Hide native": {
+    "tr": "yerel öğeleri gizle"
+  },
+  "Hide process": {
+    "tr": "işlemleri gizle"
+  },
+  "Hide protected handles": {
+    "tr": "korunan tanıtıcıları gizle"
+  },
+  "Hide readable": {
+    "tr": "okunabilir öğeleri gizle"
+  },
+  "Hide reserved pages": {
+    "tr": "ayrılmış sayfaları gizle"
+  },
+  "Hide si&gned processes": {
+    "tr": "imzalı işlemleri gizle(&g)"
+  },
+  "Hide static": {
+    "tr": "statik öğeleri gizle"
+  },
+  "Hide suspended": {
+    "tr": "askıya alınmış öğeleri gizle"
+  },
+  "Hide system": {
+    "tr": "sistem öğelerini gizle"
+  },
+  "Hide system frames": {
+    "tr": "sistem çerçevelerini gizle"
+  },
+  "Hide unnamed handles": {
+    "tr": "adsız tanıtıcıları gizle"
+  },
+  "Hide user": {
+    "tr": "kullanıcı öğelerini gizle"
+  },
+  "Hide user frames": {
+    "tr": "kullanıcı çerçevelerini gizle"
+  },
+  "Hide verified": {
+    "tr": "doğrulanmış öğeleri gizle"
+  },
+  "Hide writable": {
+    "tr": "yazılabilir öğeleri gizle"
+  },
+  "Highlight .NET modules": {
+    "tr": ".NET modüllerini vurgula"
+  },
+  "Highlight CFG pages": {
+    "tr": "CFG sayfalarını vurgula"
+  },
+  "Highlight cmd": {
+    "tr": "CMD'yi vurgula"
+  },
+  "Highlight code": {
+    "tr": "kodu vurgula"
+  },
+  "Highlight default": {
+    "tr": "varsayılan öğeleri vurgula"
+  },
+  "Highlight default IME windows": {
+    "tr": "varsayılan IME pencerelerini vurgula"
+  },
+  "Highlight default namespace": {
+    "tr": "varsayılan ad alanını vurgula"
+  },
+  "Highlight delay execution": {
+    "tr": "gecikmeli yürütmeyi vurgula"
+  },
+  "Highlight dynamic": {
+    "tr": "dinamik öğeleri vurgula"
+  },
+  "Highlight executable": {
+    "tr": "yürütülebilir öğeleri vurgula"
+  },
+  "Highlight executable pages": {
+    "tr": "yürütülebilir sayfaları vurgula"
+  },
+  "Highlight executive": {
+    "tr": "Executive beklemesini vurgula"
+  },
+  "Highlight forwarded exports": {
+    "tr": "yönlendirilmiş dışa aktarımları vurgula"
+  },
+  "Highlight gui": {
+    "tr": "GUI'yi vurgula"
+  },
+  "Highlight immersive modules": {
+    "tr": "Immersive modüllerini vurgula"
+  },
+  "Highlight inherit handles": {
+    "tr": "devralınabilir tanıtıcıları vurgula"
+  },
+  "Highlight inline frames": {
+    "tr": "satır içi çerçeveleri vurgula"
+  },
+  "Highlight knowndlls images": {
+    "tr": "KnownDLLs imajlarını vurgula"
+  },
+  "Highlight low image coherency": {
+    "tr": "düşük tutarlılıklı imajları vurgula"
+  },
+  "Highlight mapped modules": {
+    "tr": "eşlenmiş modülleri vurgula"
+  },
+  "Highlight message-only windows": {
+    "tr": "yalnızca ileti pencerelerini vurgula"
+  },
+  "Highlight modified": {
+    "tr": "değiştirilmiş öğeleri vurgula"
+  },
+  "Highlight modified/COW pages": {
+    "tr": "değiştirilmiş/COW sayfalarını vurgula"
+  },
+  "Highlight native": {
+    "tr": "yerel öğeleri vurgula"
+  },
+  "Highlight native modules": {
+    "tr": "yerel modülleri vurgula"
+  },
+  "Highlight ordinal exports": {
+    "tr": "sıra numaralı dışa aktarımları vurgula"
+  },
+  "Highlight private pages": {
+    "tr": "özel sayfaları vurgula"
+  },
+  "Highlight process": {
+    "tr": "işlemleri vurgula"
+  },
+  "Highlight protected handles": {
+    "tr": "korunan tanıtıcıları vurgula"
+  },
+  "Highlight queue": {
+    "tr": "kuyruk beklemesini vurgula"
+  },
+  "Highlight readable": {
+    "tr": "okunabilir öğeleri vurgula"
+  },
+  "Highlight relocated modules": {
+    "tr": "yeniden konumlandırılan modülleri vurgula"
+  },
+  "Highlight suspended": {
+    "tr": "askıya alınmış öğeleri vurgula"
+  },
+  "Highlight system": {
+    "tr": "sistem öğelerini vurgula"
+  },
+  "Highlight system frames": {
+    "tr": "sistem çerçevelerini vurgula"
+  },
+  "Highlight system modules": {
+    "tr": "sistem modüllerini vurgula"
+  },
+  "Highlight system pages": {
+    "tr": "sistem sayfalarını vurgula"
+  },
+  "Highlight untrusted modules": {
+    "tr": "güvenilmeyen modülleri vurgula"
+  },
+  "Highlight user": {
+    "tr": "kullanıcı öğelerini vurgula"
+  },
+  "Highlight user frames": {
+    "tr": "kullanıcı çerçevelerini vurgula"
+  },
+  "Highlight user request": {
+    "tr": "kullanıcı isteğini vurgula"
+  },
+  "Highlight writable": {
+    "tr": "yazılabilir öğeleri vurgula"
+  },
+  "Highlight": {
+    "tr": "Vurgula"
+  },
+  "Highlighting": {
+    "tr": "Vurgulama"
+  },
+  "Home directory": {
+    "tr": "Giriş dizini"
+  },
+  "Home directory drive": {
+    "tr": "Giriş dizini sürücüsü"
+  },
+  "Hostname": {
+    "tr": "Ana bilgisayar adı"
+  },
+  "I/O for the selected thread": {
+    "tr": "Seçili iş parçacığının G/Ç'si"
+  },
+  "I/O other bytes": {
+    "tr": "Diğer G/Ç baytı"
+  },
+  "I/O read bytes": {
+    "tr": "G/Ç okuma baytı"
+  },
+  "I/O read+other rate": {
+    "tr": "G/Ç okuma+diğer hızı"
+  },
+  "I/O total bytes": {
+    "tr": "Toplam G/Ç baytı"
+  },
+  "I/O total rate": {
+    "tr": "Toplam G/Ç hızı"
+  },
+  "I/O write bytes": {
+    "tr": "G/Ç yazma baytı"
+  },
+  "I/O write rate": {
+    "tr": "G/Ç yazma hızı"
+  },
+  "I/O writes delta": {
+    "tr": "G/Ç yazmaları Δ"
+  },
+  "IAT %05x reg x%u%ls%ls": {
+    "tr": "IAT %05x reg x%u%ls%ls"
+  },
+  "IATEntry": {
+    "tr": "IATEntry"
+  },
+  "Id": {
+    "tr": "Id"
+  },
+  "Id: %lu, ChecksumType: %lu": {
+    "tr": "Id: %lu, ChecksumType: %lu"
+  },
+  "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s": {
+    "tr": "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s"
+  },
+  "Ignore inaccessible memory": {
+    "tr": "Erişilemeyen belleği yoksay"
+  },
+  "Image Load": {
+    "tr": "İmaj yükleme"
+  },
+  "Image Verify": {
+    "tr": "İmaj doğrulama"
+  },
+  "Impersonation": {
+    "tr": "Kimliğe bürünme"
+  },
+  "Implicit MTA": {
+    "tr": "Örtük MTA"
+  },
+  "Imports": {
+    "tr": "İçe aktarımlar"
+  },
+  "Inactive columns...": {
+    "tr": "Etkin olmayan sütunlar..."
+  },
+  "Inactive columns:": {
+    "tr": "Etkin olmayan sütunlar:"
+  },
+  "Include usage of collapsed processes": {
+    "tr": "Daraltılmış işlemlerin kullanımını dahil et"
+  },
+  "Initialized": {
+    "tr": "Başlatıldı"
+  },
+  "Initializing System Informer kernel driver...": {
+    "tr": "System Informer çekirdek sürücüsü başlatılıyor..."
+  },
+  "Initializing kernelbase symbols...": {
+    "tr": "kernelbase simgeleri başlatılıyor..."
+  },
+  "Initializing...": {
+    "tr": "Başlatılıyor..."
+  },
+  "Input Prompt": {
+    "tr": "Giriş istemi"
+  },
+  "Internal state directory:": {
+    "tr": "İç durum dizini:"
+  },
+  "Internal state key:": {
+    "tr": "İç durum anahtarı:"
+  },
+  "Interrupts and DPCs": {
+    "tr": "Kesmeler ve DPC'ler"
+  },
+  "Interrupts delta": {
+    "tr": "Kesme Δ"
+  },
+  "Invalid": {
+    "tr": "Geçersiz"
+  },
+  "Invalid hash": {
+    "tr": "Geçersiz karma"
+  },
+  "Invalid install location.": {
+    "tr": "Geçersiz kurulum konumu."
+  },
+  "IoControlCode: 0x": {
+    "tr": "IoControlCode: 0x"
+  },
+  "Issuer": {
+    "tr": "Sertifika veren"
+  },
+  "Job Object ID": {
+    "tr": "İş nesnesi kimliği"
+  },
+  "Kernel time (period)": {
+    "tr": "Çekirdek süresi (dönem)"
+  },
+  "Key modified time": {
+    "tr": "Anahtar değiştirilme zamanı"
+  },
+  "Known Bad": {
+    "tr": "Bilinen hatalı"
+  },
+  "Known Bad (Boot Critical)": {
+    "tr": "Bilinen hatalı (önyükleme için kritik)"
+  },
+  "Known Good": {
+    "tr": "Bilinen sağlam"
+  },
+  "KsiOsBuild: ": {
+    "tr": "KsiOsBuild: "
+  },
+  "Large Pool Allocations": {
+    "tr": "Büyük havuz ayırmaları"
+  },
+  "Last failed logon": {
+    "tr": "Son başarısız oturum açma"
+  },
+  "Lazy start": {
+    "tr": "Gecikmeli başlatma"
+  },
+  "Line number": {
+    "tr": "Satır numarası"
+  },
+  "Link state": {
+    "tr": "Bağlantı durumu"
+  },
+  "Linklocal": {
+    "tr": "Yerel bağlantı"
+  },
+  "Links": {
+    "tr": "Bağlantılar"
+  },
+  "Live kernel dump": {
+    "tr": "Canlı çekirdek dökümü"
+  },
+  "Load config": {
+    "tr": "Yükleme yapılandırması"
+  },
+  "Load count": {
+    "tr": "Yükleme sayısı"
+  },
+  "Load module...": {
+    "tr": "Modül yükle..."
+  },
+  "Load time": {
+    "tr": "Yüklenme zamanı"
+  },
+  "Loadlibrary": {
+    "tr": "Loadlibrary"
+  },
+  "Local port": {
+    "tr": "Yerel bağlantı noktası"
+  },
+  "Local port service": {
+    "tr": "Yerel bağlantı noktası hizmeti"
+  },
+  "Lock the toolbar": {
+    "tr": "Araç çubuğunu kilitle"
+  },
+  "Locked WS": {
+    "tr": "Kilitli çalışma kümesi"
+  },
+  "Log o&ff": {
+    "tr": "Oturumu kapat(&f)"
+  },
+  "Logging": {
+    "tr": "Günlük kaydı"
+  },
+  "Logoff time": {
+    "tr": "Oturum kapatma zamanı"
+  },
+  "Logon type": {
+    "tr": "Oturum açma türü"
+  },
+  "LongJump": {
+    "tr": "LongJump"
+  },
+  "Longon script": {
+    "tr": "Oturum açma betiği"
+  },
+  "Loopback": {
+    "tr": "Geri döngü"
+  },
+  "Make default...": {
+    "tr": "Varsayılan yap..."
+  },
+  "Mapped": {
+    "tr": "Eşlenmiş"
+  },
+  "Mapped IO": {
+    "tr": "Eşlenmiş G/Ç"
+  },
+  "Mapped file": {
+    "tr": "Eşlenmiş dosya"
+  },
+  "Mapped reads": {
+    "tr": "Eşlenmiş okumalar"
+  },
+  "Mapped writes": {
+    "tr": "Eşlenmiş yazmalar"
+  },
+  "Mapped writes delta": {
+    "tr": "Eşlenmiş yazmalar Δ"
+  },
+  "Mappings": {
+    "tr": "Eşlemeler"
+  },
+  "Max instances": {
+    "tr": "En çok örnek"
+  },
+  "Maximum working set": {
+    "tr": "En çok WS"
+  },
+  "Memory Bandwidth": {
+    "tr": "Bellek bant genişliği"
+  },
+  "Memory Frequency": {
+    "tr": "Bellek frekansı"
+  },
+  "Metadata disk reads": {
+    "tr": "Meta veri disk okumaları"
+  },
+  "Metadata disk writes": {
+    "tr": "Meta veri disk yazmaları"
+  },
+  "Metadata read bytes": {
+    "tr": "Meta veri okuma baytı"
+  },
+  "Metadata reads": {
+    "tr": "Meta veri okumaları"
+  },
+  "Metadata write bytes": {
+    "tr": "Meta veri yazma baytı"
+  },
+  "Metadata writes": {
+    "tr": "Meta veri yazmaları"
+  },
+  "Mft read bytes": {
+    "tr": "MFT okuma baytı"
+  },
+  "Mft write bytes": {
+    "tr": "MFT yazma baytı"
+  },
+  "Minimum working set": {
+    "tr": "En az WS"
+  },
+  "Modified pagefile": {
+    "tr": "Değiştirilmiş disk belleği sayfaları"
+  },
+  "Monospace...": {
+    "tr": "Eş aralıklı..."
+  },
+  "Multicast": {
+    "tr": "Çok noktaya yayın"
+  },
+  "Multicast-Linklocal": {
+    "tr": "Yerel bağlantı çok noktaya yayın"
+  },
+  "Mutant": {
+    "tr": "Mutant"
+  },
+  "NPU Adapter Details": {
+    "tr": "NPU bağdaştırıcısı ayrıntıları"
+  },
+  "NPU Nodes": {
+    "tr": "NPU düğümleri"
+  },
+  "NT Heap (Lookaside)": {
+    "tr": "NT öbeği (Lookaside)"
+  },
+  "NTFS Reparse Points": {
+    "tr": "NTFS yeniden ayrıştırma noktaları"
+  },
+  "Named Pipes": {
+    "tr": "Adlandırılmış kanallar"
+  },
+  "Namespace": {
+    "tr": "Ad alanı"
+  },
+  "Native image path": {
+    "tr": "Yerel imaj yolu"
+  },
+  "Log all events to this file (leave blank to disable this feature):": {
+    "tr": "Tüm olayları bu dosyaya kaydet (devre dışı bırakmak için boş bırakın):"
+  },
+  "Memory (Node: ": {
+    "tr": "Bellek (düğüm: "
+  },
+  "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu": {
+    "tr": "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu"
+  },
+  "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s": {
+    "tr": "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s"
+  },
+  "MinorFunction: 0x": {
+    "tr": "MinorFunction: 0x"
+  },
+  "Network Stack": {
+    "tr": "Ağ yığını"
+  },
+  "New credentials": {
+    "tr": "Yeni kimlik bilgileri"
+  },
+  "No-Execute-Up": {
+    "tr": "No-Execute-Up"
+  },
+  "No-Read-Up": {
+    "tr": "No-Read-Up"
+  },
+  "No-Write-Up": {
+    "tr": "No-Write-Up"
+  },
+  "Nodes": {
+    "tr": "Düğümler"
+  },
+  "Non-paged allocations (delta)": {
+    "tr": "Sayfasız Ayırma (Δ)"
+  },
+  "Non-paged allocations (total)": {
+    "tr": "Sayfasız Ayırma (toplam)"
+  },
+  "Non-paged bytes (delta)": {
+    "tr": "Sayfasız Bayt (Δ)"
+  },
+  "Non-paged bytes (total)": {
+    "tr": "Sayfasız Bayt (toplam)"
+  },
+  "Non-paged current (delta)": {
+    "tr": "Sayfasız Geçerli (Δ)"
+  },
+  "Non-paged current (total)": {
+    "tr": "Sayfasız Geçerli (toplam)"
+  },
+  "Non-paged frees (delta)": {
+    "tr": "Sayfasız Serbest bırakma (Δ)"
+  },
+  "Non-paged frees (total)": {
+    "tr": "Sayfasız Serbest bırakma (toplam)"
+  },
+  "Nonpaged size": {
+    "tr": "Sayfalanmamış boyut"
+  },
+  "Ntdll handles": {
+    "tr": "Ntdll tanıtıcıları"
+  },
+  "Objects": {
+    "tr": "Nesneler"
+  },
+  "Offset": {
+    "tr": "Uzaklık"
+  },
+  "Offset: ": {
+    "tr": "Uzaklık: "
+  },
+  "Only kernel thread stacks": {
+    "tr": "Yalnızca çekirdek iş parçacığı yığınları"
+  },
+  "Open &containing folder": {
+    "tr": "İçeren klasörü aç(&c)"
+  },
+  "Open &key": {
+    "tr": "Anahtarı aç(&k)"
+  },
+  "Open &source link": {
+    "tr": "Kaynak bağlantısını aç(&s)"
+  },
+  "Open key": {
+    "tr": "Anahtarı aç"
+  },
+  "Open native file location": {
+    "tr": "Yerel dosya konumunu aç"
+  },
+  "OpenResult: ": {
+    "tr": "OpenResult: "
+  },
+  "Ordinal/Hint": {
+    "tr": "Sıra numarası/ipucu"
+  },
+  "Other bytes": {
+    "tr": "Diğer bayt"
+  },
+  "Other bytes delta": {
+    "tr": "Diğer bayt Δ"
+  },
+  "Other bytes:": {
+    "tr": "Diğer bayt:"
+  },
+  "Outbound quota": {
+    "tr": "Giden veri kotası"
+  },
+  "Overlay": {
+    "tr": "Yer paylaşımı"
+  },
+  "Overwritten": {
+    "tr": "Üzerine yazıldı"
+  },
+  "PCR state": {
+    "tr": "PCR durumu"
+  },
+  "PE Viewer": {
+    "tr": "PE görüntüleyici"
+  },
+  "PE viewer:": {
+    "tr": "PE görüntüleyici:"
+  },
+  "Package": {
+    "tr": "Paket"
+  },
+  "Package:": {
+    "tr": "Paket:"
+  },
+  "Package: ": {
+    "tr": "Paket: "
+  },
+  "Page faults delta": {
+    "tr": "Sayfa hatası Δ"
+  },
+  "Paged allocations (delta)": {
+    "tr": "Sayf. Ayırma (Δ)"
+  },
+  "Paged allocations (total)": {
+    "tr": "Sayf. Ayırma (toplam)"
+  },
+  "Paged bytes (delta)": {
+    "tr": "Sayf. Bayt (Δ)"
+  },
+  "Paged bytes (total)": {
+    "tr": "Sayf. Bayt (toplam)"
+  },
+  "Paged current (delta)": {
+    "tr": "Sayf. Geçerli (Δ)"
+  },
+  "Paged current (total)": {
+    "tr": "Sayf. Geçerli (toplam)"
+  },
+  "Paged frees (delta)": {
+    "tr": "Sayf. Serbest bırakma (Δ)"
+  },
+  "Paged frees (total)": {
+    "tr": "Sayf. Serbest bırakma (toplam)"
+  },
+  "Paged size": {
+    "tr": "Sayfalanmış boyut"
+  },
+  "Paging": {
+    "tr": "Sayfalama"
+  },
+  "Parent": {
+    "tr": "Üst nesne"
+  },
+  "Parent PID": {
+    "tr": "Üst işlem PID"
+  },
+  "Parent base address": {
+    "tr": "Üst taban adresi"
+  },
+  "Parent console PID": {
+    "tr": "Üst konsol PID"
+  },
+  "Parent console:": {
+    "tr": "Üst konsol:"
+  },
+  "Parent:": {
+    "tr": "Üst nesne:"
+  },
+  "Password last set": {
+    "tr": "Son parola değiştirme zamanı"
+  },
+  "Paste": {
+    "tr": "Yapıştır"
+  },
+  "Path": {
+    "tr": "Yol"
+  },
+  "Peak": {
+    "tr": "Tepe"
+  },
+  "Peak non-paged pool": {
+    "tr": "Sayfasız havuz tepe"
+  },
+  "Peak paged pool": {
+    "tr": "Sayfalı havuz tepe"
+  },
+  "Peak private bytes": {
+    "tr": "Özel bayt tepe değeri"
+  },
+  "Peak virtual size": {
+    "tr": "Sanal boyut tepe değeri"
+  },
+  "Peak working set": {
+    "tr": "Tepe WS"
+  },
+  "Pending IRP": {
+    "tr": "Bekleyen IRP"
+  },
+  "Pending...": {
+    "tr": "Bekliyor..."
+  },
+  "Per-monitor V2": {
+    "tr": "Monitör başına V2"
+  },
+  "Per-monitor aware": {
+    "tr": "Monitör başına DPI duyarlı"
+  },
+  "Performance": {
+    "tr": "Performans"
+  },
+  "Persist tray icon layout": {
+    "tr": "Sistem tepsisi simge düzenini koru"
+  },
+  "Pinging X with X bytes of data:": {
+    "tr": "X adresine X bayt veriyle ping gönderiliyor:"
+  },
+  "Pings lost: 0 (0%)": {
+    "tr": "Kaybolan ping: 0 (0%)"
+  },
+  "Policy": {
+    "tr": "İlke"
+  },
+  "Pool Table": {
+    "tr": "Havuz tablosu"
+  },
+  "Power Policies": {
+    "tr": "Güç ilkeleri"
+  },
+  "Power throttling": {
+    "tr": "Güç kısıtlaması"
+  },
+  "Present duration": {
+    "tr": "Present süresi"
+  },
+  "Present interval": {
+    "tr": "Present aralığı"
+  },
+  "Principal": {
+    "tr": "Güvenlik sorumlusu"
+  },
+  "Priority (symbolic)": {
+    "tr": "Öncelik (simgesel)"
+  },
+  "Private bytes delta": {
+    "tr": "Özel bayt Δ"
+  },
+  "Process Create": {
+    "tr": "İşlem oluşturma"
+  },
+  "Process Exit": {
+    "tr": "İşlem çıkışı"
+  },
+  "Process handles": {
+    "tr": "İşlem tanıtıcıları"
+  },
+  "Processes in job:": {
+    "tr": "İş nesnesindeki işlemler:"
+  },
+  "ProdID": {
+    "tr": "ProdID"
+  },
+  "Property": {
+    "tr": "Özellik"
+  },
+  "Property Editor": {
+    "tr": "Özellik düzenleyicisi"
+  },
+  "Property Storage": {
+    "tr": "Özellik depolama"
+  },
+  "PublicKeyToken:": {
+    "tr": "PublicKeyToken:"
+  },
+  "Queue delta": {
+    "tr": "Kuyruk değişimi"
+  },
+  "Read bytes": {
+    "tr": "Okunan bayt"
+  },
+  "Read bytes delta": {
+    "tr": "Okuma baytı Δ"
+  },
+  "Read bytes:": {
+    "tr": "Okunan bayt:"
+  },
+  "Read rate": {
+    "tr": "Okuma hızı"
+  },
+  "Read rate average": {
+    "tr": "Ortalama okuma hızı"
+  },
+  "Reads delta": {
+    "tr": "Okuma Δ"
+  },
+  "Receive bytes": {
+    "tr": "Alınan bayt"
+  },
+  "Receive bytes delta": {
+    "tr": "Alınan bayt Δ"
+  },
+  "Receive bytes:": {
+    "tr": "Alınan bayt:"
+  },
+  "Receives delta": {
+    "tr": "Alım Δ"
+  },
+  "Recursion count": {
+    "tr": "Özyineleme sayısı"
+  },
+  "Reduce working &set": {
+    "tr": "Çalışma kümesini azalt(&s)"
+  },
+  "Refresh a&utomatically\bF6": {
+    "tr": "Otomatik yenile(&u)\bF6"
+  },
+  "Refresh i&nterval": {
+    "tr": "Yenileme aralığı(&n)"
+  },
+  "Regex (case-insensitive)...": {
+    "tr": "Düzenli ifade (büyük/küçük harf duyarsız)..."
+  },
+  "Regex...": {
+    "tr": "Düzenli ifade..."
+  },
+  "Region base": {
+    "tr": "Bölge taban adresi"
+  },
+  "Register": {
+    "tr": "Yazmaç"
+  },
+  "Registry": {
+    "tr": "Kayıt defteri"
+  },
+  "Registry handles": {
+    "tr": "Kayıt defteri tanıtıcıları"
+  },
+  "Relocations": {
+    "tr": "Yeniden konumlandırmalar"
+  },
+  "Remote clients": {
+    "tr": "Uzak istemciler"
+  },
+  "Remote hostname": {
+    "tr": "Uzak ana bilgisayar adı"
+  },
+  "Remote port": {
+    "tr": "Uzak bağlantı noktası"
+  },
+  "Remote port service": {
+    "tr": "Uzak bağlantı noktası hizmeti"
+  },
+  "No answer in %u seconds keeps asking each time.": {
+    "tr": "%u saniye içinde yanıt verilmezse her seferinde sorulmaya devam edilir."
+  },
+  "Private RAM is the private working set: RAM-resident memory that is not shared. It differs from Private Bytes, which measures private committed memory whether or not it is currently in RAM. Group rows show the total for the grouped processes.": {
+    "tr": "Private RAM, özel çalışma kümesidir: RAM'de bulunan ve paylaşılmayan bellektir. Belleğin RAM'de bulunup bulunmamasına bakmadan özel ayrılmış belleği ölçen Private Bytes değerinden farklıdır. Grup satırları, gruptaki işlemlerin toplamını gösterir."
+  },
+  "RAM (WS) is the working set: memory currently resident in RAM, including private and shared pages. It differs from Private Bytes (private commit). Shared pages can appear in multiple processes, so process and group totals overlap and do not represent unique system RAM use. Group rows show the same total whether expanded or collapsed.": {
+    "tr": "RAM (WS), çalışma kümesidir: özel ve paylaşılan sayfalar dahil, şu anda RAM'de bulunan bellektir. Private Bytes değerinden (özel ayrılmış bellek) farklıdır. Paylaşılan sayfalar birden çok işlemde sayılabildiğinden işlem ve grup toplamları örtüşür; sistem RAM'inin benzersiz kullanımını göstermez. Grup toplamı, grup genişletildiğinde veya daraltıldığında aynıdır."
+  },
+  "&Reset": {
+    "tr": "Sıfırla(&R)"
+  },
+  "Re&set": {
+    "tr": "Sıfırla(&s)"
+  },
+  "Rename": {
+    "tr": "Yeniden adlandır"
+  },
+  "Reparse tag": {
+    "tr": "Yeniden ayrıştırma etiketi"
+  },
+  "Required State Failure": {
+    "tr": "Gerekli durum uyuşmazlığı"
+  },
+  "Reserved Memory": {
+    "tr": "Ayrılmış bellek"
+  },
+  "Reset": {
+    "tr": "Sıfırla"
+  },
+  "Reset all to defaults": {
+    "tr": "Tümünü varsayılana sıfırla"
+  },
+  "Reset persistent layout": {
+    "tr": "Kaydedilen düzeni sıfırla"
+  },
+  "Resolve DNS over HTTPS (DoH)": {
+    "tr": "DNS'i HTTPS üzerinden çöz (DoH)"
+  },
+  "Resolve ghost windows to hung windows": {
+    "tr": "Hayalet pencerelerden asıl yanıt vermeyen pencereyi bul"
+  },
+  "Revoke grants": {
+    "tr": "İzinleri iptal et"
+  },
+  "Run as &package...\bCtrl+Shift+P": {
+    "tr": "Paket olarak çalıştır...(&p)\bCtrl+Shift+P"
+  },
+  "Run program": {
+    "tr": "Program çalıştır"
+  },
+  "Running": {
+    "tr": "Çalışıyor"
+  },
+  "Runtime Debug": {
+    "tr": "Çalışma zamanı hata ayıklama"
+  },
+  "S&hadow stack...": {
+    "tr": "Gölge yığın...(&h)"
+  },
+  "SEH Handler": {
+    "tr": "SEH işleyicisi"
+  },
+  "Sa&ve column set...": {
+    "tr": "Sütun kümesini kaydet...(&v)"
+  },
+  "Save resource...": {
+    "tr": "Kaynağı kaydet..."
+  },
+  "Scan memory": {
+    "tr": "Belleği tara"
+  },
+  "Scanning disabled": {
+    "tr": "Tarama devre dışı"
+  },
+  "Scroll Down": {
+    "tr": "Aşağı kaydır"
+  },
+  "Scroll Here": {
+    "tr": "Buraya kaydır"
+  },
+  "Scroll Right": {
+    "tr": "Sağa kaydır"
+  },
+  "Scroll Up": {
+    "tr": "Yukarı kaydır"
+  },
+  "Search Assemblies (Ctrl+K)": {
+    "tr": "derlemeleri ara (Ctrl+K)"
+  },
+  "Search Pool Tags (Ctrl+K)": {
+    "tr": "havuz etiketlerini ara (Ctrl+K)"
+  },
+  "Search Processes (Ctrl+K)": {
+    "tr": "işlemleri ara (Ctrl+K)"
+  },
+  "Search Windows (Ctrl+K)": {
+    "tr": "pencereleri ara (Ctrl+K)"
+  },
+  "Search disabled": {
+    "tr": "Arama devre dışı"
+  },
+  "Search driver update": {
+    "tr": "Sürücü güncellemesi ara"
+  },
+  "Searching memory strings...": {
+    "tr": "Bellek dizeleri aranıyor..."
+  },
+  "Secure Boot Certificates": {
+    "tr": "Güvenli Önyükleme sertifikaları"
+  },
+  "Segment Heap": {
+    "tr": "Segment öbeği"
+  },
+  "Segment Heap (LFH)": {
+    "tr": "Segment öbeği (LFH)"
+  },
+  "Segment Heap (Lookaside)": {
+    "tr": "Segment öbeği (Lookaside)"
+  },
+  "Select Close to exit setup.": {
+    "tr": "Kurulumdan çıkmak için Kapat seçeneğine tıklayın."
+  },
+  "Semaphore": {
+    "tr": "Semafor"
+  },
+  "Send bytes": {
+    "tr": "Gönderilen bayt"
+  },
+  "Send bytes delta": {
+    "tr": "Gönderilen bayt Δ"
+  },
+  "Send bytes:": {
+    "tr": "Gönderilen bayt:"
+  },
+  "Sends delta": {
+    "tr": "Gönderim Δ"
+  },
+  "Session": {
+    "tr": "Oturum"
+  },
+  "Session ID": {
+    "tr": "Oturum kimliği"
+  },
+  "Session ID:": {
+    "tr": "Oturum kimliği:"
+  },
+  "Session Properties": {
+    "tr": "Oturum özellikleri"
+  },
+  "Session grants": {
+    "tr": "Oturum izinleri"
+  },
+  "Session:": {
+    "tr": "Oturum:"
+  },
+  "Setting Editor": {
+    "tr": "Ayar düzenleyicisi"
+  },
+  "Shadow Stack": {
+    "tr": "Gölge yığın"
+  },
+  "Shadow stack": {
+    "tr": "Gölge yığın"
+  },
+  "Shadow stack...": {
+    "tr": "Gölge yığın..."
+  },
+  "Severity": {
+    "tr": "Önem derecesi"
+  },
+  "Shadow stack (thread %lu)": {
+    "tr": "Gölge yığın (iş parçacığı %lu)"
+  },
+  "Shareable WS": {
+    "tr": "Paylaşılabilir çalışma kümesi"
+  },
+  "Shared WS": {
+    "tr": "Paylaşılan WS"
+  },
+  "Shared commit": {
+    "tr": "Paylaşılan ayrılmış bellek"
+  },
+  "Shared state directory:": {
+    "tr": "Paylaşılan durum dizini:"
+  },
+  "Shared state key:": {
+    "tr": "Paylaşılan durum anahtarı:"
+  },
+  "Show all-valid (no CFG) ranges": {
+    "tr": "Tümü geçerli aralıkları göster (CFG yok)"
+  },
+  "Shu&t down": {
+    "tr": "Bilgisayarı kapat(&t)"
+  },
+  "Shu&t down (Critical)": {
+    "tr": "Bilgisayarı kapat (kritik)(&t)"
+  },
+  "Shu&t down (Native)": {
+    "tr": "Bilgisayarı kapat (yerel)(&t)"
+  },
+  "Silo Terminate": {
+    "tr": "Silo sonlandırma"
+  },
+  "Skip .text section": {
+    "tr": ".text bölümünü atla"
+  },
+  "Skip high entropy sections": {
+    "tr": "Yüksek entropili bölümleri atla"
+  },
+  "Skip strings with numbers": {
+    "tr": "Sayı içeren dizeleri atla"
+  },
+  "Skip strings with symbols": {
+    "tr": "Simge içeren dizeleri atla"
+  },
+  "Socket": {
+    "tr": "Soket"
+  },
+  "Sockets": {
+    "tr": "Soketler"
+  },
+  "Sort &child processes": {
+    "tr": "Alt işlemleri sırala(&c)"
+  },
+  "Sort &root processes": {
+    "tr": "Kök işlemleri sırala(&r)"
+  },
+  "Stack address": {
+    "tr": "Yığın adresi"
+  },
+  "Stack usage": {
+    "tr": "Yığın kullanımı"
+  },
+  "Standby": {
+    "tr": "Bekleme"
+  },
+  "Start program when setup exits": {
+    "tr": "Kurulum kapandığında programı başlat"
+  },
+  "Start t&ype": {
+    "tr": "Başlangıç türü(&y)"
+  },
+  "Start type": {
+    "tr": "Başlangıç türü"
+  },
+  "Start type:": {
+    "tr": "Başlangıç türü:"
+  },
+  "State": {
+    "tr": "Durum"
+  },
+  "String Search": {
+    "tr": "Dize arama"
+  },
+  "String/Ordinal": {
+    "tr": "Dize/sıra numarası"
+  },
+  "Strings": {
+    "tr": "Dizeler"
+  },
+  "Strings...": {
+    "tr": "Dizeler..."
+  },
+  "Superseded": {
+    "tr": "Yerine yenisi kondu"
+  },
+  "Symbol path:": {
+    "tr": "Simge yolu:"
+  },
+  "System Informer Setup Wizard failed": {
+    "tr": "System Informer Kurulum Sihirbazı başarısız oldu"
+  },
+  "System Informer has been uninstalled.": {
+    "tr": "System Informer kaldırıldı."
+  },
+  "System calls delta": {
+    "tr": "Sistem çağrıları Δ"
+  },
+  "shut down": {
+    "tr": "Bilgisayarı kapat"
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nFirst target: %s\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "tr": "System Informer: bağlı aracıya bu oturumun geri kalanında şu işlem için izin verilsin mi: %s?\n\nİlk hedef: %s\n\nİsteyen: %s\n\nYalnızca amaçladığınız bir işlemse onaylayın."
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "tr": "System Informer: bağlı aracıya bu oturumun geri kalanında şu işlem için izin verilsin mi: %s?\n\nİsteyen: %s\n\nYalnızca amaçladığınız bir işlemse onaylayın."
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\n%s\n\nRequested by: %s\n\nThis request was made by an AI agent through System Informer. Confirm only if you intended it.": {
+    "tr": "System Informer: bağlı aracıya şu işlem için izin verilsin mi: %s%s%s?\n\n%s\n\nİsteyen: %s\n\nBu istek, bir yapay zekâ aracısı tarafından System Informer üzerinden yapıldı. Yalnızca amaçladığınız bir işlemse onaylayın."
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\nRequested by: %s\n\nThis sends the request off this machine to a service on the internet. Confirm only if you intended it.": {
+    "tr": "System Informer: bağlı aracıya şu işlem için izin verilsin mi: %s%s%s?\n\nİsteyen: %s\n\nİstek bu bilgisayardan İnternet'teki bir hizmete gönderilir. Yalnızca amaçladığınız bir işlemse onaylayın."
+  },
+  "Total bytes": {
+    "tr": "Toplam bayt"
+  },
+  "Total clusters": {
+    "tr": "Toplam küme"
+  },
+  "Total free": {
+    "tr": "Toplam boş"
+  },
+  "Total rate": {
+    "tr": "Toplam hız"
+  },
+  "Total rate average": {
+    "tr": "Ortalama toplam hız"
+  },
+  "Total sectors": {
+    "tr": "Toplam sektör"
+  },
+  "Trigger": {
+    "tr": "Tetikleyici"
+  },
+  "Triggers": {
+    "tr": "Tetikleyiciler"
+  },
+  "UIAccess:": {
+    "tr": "UIAccess:"
+  },
+  "Unable to capture the thread shadow stack.": {
+    "tr": "İş parçacığının gölge yığını yakalanamadı."
+  },
+  "Unable to change service trigger information.": {
+    "tr": "Hizmet tetikleyicisi bilgileri değiştirilemedi."
+  },
+  "Unable to commit detours transaction.": {
+    "tr": "Detours işlemi tamamlanamadı."
+  },
+  "Unable to create the search thread": {
+    "tr": "Arama iş parçacığı oluşturulamadı"
+  },
+  "Unable to disconnect the session": {
+    "tr": "Oturum bağlantısı kesilemedi"
+  },
+  "Unable to enumerate process handles": {
+    "tr": "İşlem tanıtıcıları listelenemedi"
+  },
+  "Unable to enumerate the CFG bitmap.": {
+    "tr": "CFG bit eşlemi listelenemedi."
+  },
+  "Unable to hibernate the computer.": {
+    "tr": "Bilgisayar hazırda bekletme durumuna geçirilemedi."
+  },
+  "Unable to load the archive file": {
+    "tr": "Arşiv dosyası yüklenemedi"
+  },
+  "Unable to load the pdb file": {
+    "tr": "PDB dosyası yüklenemedi"
+  },
+  "Unable to load the settings file.": {
+    "tr": "Ayar dosyası yüklenemedi."
+  },
+  "Unable to load the stack.": {
+    "tr": "Yığın yüklenemedi."
+  },
+  "Unable to locate routines.": {
+    "tr": "Yordamlar bulunamadı."
+  },
+  "Unable to log off the computer.": {
+    "tr": "Bilgisayarda oturum kapatılamadı."
+  },
+  "Unable to logoff the session": {
+    "tr": "Oturum kapatılamadı"
+  },
+  "Unable to open the semaphore": {
+    "tr": "Semafor açılamadı"
+  },
+  "Unable to open the thread": {
+    "tr": "İş parçacığı açılamadı"
+  },
+  "Unable to open the thread.": {
+    "tr": "İş parçacığı açılamadı."
+  },
+  "Unable to open the timer": {
+    "tr": "Zamanlayıcı açılamadı"
+  },
+  "Unable to query pagefile information.": {
+    "tr": "Disk belleği dosyası bilgileri sorgulanamadı."
+  },
+  "Unable to query process affinity.": {
+    "tr": "İşlemci işlem benzeşimi sorgulanamadı."
+  },
+  "Unable to query the current affinity.": {
+    "tr": "Geçerli işlemci benzeşimi sorgulanamadı."
+  },
+  "Unable to read memory": {
+    "tr": "Bellek okunamadı"
+  },
+  "Unable to read the mapped image.": {
+    "tr": "Eşlenmiş imaj okunamadı."
+  },
+  "Unable to refresh the stack.": {
+    "tr": "Yığın yenilenemedi."
+  },
+  "Unable to remove the reparse point.": {
+    "tr": "Yeniden ayrıştırma noktası kaldırılamadı."
+  },
+  "Unable to save resource.": {
+    "tr": "Kaynak kaydedilemedi."
+  },
+  "Unable to save the live kernel dump.": {
+    "tr": "Canlı çekirdek dökümü kaydedilemedi."
+  },
+  "Unable to shutdown WSL instances.": {
+    "tr": "WSL örnekleri kapatılamadı."
+  },
+  "Unable to terminate the job": {
+    "tr": "İş nesnesi sonlandırılamadı"
+  },
+  "Unable to unload the module": {
+    "tr": "Modül kaldırılamadı"
+  },
+  "Unable to write memory": {
+    "tr": "Belleğe yazılamadı"
+  },
+  "Undo": {
+    "tr": "Geri al"
+  },
+  "Unicast": {
+    "tr": "Tek noktaya yayın"
+  },
+  "Uninstall complete.": {
+    "tr": "Kaldırma tamamlandı."
+  },
+  "Uninstall failed with an error.": {
+    "tr": "Kaldırma bir hatayla başarısız oldu."
+  },
+  "Uninstall failed.": {
+    "tr": "Kaldırma başarısız oldu."
+  },
+  "Uninstalling": {
+    "tr": "Kaldırılıyor"
+  },
+  "Uninstalling System Informer...": {
+    "tr": "System Informer kaldırılıyor..."
+  },
+  "Unloaded Modules": {
+    "tr": "Kaldırılmış modüller"
+  },
+  "Unsigned": {
+    "tr": "İmzasız"
+  },
+  "Untrusted": {
+    "tr": "Güvenilmiyor"
+  },
+  "Unwind": {
+    "tr": "Yığın çözme"
+  },
+  "Update and shut down": {
+    "tr": "Güncelle ve bilgisayarı kapat"
+  },
+  "Uptime": {
+    "tr": "Çalışma süresi"
+  },
+  "Verified signer": {
+    "tr": "Doğrulanmış imzalayan"
+  },
+  "Thread Context": {
+    "tr": "İş parçacığı bağlamı"
+  },
+  "Thread Exit": {
+    "tr": "İş parçacığı çıkışı"
+  },
+  "Thread Stack": {
+    "tr": "İş parçacığı yığını"
+  },
+  "Thread Stack Scan": {
+    "tr": "İş parçacığı yığını taraması"
+  },
+  "Thread local storage": {
+    "tr": "İş parçacığı yerel depolaması"
+  },
+  "Thumbprint": {
+    "tr": "Parmak izi"
+  },
+  "Time Stamp": {
+    "tr": "Zaman damgası"
+  },
+  "Time stamp": {
+    "tr": "Zaman damgası"
+  },
+  "Timeout": {
+    "tr": "Zaman aşımı"
+  },
+  "Timeout (s):": {
+    "tr": "Zaman aşımı (s):"
+  },
+  "Timer": {
+    "tr": "Zamanlayıcı"
+  },
+  "Timestamp": {
+    "tr": "Zaman damgası"
+  },
+  "Toggle elevation": {
+    "tr": "Ayrıcalık yükseltmeyi değiştir"
+  },
+  "Volume": {
+    "tr": "Birim"
+  },
+  "Volume creation time": {
+    "tr": "Birim oluşturulma zamanı"
+  },
+  "Volume file system": {
+    "tr": "Birim dosya sistemi"
+  },
+  "Volume partition identifier(s)": {
+    "tr": "Birim bölüm tanımlayıcıları"
+  },
+  "Volume serial number": {
+    "tr": "Birim seri numarası"
+  },
+  "Volume trim bytes": {
+    "tr": "Birim TRIM baytı"
+  },
+  "Volume trim count": {
+    "tr": "Birim TRIM sayısı"
+  },
+  "Volume trim skipped bytes": {
+    "tr": "Birim TRIM atlanan bayt"
+  },
+  "Volume trim skipped count": {
+    "tr": "Birim TRIM atlama sayısı"
+  },
+  "Volume trim time": {
+    "tr": "Birim TRIM süresi"
+  },
+  "Volume unique identifier": {
+    "tr": "Birim benzersiz tanımlayıcısı"
+  },
+  "Volume version": {
+    "tr": "Birim sürümü"
+  },
+  "Volume(s)": {
+    "tr": "Birimler"
+  },
+  "WMI Root Namespace": {
+    "tr": "WMI kök ad alanı"
+  },
+  "WS Watch": {
+    "tr": "Çalışma kümesi izleme"
+  },
+  "WS watch is enabled.": {
+    "tr": "Çalışma kümesi izleme etkin."
+  },
+  "Wait Chain Traversal": {
+    "tr": "Bekleme zinciri dolaşımı"
+  },
+  "Waiting exclusive count": {
+    "tr": "Özel bekleyen sayısı"
+  },
+  "Waiting shared count": {
+    "tr": "Paylaşımlı bekleyen sayısı"
+  },
+  "Welcome to the System Informer Setup Wizard": {
+    "tr": "System Informer Kurulum Sihirbazı'na hoş geldiniz"
+  },
+  "Welcome to the System Informer Uninstall Wizard": {
+    "tr": "System Informer Kaldırma Sihirbazı'na hoş geldiniz"
+  },
+  "Windows Defender Offline Scan": {
+    "tr": "Windows Defender Çevrimdışı taraması"
+  },
+  "With AVX state context registers": {
+    "tr": "AVX durum bağlamı yazmaçlarını dahil et"
+  },
+  "With full auxiliary state": {
+    "tr": "tam yardımcı durumu dahil et"
+  },
+  "With full memory": {
+    "tr": "tüm belleği dahil et"
+  },
+  "With handle data": {
+    "tr": "tanıtıcı verilerini dahil et"
+  },
+  "With indirectly referenced memory": {
+    "tr": "dolaylı başvurulan belleği dahil et"
+  },
+  "With private read-write memory": {
+    "tr": "özel okuma-yazma belleğini dahil et"
+  },
+  "With private write-copy memory": {
+    "tr": "özel yazarken kopyalanan belleği dahil et"
+  },
+  "With process and thread data": {
+    "tr": "işlem ve iş parçacığı verilerini dahil et"
+  },
+  "With thread info": {
+    "tr": "iş parçacığı bilgilerini dahil et"
+  },
+  "With unloaded modules": {
+    "tr": "kaldırılmış modülleri dahil et"
+  },
+  "Without auxiliary state": {
+    "tr": "Yardımcı durum olmadan"
+  },
+  "Worker Factory": {
+    "tr": "Çalışan iş parçacığı fabrikası"
+  },
+  "Worker thread context: Unknown": {
+    "tr": "Çalışan iş parçacığı bağlamı: bilinmiyor"
+  },
+  "Worker thread start: Unknown": {
+    "tr": "Çalışan iş parçacığı başlangıcı: bilinmiyor"
+  },
+  "Write bytes": {
+    "tr": "Yazılan bayt"
+  },
+  "Write bytes delta": {
+    "tr": "Yazma baytı Δ"
+  },
+  "Write bytes:": {
+    "tr": "Yazılan bayt:"
+  },
+  "Write rate": {
+    "tr": "Yazma hızı"
+  },
+  "Write rate average": {
+    "tr": "Ortalama yazma hızı"
+  },
+  "Writes": {
+    "tr": "Yazmalar"
+  },
+  "Writes delta": {
+    "tr": "Yazma Δ"
+  },
+  "critical handle(s)": {
+    "tr": "kritik tanıtıcılar"
+  },
+  "critical process handle(s)": {
+    "tr": "kritik işlem tanıtıcıları"
+  },
+  "critical status on the thread": {
+    "tr": "iş parçacığının kritik durumu"
+  },
+  "milliseconds": {
+    "tr": "Milisaniye"
+  },
+  "the job": {
+    "tr": "iş nesnesi"
+  },
+  "the repase point": {
+    "tr": "yeniden ayrıştırma noktası"
+  },
+  "the selected handle": {
+    "tr": "seçili tanıtıcı"
+  },
+  "the selected handles": {
+    "tr": "seçili tanıtıcılar"
+  },
+  "the window property": {
+    "tr": "pencere özelliği"
+  },
+  ".NET Core %lu.%lu.%lu.%lu": {
+    "tr": ".NET Core %lu.%lu.%lu.%lu"
+  },
+  ".NET Framework %lu.%lu.%lu.%lu": {
+    "tr": ".NET Framework %lu.%lu.%lu.%lu"
+  },
+  "Add privilege": {
+    "tr": "Ayrıcalık ekle"
+  },
+  "CFG export suppression": {
+    "tr": "CFG dışa aktarım engelleme"
+  },
+  "CPU history": {
+    "tr": "CPU kullanım geçmişi"
+  },
+  "Characteristics": {
+    "tr": "Nitelikler"
+  },
+  "Column Set Name": {
+    "tr": "Sütun kümesi adı"
+  },
+  "Connect to session": {
+    "tr": "Oturuma bağlan"
+  },
+  "Country": {
+    "tr": "Ülke"
+  },
+  "Desktop Windows": {
+    "tr": "Masaüstü pencereleri"
+  },
+  "Display windows for the following desktop:": {
+    "tr": "Şu masaüstünün pencerelerini göster:"
+  },
+  "Edit entry": {
+    "tr": "Girdiyi düzenle"
+  },
+  "Edit the value:": {
+    "tr": "Değeri düzenleyin:"
+  },
+  "Enter a custom integrity level:": {
+    "tr": "Özel bir bütünlük düzeyi girin:"
+  },
+  "Enter a name for this column set:": {
+    "tr": "Bu sütun kümesi için bir ad girin:"
+  },
+  "Enter an address:": {
+    "tr": "Bir adres girin:"
+  },
+  "Enter an offset:": {
+    "tr": "Bir uzaklık girin:"
+  },
+  "Enter new Window DPI:": {
+    "tr": "Yeni pencere DPI değerini girin:"
+  },
+  "Enter the filter pattern:": {
+    "tr": "Filtre desenini girin:"
+  },
+  "Enter the new value:": {
+    "tr": "Yeni değeri girin:"
+  },
+  "Forwarded name": {
+    "tr": "Yönlendirilmiş ad"
+  },
+  "Go to Offset": {
+    "tr": "Uzaklığa git"
+  },
+  "Hint": {
+    "tr": "İpucu"
+  },
+  "I/O history": {
+    "tr": "G/Ç geçmişi"
+  },
+  "Integrity Level": {
+    "tr": "Bütünlük düzeyi"
+  },
+  "New entry": {
+    "tr": "Yeni girdi"
+  },
+  "Ordinal": {
+    "tr": "Sıra numarası"
+  },
+  "Ordinal name": {
+    "tr": "Sıra numarası adı"
+  },
+  "Ping the Hostname or IP Address": {
+    "tr": "Ana bilgisayar adına veya IP adresine ping gönder"
+  },
+  "Private bytes history": {
+    "tr": "Özel bayt geçmişi"
+  },
+  "RAW (end)": {
+    "tr": "RAW (son)"
+  },
+  "RAW (size)": {
+    "tr": "RAW (boyut)"
+  },
+  "RAW (start)": {
+    "tr": "RAW (başlangıç)"
+  },
+  "RVA (size)": {
+    "tr": "RVA (boyut)"
+  },
+  "Read/Write Address": {
+    "tr": "Adreste oku/yaz"
+  },
+  "Select a privilege to add:": {
+    "tr": "Eklenecek ayrıcalığı seçin:"
+  },
+  "Slack space": {
+    "tr": "Kullanılmayan alan"
+  },
+  "String": {
+    "tr": "Dize"
+  },
+  "Symbol name": {
+    "tr": "Simge adı"
+  },
+  "System Idle Process": {
+    "tr": "Sistem boşta işlemi"
+  },
+  "Timeline": {
+    "tr": "Zaman çizelgesi"
+  },
+  "Tracert the Hostname or IP Address": {
+    "tr": "Ana bilgisayar adına veya IP adresine rota izle"
+  },
+  "Undecorated name": {
+    "tr": "Süslemesiz ad"
+  },
+  "Whois the Hostname or IP Address": {
+    "tr": "Ana bilgisayar adı veya IP adresi için Whois sorgula"
+  },
+  "You can use an IPv4 or IPv6 address as the target or a fully qualified domain name (FQDN) or a website URL as the target.": {
+    "tr": "Hedef olarak bir IPv4 veya IPv6 adresi, tam etki alanı adı (FQDN) ya da web sitesi URL'si kullanabilirsiniz."
+  },
+  "Thanks to:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Contributors</a> - thank you for your additions!\n    Donors - thank you for your support!\n\nSystem Informer uses the following components:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> by Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> by Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> by Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> by Michael Clark\n    MD5 code by Jouni Malinen\n    SHA1 code by Filip Navara, based on code by Steve Reid\n": {
+    "tr": "Teşekkürler:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Katkıda bulunanlar</a> — katkılarınız için teşekkürler!\n    Bağışçılar — desteğiniz için teşekkürler!\n\nSystem Informer şu bileşenleri kullanır:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> by Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> by Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> by Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> by Michael Clark\n    MD5 code by Jouni Malinen\n    SHA1 code by Filip Navara, based on code by Steve Reid\n"
+  },
+  "Possible values:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nModifiers:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n": {
+    "tr": "Olası değerler:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nDeğiştiriciler:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n"
+  },
+  "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s": {
+    "tr": "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s"
+  },
+  "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu": {
+    "tr": "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu"
+  },
+  "accept: application/json": {
+    "tr": "accept: application/json"
+  },
+  "Winsider Seminars & Solutions Inc.": {
+    "tr": "Winsider Seminars & Solutions Inc."
+  },
+  "Copyright (c) Winsider Seminars && Solutions, Inc.": {
+    "tr": "Copyright (c) Winsider Seminars && Solutions, Inc."
+  },
+  "False": {
+    "tr": "Yanlış"
+  },
+  "No.": {
+    "tr": "No."
+  },
+  "Release": {
+    "tr": "Serbest bırak"
+  },
+  "Resuming a process tree will cause the process and its descendants to be resumed.": {
+    "tr": "İşlem ağacını sürdürmek, işlemi ve tüm alt süreçlerini sürdürür."
+  },
+  "Setup has finished installing System Informer on your computer. The application may be launched by selecting the installed shortcuts.": {
+    "tr": "System Informer kurulumu tamamlandı. Uygulamayı oluşturulan kısayollardan başlatabilirsiniz."
+  },
+  "Setup is currently in progress. Cancelling now may leave System Informer partially installed or updated.\r\n\r\nAre you sure you want to cancel?": {
+    "tr": "Kurulum devam ediyor. Şimdi iptal etmek, System Informer'ın kısmen yüklü veya güncellenmiş kalmasına neden olabilir.\r\n\r\nİptal edilsin mi?"
+  },
+  "Terminating a job will terminate all processes assigned to it.": {
+    "tr": "İş nesnesini sonlandırmak, ona atanmış tüm işlemleri sonlandırır."
+  },
+  "The repase point will be permanently deleted.": {
+    "tr": "Yeniden ayrıştırma noktası kalıcı olarak silinecek."
+  },
+  "True": {
+    "tr": "Doğru"
+  },
+  "Working set watch allows you to monitor page faults that occur in a process. You must enable WS watch for the process to start the monitoring. Once WS watch is enabled, it cannot be disabled.": {
+    "tr": "Çalışma kümesi izleme, işlemdeki sayfa hatalarını izlemenizi sağlar. Başlamak için işlemde WS izlemeyi etkinleştirin. Etkinleştirildikten sonra devre dışı bırakılamaz."
+  },
+  "algorithm %lu, RSA %lu-bit (exponent %lu bytes, modulus %lu bytes)": {
+    "tr": "Algoritma %lu, RSA %lu bit (üs %lu bayt, modül %lu bayt)"
+  },
+  "false": {
+    "tr": "Yanlış"
+  },
+  "true": {
+    "tr": "Doğru"
+  },
+  "•  SHA-256 hashes of scanned images, for reputation lookup": {
+    "tr": "•  İtibar sorgulamak için taranan imajların SHA-256 karmaları"
+  },
+  "🪟 WinDbg (Preview)\n%s": {
+    "tr": "🪟 WinDbg (Preview)\n%s"
+  },
+  "%u h %u m %u s ago": {
+    "tr": "%u sa %u dk %u sn önce"
+  },
+  "%u h %u m ago": {
+    "tr": "%u sa %u dk önce"
+  },
+  "%u h %u s ago": {
+    "tr": "%u sa %u sn önce"
+  },
+  "%u h ago": {
+    "tr": "%u sa önce"
+  },
+  "%u m %u s ago": {
+    "tr": "%u dk %u sn önce"
+  },
+  "%u m ago": {
+    "tr": "%u dk önce"
+  },
+  "%u s ago": {
+    "tr": "%u sn önce"
+  },
+  "ProdID SHA-256 (PE Viewer)": {
+    "tr": "ProdID SHA-256 (PE Viewer)"
+  },
+  "ProdID count SHA-256 (PE Viewer)": {
+    "tr": "ProdID count SHA-256 (PE Viewer)"
+  },
+  "ProdID version SHA-256 (PE Viewer)": {
+    "tr": "ProdID version SHA-256 (PE Viewer)"
+  },
+  "ProdID version count SHA-256 (PE Viewer)": {
+    "tr": "ProdID version count SHA-256 (PE Viewer)"
+  },
+  "Rich header MD5 (deobfuscated)": {
+    "tr": "Rich başlığı MD5 (karmaşıklaştırması kaldırılmış)"
+  },
+  "Rich header MD5 (obfuscated)": {
+    "tr": "Rich başlığı MD5 (karmaşıklaştırılmış)"
+  },
+  "Rich header SHA-1 (deobfuscated)": {
+    "tr": "Rich başlığı SHA-1 (karmaşıklaştırması kaldırılmış)"
+  },
+  "Rich header SHA-1 (obfuscated)": {
+    "tr": "Rich başlığı SHA-1 (karmaşıklaştırılmış)"
+  },
+  "Sorted ProdID SHA-256 (PE Viewer)": {
+    "tr": "Sorted ProdID SHA-256 (PE Viewer)"
+  },
+  "Sorted ProdID count SHA-256 (PE Viewer)": {
+    "tr": "Sorted ProdID count SHA-256 (PE Viewer)"
+  },
+  "Sorted ProdID version SHA-256 (PE Viewer)": {
+    "tr": "Sorted ProdID version SHA-256 (PE Viewer)"
+  },
+  "Sorted ProdID version count SHA-256 (PE Viewer)": {
+    "tr": "Sorted ProdID version count SHA-256 (PE Viewer)"
+  },
+  "Enable Services submenu for processes": {
+    "tr": "işlemler için Hizmetler alt menüsü etkinleştir"
+  },
+  "Group processes by application (show group totals)": {
+    "tr": "İşlemleri uygulamaya göre grupla (grup toplamlarını göster)"
+  },
+  "Highlight alert by thread ID": {
+    "tr": "İş parçacığı kimliğine göre uyarıyı vurgula"
+  },
+  "Image base: 0x%I64x\r\nImage length: 0x%I64x\r\nLink-time address: 0x%I64x\r\nDevice path length: %I64u bytes": {
+    "tr": "Görüntünün taban adresi: 0x%I64x\r\nGörüntü uzunluğu: 0x%I64x\r\nBağlama anındaki adres: 0x%I64x\r\nAygıt yolu uzunluğu: %I64u bayt"
+  },
+  "Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "tr": "Not: Gerçek zamanlı öncelik, kullanıcıda SeIncreaseBasePriorityPrivilege ayrıcalığı veya işlemin yönetici olarak çalışmasını gerektirir."
+  },
+  "Processes highlighted red are hidden while those highlighted grey have terminated.": {
+    "tr": "Kırmızıyla vurgulanan işlemler gizlidir, griyle vurgulananlar sonlandırılmıştır."
+  },
+  "Processing thread ": {
+    "tr": "İş parçacığı işleniyor: "
+  },
+  "Removing privileges may reduce the functionality of the process, and is permanent for the lifetime of the process.": {
+    "tr": "Ayrıcalıkları kaldırmak işlemin işlevlerini kısıtlayabilir. Kaldırılan ayrıcalıklar bu işlemin ömrü boyunca geri yüklenemez."
+  },
+  "Select the default process page priority.": {
+    "tr": "Varsayılan işlem bellek sayfası önceliğini seçin."
+  },
+  "Select the default process priority.": {
+    "tr": "Varsayılan işlem önceliğini seçin."
+  },
+  "Select the process activity moderation throttling state.": {
+    "tr": "İşlem etkinliği düzenleme kısıtlama durumunu seçin."
+  },
+  "Show commit charge instead of physical memory in summary view": {
+    "tr": "Özette fiziksel bellek yerine ayrılmış belleği göster"
+  },
+  "Suspending a process tree will cause the process and its descendants to be suspended.": {
+    "tr": "İşlem ağacını askıya almak, işlemi ve tüm alt süreçlerini askıya alır."
+  },
+  "Terminating a process tree will cause the process and its descendants to be terminated.": {
+    "tr": "İşlem ağacını sonlandırmak, işlemi ve tüm alt süreçlerini sonlandırır."
+  },
+  "The IO priority will be applied by Windows even when System Informer isn't currently running. Note: High IO priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "tr": "System Informer çalışmıyorken de bu G/Ç önceliği Windows tarafından uygulanır. Not: Yüksek G/Ç önceliği, kullanıcıda SeIncreaseBasePriorityPrivilege ayrıcalığı veya işlemin yönetici olarak çalışmasını gerektirir."
+  },
+  "The process is in a job, but opening one has no user-mode route: it comes from the System Informer driver, which is not available to this instance (access level: %s).": {
+    "tr": "İşlem bir iş nesnesindedir; ancak bu nesneyi kullanıcı modundan açma yolu yoktur. Bunun için bu örnekte kullanılamayan System Informer sürücüsü gerekir (erişim düzeyi: %s)."
+  },
+  "The process priority will be applied by Windows even when System Informer isn't currently running. Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "tr": "System Informer çalışmıyorken de bu işlem önceliği Windows tarafından uygulanır. Not: Gerçek zamanlı öncelik, kullanıcıda SeIncreaseBasePriorityPrivilege ayrıcalığı veya işlemin yönetici olarak çalışmasını gerektirir."
+  },
+  "The process will be restarted with the same command line, working directory and privileges.": {
+    "tr": "İşlem aynı komut satırı, çalışma dizini ve ayrıcalıklarla yeniden başlatılacak."
+  },
+  "There are no threads to display.": {
+    "tr": "Gösterilecek iş parçacığı yok."
+  },
+  "Thread Create": {
+    "tr": "İş parçacığı oluşturma"
+  },
+  "Thread Execute": {
+    "tr": "İş parçacığı yürütme"
+  },
+  "Unable to add the process to the job": {
+    "tr": "İşlem, iş nesnesine eklenemedi"
+  },
+  "Unable to change the thread critical status.": {
+    "tr": "İş parçacığının kritik durumu değiştirilemedi."
+  },
+  "Unable to empty the memory list.": {
+    "tr": "Bellek listesi boşaltılamadı."
+  },
+  "Unable to open the process": {
+    "tr": "İşlem açılamadı"
+  },
+  "Unable to open the process.": {
+    "tr": "İşlem açılamadı."
+  },
+  "Unable to query memory information:\n%s": {
+    "tr": "Bellek bilgileri sorgulanamadı:\n%s"
+  },
+  "Unable to query process boost.": {
+    "tr": "İşlem öncelik artırımı sorgulanamadı."
+  },
+  "Unable to query process efficiency mode.": {
+    "tr": "İşlem verimlilik modu sorgulanamadı."
+  },
+  "Unable to query the process.": {
+    "tr": "İşlem sorgulanamadı."
+  },
+  "Unable to query the thread context.": {
+    "tr": "İş parçacığı bağlamı sorgulanamadı."
+  },
+  "With full memory info": {
+    "tr": "tam bellek bilgilerini dahil et"
+  },
+  "critical status on the process": {
+    "tr": "işlemin kritik durumu"
+  },
+  "the selected process(es)": {
+    "tr": "seçili işlemler"
+  },
+  "A license key and account number are required to download GeoLite database updates and either the key or number are not configured.\n\nGeoLite license keys and accounts are free. If you're unsure how to create keys then please review the documentation here: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nOnce you've created the key you can copy/paste the text into the Options window > NetworkTools settings and System Informer can start downloading GeoLite database updates.\n\nSpecial thanks to MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) for continuing free GeoLite services <3": {
+    "tr": "GeoLite veritabanı güncellemeleri için lisans anahtarı ve hesap numarası gerekir; bunlardan biri yapılandırılmamış.\n\nGeoLite lisans anahtarları ve hesapları ücretsizdir. Anahtar oluşturma yönergeleri: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nAnahtarı oluşturduktan sonra Seçenekler penceresi > NetworkTools ayarlarına kopyalayıp yapıştırın. System Informer bundan sonra GeoLite veritabanı güncellemelerini indirebilir.\n\nÖzel teşekkürler: MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>); ücretsiz GeoLite hizmetlerini sürdürdükleri için <3"
+  },
+  "Later requests to %s are confirmed by the connected client instead of by System Informer, which cannot check how the client presents them.": {
+    "tr": "Sonraki %s isteklerini System Informer yerine bağlı istemci onaylar. System Informer, istemcinin bunları nasıl sunduğunu denetleyemez."
+  },
+  "Unable to query handle information:\n%s": {
+    "tr": "Tanıtıcı bilgileri sorgulanamadı:\n%s"
+  },
+  "The selected installation directory already contains files and data. If you continue this directory and files will be deleted.\r\n\r\nDo you want to change the directory?": {
+    "tr": "Seçilen kurulum dizini zaten dosya ve veri içeriyor. Devam ederseniz bu dizin ve dosyalar silinecek.\r\n\r\nDizin değiştirilsin mi?"
+  },
+  "This will install System Informer on your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "tr": "System Informer bilgisayarınıza yüklenecek. System Informer; sistem kaynaklarını izlemenize, yazılımda hata ayıklamanıza ve kötü amaçlı yazılımları tespit etmenize yardımcı olur."
+  },
+  "This will uninstall System Informer from your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "tr": "System Informer bilgisayarınızdan kaldırılacak. System Informer; sistem kaynaklarını izlemenize, yazılımda hata ayıklamanıza ve kötü amaçlı yazılımları tespit etmenize yardımcı olur."
+  },
+  "Unable to retrieve unload event trace information.": {
+    "tr": "Modül kaldırma olayı izleme bilgileri alınamadı."
+  },
+  "change the execution required state": {
+    "tr": "yürütme gerekli durumunu değiştir"
+  },
+  "•  Files unknown to Hybrid-Analysis are uploaded for full analysis": {
+    "tr": "•  Hybrid-Analysis tarafından bilinmeyen dosyalar tam analiz için yüklenir"
+  },
+  "an MCP client that did not identify itself": {
+    "tr": "kimliğini bildirmemiş bir MCP istemcisi"
+  },
+  "an unidentified client": {
+    "tr": "tanımlanamayan bir istemci"
+  },
+  "Activity moderation": {
+    "tr": "Etkinlik düzenleme"
+  },
+  "Enable cycle-based CPU usage": {
+    "tr": "döngü tabanlı CPU kullanımı etkinleştir"
+  },
+  "Enable fixed graph scaling (experimental)": {
+    "tr": "sabit grafik ölçeği etkinleştir (deneysel)"
+  },
+  "Enable persistent layout": {
+    "tr": "düzeni kalıcı kaydetme etkinleştir"
+  },
+  "Enable start as admin (experimental)": {
+    "tr": "yönetici olarak başlatma etkinleştir (deneysel)"
+  },
+  "File reads": {
+    "tr": "Dosya okumaları"
+  },
+  "File trim count": {
+    "tr": "Dosya TRIM sayısı"
+  },
+  "File writes": {
+    "tr": "Dosya yazmaları"
+  },
+  "I/O writes": {
+    "tr": "G/Ç yazmaları"
+  },
+  "Signature check failed. Click Retry to download the channel again.": {
+    "tr": "İmza doğrulaması başarısız. Kanalı yeniden indirmek için Yeniden dene'ye tıklayın."
+  },
+  "The page priority will be applied by Windows even when System Informer isn't currently running.": {
+    "tr": "System Informer çalışmıyorken de bu sayfa önceliği Windows tarafından uygulanır."
+  },
+  "Disposition: ": {
+    "tr": "Açma sonucu: "
+  },
+  "Disposition: Created": {
+    "tr": "Açma sonucu: Oluşturuldu"
+  },
+  "Disposition: Opened": {
+    "tr": "Açma sonucu: Açıldı"
+  },
+  "Extended character set": {
+    "tr": "Genişletilmiş karakter kümesi"
+  },
+  "Failed logon attempts since": {
+    "tr": "Başarısız oturum açma sayımı başlangıcı"
+  },
+  "Flush heaps": {
+    "tr": "Yığınları boşalt"
+  },
+  "OpFlags: 0x": {
+    "tr": "OpFlags: 0x"
+  },
+  "Unable to preview CLR table rows because CLR metadata is unavailable.": {
+    "tr": "CLR meta verileri kullanılamadığından tablo satırları önizlenemedi."
+  },
+  "- Process Hacker was renamed System Informer.\n- Process Hacker does not support Windows 10 or 11.\n- Process Hacker will not be updated.\n- Process Hacker will not be uninstalled.\n\nThis update will now install System Informer.\n\nPlease remember to uninstall Process Hacker. Thanks <3": {
+    "tr": "- Process Hacker, System Informer olarak yeniden adlandırıldı.\n- Process Hacker, Windows 10 veya 11'i desteklemiyor.\n- Process Hacker güncellenmeyecek.\n- Process Hacker otomatik kaldırılmayacak.\n\nBu güncelleme System Informer'ı yükleyecek.\n\nLütfen Process Hacker'ı kaldırmayı unutmayın. Teşekkürler <3"
+  },
+  "Note: FPS monitoring requires either administrative privileges or the current user a member of the \"Performance Log Users\" group.": {
+    "tr": "Not: FPS izleme, yönetici ayrıcalıkları veya geçerli kullanıcının \"Performance Log Users\" grubuna üyeliğini gerektirir."
+  },
+  "Setting handle attributes requires a connection to the kernel driver.": {
+    "tr": "Tanıtıcı özniteliklerini ayarlamak için çekirdek sürücüsüne bağlantı gerekir."
+  },
+  "&Disable all": {
+    "tr": "Tümünü devre dışı bırak(&D)"
+  },
+  "&Edit columns…": {
+    "tr": "Sütunları düzenle…(&E)"
+  },
+  "Disable all": {
+    "tr": "Tümünü devre dışı bırak"
+  },
+  "Choose Columns": {
+    "tr": "Sütunları seç"
+  },
+  "Choose columns...": {
+    "tr": "Sütunları seç..."
+  },
+  "Hide column": {
+    "tr": "sütunu gizle"
+  },
+  "Hide parameters": {
+    "tr": "parametreleri gizle"
+  },
+  "Loa&d column set": {
+    "tr": "Sütun kümesini yükle(&d)"
+  },
+  "Allow sandboxed clients (AppContainer or low integrity)": {
+    "tr": "Korumalı alan istemcilerine izin ver (AppContainer veya düşük bütünlük)"
+  },
+  "Adapter": {
+    "tr": "Bağdaştırıcı"
+  },
+  "Adapter ": {
+    "tr": "Bağdaştırıcı "
+  },
+  "Hide code": {
+    "tr": "kodu gizle"
+  },
+  "&Connect": {
+    "tr": "Bağlan(&C)"
+  },
+  "&Inherit": {
+    "tr": "Devral(&I)"
+  },
+  "&Inspect": {
+    "tr": "İncele(&I)"
+  },
+  "&Inspect\bEnter": {
+    "tr": "İncele(&I)\bEnter"
+  },
+  "&Sleep": {
+    "tr": "Uyku(&S)"
+  },
+  "&Window": {
+    "tr": "Pencere(&W)"
+  },
+  "Connected": {
+    "tr": "Bağlı"
+  },
+  "Inherit": {
+    "tr": "Devral"
+  },
+  "Inspect": {
+    "tr": "İncele"
+  },
+  "Window": {
+    "tr": "Pencere"
+  },
+  "\nLauncher: %s (self-reported)": {
+    "tr": "\nBaşlatıcı: %s (kendi beyanı)"
+  },
+  "\nObject: ": {
+    "tr": "\nNesne: "
+  },
+  " (Antimalware)": {
+    "tr": " (Kötü amaçlı yazılımdan koruma)"
+  },
+  " bits)": {
+    "tr": " bit)"
+  },
+  " load": {
+    "tr": " yük"
+  },
+  "&Hide waiting connections": {
+    "tr": "Bekleyen bağlantıları gizle(&H)"
+  },
+  "&Open link\bEnter": {
+    "tr": "Bağlantıyı aç(&O)\bEnter"
+  },
+  "&Restore": {
+    "tr": "Geri yükle(&R)"
+  },
+  "&System variables": {
+    "tr": "Sistem değişkenleri(&S)"
+  },
+  "Restore": {
+    "tr": "Geri yükle"
+  },
+  "(Not responding) ": {
+    "tr": "(Yanıt vermiyor) "
+  },
+  "(Terminated) ": {
+    "tr": "(Sonlandırıldı) "
+  },
+  "(unnamed)": {
+    "tr": "(Adsız)"
+  },
+  ", Core ": {
+    "tr": ", Çekirdek "
+  },
+  "%s\r\n\r\nThis folder is a link to %s, which is a protected folder.": {
+    "tr": "%s\r\n\r\nBu klasör, korunan %s klasörüne bir bağlantıdır."
+  },
+  "Are you sure you want to uninstall System Informer?": {
+    "tr": "System Informer kaldırılsın mı?"
+  },
+  "Attributes": {
+    "tr": "Öznitelikler"
+  },
+  "Authorization": {
+    "tr": "Yetkilendirme"
+  },
+  "Binary path": {
+    "tr": "Yürütülebilir dosya yolu"
+  },
+  "Binary path:": {
+    "tr": "Yürütülebilir dosya yolu:"
+  },
+  "Binding": {
+    "tr": "Bağlama"
+  },
+  "Bits": {
+    "tr": "Bit"
+  },
+  "AppDomain: ": {
+    "tr": "AppDomain: "
+  },
+  "Anon replies: 0": {
+    "tr": "Anonim yanıtlar: 0"
+  },
+  "Attached start key": {
+    "tr": "Eklenilen başlangıç anahtarı"
+  },
+  "&Create service...": {
+    "tr": "Hizmet oluştur...(&C)"
+  },
+  "C&ontinue": {
+    "tr": "Devam et(&o)"
+  },
+  "CPU (kernel)": {
+    "tr": "CPU (çekirdek)"
+  },
+  "CPU (relative)": {
+    "tr": "CPU (göreli)"
+  },
+  "Cleared": {
+    "tr": "Temizlendi"
+  },
+  "CodePage data": {
+    "tr": "Kod sayfası verileri"
+  },
+  "Configuration": {
+    "tr": "Yapılandırma"
+  },
+  "Configure": {
+    "tr": "Yapılandır"
+  },
+  "Contains...": {
+    "tr": "İçerir..."
+  },
+  "Continue": {
+    "tr": "Devam et"
+  },
+  "Create Service": {
+    "tr": "Hizmet oluştur"
+  },
+  "Create UIAccess": {
+    "tr": "UIAccess oluştur"
+  },
+  "Create dump fi&le": {
+    "tr": "Döküm dosyası oluştur(&l)"
+  },
+  "Create live kernel dump fi&le": {
+    "tr": "Canlı çekirdek döküm dosyası oluştur(&l)"
+  },
+  "Crypto": {
+    "tr": "Kriptografi"
+  },
+  "Current Window Desktop": {
+    "tr": "Geçerli pencere masaüstü"
+  },
+  "Capture user pages": {
+    "tr": "Kullanıcı sayfalarını yakala"
+  },
+  "Change directory": {
+    "tr": "Dizini değiştir"
+  },
+  "Check images for coherency": {
+    "tr": "Yürütülebilir imajların tutarlılığını denetle"
+  },
+  "Check images for digital signatures": {
+    "tr": "İmajların dijital imzalarını denetle"
+  },
+  "Check services for digital signatures": {
+    "tr": "Hizmetlerin dijital imzalarını denetle"
+  },
+  "Checking for an updated release...": {
+    "tr": "Yeni sürüm denetleniyor..."
+  },
+  "Checking for pending platform update...": {
+    "tr": "Bekleyen platform güncellemesi denetleniyor..."
+  },
+  "Create this task with Administrative privileges.": {
+    "tr": "Bu görevi yönetici ayrıcalıklarıyla oluştur."
+  },
+  "Create this task with TrustedInstaller privileges.": {
+    "tr": "Bu görevi TrustedInstaller ayrıcalıklarıyla oluştur."
+  },
+  "Cut": {
+    "tr": "Kes"
+  },
+  "Destroy": {
+    "tr": "Yok et"
+  },
+  "Display name": {
+    "tr": "Görünen ad"
+  },
+  "Display name:": {
+    "tr": "Görünen ad:"
+  },
+  "Duration": {
+    "tr": "Süre"
+  },
+  "Edit Data": {
+    "tr": "Veriyi düzenle"
+  },
+  "Edit Environment Variable": {
+    "tr": "Ortam değişkenini düzenle"
+  },
+  "Edit Text": {
+    "tr": "Metni düzenle"
+  },
+  "Customize Toolbar": {
+    "tr": "Araç çubuğunu özelleştir"
+  },
+  "Disk monitoring requires System Informer to be restarted with administrative privileges.": {
+    "tr": "Disk izleme için System Informer yönetici ayrıcalıklarıyla yeniden başlatılmalıdır."
+  },
+  "Emptying system file cache ...": {
+    "tr": "sistem dosyası önbelleği boşaltılıyor..."
+  },
+  "Enable Disk and Network graphs": {
+    "tr": "disk ve ağ grafikleri etkinleştir"
+  },
+  "Enable Disk and Network monitoring": {
+    "tr": "disk ve ağ izleme etkinleştir"
+  },
+  "Enable actions for stops with errors": {
+    "tr": "hatalı duruşlar için eylemler etkinleştir"
+  },
+  "Enable auto focus to search box": {
+    "tr": "arama kutusuna otomatik odaklanma etkinleştir"
+  },
+  "Enable icons": {
+    "tr": "simgeler etkinleştir"
+  },
+  "Enable kernel-mode driver": {
+    "tr": "çekirdek modu sürücüsü etkinleştir"
+  },
+  "Enable large toolbar icons": {
+    "tr": "büyük araç çubuğu simgeleri etkinleştir"
+  },
+  "Enable modern icons": {
+    "tr": "modern simgeler etkinleştir"
+  },
+  "Enable plugins": {
+    "tr": "eklentiler etkinleştir"
+  },
+  "Enable scanning": {
+    "tr": "tarama etkinleştir"
+  },
+  "Enable single click icons": {
+    "tr": "simgeleri tek tıklamayla kullanma etkinleştir"
+  },
+  "Enable smooth graphs": {
+    "tr": "yumuşak grafikler etkinleştir"
+  },
+  "Enable status bar": {
+    "tr": "durum çubuğu etkinleştir"
+  },
+  "Enable theme support": {
+    "tr": "tema desteği etkinleştir"
+  },
+  "Enable theme support (experimental)": {
+    "tr": "tema desteği etkinleştir (deneysel)"
+  },
+  "Enable toolbar": {
+    "tr": "araç çubuğu etkinleştir"
+  },
+  "Enable transparent icons": {
+    "tr": "saydam simgeler etkinleştir"
+  },
+  "Enable warnings": {
+    "tr": "uyarılar etkinleştir"
+  },
+  "Examples:\nUSB*\n*Keyboard*": {
+    "tr": "Örnekler:\nUSB*\n*Keyboard*"
+  },
+  "I/O other": {
+    "tr": "Diğer G/Ç"
+  },
+  "I/O other delta": {
+    "tr": "Diğer G/Ç Δ"
+  },
+  "File propert&ies": {
+    "tr": "Dosya özellikleri(&i)"
+  },
+  "Filter origin": {
+    "tr": "Filtre kaynağı"
+  },
+  "Function": {
+    "tr": "İşlev"
+  },
+  "Graph layout": {
+    "tr": "Grafik düzeni"
+  },
+  "Hash": {
+    "tr": "Karma"
+  },
+  "Firewall monitoring requires System Informer to be restarted with administrative privileges.": {
+    "tr": "Güvenlik duvarı izleme için System Informer yönetici ayrıcalıklarıyla yeniden başlatılmalıdır."
+  },
+  "Freezing does not persist after exiting System Informer.": {
+    "tr": "System Informer kapatıldığında dondurma sona erer."
+  },
+  "Interrupts": {
+    "tr": "Kesmeler"
+  },
+  "Kernel CPU time": {
+    "tr": "Çekirdek CPU süresi"
+  },
+  "Kernel WS": {
+    "tr": "Çekirdek WS"
+  },
+  "Kernel stack usage": {
+    "tr": "Çekirdek yığını kullanımı"
+  },
+  "Kernel time": {
+    "tr": "Çekirdek süresi"
+  },
+  "Kickoff time": {
+    "tr": "Zorunlu oturum kapatma zamanı"
+  },
+  "Last successful logon": {
+    "tr": "Son başarılı oturum açma"
+  },
+  "Latency": {
+    "tr": "Gecikme"
+  },
+  "Launcher": {
+    "tr": "Başlatıcı"
+  },
+  "Left Edge": {
+    "tr": "Sol kenar"
+  },
+  "Light": {
+    "tr": "Açık"
+  },
+  "Linked Token": {
+    "tr": "Bağlı belirteç"
+  },
+  "Linked token": {
+    "tr": "Bağlı belirteç"
+  },
+  "Lock count": {
+    "tr": "Kilit sayısı"
+  },
+  "Logon ID": {
+    "tr": "Oturum açma kimliği"
+  },
+  "Logon domain": {
+    "tr": "Oturum açma etki alanı"
+  },
+  "Logon server": {
+    "tr": "Oturum açma sunucusu"
+  },
+  "Logon time": {
+    "tr": "Oturum açma zamanı"
+  },
+  "M&aximize": {
+    "tr": "Ekranı kapla(&a)"
+  },
+  "M&inimize": {
+    "tr": "Simge durumuna küçült(&i)"
+  },
+  "Maximize": {
+    "tr": "Ekranı kapla"
+  },
+  "Minimize": {
+    "tr": "Simge durumuna küçült"
+  },
+  "Mft reads": {
+    "tr": "MFT okumaları"
+  },
+  "Mft writes": {
+    "tr": "MFT yazmaları"
+  },
+  "Mitigation Policies": {
+    "tr": "Azaltma ilkeleri"
+  },
+  "Mitigation policies": {
+    "tr": "Azaltma ilkeleri"
+  },
+  "Mitigation policies:": {
+    "tr": "Azaltma ilkeleri:"
+  },
+  "Move Down": {
+    "tr": "Aşağı taşı"
+  },
+  "Move Up": {
+    "tr": "Yukarı taşı"
+  },
+  "Move down": {
+    "tr": "Aşağı taşı"
+  },
+  "Move up": {
+    "tr": "Yukarı taşı"
+  },
+  "NTFS Object Identifiers": {
+    "tr": "NTFS nesne tanımlayıcıları"
+  },
+  "NTFS Security Descriptors": {
+    "tr": "NTFS güvenlik tanımlayıcıları"
+  },
+  "NTFS SecurityID": {
+    "tr": "NTFS güvenlik kimliği"
+  },
+  "New Environment Variable": {
+    "tr": "Yeni ortam değişkeni"
+  },
+  "New variable...": {
+    "tr": "Yeni değişken..."
+  },
+  "Object": {
+    "tr": "Nesne"
+  },
+  "Object address": {
+    "tr": "Nesne adresi"
+  },
+  "Object identifier": {
+    "tr": "Nesne tanımlayıcısı"
+  },
+  "Open File...": {
+    "tr": "Dosya aç..."
+  },
+  "Open recent": {
+    "tr": "Son kullanılanları aç"
+  },
+  "Open recent file": {
+    "tr": "Son kullanılan dosyayı aç"
+  },
+  "Open a portable executable, library, driver, or debug symbol file.": {
+    "tr": "Bir PE yürütülebilir dosyası, kitaplık, sürücü veya hata ayıklama simge dosyası açın."
+  },
+  "PE Viewer has crashed :(\r\n\r\n%s": {
+    "tr": "PE görüntüleyici çöktü :(\r\n\r\n%s"
+  },
+  "Peak job usage": {
+    "tr": "İş nesnesi tepe kullanımı"
+  },
+  "Peak process usage": {
+    "tr": "İşlem tepe kullanımı"
+  },
+  "Peak usage": {
+    "tr": "Tepe kullanım"
+  },
+  "Raw data": {
+    "tr": "Ham veri"
+  },
+  "Parked\n": {
+    "tr": "Park edilmiş\n"
+  },
+  "Password can set": {
+    "tr": "Parolanın değiştirilebileceği zaman"
+  },
+  "Password must set": {
+    "tr": "Parolanın değiştirilmesi gereken zaman"
+  },
+  "Pings sent: 0": {
+    "tr": "Gönderilen ping: 0"
+  },
+  "RECT { left: %.0f, top: %.0f, right: %.0f, bottom: %.0f }": {
+    "tr": "RECT { left: %.0f, top: %.0f, right: %.0f, bottom: %.0f }"
+  },
+  "Read data available": {
+    "tr": "Okunabilir veri"
+  },
+  "Read mode": {
+    "tr": "Okuma modu"
+  },
+  "Reference count": {
+    "tr": "Başvuru sayısı"
+  },
+  "Relative start time": {
+    "tr": "Göreli başlangıç zamanı"
+  },
+  "Remote address": {
+    "tr": "Uzak adres"
+  },
+  "Remote address scope": {
+    "tr": "Uzak adres kapsamı"
+  },
+  "Removed objects": {
+    "tr": "Kaldırılan nesneler"
+  },
+  "Removed objects:": {
+    "tr": "Kaldırılan nesneler:"
+  },
+  "Required privileges:": {
+    "tr": "Gerekli ayrıcalıklar:"
+  },
+  "Revert": {
+    "tr": "Geri al"
+  },
+  "Revoked certificate": {
+    "tr": "İptal edilmiş sertifika"
+  },
+  "Right Edge": {
+    "tr": "Sağ kenar"
+  },
+  "Run &as this user...": {
+    "tr": "Bu kullanıcı olarak çalıştır...(&a)"
+  },
+  "Run Container": {
+    "tr": "Kapsayıcı çalıştır"
+  },
+  "Scan exclusions": {
+    "tr": "Tarama dışlamaları"
+  },
+  "Scene Assembly": {
+    "tr": "Sahne birleştirme"
+  },
+  "Scroll Left": {
+    "tr": "Sola kaydır"
+  },
+  "Search stack frames": {
+    "tr": "Yığın çerçevelerini ara"
+  },
+  "Service SIDs": {
+    "tr": "Hizmet SID'leri"
+  },
+  "Show tooltips instantly": {
+    "tr": "Araç ipuçlarını anında göster"
+  },
+  "Signature owner": {
+    "tr": "İmza sahibi"
+  },
+  "Select the default process IO priority.": {
+    "tr": "Varsayılan işlem G/Ç önceliğini seçin."
+  },
+  "Select the graphics scheduling priority.": {
+    "tr": "Grafik zamanlama önceliğini seçin."
+  },
+  "Show update notifications instead of update prompts": {
+    "tr": "Güncelleme onay iletişim kutuları yerine bildirimleri göster."
+  },
+  "Show update prompt before main window": {
+    "tr": "Ana pencereden önce güncelleme istemini göster"
+  },
+  "Search Devices": {
+    "tr": "aygıtları ara"
+  },
+  "Search Disk": {
+    "tr": "diskleri ara"
+  },
+  "Search Network (Ctrl+K)": {
+    "tr": "ağ bağlantılarını ara (Ctrl+K)"
+  },
+  "Search Objects (Ctrl+K)": {
+    "tr": "nesneleri ara (Ctrl+K)"
+  },
+  "Search Services (Ctrl+K)": {
+    "tr": "hizmetleri ara (Ctrl+K)"
+  },
+  "Start hidden": {
+    "tr": "Gizli başlat"
+  },
+  "Store": {
+    "tr": "Depo"
+  },
+  "Table": {
+    "tr": "Tablo"
+  },
+  "The window property will be permanently deleted.": {
+    "tr": "Pencere özelliği kalıcı olarak silinecek."
+  },
+  "This connection will be able to %s without being asked again.": {
+    "tr": "Bu bağlantı, tekrar onay sorulmadan şu işlemi yapabilecek: %s."
+  },
+  "This connection will be able to %s, against any target, without being asked again.": {
+    "tr": "Bu bağlantı, herhangi bir hedefte tekrar onay sorulmadan şu işlemi yapabilecek: %s."
+  },
+  "Total physical": {
+    "tr": "Toplam fiziksel bellek"
+  },
+  "Total processes": {
+    "tr": "Toplam işlem"
+  },
+  "Unable to access the dump file": {
+    "tr": "Döküm dosyasına erişilemedi"
+  },
+  "Unable to cancel synchronous I/O": {
+    "tr": "Eşzamanlı G/Ç iptal edilemedi"
+  },
+  "Unable to close the TCP connection": {
+    "tr": "TCP bağlantısı kapatılamadı"
+  },
+  "Unable to configure IFEO priority for this image.": {
+    "tr": "Bu imaj için IFEO önceliği yapılandırılamadı."
+  },
+  "Unable to create the CLR table preview window.": {
+    "tr": "CLR tablosu önizleme penceresi oluşturulamadı."
+  },
+  "Unable to create the window property.": {
+    "tr": "Pencere özelliği oluşturulamadı."
+  },
+  "Unable to determine whether the thread is waiting.": {
+    "tr": "İş parçacığının bekleyip beklemediği belirlenemedi."
+  },
+  "Unable to display Find dialog.": {
+    "tr": "Bul iletişim kutusu gösterilemedi."
+  },
+  "Unable to display the whois window.": {
+    "tr": "Whois penceresi gösterilemedi."
+  },
+  "Unable to empty the region working set.": {
+    "tr": "Bölgenin çalışma kümesi boşaltılamadı."
+  },
+  "Unable to enable WS watch.": {
+    "tr": "Çalışma kümesi izleme etkinleştirilemedi."
+  },
+  "Unable to enable environment privilege.": {
+    "tr": "Ortam ayrıcalığı etkinleştirilemedi."
+  },
+  "Unable to execute the setup.": {
+    "tr": "Kurulum programı çalıştırılamadı."
+  },
+  "Unable to locate the application directory.": {
+    "tr": "Uygulama dizini bulunamadı."
+  },
+  "Unable to locate the target.": {
+    "tr": "Hedef bulunamadı."
+  },
+  "Unable to lock the computer.": {
+    "tr": "Bilgisayar kilitlenemedi."
+  },
+  "Unable to map a view of the section.": {
+    "tr": "Bölüm görünümü eşlenemedi."
+  },
+  "Unable to monitor the named pipe directory": {
+    "tr": "Adlandırılmış kanallar dizini izlenemedi"
+  },
+  "Unable to open LSA policy": {
+    "tr": "LSA ilkesi açılamadı"
+  },
+  "Unable to query IO priority.": {
+    "tr": "G/Ç önceliği sorgulanamadı."
+  },
+  "Unable to query directory object.": {
+    "tr": "Dizin nesnesi sorgulanamadı."
+  },
+  "Unable to query graphics scheduling priority": {
+    "tr": "Grafik zamanlama önceliği sorgulanamadı"
+  },
+  "Unable to query heap information.": {
+    "tr": "Öbek bilgileri sorgulanamadı."
+  },
+  "Unable to query lock information.": {
+    "tr": "Kilit bilgileri sorgulanamadı."
+  },
+  "Unable to query module information:\n%s": {
+    "tr": "Modül bilgileri sorgulanamadı:\n%s"
+  },
+  "Unable to query module references.": {
+    "tr": "Modül başvuruları sorgulanamadı."
+  },
+  "Unable to query page priority.": {
+    "tr": "Sayfa önceliği sorgulanamadı."
+  },
+  "Unable to query priority.": {
+    "tr": "Öncelik sorgulanamadı."
+  },
+  "Unable to query the EFI variable.": {
+    "tr": "EFI değişkeni sorgulanamadı."
+  },
+  "Unable to query the TPM": {
+    "tr": "TPM sorgulanamadı"
+  },
+  "Unable to query the section.": {
+    "tr": "Bölüm sorgulanamadı."
+  },
+  "Unable to query the service.": {
+    "tr": "Hizmet sorgulanamadı."
+  },
+  "Unable to open the event pair": {
+    "tr": "Olay çifti açılamadı"
+  },
+  "Unable to preview CLR table rows": {
+    "tr": "CLR tablo satırları önizlenemedi"
+  },
+  "Unable to read the log file": {
+    "tr": "Günlük dosyası okunamadı"
+  },
+  "Unable to read the measured boot log": {
+    "tr": "Ölçümlü önyükleme günlüğü okunamadı"
+  },
+  "Unable to remove attribute.": {
+    "tr": "Öznitelik kaldırılamadı."
+  },
+  "Unable to remove the window property.": {
+    "tr": "Pencere özelliği kaldırılamadı."
+  },
+  "Unable to set the environment variable.": {
+    "tr": "Ortam değişkeni ayarlanamadı."
+  },
+  "Unable to set the integrity label": {
+    "tr": "Bütünlük etiketi ayarlanamadı"
+  },
+  "Unable to set the integrity level": {
+    "tr": "Bütünlük düzeyi ayarlanamadı"
+  },
+  "Unable to sleep the computer.": {
+    "tr": "Bilgisayar uyku moduna geçirilemedi."
+  },
+  "Unable to update graphics scheduling priority": {
+    "tr": "Grafik zamanlama önceliği güncellenemedi"
+  },
+  "Unable to update the window property.": {
+    "tr": "Pencere özelliği güncellenemedi."
+  },
+  "Unable to write to the TPM": {
+    "tr": "TPM'ye yazılamadı"
+  },
+  "Unavailable": {
+    "tr": "Kullanılamıyor"
+  },
+  "Unaware": {
+    "tr": "DPI duyarsız"
+  },
+  "Undefined": {
+    "tr": "Tanımsız"
+  },
+  "Unset - optional": {
+    "tr": "Ayarlanmadı — isteğe bağlı"
+  },
+  "Updater Options": {
+    "tr": "Güncelleyici seçenekleri"
+  },
+  "User principal name": {
+    "tr": "Kullanıcı asıl adı"
+  },
+  "Variable": {
+    "tr": "Değişken"
+  },
+  "Volatile Metadata": {
+    "tr": "Geçici meta veriler"
+  },
+  "Wait time": {
+    "tr": "Bekleme süresi"
+  },
+  "Waiting": {
+    "tr": "Bekliyor"
+  },
+  "Unaware (GDI scaled)": {
+    "tr": "DPI duyarsız (GDI ölçekli)"
+  },
+  "Unnamed file: ": {
+    "tr": "Adsız dosya: "
+  },
+  "Uploaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s": {
+    "tr": "Gönderildi: ~ / ~ (0%)\r\nHız: ~ KB/s"
+  },
+  "Uploading %s...": {
+    "tr": "%s karşıya yükleniyor..."
+  },
+  "Values (one per line):": {
+    "tr": "Değerler (satır başına bir):"
+  },
+  "Width: %u, Height: %u, Depth: %u, Size: %s": {
+    "tr": "Genişlik: %u, yükseklik: %u, derinlik: %u, boyut: %s"
+  },
+  "With Intel processor trace data": {
+    "tr": "Intel işlemci izleme verilerini dahil et"
+  },
+  "With code segments": {
+    "tr": "kod kesimlerini dahil et"
+  },
+  "With data segments": {
+    "tr": "veri kesimlerini dahil et"
+  },
+  "With filter triage data": {
+    "tr": "filtrelenmiş ön tanılama verilerini dahil et"
+  },
+  "With module headers": {
+    "tr": "modül başlıklarını dahil et"
+  },
+  "With token information": {
+    "tr": "belirteç bilgilerini dahil et"
+  },
+  "the authorization for %u tools": {
+    "tr": "%u araç için yetkilendirme"
+  },
+  "the selected environment variable": {
+    "tr": "seçili ortam değişkeni"
+  },
+  "the selected privilege(s)": {
+    "tr": "seçili ayrıcalıklar"
+  },
+  "&Create live dump...": {
+    "tr": "Canlı döküm oluştur...(&C)"
+  },
+  "&Real time": {
+    "tr": "Gerçek zamanlı(&R)"
+  },
+  "Application font:": {
+    "tr": "Uygulama yazı tipi:"
+  },
+  "Auto-scroll": {
+    "tr": "Otomatik kaydırma"
+  },
+  "Automatic submission": {
+    "tr": "Otomatik gönderim"
+  },
+  "Child": {
+    "tr": "Alt"
+  },
+  "Copy &Full Name\bCtrl+Alt+C": {
+    "tr": "Tam adı kopyala(&F)\bCtrl+Alt+C"
+  },
+  "Copy &path": {
+    "tr": "Yolu kopyala(&p)"
+  },
+  "Copy Object &Address\bCtrl+Shift+C": {
+    "tr": "Nesne adresini kopyala(&A)\bCtrl+Shift+C"
+  },
+  "Creating": {
+    "tr": "Oluşturuluyor"
+  },
+  "End": {
+    "tr": "Son"
+  },
+  "Entry point": {
+    "tr": "Giriş noktası"
+  },
+  "Entry point:": {
+    "tr": "Giriş noktası:"
+  },
+  "Error Reports": {
+    "tr": "Hata raporları"
+  },
+  "Error control": {
+    "tr": "Hata denetimi"
+  },
+  "Error control:": {
+    "tr": "Hata denetimi:"
+  },
+  "Event": {
+    "tr": "Olay"
+  },
+  "Executive": {
+    "tr": "Executive"
+  },
+  "File modified time": {
+    "tr": "Dosya değiştirilme zamanı"
+  },
+  "File reputation analysis": {
+    "tr": "Dosya itibar analizi"
+  },
+  "File share access": {
+    "tr": "Dosya paylaşım erişimi"
+  },
+  "Filter module paths": {
+    "tr": "Modül yollarını filtrele"
+  },
+  "Frame address": {
+    "tr": "Çerçeve adresi"
+  },
+  "Go to service": {
+    "tr": "Hizmete git"
+  },
+  "Go to service...": {
+    "tr": "Hizmete git..."
+  },
+  "Image coherency": {
+    "tr": "İmaj tutarlılığı"
+  },
+  "Inbox": {
+    "tr": "Yerleşik"
+  },
+  "Keep enabled": {
+    "tr": "Etkin tut"
+  },
+  "Line of business": {
+    "tr": "İş uygulaması"
+  },
+  "Minimum length...": {
+    "tr": "En küçük uzunluk..."
+  },
+  "Minimum length:": {
+    "tr": "En küçük uzunluk:"
+  },
+  "Modified no-write": {
+    "tr": "Değiştirilmiş, yazmasız"
+  },
+  "PCIE Bandwidth": {
+    "tr": "PCIe bant genişliği"
+  },
+  "Plugin Properties": {
+    "tr": "Eklenti özellikleri"
+  },
+  "Policy app ID": {
+    "tr": "İlke uygulaması kimliği"
+  },
+  "Pull": {
+    "tr": "Çek"
+  },
+  "Pure host": {
+    "tr": "Saf host"
+  },
+  "Query: ": {
+    "tr": "Sorgu: "
+  },
+  "Re-read": {
+    "tr": "Yeniden oku"
+  },
+  "Repair": {
+    "tr": "Onar"
+  },
+  "Resource": {
+    "tr": "Kaynak"
+  },
+  "Resource Viewer": {
+    "tr": "Kaynak görüntüleyici"
+  },
+  "Save certificate...": {
+    "tr": "Sertifikayı kaydet..."
+  },
+  "Show allocations": {
+    "tr": "Ayırmaları göster"
+  },
+  "Start key": {
+    "tr": "Başlangıç anahtarı"
+  },
+  "Start time": {
+    "tr": "Başlangıç zamanı"
+  },
+  "System host": {
+    "tr": "Sistem ana bilgisayarı"
+  },
+  "Theme mode:": {
+    "tr": "Tema modu:"
+  },
+  "UEFI Variable": {
+    "tr": "UEFI değişkeni"
+  },
+  "Unspecified": {
+    "tr": "Belirtilmemiş"
+  },
+  "Video Decode": {
+    "tr": "Video kod çözme"
+  },
+  "Zero pad addresses": {
+    "tr": "Adresleri sıfırla doldur"
+  },
+  "Zeroed": {
+    "tr": "Sıfırlandı"
+  },
+  "end": {
+    "tr": "Bitir"
+  },
+  "logon session": {
+    "tr": "Oturum açma oturumu"
+  },
+  "(keyword any) 0x%I64x": {
+    "tr": "(anahtar sözcüklerden herhangi biri) 0x%I64x"
+  },
+  "IAT index %05x%ls": {
+    "tr": "IAT indeksi %05x%ls"
+  },
+  "LDR flags": {
+    "tr": "LDR bayrakları"
+  },
+  "PnP": {
+    "tr": "PnP"
+  },
+  "Update MaxMind License Key": {
+    "tr": "MaxMind lisans anahtarını güncelle"
+  },
+  "Vendor ID": {
+    "tr": "Üretici kimliği"
+  },
+  "XFG Hash": {
+    "tr": "XFG özeti"
+  },
+  "Windows list": {
+    "tr": "Pencere listesi"
+  },
+  "Click Check to continue.": {
+    "tr": "Devam etmek için Denetle seçeneğine tıklayın."
+  },
+  "Click Repair to continue, or click Back if you want to review or change any settings.": {
+    "tr": "Devam etmek için Onar seçeneğine tıklayın. Ayarları gözden geçirmek veya değiştirmek için Geri seçeneğine tıklayın."
+  },
+  "Click Uninstall to continue with the uninstallation, or click Back if you want to review or change any settings.": {
+    "tr": "Devam etmek için Kaldır seçeneğine tıklayın. Ayarları gözden geçirmek veya değiştirmek için Geri seçeneğine tıklayın."
+  },
+  "Click Update to continue with the installation, or click Back if you want to review or change any settings.": {
+    "tr": "Devam etmek için Güncelle seçeneğine tıklayın. Ayarları gözden geçirmek veya değiştirmek için Geri seçeneğine tıklayın."
+  },
+  "Click Next to continue, or Cancel to exit uninstallation.": {
+    "tr": "Devam etmek için İleri seçeneğine tıklayın. Kurulumdan çıkmak için İptal seçeneğine tıklayın."
+  },
+  "Click Retry to download the channel again.": {
+    "tr": "Kanalı yeniden indirmek için Yeniden dene seçeneğine tıklayın."
+  },
+  "Click Retry to download the update again.": {
+    "tr": "Güncellemeyi yeniden indirmek için Yeniden dene seçeneğine tıklayın."
+  },
+  "The channel has been successfully downloaded and verified.\r\n\r\nClick Install to continue.": {
+    "tr": "Kanal başarıyla indirildi ve doğrulandı.\r\n\r\nDevam etmek için Yükle seçeneğine tıklayın."
+  },
+  "The update has been successfully downloaded and verified.\r\n\r\nClick Install to continue.": {
+    "tr": "Güncelleme başarıyla indirildi ve doğrulandı.\r\n\r\nDevam etmek için Yükle seçeneğine tıklayın."
+  },
+  "Installation Folder:\r\n\r\n%s": {
+    "tr": "Kurulum klasörü:\r\n\r\n%s"
+  },
+  "Installation Folder:\r\n\r\nSelect \"Browse\" to continue.": {
+    "tr": "Kurulum klasörü:\r\n\r\nDevam etmek için Gözat seçeneğini seçin."
+  },
+  "To continue, click Next. If you would like to select a different folder, click Browse.": {
+    "tr": "Devam etmek için İleri'ye tıklayın. Farklı bir klasör seçmek için Gözat'a tıklayın."
+  },
+  "Unable to delete the environment variable.": {
+    "tr": "Ortam değişkeni silinemedi."
+  },
+  "Unable to disable UIAccess flag.": {
+    "tr": "UIAccess bayrağı devre dışı bırakılamadı."
+  },
+  "System Information": {
+    "tr": "Sistem bilgileri"
+  },
+  "%s\n\nThis sends the request off this machine to a service on the internet.": {
+    "tr": "%s\n\nİstek bu bilgisayardan İnternet'teki bir hizmete gönderilir."
+  },
+  "%s of %s (%I64u%%)": {
+    "tr": "%s / %s (%I64u%%)"
+  },
+  "(shared node %lu)": {
+    "tr": "(paylaşılan düğüm %lu)"
+  },
+  ", Attributes: ": {
+    "tr": ", Öznitelikler: "
+  },
+  "Automatically denied in ": {
+    "tr": "Otomatik reddetmeye kalan süre: "
+  },
+  "Average: 0.00 ms": {
+    "tr": "Ortalama: 0.00 ms"
+  },
+  "Clusters per File record segment": {
+    "tr": "Dosya kayıt kesimi başına küme"
+  },
+  "Confirm Parent Visibility Change": {
+    "tr": "Üst pencere görünürlüğü değişikliğini onayla"
+  },
+  "Creating Windows integration...": {
+    "tr": "Windows tümleştirmesi oluşturuluyor..."
+  },
+  "Default IME highlight color...": {
+    "tr": "Varsayılan IME vurgu rengi..."
+  },
+  "Do not create Start Menu shortcuts": {
+    "tr": "Başlat menüsü kısayolları oluşturma"
+  },
+  "Download the latest GeoLite database?": {
+    "tr": "En yeni GeoLite veritabanı indirilsin mi?"
+  },
+  "Downloading release %s...": {
+    "tr": "%s sürümü indiriliyor..."
+  },
+  "Extracting updated files...": {
+    "tr": "Güncellenmiş dosyalar ayıklanıyor..."
+  },
+  "Failed to query": {
+    "tr": "Sorgu başarısız"
+  },
+  "Icon click toggles visibility": {
+    "tr": "Simgeye tıklamak görünürlüğü değiştirir"
+  },
+  "Invalid Start Menu folder": {
+    "tr": "Geçersiz Başlat menüsü klasörü"
+  },
+  "MFT mirror start": {
+    "tr": "MFT yansıması başlangıcı"
+  },
+  "MFT start": {
+    "tr": "MFT başlangıcı"
+  },
+  "Redirection entry %lu": {
+    "tr": "Yönlendirme girdisi %lu"
+  },
+  "Reset fail count after:": {
+    "tr": "Hata sayısını sıfırlama süresi:"
+  },
+  "Serve agent tools (MCP) for this session": {
+    "tr": "Bu oturumda aracı araçlarını (MCP) sun"
+  },
+  "Server running. Pipe: %s%s%u": {
+    "tr": "Sunucu çalışıyor. Kanal: %s%s%u"
+  },
+  "Skip check for updates and search automatically": {
+    "tr": "Güncelleme denetimini atla ve otomatik ara"
+  },
+  "Start when I log on": {
+    "tr": "Oturum açtığımda başlat"
+  },
+  "String #": {
+    "tr": "Dize #"
+  },
+  "Task Id": {
+    "tr": "Görev kimliği"
+  },
+  "Terminal Server Listener": {
+    "tr": "Terminal sunucusu dinleyicisi"
+  },
+  "Time until frame rendered": {
+    "tr": "Çerçevenin işlenmesine kadar süre"
+  },
+  "Unsupported ACE type %u": {
+    "tr": "Desteklenmeyen ACE türü %u"
+  },
+  "Valid from": {
+    "tr": "Geçerlilik başlangıcı"
+  },
+  "Valid to": {
+    "tr": "Geçerlilik sonu"
+  },
+  "Window title": {
+    "tr": "Pencere başlığı"
+  },
+  "You will need to provide administrator permission. Click Continue to complete this operation.": {
+    "tr": "Yönetici izni gerekir. İşlemi tamamlamak için Devam et'e tıklayın."
+  },
+  "You're running a pre-release build.": {
+    "tr": "Bir ön sürüm derlemesi kullanıyorsunuz."
+  },
+  "⚙ (System Default)\n%s": {
+    "tr": "⚙ (Sistem varsayılanı)\n%s"
+  },
+  "in %u h": {
+    "tr": "%u sa sonra"
+  },
+  "in %u h %u m": {
+    "tr": "%u sa %u dk sonra"
+  },
+  "in %u h %u m %u s": {
+    "tr": "%u sa %u dk %u sn sonra"
+  },
+  "in %u h %u s": {
+    "tr": "%u sa %u sn sonra"
+  },
+  "in %u m": {
+    "tr": "%u dk sonra"
+  },
+  "in %u m %u s": {
+    "tr": "%u dk %u sn sonra"
+  },
+  "in %u s": {
+    "tr": "%u sn sonra"
+  },
+  "What is shared with Hybrid-Analysis": {
+    "tr": "Hybrid-Analysis ile paylaşılan bilgiler"
+  },
+  "Where should System Informer be installed?": {
+    "tr": "System Informer nereye yüklensin?"
+  },
+  "Your kernel version is pending review on the development branch. Your kernel will be supported in the next build!": {
+    "tr": "Çekirdek sürümünüz geliştirme dalında inceleme bekliyor. Bir sonraki derlemede desteklenecek!"
+  },
+  "There are no capabilities to display.": {
+    "tr": "Gösterilecek güvenlik yeteneği yok."
+  },
+  "There are no dynamic relocations to display.": {
+    "tr": "Gösterilecek dinamik yeniden konumlandırma yok."
+  },
+  "There are no exports to display.": {
+    "tr": "Gösterilecek dışa aktarım yok."
+  },
+  "There are no handles to display.": {
+    "tr": "Gösterilecek tanıtıcı yok."
+  },
+  "There are no imports to display.": {
+    "tr": "Gösterilecek içe aktarım yok."
+  },
+  "There are no memory regions to display.": {
+    "tr": "Gösterilecek bellek bölgesi yok."
+  },
+  "There are no strings to display.": {
+    "tr": "Gösterilecek dize yok."
+  },
+  "Organi&ze column sets...": {
+    "tr": "Sütun kümelerini düzenle...(&z)"
+  },
+  "Organize Column Sets": {
+    "tr": "Sütun kümelerini düzenle"
+  },
+  "Reset layout": {
+    "tr": "Düzeni sıfırla"
+  },
+  "Restart to advanced options": {
+    "tr": "Gelişmiş seçeneklere yeniden başlat"
+  },
+  "Restart to boot &options": {
+    "tr": "Önyükleme seçeneklerine yeniden başlat(&o)"
+  },
+  "Restart to boot options": {
+    "tr": "Önyükleme seçeneklerine yeniden başlat"
+  },
+  "Restart to firmware options": {
+    "tr": "Üretici yazılımı seçeneklerine yeniden başlat"
+  },
+  "Restart service after:": {
+    "tr": "Hizmeti yeniden başlatma gecikmesi:"
+  },
+  "Restart the computer after:": {
+    "tr": "Bilgisayarı yeniden başlatma gecikmesi:"
+  },
+  "Set high": {
+    "tr": "High ayarla"
+  },
+  "Set low": {
+    "tr": "Low ayarla"
+  },
+  "Silo Create": {
+    "tr": "Silo oluşturma"
+  },
+  "Stopping the kernel driver...": {
+    "tr": "Çekirdek sürücüsü durduruluyor..."
+  },
+  "This kernel version is not yet supported. For the latest kernel support switch to the Canary update channel (Help > Check for updates > Canary > Check).": {
+    "tr": "Bu çekirdek sürümü henüz desteklenmiyor. En yeni çekirdek desteği için Canary kanalına geçin (Yardım > Güncellemeleri denetle > Canary > Denetle)."
+  },
+  "Unable to display window properties.": {
+    "tr": "Pencere özellikleri gösterilemedi."
+  },
+  "Unable to download GeoLite database updates.": {
+    "tr": "GeoLite veritabanı güncellemeleri indirilemedi."
+  },
+  "Unable to enable start as admin.": {
+    "tr": "Yönetici olarak başlatma etkinleştirilemedi."
+  },
+  "Unable to enumerate the image resources.": {
+    "tr": "İmaj kaynakları listelenemedi."
+  },
+  "Unable to restart the application.": {
+    "tr": "Uygulama yeniden başlatılamadı."
+  },
+  "update and shutdown": {
+    "tr": "güncelle ve bilgisayarı kapat"
+  },
+  "%s (%s ago)": {
+    "tr": "%s (%s önce)"
+  },
+  "%s ago (%s)": {
+    "tr": "%s önce (%s)"
+  },
+  "&Normal": {
+    "tr": "Normal(&N)"
+  },
+  "&Normal...": {
+    "tr": "Normal...(&N)"
+  },
+  "Bottom": {
+    "tr": "Alt"
+  },
+  "Core:": {
+    "tr": "Çekirdek:"
+  },
+  "Current": {
+    "tr": "Geçerli"
+  },
+  "Current count:": {
+    "tr": "Geçerli sayı:"
+  },
+  "Data Length": {
+    "tr": "Veri uzunluğu"
+  },
+  "Data length": {
+    "tr": "Veri uzunluğu"
+  },
+  "Deviation: 0.00 ms": {
+    "tr": "Sapma: 0.00 ms"
+  },
+  "Normal": {
+    "tr": "Normal"
+  },
+  "Service Control Manager": {
+    "tr": "Hizmet denetim yöneticisi"
+  },
+  "System &information": {
+    "tr": "Sistem bilgileri(&i)"
+  },
+  "System &information\bCtrl+I": {
+    "tr": "Sistem bilgileri(&i)\bCtrl+I"
+  },
+  "Thread Stacks": {
+    "tr": "İş parçacığı yığınları"
+  },
+  "Font...": {
+    "tr": "Yazı tipi..."
+  },
+  "System calls": {
+    "tr": "Sistem çağrıları"
+  },
+  "Suspended": {
+    "tr": "Askıya alındı"
+  },
+  "Unknown": {
+    "tr": "Bilinmiyor"
+  },
+  "unknown": {
+    "tr": "Bilinmiyor"
+  },
+  "\nLimit: ": {
+    "tr": "\nSınır: "
+  },
+  "\nSequence: %I64u": {
+    "tr": "\nSıra: %I64u"
+  },
+  " (Sequence number: ": {
+    "tr": " (Sıra numarası: "
+  },
+  "Current Window Station": {
+    "tr": "Geçerli pencere istasyonu"
+  },
+  "Desktop": {
+    "tr": "Masaüstü"
+  },
+  "Desktop:": {
+    "tr": "Masaüstü:"
+  },
+  "Desktops": {
+    "tr": "Masaüstleri"
+  },
+  "Enable toolbar menu bar": {
+    "tr": "araç çubuğu menü çubuğu etkinleştir"
+  },
+  "Hardware": {
+    "tr": "Donanım"
+  },
+  "Layout": {
+    "tr": "Düzen"
+  },
+  "Limit": {
+    "tr": "Sınır"
+  },
+  "Object Manager": {
+    "tr": "Nesne yöneticisi"
+  },
+  "Panel layout": {
+    "tr": "Panel düzeni"
+  },
+  "Process dump": {
+    "tr": "İşlem dökümü"
+  },
+  "Rem&ote control": {
+    "tr": "Uzaktan denetim(&o)"
+  },
+  "Remote Control": {
+    "tr": "Uzaktan denetim"
+  },
+  "Reserved clusters": {
+    "tr": "Ayrılmış kümeler"
+  },
+  "&Select all": {
+    "tr": "Tümünü seç(&S)"
+  },
+  "Search box": {
+    "tr": "Arama kutusu"
+  },
+  "Search box:": {
+    "tr": "Arama kutusu:"
+  },
+  "Select All": {
+    "tr": "Tümünü seç"
+  },
+  "Select all": {
+    "tr": "Tümünü seç"
+  },
+  "Signature type": {
+    "tr": "İmza türü"
+  },
+  "Signing level": {
+    "tr": "İmza düzeyi"
+  },
+  "Command:": {
+    "tr": "Komut:"
+  },
+  "DPI awareness": {
+    "tr": "DPI farkındalığı"
+  },
+  "Minimum": {
+    "tr": "En az"
+  },
+  "Package name": {
+    "tr": "Paket adı"
+  },
+  "Package name:": {
+    "tr": "Paket adı:"
+  },
+  "Plugin": {
+    "tr": "Eklenti"
+  },
+  "Plugins": {
+    "tr": "Eklentiler"
+  },
+  "RAPL Drives": {
+    "tr": "RAPL sürücüleri"
+  },
+  "Recovery": {
+    "tr": "Kurtarma"
+  },
+  "Terminated": {
+    "tr": "Sonlandırıldı"
+  },
+  "Terminated ": {
+    "tr": "Sonlandırıldı "
+  },
+  "Terminated:": {
+    "tr": "Sonlandırıldı:"
+  },
+  "Server": {
+    "tr": "Sunucu"
+  },
+  "Current toolbar buttons:": {
+    "tr": "Geçerli araç çubuğu düğmeleri:"
+  },
+  "the current user": {
+    "tr": "geçerli kullanıcı"
+  },
+  "Name type": {
+    "tr": "Ad türü"
+  },
+  "%s [sequence %I64u, %s]": {
+    "tr": "%s [sıra %I64u, %s]"
+  },
+  "Non-paged pool": {
+    "tr": "Sayfalanmamış havuz"
+  },
+  "Paged pool": {
+    "tr": "Sayfalanmış havuz"
+  },
+  "A hard restart does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "tr": "Zorla yeniden başlatma, Windows'u düzgün biçimde kapatmaz ve dosyaların bozulmasına veya sistemin kararsız çalışmasına neden olabilir."
+  },
+  "A critical restart forces Windows to restart immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "tr": "Kritik yeniden başlatma, Windows'u düzgün biçimde kapatmadan hemen yeniden başlamaya zorlar ve dosyaların bozulmasına veya sistemin kararsız çalışmasına neden olabilir."
+  },
+  "A hard shutdown does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "tr": "Zorla kapatma, Windows'u düzgün biçimde kapatmaz ve dosyaların bozulmasına veya sistemin kararsız çalışmasına neden olabilir."
+  },
+  "A critical shutdown forces Windows to shut down immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "tr": "Kritik kapatma, Windows'u düzgün biçimde kapatmadan hemen kapanmaya zorlar ve dosyaların bozulmasına veya sistemin kararsız çalışmasına neden olabilir."
+  },
+  "This operation will affect one or more system processes.": {
+    "tr": "Bu işlem bir veya daha fazla sistem sürecini etkileyecektir."
+  },
+  "This operation will affect one or more critical processes.": {
+    "tr": "Bu işlem bir veya daha fazla kritik süreci etkileyecektir."
+  },
+  "Terminating one or more critical processes will shut down the operating system immediately.": {
+    "tr": "Bir veya daha fazla kritik sürecin sonlandırılması, işletim sisteminin hemen kapanmasına neden olacaktır."
+  },
+  "%s (process tree)": {
+    "tr": "%s (süreç ağacı)"
+  },
+  "Unable to set the I/O priority of %s": {
+    "tr": "%s için G/Ç önceliği ayarlanamadı"
+  },
+  "Unable to set the priority class of %s": {
+    "tr": "%s için öncelik sınıfı ayarlanamadı"
+  },
+  "Action in progress": {
+    "tr": "Eylem sürüyor"
+  },
+  "Unable to %s %s.": {
+    "tr": "Eylem gerçekleştirilemedi: %s. Hedef: %s."
+  },
+  "the selected service": {
+    "tr": "seçili hizmet"
+  },
+  "the selected services": {
+    "tr": "seçili hizmetler"
+  },
+  "services": {
+    "tr": "hizmetler"
+  },
+  "the selected process": {
+    "tr": "seçili süreç"
+  },
+  "the selected processes": {
+    "tr": "seçili süreçler"
+  },
+  "processes": {
+    "tr": "süreçler"
+  },
+  "Completed": {
+    "tr": "Tamamlandı"
+  },
+  "One or more selected items could not be processed.": {
+    "tr": "Seçili öğelerden biri veya daha fazlası işlenemedi."
+  },
+  "Starting a service might prevent the system from functioning properly.": {
+    "tr": "Bir hizmeti başlatmak, sistemin düzgün çalışmasını engelleyebilir."
+  },
+  "Continuing a service might prevent the system from functioning properly.": {
+    "tr": "Bir hizmetin çalışmasını sürdürmek, sistemin düzgün çalışmasını engelleyebilir."
+  },
+  "Pausing a service might prevent the system from functioning properly.": {
+    "tr": "Bir hizmeti duraklatmak, sistemin düzgün çalışmasını engelleyebilir."
+  },
+  "Stopping a service might prevent the system from functioning properly.": {
+    "tr": "Bir hizmeti durdurmak, sistemin düzgün çalışmasını engelleyebilir."
+  },
+  "Restarting a service might prevent the system from functioning properly.": {
+    "tr": "Bir hizmeti yeniden başlatmak, sistemin düzgün çalışmasını engelleyebilir."
+  },
+  "start": {
+    "tr": "Başlat"
+  },
+  "continue": {
+    "tr": "Sürdür"
+  },
+  "pause": {
+    "tr": "Duraklat"
+  },
+  "stop": {
+    "tr": "Durdur"
+  },
+  "Terminating a process will cause unsaved data to be lost.": {
+    "tr": "Bir sürecin sonlandırılması, kaydedilmemiş verilerin kaybolmasına neden olacaktır."
+  }
+}

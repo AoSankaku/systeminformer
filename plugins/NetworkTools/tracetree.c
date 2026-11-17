@@ -275,7 +275,7 @@ VOID UpdateTracertNodePingText(
 
             // %.2f ms
             PhInitFormatF(&format[0], Node->PingList[Index], 2);
-            PhInitFormatS(&format[1], L" ms");
+            PhInitFormatS(&format[1], PhTranslate(L" ms"));
 
             PhMoveReference(&Node->PingString[Index], PhFormat(format, RTL_NUMBER_OF(format), 0));
             CellText->Text = PhGetStringRef(Node->PingString[Index]);

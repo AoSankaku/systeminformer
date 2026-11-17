@@ -32,11 +32,10 @@ typedef struct _SETUP_WIZARD_FONT_CONTEXT
 
 #define SETUP_WIZARD_WELCOME_PAGE_INDEX 0
 #define SETUP_WIZARD_SHORTCUTS_PAGE_INDEX 2
-#define SETUP_WIZARD_PARTNER_PAGE_INDEX 3
-#define SETUP_WIZARD_UNINSTALL_PAGE_INDEX 4
-#define SETUP_WIZARD_INSTALL_PAGE_INDEX 5
-#define SETUP_WIZARD_COMPLETED_PAGE_INDEX 6
-#define SETUP_WIZARD_ERROR_PAGE_INDEX 7
+#define SETUP_WIZARD_UNINSTALL_PAGE_INDEX 3
+#define SETUP_WIZARD_INSTALL_PAGE_INDEX 4
+#define SETUP_WIZARD_COMPLETED_PAGE_INDEX 5
+#define SETUP_WIZARD_ERROR_PAGE_INDEX 6
 
 #define SETUP_DARKMODE_SUBCLASS_ID 1
 #define SETUP_DWM_USE_IMMERSIVE_DARK_MODE 20
@@ -1336,8 +1335,8 @@ BOOLEAN SetupCancelWizard(
         Context->ParentWindowHandle,
         TD_YES_BUTTON | TD_NO_BUTTON,
         TD_WARNING_ICON,
-        L"Cancel Setup?",
-        L"Setup is currently in progress. Cancelling now may leave System Informer partially installed or updated.\r\n\r\nAre you sure you want to cancel?"
+        PhTranslate(L"Cancel Setup?"),
+        PhTranslate(L"Setup is currently in progress. Cancelling now may leave System Informer partially installed or updated.\r\n\r\nAre you sure you want to cancel?")
         ) == IDYES)
     {
         return TRUE;
@@ -1367,8 +1366,10 @@ VOID SetupSetWizardButtons(
 
     parentWindowHandle = GetParent(WindowHandle);
     PropSheet_SetWizButtons(parentWindowHandle, Buttons);
-    SetupSetWizardButtonText(parentWindowHandle, IDC_PROPSHEET_BACK, L"< &Back");
-    SetupSetWizardButtonText(parentWindowHandle, IDC_PROPSHEET_NEXT, L"&Next >");
+    SetupSetWizardButtonText(parentWindowHandle, IDC_PROPSHEET_BACK, PhTranslate(L"< &Back"));
+    SetupSetWizardButtonText(parentWindowHandle, IDC_PROPSHEET_NEXT, PhTranslate(L"&Next >"));
+    SetupSetWizardButtonText(parentWindowHandle, IDC_PROPSHEET_FINISH, PhTranslate(L"&Finish"));
+    SetupSetWizardButtonText(parentWindowHandle, IDC_PROPSHEET_CANCEL, PhTranslate(L"Cancel"));
     SetupEnableWizardButton(parentWindowHandle, IDC_PROPSHEET_CANCEL, ShowCancel);
     SetupShowWizardButton(parentWindowHandle, IDC_PROPSHEET_FINISH, ShowFinish);
     SetupShowWizardButton(parentWindowHandle, IDC_PROPSHEET_CANCEL, ShowCancel);
@@ -1416,6 +1417,10 @@ INT_PTR CALLBACK SetupWelcomePageDlgProc(
     {
     case WM_INITDIALOG:
         {
+            ULONG languageCount;
+            const PH_UI_LANGUAGE* languages = PhGetUILanguages(&languageCount);
+            HWND languageControl = GetDlgItem(WindowHandle, IDC_LANGUAGE);
+
             context->DialogHandle = WindowHandle;
             context->ParentWindowHandle = GetParent(WindowHandle);
 
@@ -1424,6 +1429,32 @@ INT_PTR CALLBACK SetupWelcomePageDlgProc(
             SetupInitializeWizardTitleFont(context, WindowHandle, TRUE);
             SetupLoadWelcomeBitmap(WindowHandle);
             SetupApplyDarkModeToPage(WindowHandle);
+
+            for (ULONG i = 0; i < languageCount; i++)
+            {
+                SendMessage(languageControl, CB_ADDSTRING, 0, (LPARAM)languages[i].Name);
+                if (PhEqualStringZ(context->SetupLanguage, languages[i].Code, TRUE))
+                    SendMessage(languageControl, CB_SETCURSEL, i, 0);
+            }
+        }
+        break;
+    case WM_COMMAND:
+        if (LOWORD(wParam) == IDC_LANGUAGE && HIWORD(wParam) == CBN_SELCHANGE)
+        {
+            ULONG languageCount;
+            const PH_UI_LANGUAGE* languages = PhGetUILanguages(&languageCount);
+            LRESULT selection = SendDlgItemMessage(WindowHandle, IDC_LANGUAGE, CB_GETCURSEL, 0, 0);
+
+            if (selection >= 0 && (ULONG)selection < languageCount &&
+                !PhEqualStringZ(context->SetupLanguage, languages[selection].Code, TRUE))
+            {
+                SetupSetLanguage(context, languages[selection].Code, TRUE);
+                PhSetUILanguage(PhInstanceHandle, context->SetupLanguage);
+                // Close asynchronously, then create every page from the selected
+                // resource language after this notification has returned.
+                context->SetupRestartWizard = TRUE;
+                PostMessage(context->ParentWindowHandle, PSM_PRESSBUTTON, PSBTN_CANCEL, 0);
+            }
         }
         break;
     case WM_NOTIFY:
@@ -1482,16 +1513,18 @@ INT_PTR CALLBACK SetupWelcomePageDlgProc(
                     {
                         NTSTATUS status;
                         PPH_STRING applicationFileName;
+                        PPH_STRING elevatedCommandLine;
                         PH_STRINGREF applicationCommandLine;
 
                         if (NT_SUCCESS(status = PhGetProcessCommandLineStringRef(&applicationCommandLine)))
                         {
                             if (applicationFileName = PhGetApplicationFileNameWin32())
                             {
+                                elevatedCommandLine = SetupGetLanguageCommandLine(context, &applicationCommandLine);
                                 status = PhShellExecuteEx(
                                     WindowHandle,
                                     PhGetString(applicationFileName),
-                                    PhGetStringRefZ(&applicationCommandLine),
+                                    PhGetString(elevatedCommandLine),
                                     NULL,
                                     SW_SHOW,
                                     PH_SHELL_EXECUTE_ADMIN,
@@ -1499,13 +1532,15 @@ INT_PTR CALLBACK SetupWelcomePageDlgProc(
                                     NULL
                                     );
 
+                                PhDereferenceObject(elevatedCommandLine);
+
                                 if (NT_SUCCESS(status))
                                 {
                                     PhExitApplication(status);
                                 }
                                 else if (status != STATUS_CANCELLED)
                                 {
-                                    PhShowStatus(WindowHandle, L"Unable to restart the application.", status, 0);
+                                    PhShowStatus(WindowHandle, PhTranslate(L"Unable to restart the application."), status, 0);
                                 }
 
                                 PhDereferenceObject(applicationFileName);
@@ -1701,14 +1736,14 @@ static BOOLEAN SetupValidateInstallPath(
 
     if (pathType != RtlPathTypeDriveAbsolute && pathType != RtlPathTypeUncAbsolute)
     {
-        PhShowError2(WindowHandle, L"Invalid install location.", L"%s", L"Enter a full path, for example C:\\Program Files\\SystemInformer.");
+        PhShowError2(WindowHandle, PhTranslate(L"Invalid install location."), L"%s", PhTranslate(L"Enter a full path, for example C:\\Program Files\\SystemInformer."));
         PhDereferenceObject(inputString);
         return FALSE;
     }
 
     if (!NT_SUCCESS(PhGetFullPath(PhGetString(inputString), &fullPath, NULL)))
     {
-        PhShowError2(WindowHandle, L"Invalid install location.", L"%s", PhGetString(inputString));
+        PhShowError2(WindowHandle, PhTranslate(L"Invalid install location."), L"%s", PhGetString(inputString));
         PhDereferenceObject(inputString);
         return FALSE;
     }
@@ -1725,8 +1760,8 @@ static BOOLEAN SetupValidateInstallPath(
     {
         PhShowError2(
             WindowHandle,
-            L"This location can't be used.",
-            L"%s\r\n\r\nUninstalling removes the entire install folder. Choose a dedicated folder, for example C:\\Program Files\\SystemInformer.",
+            PhTranslate(L"This location can't be used."),
+            PhTranslate(L"%s\r\n\r\nUninstalling removes the entire install folder. Choose a dedicated folder, for example C:\\Program Files\\SystemInformer."),
             PhGetString(fullPath)
             );
         PhDereferenceObject(fullPath);
@@ -1740,7 +1775,7 @@ static BOOLEAN SetupValidateInstallPath(
         // Resolve junctions/symlinks; uninstall deletes the real target directory.
         if (!(realPath = SetupResolveInstallPath(fullPath)))
         {
-            PhShowError2(WindowHandle, L"This location can't be used.", L"%s\r\n\r\nThe folder could not be resolved, or it points to the root of a drive.", PhGetString(fullPath));
+            PhShowError2(WindowHandle, PhTranslate(L"This location can't be used."), PhTranslate(L"%s\r\n\r\nThe folder could not be resolved, or it points to the root of a drive."), PhGetString(fullPath));
             PhDereferenceObject(fullPath);
             return FALSE;
         }
@@ -1749,7 +1784,7 @@ static BOOLEAN SetupValidateInstallPath(
         {
             if (SetupIsProtectedInstallPath(realPath))
             {
-                PhShowError2(WindowHandle, L"This location can't be used.", L"%s\r\n\r\nThis folder is a link to %s, which is a protected folder.", PhGetString(fullPath), PhGetString(realPath));
+                PhShowError2(WindowHandle, PhTranslate(L"This location can't be used."), PhTranslate(L"%s\r\n\r\nThis folder is a link to %s, which is a protected folder."), PhGetString(fullPath), PhGetString(realPath));
                 PhDereferenceObject(realPath);
                 PhDereferenceObject(fullPath);
                 return FALSE;
@@ -1759,8 +1794,8 @@ static BOOLEAN SetupValidateInstallPath(
                 WindowHandle,
                 TD_YES_BUTTON | TD_NO_BUTTON,
                 TD_WARNING_ICON,
-                L"The install folder is a link.",
-                L"%s\r\n\r\npoints to\r\n\r\n%s\r\n\r\nSystem Informer will be installed into the target folder, and uninstalling will delete the target folder and everything in it. Continue?",
+                PhTranslate(L"The install folder is a link."),
+                PhTranslate(L"%s\r\n\r\npoints to\r\n\r\n%s\r\n\r\nSystem Informer will be installed into the target folder, and uninstalling will delete the target folder and everything in it. Continue?"),
                 PhGetString(fullPath),
                 PhGetString(realPath)
                 ) != IDYES)
@@ -1783,8 +1818,8 @@ static BOOLEAN SetupValidateInstallPath(
                 WindowHandle,
                 TD_YES_BUTTON | TD_NO_BUTTON,
                 TD_WARNING_ICON,
-                L"The install folder is not empty.",
-                L"%s\r\n\r\nUninstalling System Informer will delete this folder and everything in it, including files that were not installed by setup. Continue?",
+                PhTranslate(L"The install folder is not empty."),
+                PhTranslate(L"%s\r\n\r\nUninstalling System Informer will delete this folder and everything in it, including files that were not installed by setup. Continue?"),
                 PhGetString(realPath)
                 ) != IDYES)
             {
@@ -2038,7 +2073,7 @@ INT_PTR CALLBACK SetupShortcutsPageDlgProc(
             IDC_STARTMENUFOLDER,
             EM_SETCUEBANNER,
             TRUE,
-            (LPARAM)L"No folder will be created"
+            (LPARAM)PhTranslate(L"No folder will be created")
             );
         SetupPopulateStartMenuFolders(GetDlgItem(WindowHandle, IDC_STARTMENUFOLDERLIST));
         CheckDlgButton(
@@ -2150,15 +2185,15 @@ INT_PTR CALLBACK SetupShortcutsPageDlgProc(
                             WindowHandle,
                             TD_OK_BUTTON,
                             TD_WARNING_ICON,
-                            L"Invalid Start Menu folder",
-                            L"Enter a valid Start Menu folder name."
+                            PhTranslate(L"Invalid Start Menu folder"),
+                            PhTranslate(L"Enter a valid Start Menu folder name.")
                             );
                         SetWindowLongPtr(WindowHandle, DWLP_MSGRESULT, -1);
                         return TRUE;
                     }
 
                     PhMoveReference(&context->SetupStartMenuFolderName, PhCreateString(folderName));
-                    PropSheet_SetCurSel(context->ParentWindowHandle, NULL, SETUP_WIZARD_PARTNER_PAGE_INDEX);
+                    PropSheet_SetCurSel(context->ParentWindowHandle, NULL, SETUP_WIZARD_INSTALL_PAGE_INDEX);
                     SetWindowLongPtr(WindowHandle, DWLP_MSGRESULT, -1);
                     return TRUE;
                 }
@@ -2239,7 +2274,7 @@ INT_PTR CALLBACK SetupUninstallPageDlgProc(
             case PSN_SETACTIVE:
                 {
                     SetupSetWizardButtons(WindowHandle, PSWIZB_BACK | PSWIZB_NEXT, FALSE, TRUE);
-                    SetupSetWizardButtonText(context->ParentWindowHandle, IDC_PROPSHEET_NEXT, L"&Uninstall");
+                    SetupSetWizardButtonText(context->ParentWindowHandle, IDC_PROPSHEET_NEXT, PhTranslate(L"&Uninstall"));
 
                     if (!PhGetOwnTokenAttributes().Elevated)
                     {
@@ -2271,16 +2306,18 @@ INT_PTR CALLBACK SetupUninstallPageDlgProc(
                     {
                         NTSTATUS status;
                         PPH_STRING applicationFileName;
+                        PPH_STRING elevatedCommandLine;
                         PH_STRINGREF applicationCommandLine;
 
                         if (NT_SUCCESS(status = PhGetProcessCommandLineStringRef(&applicationCommandLine)))
                         {
                             if (applicationFileName = PhGetApplicationFileNameWin32())
                             {
+                                elevatedCommandLine = SetupGetLanguageCommandLine(context, &applicationCommandLine);
                                 status = PhShellExecuteEx(
                                     NULL,
                                     PhGetString(applicationFileName),
-                                    PhGetStringRefZ(&applicationCommandLine),
+                                    PhGetString(elevatedCommandLine),
                                     NULL,
                                     SW_SHOW,
                                     PH_SHELL_EXECUTE_ADMIN,
@@ -2288,13 +2325,15 @@ INT_PTR CALLBACK SetupUninstallPageDlgProc(
                                     NULL
                                     );
 
+                                PhDereferenceObject(elevatedCommandLine);
+
                                 if (NT_SUCCESS(status))
                                 {
                                     PhExitApplication(status);
                                 }
                                 else
                                 {
-                                    PhShowStatus(NULL, L"Unable to restart the application.", status, 0);
+                                    PhShowStatus(NULL, PhTranslate(L"Unable to restart the application."), status, 0);
                                 }
 
                                 PhDereferenceObject(applicationFileName);
@@ -2412,8 +2451,8 @@ INT_PTR CALLBACK SetupInstallPageDlgProc(
 
         if (context->SetupMode == SetupCommandUninstall)
         {
-            PhSetDialogItemText(WindowHandle, IDC_TITLE, L"Uninstalling");
-            PhSetDialogItemText(WindowHandle, IDC_SUBTITLE, L"Please wait while Setup removes System Informer from your computer.");
+            PhSetDialogItemText(WindowHandle, IDC_TITLE, PhTranslate(L"Uninstalling"));
+            PhSetDialogItemText(WindowHandle, IDC_SUBTITLE, PhTranslate(L"Please wait while Setup removes System Informer from your computer."));
         }
 
         if (context->SetupMode == SetupCommandUpdate)
@@ -2700,11 +2739,11 @@ INT_PTR CALLBACK SetupErrorPageDlgProc(
                     }
                     else
                     {
-                        PhSetDialogItemText(WindowHandle, IDC_STATUS, L"An unknown error occurred.");
+                        PhSetDialogItemText(WindowHandle, IDC_STATUS, PhTranslate(L"An unknown error occurred."));
                     }
 
                     SetupSetWizardButtons(WindowHandle, PSWIZB_BACK, FALSE, TRUE);
-                    SetupSetWizardButtonText(context->ParentWindowHandle, IDC_PROPSHEET_BACK, L"Retry");
+                    SetupSetWizardButtonText(context->ParentWindowHandle, IDC_PROPSHEET_BACK, PhTranslate(L"Retry"));
                 }
                 break;
             case PSN_QUERYCANCEL:
@@ -2905,6 +2944,9 @@ INT CALLBACK SetupPropSheetProc(
         {
             PPV_PROPSHEETCONTEXT context;
 
+            if (SetupIsLanguageRightToLeft())
+                SetWindowLongPtr(WindowHandle, GWL_EXSTYLE, GetWindowLongPtr(WindowHandle, GWL_EXSTYLE) | WS_EX_LAYOUTRTL);
+
             SetupInitializeDarkMode();
             SetupAllowDarkModeForWindow(WindowHandle);
             SetupUpdateWindowBorderColor(WindowHandle, TRUE);
@@ -2940,13 +2982,30 @@ INT CALLBACK SetupPropSheetProc(
  *
  * \param Context The setup context.
  */
+static LPCDLGTEMPLATE SetupLoadLocalizedPage(
+    _In_ USHORT ResourceId,
+    _In_ LANGID LanguageId
+    )
+{
+    HRSRC resource;
+
+    resource = FindResourceEx(PhInstanceHandle, RT_DIALOG, MAKEINTRESOURCE(ResourceId), LanguageId);
+    if (!resource)
+        resource = FindResourceEx(PhInstanceHandle, RT_DIALOG, MAKEINTRESOURCE(ResourceId), MAKELANGID(LANG_ENGLISH, SUBLANG_ENGLISH_US));
+    if (!resource)
+        return NULL;
+
+    return (LPCDLGTEMPLATE)LockResource(LoadResource(PhInstanceHandle, resource));
+}
+
 VOID SetupShowWizard(
     _In_ PPH_SETUP_CONTEXT Context
     )
 {
     LONG dpiValue;
-    PROPSHEETPAGE pages[7];
+    PROPSHEETPAGE pages[7] = { 0 };
     PROPSHEETHEADER header;
+    LANGID languageId;
 
     dpiValue = PhGetMonitorDpi(NULL, NULL);
 
@@ -2967,74 +3026,100 @@ VOID SetupShowWizard(
         dpiValue
         );
 
-    pages[0].dwSize = sizeof(PROPSHEETPAGE);
-    pages[0].dwFlags = PSP_DEFAULT | PSP_PREMATURE;
-    pages[0].hInstance = PhInstanceHandle;
-    pages[0].pszTemplate = MAKEINTRESOURCE(IDD_WELCOME);
-    pages[0].pfnDlgProc = SetupWelcomePageDlgProc;
-    pages[0].lParam = (LPARAM)Context;
-
-    pages[1].dwSize = sizeof(PROPSHEETPAGE);
-    pages[1].dwFlags = PSP_DEFAULT | PSP_PREMATURE;
-    pages[1].hInstance = PhInstanceHandle;
-    pages[1].pszTemplate = MAKEINTRESOURCE(IDD_CONFIG);
-    pages[1].pfnDlgProc = SetupConfigPageDlgProc;
-    pages[1].lParam = (LPARAM)Context;
-
-    pages[2].dwSize = sizeof(PROPSHEETPAGE);
-    pages[2].dwFlags = PSP_DEFAULT | PSP_PREMATURE;
-    pages[2].hInstance = PhInstanceHandle;
-    pages[2].pszTemplate = MAKEINTRESOURCE(IDD_SHORTCUTS);
-    pages[2].pfnDlgProc = SetupShortcutsPageDlgProc;
-    pages[2].lParam = (LPARAM)Context;
-
-    pages[3].dwSize = sizeof(PROPSHEETPAGE);
-    pages[3].dwFlags = PSP_DEFAULT | PSP_PREMATURE;
-    pages[3].hInstance = PhInstanceHandle;
-    pages[3].pszTemplate = MAKEINTRESOURCE(IDD_UNINSTALL);
-    pages[3].pfnDlgProc = SetupUninstallPageDlgProc;
-    pages[3].lParam = (LPARAM)Context;
-
-    pages[4].dwSize = sizeof(PROPSHEETPAGE);
-    pages[4].dwFlags = PSP_DEFAULT | PSP_PREMATURE;
-    pages[4].hInstance = PhInstanceHandle;
-    pages[4].pszTemplate = MAKEINTRESOURCE(IDD_INSTALL);
-    pages[4].pfnDlgProc = SetupInstallPageDlgProc;
-    pages[4].lParam = (LPARAM)Context;
-
-    pages[5].dwSize = sizeof(PROPSHEETPAGE);
-    pages[5].dwFlags = PSP_DEFAULT | PSP_PREMATURE;
-    pages[5].hInstance = PhInstanceHandle;
-    pages[5].pszTemplate = MAKEINTRESOURCE(IDD_COMPLETED);
-    pages[5].pfnDlgProc = SetupCompletedPageDlgProc;
-    pages[5].lParam = (LPARAM)Context;
-
-    pages[6].dwSize = sizeof(PROPSHEETPAGE);
-    pages[6].dwFlags = PSP_DEFAULT | PSP_PREMATURE;
-    pages[6].hInstance = PhInstanceHandle;
-    pages[6].pszTemplate = MAKEINTRESOURCE(IDD_ERROR);
-    pages[6].pfnDlgProc = SetupErrorPageDlgProc;
-    pages[6].lParam = (LPARAM)Context;
-
-    memset(&header, 0, sizeof(PROPSHEETHEADER));
-    header.dwSize = sizeof(PROPSHEETHEADER);
-    header.dwFlags = PSH_MODELESS | PSH_PROPSHEETPAGE | PSH_WIZARD | PSH_USEHICON | PSH_NOAPPLYNOW | PSH_NOCONTEXTHELP | PSH_PROPTITLE | PSH_USECALLBACK;
-    header.hwndParent = NULL;
-    header.hInstance = PhInstanceHandle;
-    header.hIcon = Context->IconLargeHandle;
-    header.pfnCallback = SetupPropSheetProc;
-    header.pszCaption = L"System Informer Setup";
-    header.nPages = ARRAYSIZE(pages);
-    header.ppsp = pages;
-
-    if (Context->SetupMode == SetupCommandUninstall)
+    do
     {
-        header.nStartPage = SETUP_WIZARD_UNINSTALL_PAGE_INDEX;
-    }
-    else if (Context->SetupMode == SetupCommandUpdate)
-    {
-        header.nStartPage = SETUP_WIZARD_INSTALL_PAGE_INDEX;
-    }
+        Context->SetupRestartWizard = FALSE;
+        languageId = PhGetUILanguageId();
 
-    PhModalPropertySheet(&header);
+        pages[0].dwSize = sizeof(PROPSHEETPAGE);
+        pages[0].dwFlags = PSP_DEFAULT | PSP_PREMATURE | PSP_DLGINDIRECT;
+        pages[0].hInstance = PhInstanceHandle;
+        pages[0].pResource = SetupLoadLocalizedPage(IDD_WELCOME, languageId);
+        pages[0].pfnDlgProc = SetupWelcomePageDlgProc;
+        pages[0].lParam = (LPARAM)Context;
+
+        pages[1].dwSize = sizeof(PROPSHEETPAGE);
+        pages[1].dwFlags = PSP_DEFAULT | PSP_PREMATURE | PSP_DLGINDIRECT;
+        pages[1].hInstance = PhInstanceHandle;
+        pages[1].pResource = SetupLoadLocalizedPage(IDD_CONFIG, languageId);
+        pages[1].pfnDlgProc = SetupConfigPageDlgProc;
+        pages[1].lParam = (LPARAM)Context;
+
+        pages[2].dwSize = sizeof(PROPSHEETPAGE);
+        pages[2].dwFlags = PSP_DEFAULT | PSP_PREMATURE | PSP_DLGINDIRECT;
+        pages[2].hInstance = PhInstanceHandle;
+        pages[2].pResource = SetupLoadLocalizedPage(IDD_SHORTCUTS, languageId);
+        pages[2].pfnDlgProc = SetupShortcutsPageDlgProc;
+        pages[2].lParam = (LPARAM)Context;
+
+        pages[3].dwSize = sizeof(PROPSHEETPAGE);
+        pages[3].dwFlags = PSP_DEFAULT | PSP_PREMATURE | PSP_DLGINDIRECT;
+        pages[3].hInstance = PhInstanceHandle;
+        pages[3].pResource = SetupLoadLocalizedPage(IDD_UNINSTALL, languageId);
+        pages[3].pfnDlgProc = SetupUninstallPageDlgProc;
+        pages[3].lParam = (LPARAM)Context;
+
+        pages[4].dwSize = sizeof(PROPSHEETPAGE);
+        pages[4].dwFlags = PSP_DEFAULT | PSP_PREMATURE | PSP_DLGINDIRECT;
+        pages[4].hInstance = PhInstanceHandle;
+        pages[4].pResource = SetupLoadLocalizedPage(IDD_INSTALL, languageId);
+        pages[4].pfnDlgProc = SetupInstallPageDlgProc;
+        pages[4].lParam = (LPARAM)Context;
+
+        pages[5].dwSize = sizeof(PROPSHEETPAGE);
+        pages[5].dwFlags = PSP_DEFAULT | PSP_PREMATURE | PSP_DLGINDIRECT;
+        pages[5].hInstance = PhInstanceHandle;
+        pages[5].pResource = SetupLoadLocalizedPage(IDD_COMPLETED, languageId);
+        pages[5].pfnDlgProc = SetupCompletedPageDlgProc;
+        pages[5].lParam = (LPARAM)Context;
+
+        pages[6].dwSize = sizeof(PROPSHEETPAGE);
+        pages[6].dwFlags = PSP_DEFAULT | PSP_PREMATURE | PSP_DLGINDIRECT;
+        pages[6].hInstance = PhInstanceHandle;
+        pages[6].pResource = SetupLoadLocalizedPage(IDD_ERROR, languageId);
+        pages[6].pfnDlgProc = SetupErrorPageDlgProc;
+        pages[6].lParam = (LPARAM)Context;
+
+        for (ULONG i = 0; i < ARRAYSIZE(pages); i++)
+        {
+            if (!pages[i].pResource)
+            {
+                Context->LastStatus = STATUS_RESOURCE_DATA_NOT_FOUND;
+                goto CleanupExit;
+            }
+        }
+
+        memset(&header, 0, sizeof(PROPSHEETHEADER));
+        header.dwSize = sizeof(PROPSHEETHEADER);
+        header.dwFlags = PSH_MODELESS | PSH_PROPSHEETPAGE | PSH_WIZARD | PSH_USEHICON | PSH_NOAPPLYNOW | PSH_NOCONTEXTHELP | PSH_PROPTITLE | PSH_USECALLBACK;
+        if (SetupIsLanguageRightToLeft())
+            header.dwFlags |= PSH_RTLREADING;
+        header.hwndParent = NULL;
+        header.hInstance = PhInstanceHandle;
+        header.hIcon = Context->IconLargeHandle;
+        header.pfnCallback = SetupPropSheetProc;
+        header.pszCaption = PhTranslate(L"System Informer Setup");
+        header.nPages = ARRAYSIZE(pages);
+        header.ppsp = pages;
+
+        if (Context->SetupMode == SetupCommandUninstall)
+        {
+            header.nStartPage = SETUP_WIZARD_UNINSTALL_PAGE_INDEX;
+        }
+        else if (Context->SetupMode == SetupCommandUpdate)
+        {
+            header.nStartPage = SETUP_WIZARD_INSTALL_PAGE_INDEX;
+        }
+
+        if (!PhModalPropertySheet(&header))
+            Context->LastStatus = STATUS_UNSUCCESSFUL;
+        Context->DialogHandle = NULL;
+        Context->ParentWindowHandle = NULL;
+    } while (Context->SetupRestartWizard);
+
+CleanupExit:
+    DestroyIcon(Context->IconLargeHandle);
+    DestroyIcon(Context->IconSmallHandle);
+    Context->IconLargeHandle = NULL;
+    Context->IconSmallHandle = NULL;
 }

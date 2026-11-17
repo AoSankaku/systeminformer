@@ -94,5 +94,7 @@ BEGIN
 END
 
 #endif    // English (United States) resources
+
+#include "../../localization/generated/catalogs.rc"
 /////////////////////////////////////////////////////////////////////////////
 

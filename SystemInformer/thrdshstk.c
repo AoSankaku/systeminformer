@@ -106,7 +106,7 @@ INT_PTR CALLBACK PhpThreadShadowStackDlgProc(
                 }
 
                 PhSetListViewSubItem(context->ListViewHandle, index, 4,
-                    restoreToken ? L"Restore token" : (value ? L"Return address" : L"Unknown"));
+                    restoreToken ? PhTranslate(L"Restore token") : (value ? PhTranslate(L"Return address") : PhTranslate(L"Unknown")));
             }
 
             PhSetDialogFocus(hwndDlg, context->ListViewHandle);

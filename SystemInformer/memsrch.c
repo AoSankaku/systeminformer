@@ -1002,7 +1002,7 @@ HRESULT CALLBACK PhpMemoryStringTaskDialogCallback(
             }
 
             numberText = PhFormatUInt64(ReadULongAcquire(&context->ResultCount), TRUE);
-            progressText = PhFormatString(L"%s strings found...", numberText->Buffer);
+            progressText = PhFormatString(PhTranslate(L"%s strings found..."), numberText->Buffer);
 
             SendMessage(hwndDlg, TDM_SET_ELEMENT_TEXT, TDE_CONTENT, (LPARAM)progressText->Buffer);
 
@@ -1026,7 +1026,7 @@ BOOLEAN PhpShowMemoryStringProgressDialog(
     )
 {
     TASKDIALOGCONFIG config;
-    INT result = 0;
+    ULONG result = 0;
 
     memset(&config, 0, sizeof(TASKDIALOGCONFIG));
     config.cbSize = sizeof(TASKDIALOGCONFIG);
@@ -1036,11 +1036,11 @@ BOOLEAN PhpShowMemoryStringProgressDialog(
     config.lpCallbackData = (LONG_PTR)Context;
     config.hwndParent = Context->ParentWindowHandle;
     config.pszWindowTitle = PhApplicationName;
-    config.pszMainInstruction = L"Searching memory strings...";
+    config.pszMainInstruction = PhTranslate(L"Searching memory strings...");
     config.pszContent = L" ";
     config.cxWidth = 200;
 
-    if (SUCCEEDED(TaskDialogIndirect(&config, &result, NULL, NULL)) && result == IDOK)
+    if (PhShowTaskDialog(&config, &result, NULL, NULL) && result == IDOK)
     {
         return TRUE;
     }

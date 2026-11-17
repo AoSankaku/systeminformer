@@ -117,6 +117,8 @@ VOID PhSetExtendedListViewEx(
 {
     PPH_EXTLV_CONTEXT context;
 
+    PhSetListViewLayoutLTR(WindowHandle);
+
     context = PhAllocateZero(sizeof(PH_EXTLV_CONTEXT));
     context->Handle = WindowHandle;
     context->Context = NULL;

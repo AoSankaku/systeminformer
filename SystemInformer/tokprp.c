@@ -191,9 +191,6 @@ PH_ACCESS_ENTRY CONST PhpGroupDescriptionEntries[6] =
     { NULL, SE_GROUP_RESOURCE, FALSE, FALSE, L"Resource" }
 };
 
-static CONST PH_STRINGREF PhpEmptyTokenAttributesText = PH_STRINGREF_INIT(L"There are no attributes to display.");
-static CONST PH_STRINGREF PhpEmptyTokenClaimsText = PH_STRINGREF_INIT(L"There are no claims to display.");
-static CONST PH_STRINGREF PhpEmptyTokenCapabilitiesText = PH_STRINGREF_INIT(L"There are no capabilities to display.");
 
 UINT CALLBACK PhpTokenPropPageProc(
     _In_ HWND WindowHandle,
@@ -1517,7 +1514,7 @@ VOID PhpUpdateTokenDangerousFlagItem(
     // Name
     itemIndex = PhAddListViewGroupItem(ListViewHandle, lvitem->GroupId, MAXINT, Name, lvitem);
     // Status
-    PhSetListViewSubItem(ListViewHandle, itemIndex, PH_PROCESS_TOKEN_INDEX_STATUS, State ? L"Enabled (modified)" : L"Disabled (modified)");
+    PhSetListViewSubItem(ListViewHandle, itemIndex, PH_PROCESS_TOKEN_INDEX_STATUS, State ? PhTranslate(L"Enabled (modified)") : PhTranslate(L"Disabled (modified)"));
     // Description
     PhSetListViewSubItem(ListViewHandle, itemIndex, PH_PROCESS_TOKEN_INDEX_DESCRIPTION, Description);
     // Value
@@ -1862,8 +1859,8 @@ INT_PTR CALLBACK PhpTokenPageProc(
             PhLoadListViewSortColumnsFromSetting(SETTING_TOKEN_GROUPS_LIST_VIEW_SORT, tokenPageContext->ListViewHandle);
             PhpTokenSetImageList(hwndDlg, tokenPageContext);
 
-            PhSetDialogItemText(hwndDlg, IDC_USER, L"Unknown");
-            PhSetDialogItemText(hwndDlg, IDC_USERSID, L"Unknown");
+            PhSetDialogItemText(hwndDlg, IDC_USER, PhTranslate(L"Unknown"));
+            PhSetDialogItemText(hwndDlg, IDC_USERSID, PhTranslate(L"Unknown"));
 
             if (NT_SUCCESS(tokenPageContext->OpenObject(
                 &tokenHandle,
@@ -1893,7 +1890,7 @@ INT_PTR CALLBACK PhpTokenPageProc(
                     {
                         PPHP_TOKEN_USER_RESOLVE_CONTEXT tokenUserResolve;
 
-                        PhSetDialogItemText(hwndDlg, IDC_USER, L"Resolving...");
+                        PhSetDialogItemText(hwndDlg, IDC_USER, PhTranslate(L"Resolving..."));
 
                         tokenUserResolve = PhAllocateZero(sizeof(PHP_TOKEN_USER_RESOLVE_CONTEXT));
                         tokenUserResolve->WindowHandle = hwndDlg;
@@ -1916,12 +1913,12 @@ INT_PTR CALLBACK PhpTokenPageProc(
                 if (tokenSessionId != ULONG_MAX)
                     PhSetDialogItemValue(hwndDlg, IDC_SESSIONID, tokenSessionId, FALSE);
                 else
-                    PhSetDialogItemText(hwndDlg, IDC_SESSIONID, L"Unknown");
+                    PhSetDialogItemText(hwndDlg, IDC_SESSIONID, PhTranslate(L"Unknown"));
 
                 if (PhGetElevationTypeString(tokenElevation, tokenElevationType, &tokenElevationTypeString))
                     PhSetDialogItemText(hwndDlg, IDC_ELEVATED, PhGetStringRefZ(tokenElevationTypeString));
                 else
-                    PhSetDialogItemText(hwndDlg, IDC_ELEVATED, L"Unknown");
+                    PhSetDialogItemText(hwndDlg, IDC_ELEVATED, PhTranslate(L"Unknown"));
 
                 if (NT_SUCCESS(PhGetTokenIsVirtualizationAllowed(tokenHandle, &isVirtualizationAllowed)))
                 {
@@ -1929,12 +1926,12 @@ INT_PTR CALLBACK PhpTokenPageProc(
                     {
                         if (NT_SUCCESS(PhGetTokenIsVirtualizationEnabled(tokenHandle, &isVirtualizationEnabled)))
                         {
-                            PhSetDialogItemText(hwndDlg, IDC_VIRTUALIZED, isVirtualizationEnabled ? L"Yes" : L"No");
+                            PhSetDialogItemText(hwndDlg, IDC_VIRTUALIZED, isVirtualizationEnabled ? PhTranslate(L"Yes") : PhTranslate(L"No"));
                         }
                     }
                     else
                     {
-                        PhSetDialogItemText(hwndDlg, IDC_VIRTUALIZED, L"Not allowed");
+                        PhSetDialogItemText(hwndDlg, IDC_VIRTUALIZED, PhTranslate(L"Not allowed"));
                     }
                 }
 
@@ -1989,7 +1986,7 @@ INT_PTR CALLBACK PhpTokenPageProc(
                 if (page) PhFree(page);
 
                 PhSetApplicationWindowIcon(hwndDlg);
-                PhSetWindowText(hwndDlg, L"Linked Token");
+                PhSetWindowText(hwndDlg, PhTranslate(L"Linked Token"));
 
                 PhInitializeLayoutManager(&tokenPageContext->LayoutManager, hwndDlg);
                 PhAddLayoutItem(&tokenPageContext->LayoutManager, tokenPageContext->ListViewHandle, NULL, PH_ANCHOR_ALL);
@@ -3201,12 +3198,12 @@ INT_PTR CALLBACK PhpTokenGeneralPageProc(
             if (tokenSessionId != ULONG_MAX)
                 PhSetDialogItemValue(hwndDlg, IDC_SESSIONID, tokenSessionId, FALSE);
             else
-                PhSetDialogItemText(hwndDlg, IDC_SESSIONID, L"Unknown");
+                PhSetDialogItemText(hwndDlg, IDC_SESSIONID, PhTranslate(L"Unknown"));
 
             if (PhGetElevationTypeString(tokenElevation, tokenElevationType, &tokenElevationTypeString))
                 PhSetDialogItemText(hwndDlg, IDC_ELEVATED, PhGetStringRefZ(tokenElevationTypeString));
             else
-                PhSetDialogItemText(hwndDlg, IDC_ELEVATED, L"Unknown");
+                PhSetDialogItemText(hwndDlg, IDC_ELEVATED, PhTranslate(L"Unknown"));
 
             PhSetDialogItemText(hwndDlg, IDC_VIRTUALIZATION, tokenVirtualization);
             PhSetDialogItemText(hwndDlg, IDC_UIACCESS, tokenUIAccess);
@@ -3876,13 +3873,13 @@ BOOLEAN PhpAddTokenCapabilities(
 
             if (name = PhGetSidFullName(TokenPageContext->Capabilities->Groups[i].Sid, TRUE, NULL))
             {
-                PhpAddAttributeNode(&TokenPageContext->CapsTreeContext, node, PhFormatString(L"FullName: %s", PhGetString(name)));
+                PhpAddAttributeNode(&TokenPageContext->CapsTreeContext, node, PhFormatString(PhTranslate(L"FullName: %s"), PhGetString(name)));
                 PhDereferenceObject(name);
             }
 
             if (name = PhGetCapabilitySidName(TokenPageContext->Capabilities->Groups[i].Sid))
             {
-                PhpAddAttributeNode(&TokenPageContext->CapsTreeContext, node, PhFormatString(L"Capability: %s", PhGetString(name)));
+                PhpAddAttributeNode(&TokenPageContext->CapsTreeContext, node, PhFormatString(PhTranslate(L"Capability: %s"), PhGetString(name)));
                 PhDereferenceObject(name);
             }
 
@@ -3904,7 +3901,8 @@ BOOLEAN PhpAddTokenCapabilities(
                         {
                             if (PhIsPackageCapabilitySid(tokenAppContainer.AppContainer.Sid, TokenPageContext->Capabilities->Groups[i].Sid))
                             {
-                                static CONST PH_STRINGREF packageNameStringRef = PH_STRINGREF_INIT(L"Package: ");
+                                PH_STRINGREF packageNameStringRef;
+                                PhInitializeStringRef(&packageNameStringRef, PhTranslate(L"Package: "));
 
                                 if (NT_SUCCESS(PhGetTokenPackageFullName(tokenHandle, &name)))
                                 {
@@ -3940,8 +3938,11 @@ BOOLEAN PhpAddTokenCapabilities(
 
                         if (name = PhFormatGuid(&capabilityGuid.Guid))
                         {
-                            static CONST PH_STRINGREF guidNameStringRef = PH_STRINGREF_INIT(L"Guid: ");
-                            static CONST PH_STRINGREF capabilityNameStringRef = PH_STRINGREF_INIT(L"Capability: ");
+                            PH_STRINGREF guidNameStringRef;
+                            PH_STRINGREF capabilityNameStringRef;
+
+                            PhInitializeStringRef(&guidNameStringRef, PhTranslate(L"Guid: "));
+                            PhInitializeStringRef(&capabilityNameStringRef, PhTranslate(L"Capability: "));
 
                             PhpAddAttributeNode(&TokenPageContext->CapsTreeContext, node, PhConcatStringRef2(&guidNameStringRef, &name->sr));
 
@@ -4000,7 +4001,9 @@ INT_PTR CALLBACK PhpTokenCapabilitiesPageProc(
 
             PhSetControlTheme(tnHandle, L"explorer");
             TreeNew_SetRedraw(tnHandle, FALSE);
-            TreeNew_SetEmptyText(tnHandle, &PhpEmptyTokenCapabilitiesText, 0);
+            PH_STRINGREF emptyText;
+            PhInitializeStringRef(&emptyText, PhTranslate(L"There are no capabilities to display."));
+            TreeNew_SetEmptyText(tnHandle, &emptyText, 0);
             TreeNew_SetCallback(tnHandle, PhpAttributeTreeNewCallback, &tokenPageContext->CapsTreeContext);
             PhAddTreeNewColumnEx2(tnHandle, 0, TRUE, L"Capabilities", 200, PH_ALIGN_LEFT, 0, 0, TN_COLUMN_FLAG_NODPISCALEONADD);
             PhpAddTokenCapabilities(tokenPageContext, tnHandle);
@@ -4182,7 +4185,7 @@ PPH_STRING PhFormatClaimSecurityAttributeValue(
         return PhCreateString(Attribute->Values.ppString[ValueIndex]);
     case CLAIM_SECURITY_ATTRIBUTE_TYPE_FQBN:
         {
-            PhInitFormatS(&format[0], L"Version ");
+            PhInitFormatS(&format[0], PhTranslate(L"Version "));
             PhInitFormatU(&format[1], HIWORD(Attribute->Values.pFqbn[ValueIndex].Version >> 32));
             PhInitFormatC(&format[2], L'.');
             PhInitFormatU(&format[3], LOWORD(Attribute->Values.pFqbn[ValueIndex].Version >> 32));
@@ -4275,28 +4278,28 @@ PPH_STRING PhFormatTokenSecurityAttributeValue(
         switch (upper)
         {
         case PackageOrigin_Unknown:
-            PhInitFormatS(&format[count++], L"Unknown");
+            PhInitFormatS(&format[count++], PhTranslate(L"Unknown"));
             break;
         case PackageOrigin_Unsigned:
-            PhInitFormatS(&format[count++], L"Unsigned");
+            PhInitFormatS(&format[count++], PhTranslate(L"Unsigned"));
             break;
         case PackageOrigin_Inbox:
-            PhInitFormatS(&format[count++], L"Inbox");
+            PhInitFormatS(&format[count++], PhTranslate(L"Inbox"));
             break;
         case PackageOrigin_Store:
-            PhInitFormatS(&format[count++], L"Store");
+            PhInitFormatS(&format[count++], PhTranslate(L"Store"));
             break;
         case PackageOrigin_DeveloperUnsigned:
-            PhInitFormatS(&format[count++], L"Developer unsigned");
+            PhInitFormatS(&format[count++], PhTranslate(L"Developer unsigned"));
             break;
         case PackageOrigin_DeveloperSigned:
-            PhInitFormatS(&format[count++], L"Developer signed");
+            PhInitFormatS(&format[count++], PhTranslate(L"Developer signed"));
             break;
         case PackageOrigin_LineOfBusiness:
-            PhInitFormatS(&format[count++], L"Line of business");
+            PhInitFormatS(&format[count++], PhTranslate(L"Line of business"));
             break;
         default:
-            PhInitFormatS(&format[count++], L"Undefined");
+            PhInitFormatS(&format[count++], PhTranslate(L"Undefined"));
             break;
         }
 
@@ -4329,22 +4332,22 @@ PPH_STRING PhFormatTokenSecurityAttributeValue(
         switch (Attribute->Values.Uint64[0])
         {
         case PsmActNotBackground:
-            PhInitFormatS(&format[0], L"Not background");
+            PhInitFormatS(&format[0], PhTranslate(L"Not background"));
             break;
         case PsmActMixedHost:
-            PhInitFormatS(&format[0], L"Mixed host");
+            PhInitFormatS(&format[0], PhTranslate(L"Mixed host"));
             break;
         case PsmActPureHost:
-            PhInitFormatS(&format[0], L"Pure host");
+            PhInitFormatS(&format[0], PhTranslate(L"Pure host"));
             break;
         case PsmActSystemHost:
-            PhInitFormatS(&format[0], L"System host");
+            PhInitFormatS(&format[0], PhTranslate(L"System host"));
             break;
         case PsmActInvalidType:
-            PhInitFormatS(&format[0], L"Invalid");
+            PhInitFormatS(&format[0], PhTranslate(L"Invalid"));
             break;
         default:
-            PhInitFormatS(&format[0], L"Unknown");
+            PhInitFormatS(&format[0], PhTranslate(L"Unknown"));
             break;
         }
 
@@ -4434,7 +4437,7 @@ PPH_STRING PhFormatTokenSecurityAttributeValue(
         return PhCreateStringFromUnicodeString(&Attribute->Values.String[ValueIndex]);
     case TOKEN_SECURITY_ATTRIBUTE_TYPE_FQBN:
         {
-            PhInitFormatS(&format[0], L"Version ");
+            PhInitFormatS(&format[0], PhTranslate(L"Version "));
             PhInitFormatU(&format[1], HIWORD(Attribute->Values.Fqbn[ValueIndex].Version >> 32));
             PhInitFormatC(&format[2], L'.');
             PhInitFormatU(&format[3], LOWORD(Attribute->Values.Fqbn[ValueIndex].Version >> 32));
@@ -4467,9 +4470,9 @@ PPH_STRING PhFormatTokenSecurityAttributeValue(
     case TOKEN_SECURITY_ATTRIBUTE_TYPE_BOOLEAN:
         return PhCreateString(Attribute->Values.Int64[ValueIndex] != 0 ? L"True" : L"False");
     case TOKEN_SECURITY_ATTRIBUTE_TYPE_OCTET_STRING:
-        PhInitFormatS(&format[0], L"(Octet string of ");
+        PhInitFormatS(&format[0], PhTranslate(L"(Octet string of "));
         PhInitFormatD(&format[1], Attribute->Values.OctetString[ValueIndex].ValueLength);
-        PhInitFormatS(&format[2], L" bytes)");
+        PhInitFormatS(&format[2], PhTranslate(L" bytes)"));
         return PhFormat(format, 3, 10);
     default:
         return PhCreateString(L"(Unknown)");
@@ -4516,11 +4519,11 @@ BOOLEAN PhpAddTokenClaimAttributes(
             node = PhpAddAttributeNode(&TokenPageContext->ClaimsTreeContext, Parent, PhCreateString(attribute->Name));
             // Type
             PhpAddAttributeNode(&TokenPageContext->ClaimsTreeContext, node,
-                PhFormatString(L"Type: %s", PhGetSecurityAttributeTypeString(attribute->ValueType)));
+                PhFormatString(PhTranslate(L"Type: %s"), PhGetSecurityAttributeTypeString(attribute->ValueType)));
             // Flags
             temp = PhGetSecurityAttributeFlagsString(attribute->Flags);
             PhpAddAttributeNode(&TokenPageContext->ClaimsTreeContext, node,
-                PhFormatString(L"Flags: %s (0x%lx)", temp->Buffer, attribute->Flags));
+                PhFormatString(PhTranslate(L"Flags: %s (0x%lx)"), temp->Buffer, attribute->Flags));
             PhDereferenceObject(temp);
 
             // Values
@@ -4528,7 +4531,7 @@ BOOLEAN PhpAddTokenClaimAttributes(
             {
                 temp = PhFormatClaimSecurityAttributeValue(attribute, j);
                 PhpAddAttributeNode(&TokenPageContext->ClaimsTreeContext, node,
-                    PhFormatString(L"Value %u: %s", j, temp->Buffer));
+                    PhFormatString(PhTranslate(L"Value %u: %s"), j, temp->Buffer));
                 PhDereferenceObject(temp);
             }
         }
@@ -4576,7 +4579,9 @@ INT_PTR CALLBACK PhpTokenClaimsPageProc(
 
             PhpInitializeAttributeTreeContext(&tokenPageContext->ClaimsTreeContext, hwndDlg, tnHandle);
 
-            TreeNew_SetEmptyText(tnHandle, &PhpEmptyTokenClaimsText, 0);
+            PH_STRINGREF emptyText;
+            PhInitializeStringRef(&emptyText, PhTranslate(L"There are no claims to display."));
+            TreeNew_SetEmptyText(tnHandle, &emptyText, 0);
             TreeNew_SetRedraw(tnHandle, FALSE);
 
             userNode = PhpAddAttributeNode(&tokenPageContext->ClaimsTreeContext, NULL, PhCreateString(L"User claims"));
@@ -4709,11 +4714,11 @@ BOOLEAN PhpAddTokenAttributes(
             node = PhpAddAttributeNode(&TokenPageContext->AuthzTreeContext, NULL, PhReferenceObject(name));
             // Type
             PhpAddAttributeNode(&TokenPageContext->AuthzTreeContext, node,
-                PhFormatString(L"Type: %s", PhGetSecurityAttributeTypeString(attribute->ValueType)));
+                PhFormatString(PhTranslate(L"Type: %s"), PhGetSecurityAttributeTypeString(attribute->ValueType)));
             // Flags
             temp = PhGetSecurityAttributeFlagsString(attribute->Flags);
             PhpAddAttributeNode(&TokenPageContext->AuthzTreeContext, node,
-                PhFormatString(L"Flags: %s (0x%lx)", temp->Buffer, attribute->Flags));
+                PhFormatString(PhTranslate(L"Flags: %s (0x%lx)"), temp->Buffer, attribute->Flags));
             PhDereferenceObject(temp);
 
             // Values
@@ -4721,7 +4726,7 @@ BOOLEAN PhpAddTokenAttributes(
             {
                 temp = PhFormatTokenSecurityAttributeValue(&name->sr, attribute, j);
                 PhpAddAttributeNode(&TokenPageContext->AuthzTreeContext, node,
-                    PhFormatString(L"Value %u: %s", j, temp->Buffer));
+                    PhFormatString(PhTranslate(L"Value %u: %s"), j, temp->Buffer));
                 PhDereferenceObject(temp);
             }
         }
@@ -4766,7 +4771,9 @@ INT_PTR CALLBACK PhpTokenAttributesPageProc(
         {
             PhpInitializeAttributeTreeContext(&tokenPageContext->AuthzTreeContext, hwndDlg, tnHandle);
 
-            TreeNew_SetEmptyText(tnHandle, &PhpEmptyTokenAttributesText, 0);
+            PH_STRINGREF emptyText;
+            PhInitializeStringRef(&emptyText, PhTranslate(L"There are no attributes to display."));
+            TreeNew_SetEmptyText(tnHandle, &emptyText, 0);
             TreeNew_SetRedraw(tnHandle, FALSE);
 
             PhpAddTokenAttributes(tokenPageContext, tnHandle);
@@ -5241,10 +5248,10 @@ INT_PTR CALLBACK PhpTokenContainerPageProc(
                 switch (appContainerSidType)
                 {
                 case ChildAppContainerSidType:
-                    PhSetListViewSubItem(context->ListViewHandle, 1, 1, L"Child");
+                    PhSetListViewSubItem(context->ListViewHandle, 1, 1, PhTranslate(L"Child"));
                     break;
                 case ParentAppContainerSidType:
-                    PhSetListViewSubItem(context->ListViewHandle, 1, 1, L"Parent");
+                    PhSetListViewSubItem(context->ListViewHandle, 1, 1, PhTranslate(L"Parent"));
                     break;
                 }
 
@@ -5265,7 +5272,7 @@ INT_PTR CALLBACK PhpTokenContainerPageProc(
                     }
 
                     PhGetTokenIsLessPrivilegedAppContainer(tokenHandle, &isLessPrivilegedAppContainer);
-                    PhSetListViewSubItem(context->ListViewHandle, 4, 1, isLessPrivilegedAppContainer ? L"True" : L"False");
+                    PhSetListViewSubItem(context->ListViewHandle, 4, 1, isLessPrivilegedAppContainer ? PhTranslate(L"True") : PhTranslate(L"False"));
                 }
 
                 if (NT_SUCCESS(PhGetAppContainerNamedObjectPath(tokenHandle, NULL, FALSE, &tokenNamedObjectPathString)))
@@ -6912,8 +6919,6 @@ BOOLEAN NTAPI PhpAppPolicyTreeNewCallback(
     return FALSE;
 }
 
-static CONST PH_STRINGREF PhAppPolicyLoadingText = PH_STRINGREF_INIT(L"Initializing kernelbase symbols...");
-static CONST PH_STRINGREF PhAppPolicyEmptyText = PH_STRINGREF_INIT(L"There are no policies to display.");
 
 /**
  * Dialog procedure for the Token AppModel Policy property page.
@@ -6951,7 +6956,9 @@ INT_PTR CALLBACK PhpTokenAppPolicyPageProc(
 
             PhSetControlTheme(tnHandle, L"explorer");
             TreeNew_SetRedraw(tnHandle, FALSE);
-            TreeNew_SetEmptyText(tnHandle, &PhAppPolicyLoadingText, 0);
+            PH_STRINGREF loadingText;
+            PhInitializeStringRef(&loadingText, PhTranslate(L"Initializing kernelbase symbols..."));
+            TreeNew_SetEmptyText(tnHandle, &loadingText, 0);
             TreeNew_SetCallback(tnHandle, PhpAppPolicyTreeNewCallback, &tokenPageContext->AppPolicyTreeContext);
             PhAddTreeNewColumnEx2(tnHandle, 0, TRUE, L"Policy", 220, PH_ALIGN_LEFT, 0, 0, TN_COLUMN_FLAG_NODPISCALEONADD);
             PhAddTreeNewColumnEx2(tnHandle, 1, TRUE, L"Value", 150, PH_ALIGN_LEFT, 1, 0, TN_COLUMN_FLAG_NODPISCALEONADD);
@@ -6974,7 +6981,9 @@ INT_PTR CALLBACK PhpTokenAppPolicyPageProc(
 
             if (result)
             {
-                TreeNew_SetEmptyText(tnHandle, &PhAppPolicyEmptyText, 0);
+                PH_STRINGREF emptyText;
+                PhInitializeStringRef(&emptyText, PhTranslate(L"There are no policies to display."));
+                TreeNew_SetEmptyText(tnHandle, &emptyText, 0);
 
                 TreeNew_SetRedraw(tnHandle, FALSE);
                 PhEnumTokenAppModelPolicy(tokenPageContext);
@@ -6983,7 +6992,9 @@ INT_PTR CALLBACK PhpTokenAppPolicyPageProc(
             }
             else
             {
-                TreeNew_SetEmptyText(tnHandle, &PhAppPolicyEmptyText, 0);
+                PH_STRINGREF emptyText;
+                PhInitializeStringRef(&emptyText, PhTranslate(L"There are no policies to display."));
+                TreeNew_SetEmptyText(tnHandle, &emptyText, 0);
             }
         }
         break;

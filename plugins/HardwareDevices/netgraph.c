@@ -111,7 +111,7 @@ BOOLEAN NetworkDeviceGraphMessageCallback(
  
      if (mediaState == MediaConnectStateConnected)
      {
-         PhSetWindowText(Context->NetAdapterPanelStateLabel, L"Connected");
+         PhSetWindowText(Context->NetAdapterPanelStateLabel, PhTranslate(L"Connected"));
  
          //PhInitFormatSR(&format[0], PH_AUTO_T(PH_STRING, NetAdapterFormatBitratePrefix(linkSpeedValue))->sr);
          PhInitFormatSize(&format[0], linkSpeedValue / BITS_IN_ONE_BYTE);
@@ -130,7 +130,7 @@ BOOLEAN NetworkDeviceGraphMessageCallback(
      }
      else
      {
-         PhSetWindowText(Context->NetAdapterPanelStateLabel, L"Disconnected");
+         PhSetWindowText(Context->NetAdapterPanelStateLabel, PhTranslate(L"Disconnected"));
          PhSetWindowText(Context->NetAdapterPanelSpeedLabel, L"N/A");
      }
  
@@ -589,9 +589,9 @@ VOID NetworkDeviceUpdateTitle(
     if (Context->AdapterEntry->PendingQuery)
     {
         if (Context->AdapterTextLabel)
-            PhSetWindowText(Context->AdapterTextLabel, L"Pending...");
+            PhSetWindowText(Context->AdapterTextLabel, PhTranslate(L"Pending..."));
         if (Context->AdapterNameLabel)
-            PhSetWindowText(Context->AdapterNameLabel, L"Pending...");
+            PhSetWindowText(Context->AdapterNameLabel, PhTranslate(L"Pending..."));
     }
     else
     {

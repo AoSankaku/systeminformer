@@ -15,8 +15,6 @@
 #include "../thirdparty/ssdeep/fuzzy.h"
 #include "../thirdparty/tlsh/tlsh_wrapper.h"
 
-static PH_STRINGREF EmptyDirectoriesText = PH_STRINGREF_INIT(L"There are no directories to display.");
-static PH_STRINGREF LoadingDirectoriesText = PH_STRINGREF_INIT(L"Loading directories from image...");
 
 typedef enum _PV_DIRECTORY_TREE_COLUMN_ITEM
 {
@@ -445,7 +443,9 @@ INT_PTR CALLBACK PvPeDirectoryDlgProc(
             PhLoadSettingsDirectoryList(context);
             PvConfigTreeBorders(context->TreeNewHandle);
 
-            TreeNew_SetEmptyText(context->TreeNewHandle, &LoadingDirectoriesText, 0);
+            PH_STRINGREF loadingText;
+            PhInitializeStringRef(&loadingText, PhTranslate(L"Loading directories from image..."));
+            TreeNew_SetEmptyText(context->TreeNewHandle, &loadingText, 0);
 
             PhInitializeLayoutManager(&context->LayoutManager, hwndDlg);
             PhAddLayoutItem(&context->LayoutManager, context->SearchHandle, NULL, PH_ANCHOR_TOP | PH_ANCHOR_RIGHT);
@@ -508,7 +508,9 @@ INT_PTR CALLBACK PvPeDirectoryDlgProc(
         {
             PvAddPendingDirectoryNodes(context);
 
-            TreeNew_SetEmptyText(context->TreeNewHandle, &EmptyDirectoriesText, 0);
+            PH_STRINGREF emptyText;
+            PhInitializeStringRef(&emptyText, PhTranslate(L"There are no directories to display."));
+            TreeNew_SetEmptyText(context->TreeNewHandle, &emptyText, 0);
 
             TreeNew_NodesStructured(context->TreeNewHandle);
         }

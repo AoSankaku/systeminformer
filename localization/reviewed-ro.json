@@ -1,0 +1,3329 @@
+{
+  "\n\nRevoke grants on the Agents options page, or disconnecting the agent, undoes it.": {
+    "ro": "\n\nRevocarea permisiunilor din pagina de opțiuni a agenților sau deconectarea agentului anulează această acțiune."
+  },
+  "\nBroker: %s (verified)": {
+    "ro": "\nBroker: %s (verificat)"
+  },
+  "\nClient: a console": {
+    "ro": "\nClient: o consolă"
+  },
+  "\nClient: not verified": {
+    "ro": "\nClient: neverificat"
+  },
+  "\nSigner: Trusted (": {
+    "ro": "\nSemnatar: de încredere ("
+  },
+  "\nSigner: not trusted": {
+    "ro": "\nSemnatar: nu este de încredere"
+  },
+  "\nSigner: not verified": {
+    "ro": "\nSemnatar: neverificat"
+  },
+  "\nState: %s": {
+    "ro": "\nStare: %s"
+  },
+  " (Arg0: 0x": {
+    "ro": " (Arg0: 0x"
+  },
+  " (Authenticode)": {
+    "ro": " (Authenticode)"
+  },
+  " (unverified)": {
+    "ro": " (neverificat)"
+  },
+  " (unverified) launched via ": {
+    "ro": " (neverificat) lansat prin "
+  },
+  " Referenced handle": {
+    "ro": " Handle referențiat"
+  },
+  " String": {
+    "ro": " Șir de caractere"
+  },
+  " bytes)": {
+    "ro": " octeți)"
+  },
+  " mA": {
+    "ro": " mA"
+  },
+  " mV": {
+    "ro": " mV"
+  },
+  " mtCO2e": {
+    "ro": " mtCO2e"
+  },
+  " nJ": {
+    "ro": " nJ"
+  },
+  " strings": {
+    "ro": " șiruri de caractere"
+  },
+  " uJ": {
+    "ro": " uJ"
+  },
+  "%\nNode ": {
+    "ro": "%\nNod "
+  },
+  "% (Node ": {
+    "ro": "% (Nod "
+  },
+  "%lu bytes": {
+    "ro": "%lu octeți"
+  },
+  "%lu frames, symbols loaded": {
+    "ro": "%lu cadre de stivă, simboluri încărcate"
+  },
+  "%s\r\n\r\nSelect Close to exit setup.": {
+    "ro": "%s\r\n\r\nSelectați Închide pentru a ieși din programul de instalare."
+  },
+  "%s\r\n\r\nUninstalling System Informer will delete this folder and everything in it, including files that were not installed by setup. Continue?": {
+    "ro": "%s\r\n\r\nDezinstalarea System Informer va șterge acest dosar și tot conținutul său, inclusiv fișierele care nu au fost instalate de programul de instalare. Continuați?"
+  },
+  "%s\r\n\r\nUninstalling removes the entire install folder. Choose a dedicated folder, for example C:\\Program Files\\SystemInformer.": {
+    "ro": "%s\r\n\r\nDezinstalarea elimină întregul dosar de instalare. Alegeți un dosar dedicat, de exemplu C:\\Program Files\\SystemInformer."
+  },
+  "%s\r\n\r\npoints to\r\n\r\n%s\r\n\r\nSystem Informer will be installed into the target folder, and uninstalling will delete the target folder and everything in it. Continue?": {
+    "ro": "%s\r\n\r\nindică spre\r\n\r\n%s\r\n\r\nSystem Informer va fi instalat în dosarul țintă, iar dezinstalarea va șterge acel dosar și tot conținutul său. Continuați?"
+  },
+  "%s (Forwarded)": {
+    "ro": "%s (redirecționat)"
+  },
+  "%s (incorrect, %s) (overlay, %s - %s)": {
+    "ro": "%s (incorect, %s) (overlay, %s - %s)"
+  },
+  "%s [Alias: %s]": {
+    "ro": "%s [Alias: %s]"
+  },
+  "%s referred the request to %s\n": {
+    "ro": "%s a redirecționat cererea către %s\n"
+  },
+  "%s strings found...": {
+    "ro": "%s șiruri găsite..."
+  },
+  "%u bytes": {
+    "ro": "%u octeți"
+  },
+  "%u epilogues, %u bytes, %u branches (%u byte elems)": {
+    "ro": "%u epiloguri, %u octeți, %u ramuri (elemente de %u octeți)"
+  },
+  "&Above normal": {
+    "ro": "Peste normal(&A)"
+  },
+  "&Below normal": {
+    "ro": "Sub normal(&B)"
+  },
+  "&Below normal (2s)": {
+    "ro": "Sub normal (2s)(&B)"
+  },
+  "&Collapse all": {
+    "ro": "Restrânge tot(&C)"
+  },
+  "&Decommit": {
+    "ro": "Anulează angajarea memoriei(&D)"
+  },
+  "&Detach from debugger": {
+    "ro": "Detașează de depanator(&D)"
+  },
+  "&Disable": {
+    "ro": "Dezactivează(&D)"
+  },
+  "&Empty": {
+    "ro": "Golește(&E)"
+  },
+  "&Empty working set...": {
+    "ro": "Golește setul de lucru...(&E)"
+  },
+  "&Enable": {
+    "ro": "Activează(&E)"
+  },
+  "&Enable all": {
+    "ro": "Activează tot(&E)"
+  },
+  "&Fast (0.5s)": {
+    "ro": "Rapid (0.5s)(&F)"
+  },
+  "&Find handles or DLLs...\bCtrl+F": {
+    "ro": "Găsește handle-uri sau DLL-uri...(&F)\bCtrl+F"
+  },
+  "&Free": {
+    "ro": "Eliberează(&F)"
+  },
+  "&Freeze": {
+    "ro": "Îngheață(&F)"
+  },
+  "&Go to device driver": {
+    "ro": "Mergi la driverul dispozitivului(&G)"
+  },
+  "&Go to lower device driver": {
+    "ro": "Mergi la driverul inferior al dispozitivului(&G)"
+  },
+  "&Go to thread...": {
+    "ro": "Mergi la firul de execuție...(&G)"
+  },
+  "&Group processes by application": {
+    "ro": "Grupează procesele după aplicație(&G)"
+  },
+  "&Group services by": {
+    "ro": "Grupează serviciile după(&G)"
+  },
+  "&Hibernate": {
+    "ro": "Hibernează(&H)"
+  },
+  "&Hide driver services": {
+    "ro": "Ascunde serviciile driverelor(&H)"
+  },
+  "&Idle": {
+    "ro": "Inactiv(&I)"
+  },
+  "&Load order group": {
+    "ro": "Grup de ordine a încărcării(&L)"
+  },
+  "&Lock": {
+    "ro": "Blochează(&L)"
+  },
+  "&Logoff": {
+    "ro": "Închide sesiunea(&L)"
+  },
+  "&Miscellaneous": {
+    "ro": "Diverse(&M)"
+  },
+  "&Normal (1s)": {
+    "ro": "Normal (1s)(&N)"
+  },
+  "&Open file location": {
+    "ro": "Deschide locația fișierului(&O)"
+  },
+  "&Pagefiles": {
+    "ro": "Fișiere de paginare(&P)"
+  },
+  "&Ping": {
+    "ro": "Ping(&P)"
+  },
+  ".NET assemblies": {
+    "ro": "Assembly-uri .NET"
+  },
+  "ACPI Tables": {
+    "ro": "Tabele ACPI"
+  },
+  "Above normal": {
+    "ro": "Peste normal"
+  },
+  "Activation context data": {
+    "ro": "Datele contextului de activare"
+  },
+  "Active columns...": {
+    "ro": "Coloane active..."
+  },
+  "Active columns:": {
+    "ro": "Coloane active:"
+  },
+  "Below normal": {
+    "ro": "Sub normal"
+  },
+  "Collapse all": {
+    "ro": "Restrânge tot"
+  },
+  "Disable": {
+    "ro": "Dezactivează"
+  },
+  "Enable": {
+    "ro": "Activează"
+  },
+  "Enable all": {
+    "ro": "Activează tot"
+  },
+  "Freeze": {
+    "ro": "Îngheață"
+  },
+  "Idle": {
+    "ro": "Inactiv"
+  },
+  "Open &file location": {
+    "ro": "Deschide locația fișierului(&f)"
+  },
+  "Open &file location\bCtrl+Enter": {
+    "ro": "Deschide locația fișierului(&f)\bCtrl+Enter"
+  },
+  "Open &file location\bEnter": {
+    "ro": "Deschide locația fișierului(&f)\bEnter"
+  },
+  "Pagefiles": {
+    "ro": "Fișiere de paginare"
+  },
+  "disable": {
+    "ro": "dezactivează"
+  },
+  "enable": {
+    "ro": "activează"
+  },
+  "freeze": {
+    "ro": "îngheață"
+  },
+  "logoff": {
+    "ro": "deconectare"
+  },
+  "&Reset sort": {
+    "ro": "Resetează sortarea(&R)"
+  },
+  "&Run as...": {
+    "ro": "Execută ca...(&R)"
+  },
+  "&Search thread stacks": {
+    "ro": "Caută în stivele firelor de execuție(&S)"
+  },
+  "&Show/Hide System Informer": {
+    "ro": "Afișează/Ascunde System Informer(&S)"
+  },
+  "&Slow (5s)": {
+    "ro": "Lent (5s)(&S)"
+  },
+  "&Thaw": {
+    "ro": "Dezgheață(&T)"
+  },
+  "&Traceroute": {
+    "ro": "Traceroute(&T)"
+  },
+  "&Tray icons": {
+    "ro": "Pictograme din zona de notificare(&T)"
+  },
+  "&Very slow (10s)": {
+    "ro": "Foarte lent (10s)(&V)"
+  },
+  "&Whois": {
+    "ro": "Whois(&W)"
+  },
+  "Reset sort": {
+    "ro": "Resetează sortarea"
+  },
+  "Run &as...\bCtrl+Shift+R": {
+    "ro": "Execută ca...(&a)\bCtrl+Shift+R"
+  },
+  "Run As": {
+    "ro": "Execută ca"
+  },
+  "Thaw": {
+    "ro": "Dezgheață"
+  },
+  "Traceroute": {
+    "ro": "Traceroute"
+  },
+  "Whois": {
+    "ro": "Whois"
+  },
+  ") (Arg0: 0x": {
+    "ro": ") (Arg0: 0x"
+  },
+  ", ActiveConsoleId: ": {
+    "ro": ", ActiveConsoleId: "
+  },
+  ", HostSilo: Yes": {
+    "ro": ", HostSilo: Da"
+  },
+  ", ServerActiveConsoleId: ": {
+    "ro": ", ServerActiveConsoleId: "
+  },
+  ", ServerContainerId: ": {
+    "ro": ", ServerContainerId: "
+  },
+  ", ServerHostSilo: Yes": {
+    "ro": ", ServerHostSilo: Da"
+  },
+  ", ServerServiceSessionId: ": {
+    "ro": ", ServerServiceSessionId: "
+  },
+  ", ServerSiloIdentifier: ": {
+    "ro": ", ServerSiloIdentifier: "
+  },
+  ", ServerSiloName: ": {
+    "ro": ", ServerSiloName: "
+  },
+  ", ServiceSessionId: ": {
+    "ro": ", ServiceSessionId: "
+  },
+  ", SiloIdentifier: ": {
+    "ro": ", SiloIdentifier: "
+  },
+  "%u zombie process(es), %u terminated process(es).": {
+    "ro": "%u procese zombie, %u procese încheiate."
+  },
+  "(Octet string of ": {
+    "ro": "(Șir de octeți de "
+  },
+  "(Repurposed)": {
+    "ro": "(Realocat)"
+  },
+  ") exited with 0x": {
+    "ro": ") s-a încheiat cu 0x"
+  },
+  ") started by ": {
+    "ro": ") a fost pornit de "
+  },
+  ", Base: 0x": {
+    "ro": ", Bază: 0x"
+  },
+  ", Dest PID: ": {
+    "ro": ", PID destinație: "
+  },
+  ", Dest: ": {
+    "ro": ", Destinație: "
+  },
+  ", Kernel handle: Yes": {
+    "ro": ", Handle de kernel: Da"
+  },
+  ", Node ": {
+    "ro": ", Nod "
+  },
+  ", Socket ": {
+    "ro": ", Socket "
+  },
+  ", memory-mapped": {
+    "ro": ", mapat în memorie"
+  },
+  "0x0 (real 0x%I32x)": {
+    "ro": "0x0 (real 0x%I32x)"
+  },
+  "; running as %s at %s integrity": {
+    "ro": "; rulează ca %s cu nivel de integritate %s"
+  },
+  "A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.": {
+    "ro": "Un instrument gratuit, puternic și versatil care ajută la monitorizarea resurselor sistemului, depanarea software-ului și detectarea programelor malware."
+  },
+  "A newer build of System Informer is available.": {
+    "ro": "Este disponibilă o versiune mai nouă a System Informer."
+  },
+  "Adapter Details": {
+    "ro": "Detalii adaptor"
+  },
+  "Alertable": {
+    "ro": "Așteptare alertabilă"
+  },
+  "Alias": {
+    "ro": "Alias"
+  },
+  "Allocations (delta)": {
+    "ro": "Alocări (delta)"
+  },
+  "Allocations (total)": {
+    "ro": "Alocări (total)"
+  },
+  "Allocs delta": {
+    "ro": "Delta alocări"
+  },
+  "Attach": {
+    "ro": "Atașează"
+  },
+  "Attach to Process": {
+    "ro": "Atașează la proces"
+  },
+  "Attached PID": {
+    "ro": "PID atașat"
+  },
+  "Attached process": {
+    "ro": "Proces atașat"
+  },
+  "Auth rights": {
+    "ro": "Drepturi de autentificare"
+  },
+  "Base priority (actual)": {
+    "ro": "Prioritate de bază (efectivă)"
+  },
+  "Batch": {
+    "ro": "Lot"
+  },
+  "Boot Configuration Log": {
+    "ro": "Jurnalul configurației de pornire"
+  },
+  "Bring to &front": {
+    "ro": "Adu în &prim-plan"
+  },
+  "Bring to front": {
+    "ro": "Adu în prim-plan"
+  },
+  "Bytes (delta)": {
+    "ro": "Octeți (delta)"
+  },
+  "Bytes (total)": {
+    "ro": "Octeți (total)"
+  },
+  "Bytes delta": {
+    "ro": "Delta octeți"
+  },
+  "Bytes per cluster": {
+    "ro": "Octeți pe cluster"
+  },
+  "Bytes per file record segment": {
+    "ro": "Octeți pe segment de înregistrare de fișier"
+  },
+  "Bytes per sector": {
+    "ro": "Octeți pe sector"
+  },
+  "Bytes read": {
+    "ro": "Octeți citiți"
+  },
+  "Bytes received": {
+    "ro": "Octeți primiți"
+  },
+  "Bytes sent": {
+    "ro": "Octeți trimiși"
+  },
+  "Bytes total": {
+    "ro": "Total octeți"
+  },
+  "Bytes written": {
+    "ro": "Octeți scriși"
+  },
+  "CF Guard": {
+    "ro": "CF Guard"
+  },
+  "CLR Table": {
+    "ro": "Tabel CLR"
+  },
+  "CLR Tables": {
+    "ro": "Tabele CLR"
+  },
+  "COM apartment": {
+    "ro": "Apartment COM"
+  },
+  "CPU cores": {
+    "ro": "Nuclee CPU"
+  },
+  "Cache Latency": {
+    "ro": "Latența cache-ului"
+  },
+  "Cancel Setup?": {
+    "ro": "Anulați instalarea?"
+  },
+  "Changelog": {
+    "ro": "Jurnal de modificări"
+  },
+  "Checksum": {
+    "ro": "Sumă de control"
+  },
+  "Clear": {
+    "ro": "Golește"
+  },
+  "Clear &list": {
+    "ro": "Golește &lista"
+  },
+  "Code page": {
+    "ro": "Pagină de coduri"
+  },
+  "Collapse": {
+    "ro": "Restrânge"
+  },
+  "Collapse services on start": {
+    "ro": "Restrânge serviciile la pornire"
+  },
+  "Commandline": {
+    "ro": "Linie de comandă"
+  },
+  "Comment": {
+    "ro": "Comentariu"
+  },
+  "Compartment ID": {
+    "ro": "ID compartiment"
+  },
+  "Completing the System Informer Setup Wizard": {
+    "ro": "Finalizarea expertului de instalare System Informer"
+  },
+  "Compress memory pages": {
+    "ro": "Comprimă paginile de memorie"
+  },
+  "Config": {
+    "ro": "Configurare"
+  },
+  "Contains (case-insensitive)...": {
+    "ro": "Conține (fără diferențiere între majuscule și minuscule)..."
+  },
+  "Contention count": {
+    "ro": "Număr de conflicte"
+  },
+  "Context switches delta": {
+    "ro": "Delta schimbări de context"
+  },
+  "Cores": {
+    "ro": "Nuclee"
+  },
+  "Count": {
+    "ro": "Număr"
+  },
+  "Count:": {
+    "ro": "Număr:"
+  },
+  "Counter": {
+    "ro": "Contor"
+  },
+  "Create desktop shortcut": {
+    "ro": "Creează comandă rapidă pe desktop"
+  },
+  "Create suspended": {
+    "ro": "Creează în stare suspendată"
+  },
+  "Creating shortcuts...": {
+    "ro": "Se creează comenzile rapide..."
+  },
+  "Current (delta)": {
+    "ro": "Curent (delta)"
+  },
+  "Current (total)": {
+    "ro": "Curent (total)"
+  },
+  "Current Power Scheme": {
+    "ro": "Planul de alimentare curent"
+  },
+  "Current instances": {
+    "ro": "Instanțe curente"
+  },
+  "AddressSection: %lu, Flags: %s%s%s": {
+    "ro": "Secțiunea adresei: %lu, Indicatori: %s%s%s"
+  },
+  "Affinity controls which CPUs threads are allowed to execute on.": {
+    "ro": "Afinitatea stabilește pe ce procesoare pot rula firele de execuție."
+  },
+  "AgentTools: connection %u (%s, client %s) %s on %s%s%s: %s": {
+    "ro": "AgentTools: conexiune %u (%s, client %s) %s pe %s%s%s: %s"
+  },
+  "AgentTools: connection %u (%s, client %s) %s: %s": {
+    "ro": "AgentTools: conexiune %u (%s, client %s) %s: %s"
+  },
+  "AppUserModelId:": {
+    "ro": "AppUserModelId:"
+  },
+  "Append /fail=%1% to pass the fail count to the program.": {
+    "ro": "Adăugați /fail=%1% pentru a transmite programului numărul de eșecuri."
+  },
+  "Auto-hide main menu (Alt or F10 key toggle)": {
+    "ro": "Ascunde automat meniul principal (comută cu Alt sau F10)"
+  },
+  "Base: 0x": {
+    "ro": "Bază: 0x"
+  },
+  "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)": {
+    "ro": "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)"
+  },
+  "Capture Hypervisor pages": {
+    "ro": "Capturează paginile hipervizorului"
+  },
+  "Check for an updated System Informer release?": {
+    "ro": "Căutați o versiune nouă de System Informer?"
+  },
+  "Checking the canary channel...": {
+    "ro": "Se verifică canalul Canary..."
+  },
+  "Checking the release channel...": {
+    "ro": "Se verifică canalul de lansare..."
+  },
+  "Choose a Start Menu folder for System Informer shortcuts.": {
+    "ro": "Alegeți un folder din meniul Start pentru comenzile rapide System Informer."
+  },
+  "Click Finish to exit Setup.": {
+    "ro": "Faceți clic pe Finalizare pentru a ieși din programul de instalare."
+  },
+  "Click Next to continue, or Cancel to exit setup.": {
+    "ro": "Faceți clic pe Înainte pentru a continua sau pe Anulează pentru a ieși din instalare."
+  },
+  "Click Retry to try again, or Cancel to exit Setup.": {
+    "ro": "Faceți clic pe Reîncearcă pentru a încerca din nou sau pe Anulează pentru a ieși din instalare."
+  },
+  "Click close to exit setup.": {
+    "ro": "Faceți clic pe Închide pentru a ieși din instalare."
+  },
+  "Click retry to try again or close to exit setup.": {
+    "ro": "Faceți clic pe Reîncearcă pentru a încerca din nou sau pe Închide pentru a ieși din instalare."
+  },
+  "Closing handles may cause system instability and data corruption.": {
+    "ro": "Închiderea handle-urilor poate provoca instabilitatea sistemului și coruperea datelor."
+  },
+  "Code range %lu Native": {
+    "ro": "Interval de cod %lu nativ"
+  },
+  "Commit is Private Bytes: privately committed memory. It can include memory that is not currently resident in RAM, so it differs from RAM usage. Group rows show the total for the grouped processes.": {
+    "ro": "Commit reprezintă octeții privați: memoria privată angajată. Poate include memorie care nu este rezidentă în RAM în prezent, deci diferă de utilizarea RAM. Rândurile de grup afișează totalul proceselor grupate."
+  },
+  "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx": {
+    "ro": "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx"
+  },
+  "ContainerId: ": {
+    "ro": "ContainerId: "
+  },
+  "DanS signature present": {
+    "ro": "Semnătură DanS prezentă"
+  },
+  "Debugger": {
+    "ro": "Depanator"
+  },
+  "Delegate to client uses the client's prompt. Not required never asks.": {
+    "ro": "„Delegare către client” folosește solicitarea de permisiune a clientului. „Nu este necesar” nu cere niciodată permisiunea."
+  },
+  "Detect Unicode": {
+    "ro": "Detectează Unicode"
+  },
+  "Digest": {
+    "ro": "Rezumat criptografic"
+  },
+  "Digest value": {
+    "ro": "Valoarea rezumatului criptografic"
+  },
+  "Disabled": {
+    "ro": "Dezactivat"
+  },
+  "Disabled (modified)": {
+    "ro": "Dezactivat (modificat)"
+  },
+  "Disabled / Hyper-V": {
+    "ro": "Dezactivat / Hyper-V"
+  },
+  "Disabled Plugins": {
+    "ro": "Pluginuri dezactivate"
+  },
+  "Disabled plugins (0)": {
+    "ro": "Pluginuri dezactivate (0)"
+  },
+  "Disk reads": {
+    "ro": "Citiri de pe disc"
+  },
+  "Disk writes": {
+    "ro": "Scrieri pe disc"
+  },
+  "Downloaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s": {
+    "ro": "Descărcat: ~ din ~ (0%)\r\nViteză: ~ KB/s"
+  },
+  "Downloaded: ~ of ~ (~%%)\r\nSpeed: ~/s": {
+    "ro": "Descărcat: ~ din ~ (~%%)\r\nViteză: ~/s"
+  },
+  "Driver": {
+    "ro": "Driver"
+  },
+  "Driver Date": {
+    "ro": "Data driverului"
+  },
+  "Driver Version": {
+    "ro": "Versiunea driverului"
+  },
+  "Driver WS": {
+    "ro": "WS drivere"
+  },
+  "Dynamic Relocations": {
+    "ro": "Relocări dinamice"
+  },
+  "ELAM Driver": {
+    "ro": "Driver ELAM"
+  },
+  "Elevated:": {
+    "ro": "Privilegii elevate:"
+  },
+  "Elevation": {
+    "ro": "Elevarea privilegiilor"
+  },
+  "Empty &all": {
+    "ro": "Golește tot(&a)"
+  },
+  "Empty &modified file cache": {
+    "ro": "Golește cache-ul fișierelor modificate(&m)"
+  },
+  "Empty &modified page list": {
+    "ro": "Golește lista paginilor modificate(&m)"
+  },
+  "Empty &priority 0 standby list": {
+    "ro": "Golește lista de așteptare cu prioritatea 0(&p)"
+  },
+  "Empty &working sets": {
+    "ro": "Golește seturile de lucru(&w)"
+  },
+  "Emptying compression store...": {
+    "ro": "Se golește depozitul de compresie..."
+  },
+  "Emptying modified page list...": {
+    "ro": "Se golește lista paginilor modificate..."
+  },
+  "Emptying priority 0 standby list...": {
+    "ro": "Se golește lista de așteptare cu prioritatea 0..."
+  },
+  "Emptying registry cache...": {
+    "ro": "Se golește cache-ul registrului..."
+  },
+  "Emptying standby list...": {
+    "ro": "Se golește lista de așteptare..."
+  },
+  "Emptying working sets...": {
+    "ro": "Se golesc seturile de lucru..."
+  },
+  "Enabled": {
+    "ro": "Activat"
+  },
+  "Entry count": {
+    "ro": "Număr de intrări"
+  },
+  "Enable AVX extensions (experimental)": {
+    "ro": "Activează extensiile AVX (experimental)"
+  },
+  "Enable column header totals (experimental)": {
+    "ro": "Activează totalurile în antetele coloanelor (experimental)"
+  },
+  "Enable column remaining space resize": {
+    "ro": "Redimensionează coloana pentru a ocupa spațiul rămas"
+  },
+  "Enable extended TCP statistics": {
+    "ro": "Activează statisticile TCP extinse"
+  },
+  "Enable legacy properties window": {
+    "ro": "Activează fereastra de proprietăți clasică"
+  },
+  "Enable low-latency mode (experimental)": {
+    "ro": "Activează modul de latență redusă (experimental)"
+  },
+  "Enable monospace fonts": {
+    "ro": "Activează fonturile monospațiate"
+  },
+  "Enable new memory strings dialog": {
+    "ro": "Activează noul dialog pentru șirurile din memorie"
+  },
+  "Enable per-process GPU adapter statistics": {
+    "ro": "Activează statisticile adaptorului GPU pentru fiecare proces"
+  },
+  "Enable process monitor (experimental)": {
+    "ro": "Activează monitorul de procese (experimental)"
+  },
+  "Enable streamer mode (disable window capture) (experimental)": {
+    "ro": "Activează modul streamer (dezactivează capturarea ferestrei) (experimental)"
+  },
+  "Enable tray information window": {
+    "ro": "Activează fereastra de informații din zona de notificare"
+  },
+  "Enable undecorated symbols": {
+    "ro": "Activează simbolurile fără decorare"
+  },
+  "Event Pair": {
+    "ro": "Pereche de evenimente"
+  },
+  "Examples:\nWdi*\nseclogon": {
+    "ro": "Exemple:\nWdi*\nseclogon"
+  },
+  "Examples:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*": {
+    "ro": "Exemple:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*"
+  },
+  "Exception dispatches": {
+    "ro": "Distribuiri de excepții"
+  },
+  "Exit: 0x": {
+    "ro": "Ieșire: 0x"
+  },
+  "Exited": {
+    "ro": "Încheiat"
+  },
+  "Face: %s, Height: %d": {
+    "ro": "Font: %s, Înălțime: %d"
+  },
+  "File read bytes": {
+    "ro": "Octeți citiți din fișiere"
+  },
+  "File trim bytes": {
+    "ro": "Octeți TRIM fișier"
+  },
+  "File write bytes": {
+    "ro": "Octeți scriși în fișiere"
+  },
+  "Filename": {
+    "ro": "Nume fișier"
+  },
+  "Filter non-writable": {
+    "ro": "Filtrează zonele care nu permit scrierea"
+  },
+  "Frees (delta)": {
+    "ro": "Eliberări (delta)"
+  },
+  "Frees (total)": {
+    "ro": "Eliberări (total)"
+  },
+  "Frees delta": {
+    "ro": "Delta eliberări"
+  },
+  "FsControlCode: 0x": {
+    "ro": "FsControlCode: 0x"
+  },
+  "GDI shared handle table": {
+    "ro": "Tabelul handle-urilor GDI partajate"
+  },
+  "GPU Adapter Details": {
+    "ro": "Detalii adaptor GPU"
+  },
+  "GetProcAddress": {
+    "ro": "GetProcAddress"
+  },
+  "Go to &upper device driver": {
+    "ro": "Mergi la driverul de dispozitiv superior(&u)"
+  },
+  "Granted access (symbolic)": {
+    "ro": "Acces acordat (simbolic)"
+  },
+  "Guid": {
+    "ro": "GUID"
+  },
+  "Guid Name": {
+    "ro": "Nume GUID"
+  },
+  "Guid: ": {
+    "ro": "GUID: "
+  },
+  "Handle Create (Desktop)": {
+    "ro": "Creare handle (desktop)"
+  },
+  "Handle Create (Process)": {
+    "ro": "Creare handle (proces)"
+  },
+  "Handle Create (Thread)": {
+    "ro": "Creare handle (fir de execuție)"
+  },
+  "Handle Duplicate (Desktop)": {
+    "ro": "Duplicare handle (desktop)"
+  },
+  "Handle Duplicate (Process)": {
+    "ro": "Duplicare handle (proces)"
+  },
+  "Handle Duplicate (Thread)": {
+    "ro": "Duplicare handle (fir de execuție)"
+  },
+  "Handle Statistics": {
+    "ro": "Statistici handle-uri"
+  },
+  "Handle count": {
+    "ro": "Număr de handle-uri"
+  },
+  "Handle snapshots": {
+    "ro": "Instantanee ale handle-urilor"
+  },
+  "Handler": {
+    "ro": "Handler"
+  },
+  "Hashes": {
+    "ro": "Hash-uri"
+  },
+  "Headers": {
+    "ro": "Antete"
+  },
+  "Heap Counters": {
+    "ro": "Contoare heap"
+  },
+  "Hide &system processes": {
+    "ro": "Ascunde procesele de sistem(&s)"
+  },
+  "Hide cmd": {
+    "ro": "Ascunde cmd"
+  },
+  "Hide default": {
+    "ro": "Ascunde valorile implicite"
+  },
+  "Hide default namespace": {
+    "ro": "Ascunde spațiul de nume implicit"
+  },
+  "Hide default services": {
+    "ro": "Ascunde serviciile implicite"
+  },
+  "Hide dynamic": {
+    "ro": "Ascunde elementele dinamice"
+  },
+  "Hide etw handles": {
+    "ro": "Ascunde handle-urile ETW"
+  },
+  "Hide executable": {
+    "ro": "Ascunde executabilele"
+  },
+  "Hide exports with invalid RVA": {
+    "ro": "Ascunde exporturile cu RVA nevalid"
+  },
+  "Hide free pages": {
+    "ro": "Ascunde paginile libere"
+  },
+  "Hide guard pages": {
+    "ro": "Ascunde paginile de gardă"
+  },
+  "Hide gui": {
+    "ro": "Ascunde interfața grafică"
+  },
+  "Hide inherit handles": {
+    "ro": "Ascunde handle-urile moștenite"
+  },
+  "Hide inline frames": {
+    "ro": "Ascunde cadrele inline"
+  },
+  "Hide knowndlls images": {
+    "ro": "Ascunde imaginile KnownDLLs"
+  },
+  "Hide low image coherency": {
+    "ro": "Ascunde imaginile cu coerență scăzută"
+  },
+  "Hide mapped": {
+    "ro": "Ascunde elementele mapate"
+  },
+  "Hide native": {
+    "ro": "Ascunde elementele native"
+  },
+  "Hide protected handles": {
+    "ro": "Ascunde handle-urile protejate"
+  },
+  "Hide readable": {
+    "ro": "Ascunde zonele care permit citirea"
+  },
+  "Hide reserved pages": {
+    "ro": "Ascunde paginile rezervate"
+  },
+  "Hide static": {
+    "ro": "Ascunde elementele statice"
+  },
+  "Hide suspended": {
+    "ro": "Ascunde elementele suspendate"
+  },
+  "Hide system frames": {
+    "ro": "Ascunde cadrele de sistem"
+  },
+  "Hide unnamed handles": {
+    "ro": "Ascunde handle-urile fără nume"
+  },
+  "Hide user": {
+    "ro": "Ascunde elementele utilizatorului"
+  },
+  "Hide user frames": {
+    "ro": "Ascunde cadrele utilizatorului"
+  },
+  "Hide verified": {
+    "ro": "Ascunde elementele verificate"
+  },
+  "Hide writable": {
+    "ro": "Ascunde zonele care permit scrierea"
+  },
+  "Highlight .NET modules": {
+    "ro": "Evidențiază modulele .NET"
+  },
+  "Highlight CFG pages": {
+    "ro": "Evidențiază paginile CFG"
+  },
+  "Highlight cmd": {
+    "ro": "Evidențiază cmd"
+  },
+  "Highlight code": {
+    "ro": "Evidențiază codul"
+  },
+  "Highlight default": {
+    "ro": "Evidențiază valorile implicite"
+  },
+  "Highlight default IME windows": {
+    "ro": "Evidențiază ferestrele IME implicite"
+  },
+  "Highlight default namespace": {
+    "ro": "Evidențiază spațiul de nume implicit"
+  },
+  "Highlight delay execution": {
+    "ro": "Evidențiază așteptările de execuție întârziată"
+  },
+  "Highlight dynamic": {
+    "ro": "Evidențiază elementele dinamice"
+  },
+  "Highlight executable": {
+    "ro": "Evidențiază executabilele"
+  },
+  "Highlight executable pages": {
+    "ro": "Evidențiază paginile executabile"
+  },
+  "Highlight executive": {
+    "ro": "Evidențiază așteptările Executive"
+  },
+  "Highlight forwarded exports": {
+    "ro": "Evidențiază exporturile redirecționate"
+  },
+  "Highlight gui": {
+    "ro": "Evidențiază interfața grafică"
+  },
+  "Highlight immersive modules": {
+    "ro": "Evidențiază modulele imersive"
+  },
+  "Highlight inherit handles": {
+    "ro": "Evidențiază handle-urile moștenite"
+  },
+  "Highlight inline frames": {
+    "ro": "Evidențiază cadrele inline"
+  },
+  "Highlight knowndlls images": {
+    "ro": "Evidențiază imaginile KnownDLLs"
+  },
+  "Highlight low image coherency": {
+    "ro": "Evidențiază imaginile cu coerență scăzută"
+  },
+  "Highlight mapped modules": {
+    "ro": "Evidențiază modulele mapate"
+  },
+  "Highlight message-only windows": {
+    "ro": "Evidențiază ferestrele destinate exclusiv mesajelor"
+  },
+  "Highlight modified": {
+    "ro": "Evidențiază elementele modificate"
+  },
+  "Highlight modified/COW pages": {
+    "ro": "Evidențiază paginile modificate/COW"
+  },
+  "Highlight native": {
+    "ro": "Evidențiază elementele native"
+  },
+  "Highlight native modules": {
+    "ro": "Evidențiază modulele native"
+  },
+  "Highlight ordinal exports": {
+    "ro": "Evidențiază exporturile prin ordinal"
+  },
+  "Highlight private pages": {
+    "ro": "Evidențiază paginile private"
+  },
+  "Highlight process": {
+    "ro": "Evidențiază procesul"
+  },
+  "Highlight protected handles": {
+    "ro": "Evidențiază handle-urile protejate"
+  },
+  "Highlight queue": {
+    "ro": "Evidențiază coada"
+  },
+  "Highlight readable": {
+    "ro": "Evidențiază zonele care permit citirea"
+  },
+  "Highlight relocated modules": {
+    "ro": "Evidențiază modulele relocate"
+  },
+  "Highlight suspended": {
+    "ro": "Evidențiază elementele suspendate"
+  },
+  "Highlight system": {
+    "ro": "Evidențiază elementele de sistem"
+  },
+  "Highlight system frames": {
+    "ro": "Evidențiază cadrele de sistem"
+  },
+  "Highlight system modules": {
+    "ro": "Evidențiază modulele de sistem"
+  },
+  "Highlight system pages": {
+    "ro": "Evidențiază paginile de sistem"
+  },
+  "Highlight untrusted modules": {
+    "ro": "Evidențiază modulele care nu sunt de încredere"
+  },
+  "Highlight user frames": {
+    "ro": "Evidențiază cadrele utilizatorului"
+  },
+  "Highlight user request": {
+    "ro": "Evidențiază așteptările de solicitare a utilizatorului"
+  },
+  "Highlight writable": {
+    "ro": "Evidențiază zonele care permit scrierea"
+  },
+  "Highlight": {
+    "ro": "Evidențiază"
+  },
+  "Highlighting duration:": {
+    "ro": "Durata evidențierii:"
+  },
+  "Home directory": {
+    "ro": "Director personal"
+  },
+  "Home directory drive": {
+    "ro": "Unitatea directorului personal"
+  },
+  "I/O deltas": {
+    "ro": "Delte I/O"
+  },
+  "I/O read bytes": {
+    "ro": "Octeți citiți I/O"
+  },
+  "I/O write bytes": {
+    "ro": "Octeți scriși I/O"
+  },
+  "I/O writes delta": {
+    "ro": "Delta scrieri I/O"
+  },
+  "IAT %05x reg x%u%ls%ls": {
+    "ro": "IAT %05x reg x%u%ls%ls"
+  },
+  "IATEntry": {
+    "ro": "IATEntry"
+  },
+  "Id": {
+    "ro": "ID"
+  },
+  "Id: %lu, ChecksumType: %lu": {
+    "ro": "Id: %lu, ChecksumType: %lu"
+  },
+  "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s": {
+    "ro": "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s"
+  },
+  "Image Load": {
+    "ro": "Încărcare imagine executabilă"
+  },
+  "Image Verify": {
+    "ro": "Verificare imagine executabilă"
+  },
+  "Impersonation": {
+    "ro": "Personificare"
+  },
+  "Inactive columns...": {
+    "ro": "Coloane inactive..."
+  },
+  "Inactive columns:": {
+    "ro": "Coloane inactive:"
+  },
+  "Include usage of collapsed processes": {
+    "ro": "Include utilizarea proceselor restrânse"
+  },
+  "Initializing System Informer kernel driver...": {
+    "ro": "Se inițializează driverul de kernel System Informer..."
+  },
+  "Input": {
+    "ro": "Intrare"
+  },
+  "Input Prompt": {
+    "ro": "Solicitare de introducere"
+  },
+  "Internal state directory:": {
+    "ro": "Directorul stării interne:"
+  },
+  "Internal state key:": {
+    "ro": "Cheia stării interne:"
+  },
+  "Interrupts and DPCs": {
+    "ro": "Întreruperi și DPC-uri"
+  },
+  "Interrupts delta": {
+    "ro": "Delta întreruperi"
+  },
+  "Invalid install location.": {
+    "ro": "Locație de instalare nevalidă."
+  },
+  "IoControlCode: 0x": {
+    "ro": "IoControlCode: 0x"
+  },
+  "Issuer": {
+    "ro": "Emitent"
+  },
+  "Kernel time (period)": {
+    "ro": "Timp kernel (perioadă)"
+  },
+  "Key modified time": {
+    "ro": "Ora modificării cheii"
+  },
+  "Known Bad": {
+    "ro": "Cunoscut ca rău intenționat"
+  },
+  "Known Bad (Boot Critical)": {
+    "ro": "Cunoscut ca rău intenționat (critic la pornire)"
+  },
+  "KsiOsBuild: ": {
+    "ro": "KsiOsBuild: "
+  },
+  "Large Pool Allocations": {
+    "ro": "Alocări mari în pool"
+  },
+  "Lazy start": {
+    "ro": "Pornire amânată"
+  },
+  "Link state": {
+    "ro": "Starea legăturii"
+  },
+  "Linklocal": {
+    "ro": "Link-local"
+  },
+  "Links": {
+    "ro": "Legături"
+  },
+  "Live kernel dump": {
+    "ro": "Dump live al kernelului"
+  },
+  "Load count": {
+    "ro": "Număr de încărcări"
+  },
+  "Load reason": {
+    "ro": "Motivul încărcării"
+  },
+  "Load time": {
+    "ro": "Ora încărcării"
+  },
+  "Loadlibrary": {
+    "ro": "LoadLibrary"
+  },
+  "Local address scope": {
+    "ro": "Domeniul adresei locale"
+  },
+  "Local hostname": {
+    "ro": "Nume gazdă locală"
+  },
+  "Lock the toolbar": {
+    "ro": "Blochează bara de instrumente"
+  },
+  "Locked WS": {
+    "ro": "WS blocat"
+  },
+  "Locks...": {
+    "ro": "Blocări..."
+  },
+  "Log o&ff": {
+    "ro": "Deconectare(&f)"
+  },
+  "Logoff time": {
+    "ro": "Ora deconectării"
+  },
+  "LongJump": {
+    "ro": "LongJump"
+  },
+  "Longon script": {
+    "ro": "Script de autentificare"
+  },
+  "Loopback": {
+    "ro": "Loopback"
+  },
+  "Make default...": {
+    "ro": "Setează ca implicit..."
+  },
+  "Mapped": {
+    "ro": "Mapat"
+  },
+  "Mapped IO": {
+    "ro": "I/O mapat"
+  },
+  "Mapped reads": {
+    "ro": "Citiri mapate"
+  },
+  "Mapped writes": {
+    "ro": "Scrieri mapate"
+  },
+  "Mapped writes delta": {
+    "ro": "Delta scrieri mapate"
+  },
+  "Max Tracert Hops:": {
+    "ro": "Număr maxim de salturi Tracert:"
+  },
+  "Max instances": {
+    "ro": "Instanțe maxime"
+  },
+  "Memory Bandwidth": {
+    "ro": "Lățime de bandă a memoriei"
+  },
+  "Metadata disk reads": {
+    "ro": "Citiri de metadate de pe disc"
+  },
+  "Metadata disk writes": {
+    "ro": "Scrieri de metadate pe disc"
+  },
+  "Metadata read bytes": {
+    "ro": "Octeți de metadate citiți"
+  },
+  "Metadata reads": {
+    "ro": "Citiri de metadate"
+  },
+  "Metadata write bytes": {
+    "ro": "Octeți de metadate scriși"
+  },
+  "Metadata writes": {
+    "ro": "Scrieri de metadate"
+  },
+  "Mft read bytes": {
+    "ro": "Octeți MFT citiți"
+  },
+  "Mft write bytes": {
+    "ro": "Octeți MFT scriși"
+  },
+  "Modified pagefile": {
+    "ro": "Pagini modificate ale fișierului de paginare"
+  },
+  "Multicast-Linklocal": {
+    "ro": "Multicast-Linklocal"
+  },
+  "NPU Adapter Details": {
+    "ro": "Detalii adaptor NPU"
+  },
+  "NT Heap (Lookaside)": {
+    "ro": "Heap NT (Lookaside)"
+  },
+  "NTFS Reparse Points": {
+    "ro": "Puncte de reanalizare NTFS"
+  },
+  "Named Pipes": {
+    "ro": "Conducte denumite"
+  },
+  "Namespace": {
+    "ro": "Spațiu de nume"
+  },
+  "Loading directories from image...": {
+    "ro": "Se încarcă directoarele din imagine..."
+  },
+  "Loading dynamic relocations from image...": {
+    "ro": "Se încarcă relocările dinamice din imagine..."
+  },
+  "Loading exports from image...": {
+    "ro": "Se încarcă exporturile din imagine..."
+  },
+  "Loading imports from image...": {
+    "ro": "Se încarcă importurile din imagine..."
+  },
+  "Loading resources from image...": {
+    "ro": "Se încarcă resursele din imagine..."
+  },
+  "Loading sections from image...": {
+    "ro": "Se încarcă secțiunile din imagine..."
+  },
+  "Loading strings from image...": {
+    "ro": "Se încarcă șirurile din imagine..."
+  },
+  "Log all events to this file (leave blank to disable this feature):": {
+    "ro": "Înregistrează toate evenimentele în acest fișier (lasă gol pentru a dezactiva această funcție):"
+  },
+  "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu": {
+    "ro": "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu"
+  },
+  "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s": {
+    "ro": "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s"
+  },
+  "MinorFunction: 0x": {
+    "ro": "MinorFunction: 0x"
+  },
+  "No-Execute-Up": {
+    "ro": "Interzice execuția la nivel superior"
+  },
+  "No-Read-Up": {
+    "ro": "Interzice citirea de la nivel superior"
+  },
+  "No-Write-Up": {
+    "ro": "Interzice scrierea la nivel superior"
+  },
+  "Non-paged allocations (delta)": {
+    "ro": "Alocări nepaginate (delta)"
+  },
+  "Non-paged allocations (total)": {
+    "ro": "Alocări nepaginate (total)"
+  },
+  "Non-paged bytes (delta)": {
+    "ro": "Octeți nepaginați (delta)"
+  },
+  "Non-paged bytes (total)": {
+    "ro": "Octeți nepaginați (total)"
+  },
+  "Non-paged current (delta)": {
+    "ro": "Utilizare curentă nepaginată (delta)"
+  },
+  "Non-paged current (total)": {
+    "ro": "Utilizare curentă nepaginată (total)"
+  },
+  "Non-paged frees (delta)": {
+    "ro": "Eliberări nepaginate (delta)"
+  },
+  "Non-paged frees (total)": {
+    "ro": "Eliberări nepaginate (total)"
+  },
+  "Nonpaged size": {
+    "ro": "Dimensiune nepaginată"
+  },
+  "Ntdll handles": {
+    "ro": "Handle-uri Ntdll"
+  },
+  "Offset": {
+    "ro": "Offset"
+  },
+  "Offset: ": {
+    "ro": "Offset: "
+  },
+  "Only kernel thread stacks": {
+    "ro": "Doar stivele firelor kernel"
+  },
+  "Open &containing folder": {
+    "ro": "Deschide folderul care conține fișierul(&c)"
+  },
+  "Open &key": {
+    "ro": "Deschide cheia(&k)"
+  },
+  "Open &source link": {
+    "ro": "Deschide legătura sursă(&s)"
+  },
+  "Open key": {
+    "ro": "Deschide cheia"
+  },
+  "Open native file location": {
+    "ro": "Deschide locația fișierului nativ"
+  },
+  "OpenResult: ": {
+    "ro": "OpenResult: "
+  },
+  "Ordinal/Hint": {
+    "ro": "Ordinal/Hint"
+  },
+  "Other bytes delta": {
+    "ro": "Delta alți octeți"
+  },
+  "Overlay": {
+    "ro": "Suprapunere"
+  },
+  "Overwritten": {
+    "ro": "Suprascris"
+  },
+  "PCR state": {
+    "ro": "Stare PCR"
+  },
+  "PE Viewer": {
+    "ro": "Vizualizator PE"
+  },
+  "PE viewer:": {
+    "ro": "Vizualizator PE:"
+  },
+  "Page faults delta": {
+    "ro": "Delta erori de pagină"
+  },
+  "Page reads delta": {
+    "ro": "Delta citiri pagini"
+  },
+  "Paged allocations (delta)": {
+    "ro": "Alocări paginate (delta)"
+  },
+  "Paged allocations (total)": {
+    "ro": "Alocări paginate (total)"
+  },
+  "Paged bytes (delta)": {
+    "ro": "Octeți paginați (delta)"
+  },
+  "Paged bytes (total)": {
+    "ro": "Octeți paginați (total)"
+  },
+  "Paged current (delta)": {
+    "ro": "Utilizare curentă paginată (delta)"
+  },
+  "Paged current (total)": {
+    "ro": "Utilizare curentă paginată (total)"
+  },
+  "Paged frees (delta)": {
+    "ro": "Eliberări paginate (delta)"
+  },
+  "Paged frees (total)": {
+    "ro": "Eliberări paginate (total)"
+  },
+  "Paged size": {
+    "ro": "Dimensiune paginată"
+  },
+  "Pagefile writes delta": {
+    "ro": "Delta scrieri în fișierul de paginare"
+  },
+  "Paging": {
+    "ro": "Paginare"
+  },
+  "Password last set": {
+    "ro": "Ultima modificare a parolei"
+  },
+  "Paste": {
+    "ro": "Lipește"
+  },
+  "Peak": {
+    "ro": "Vârf"
+  },
+  "Peak non-paged pool": {
+    "ro": "Vârf pool nepaginat"
+  },
+  "Peak paged pool": {
+    "ro": "Vârf pool paginat"
+  },
+  "Peak private bytes": {
+    "ro": "Vârf octeți privați"
+  },
+  "Peak virtual size": {
+    "ro": "Dimensiune virtuală maximă"
+  },
+  "Peak working set": {
+    "ro": "Set de lucru maxim"
+  },
+  "Pending IRP": {
+    "ro": "IRP în așteptare"
+  },
+  "Pending...": {
+    "ro": "În așteptare..."
+  },
+  "Persist tray icon layout": {
+    "ro": "Păstrează aranjarea pictogramelor din zona de notificare"
+  },
+  "Pids": {
+    "ro": "PID"
+  },
+  "Pool Table": {
+    "ro": "Tabel pool"
+  },
+  "Power Policies": {
+    "ro": "Politici de alimentare"
+  },
+  "Power throttling": {
+    "ro": "Limitarea consumului de energie"
+  },
+  "Present duration": {
+    "ro": "Durata prezentării"
+  },
+  "Present interval": {
+    "ro": "Intervalul prezentării"
+  },
+  "Preshutdown timeout:": {
+    "ro": "Timp de expirare înaintea opririi:"
+  },
+  "Preview": {
+    "ro": "Previzualizare"
+  },
+  "Priority (symbolic)": {
+    "ro": "Prioritate (simbolică)"
+  },
+  "Private bytes delta": {
+    "ro": "Delta octeți privați"
+  },
+  "Process activation context data": {
+    "ro": "Datele contextului de activare al procesului"
+  },
+  "Process handles": {
+    "ro": "Handle-urile procesului"
+  },
+  "Processes in job:": {
+    "ro": "Procese în obiectul job:"
+  },
+  "Processing live kernel dump...": {
+    "ro": "Se procesează dump-ul live al kernelului..."
+  },
+  "Processing stack frames...": {
+    "ro": "Se procesează cadrele stivei..."
+  },
+  "ProdID": {
+    "ro": "ProdID"
+  },
+  "PublicKeyToken:": {
+    "ro": "PublicKeyToken:"
+  },
+  "Queue delta": {
+    "ro": "Delta coadă"
+  },
+  "Read bytes": {
+    "ro": "Octeți citiți"
+  },
+  "Read bytes delta": {
+    "ro": "Delta octeți citiți"
+  },
+  "Read bytes:": {
+    "ro": "Octeți citiți:"
+  },
+  "Read rate": {
+    "ro": "Rată de citire"
+  },
+  "Read rate average": {
+    "ro": "Rată medie de citire"
+  },
+  "Reads delta": {
+    "ro": "Delta citiri"
+  },
+  "Receive bytes": {
+    "ro": "Octeți primiți"
+  },
+  "Receive bytes delta": {
+    "ro": "Delta octeți primiți"
+  },
+  "Receive bytes:": {
+    "ro": "Octeți primiți:"
+  },
+  "Receives delta": {
+    "ro": "Delta primiri"
+  },
+  "Regex (case-insensitive)...": {
+    "ro": "Regex (fără diferențiere între majuscule și minuscule)..."
+  },
+  "Regex...": {
+    "ro": "Regex..."
+  },
+  "Register": {
+    "ro": "Registru"
+  },
+  "Register %u": {
+    "ro": "Registru %u"
+  },
+  "Registry handles": {
+    "ro": "Handle-uri de registru"
+  },
+  "No answer in %u seconds keeps asking each time.": {
+    "ro": "Fără răspuns în %u secunde, permisiunea va fi cerută în continuare de fiecare dată."
+  },
+  "Private RAM is the private working set: RAM-resident memory that is not shared. It differs from Private Bytes, which measures private committed memory whether or not it is currently in RAM. Group rows show the total for the grouped processes.": {
+    "ro": "RAM privată reprezintă setul de lucru privat: memoria rezidentă în RAM care nu este partajată. Diferă de octeții privați, care măsoară memoria privată angajată, indiferent dacă este sau nu în RAM în prezent. Rândurile de grup afișează totalul proceselor grupate."
+  },
+  "RAM (WS) is the working set: memory currently resident in RAM, including private and shared pages. It differs from Private Bytes (private commit). Shared pages can appear in multiple processes, so process and group totals overlap and do not represent unique system RAM use. Group rows show the same total whether expanded or collapsed.": {
+    "ro": "RAM (WS) reprezintă setul de lucru: memoria rezidentă în RAM în prezent, inclusiv paginile private și partajate. Diferă de octeții privați (memoria privată angajată). Paginile partajate pot apărea în mai multe procese, deci totalurile proceselor și grupurilor se suprapun și nu reprezintă utilizarea unică a RAM la nivel de sistem. Rândurile de grup afișează același total atât extinse, cât și restrânse."
+  },
+  "&Reset": {
+    "ro": "Resetează(&R)"
+  },
+  "Re&set": {
+    "ro": "Resetează(&s)"
+  },
+  "Rename": {
+    "ro": "Redenumește"
+  },
+  "Reparse tag": {
+    "ro": "Etichetă de reanalizare"
+  },
+  "Required State Failure": {
+    "ro": "Eșec al stării necesare"
+  },
+  "Reset": {
+    "ro": "Resetează"
+  },
+  "Reset all to defaults": {
+    "ro": "Resetează totul la valorile implicite"
+  },
+  "Reset to defaults": {
+    "ro": "Restabilește valorile implicite"
+  },
+  "Resolve DNS over HTTPS (DoH)": {
+    "ro": "Rezolvă DNS prin HTTPS (DoH)"
+  },
+  "Resolve ghost windows to hung windows": {
+    "ro": "Asociază ferestrele fantomă cu ferestrele blocate"
+  },
+  "Restore default...": {
+    "ro": "Restabilește valorile implicite..."
+  },
+  "Revoke grants": {
+    "ro": "Revocă permisiunile"
+  },
+  "Run as &package...\bCtrl+Shift+P": {
+    "ro": "Execută ca pachet...(&p)\bCtrl+Shift+P"
+  },
+  "Running": {
+    "ro": "În execuție"
+  },
+  "Runtime Debug": {
+    "ro": "Depanare la execuție"
+  },
+  "S&hadow stack...": {
+    "ro": "Stivă umbră...(&h)"
+  },
+  "SEH Handler": {
+    "ro": "Handler SEH"
+  },
+  "Scanning disabled": {
+    "ro": "Scanare dezactivată"
+  },
+  "Search Assemblies (Ctrl+K)": {
+    "ro": "Caută assembly-uri (Ctrl+K)"
+  },
+  "Search Pool Tags (Ctrl+K)": {
+    "ro": "Caută etichete pool (Ctrl+K)"
+  },
+  "Search Windows (Ctrl+K)": {
+    "ro": "Caută ferestre (Ctrl+K)"
+  },
+  "Search disabled": {
+    "ro": "Căutare dezactivată"
+  },
+  "Search driver update": {
+    "ro": "Caută actualizări de driver"
+  },
+  "Searching memory strings...": {
+    "ro": "Se caută șirurile din memorie..."
+  },
+  "Secure Boot Certificates": {
+    "ro": "Certificate de pornire securizată"
+  },
+  "Segment Heap (Lookaside)": {
+    "ro": "Heap de segmente (Lookaside)"
+  },
+  "Select Close to exit setup.": {
+    "ro": "Selectați Închide pentru a ieși din instalare."
+  },
+  "Select Close to exit.": {
+    "ro": "Selectați Închide pentru a ieși."
+  },
+  "Selected private bytes: ": {
+    "ro": "Octeți privați selectați: "
+  },
+  "Send bytes": {
+    "ro": "Octeți trimiși"
+  },
+  "Send bytes delta": {
+    "ro": "Delta octeți trimiși"
+  },
+  "Send bytes:": {
+    "ro": "Octeți trimiși:"
+  },
+  "Sends delta": {
+    "ro": "Delta trimiteri"
+  },
+  "Session grants": {
+    "ro": "Permisiuni ale sesiunii"
+  },
+  "Shadow Stack": {
+    "ro": "Stivă umbră"
+  },
+  "Shadow stack": {
+    "ro": "Stivă umbră"
+  },
+  "Shadow stack...": {
+    "ro": "Stivă umbră..."
+  },
+  "Severity": {
+    "ro": "Severitate"
+  },
+  "Shadow stack (thread %lu)": {
+    "ro": "Stivă umbră (fir %lu)"
+  },
+  "Shared commit": {
+    "ro": "Memorie angajată partajată"
+  },
+  "Shared state directory:": {
+    "ro": "Directorul stării partajate:"
+  },
+  "Shared state key:": {
+    "ro": "Cheia stării partajate:"
+  },
+  "Shortcut Options": {
+    "ro": "Opțiuni de comenzi rapide"
+  },
+  "Show all-valid (no CFG) ranges": {
+    "ro": "Afișează intervalele complet valide (fără CFG)"
+  },
+  "Shu&t down": {
+    "ro": "Închide sistemul(&t)"
+  },
+  "Shu&t down (Critical)": {
+    "ro": "Închide sistemul (critic)(&t)"
+  },
+  "Shu&t down (Native)": {
+    "ro": "Închide sistemul (nativ)(&t)"
+  },
+  "Size all columns to fit": {
+    "ro": "Ajustează toate coloanele la conținut"
+  },
+  "Skip .text section": {
+    "ro": "Omite secțiunea .text"
+  },
+  "Skip strings with numbers": {
+    "ro": "Omite șirurile cu numere"
+  },
+  "Skip strings with symbols": {
+    "ro": "Omite șirurile cu simboluri"
+  },
+  "Socket": {
+    "ro": "Socket"
+  },
+  "Sockets": {
+    "ro": "Sockets"
+  },
+  "Sort &child processes": {
+    "ro": "Sortează procesele copil(&c)"
+  },
+  "Sort &root processes": {
+    "ro": "Sortează procesele rădăcină(&r)"
+  },
+  "Standby": {
+    "ro": "În așteptare"
+  },
+  "Start address (Native)": {
+    "ro": "Adresa de pornire (nativă)"
+  },
+  "Start address (symbolic)": {
+    "ro": "Adresa de pornire (simbolică)"
+  },
+  "Start program when setup exits": {
+    "ro": "Pornește programul la ieșirea din instalare"
+  },
+  "Startup delay (seconds):": {
+    "ro": "Întârziere la pornire (secunde):"
+  },
+  "State": {
+    "ro": "Stare"
+  },
+  "String/Ordinal": {
+    "ro": "Șir/Ordinal"
+  },
+  "Strings": {
+    "ro": "Șiruri"
+  },
+  "Strings...": {
+    "ro": "Șiruri..."
+  },
+  "Superseded": {
+    "ro": "Înlocuit"
+  },
+  "Symbol path:": {
+    "ro": "Calea simbolurilor:"
+  },
+  "System Informer Setup": {
+    "ro": "Instalare System Informer"
+  },
+  "System Informer Setup Wizard failed": {
+    "ro": "Expertul de instalare System Informer a eșuat"
+  },
+  "System calls delta": {
+    "ro": "Delta apeluri de sistem"
+  },
+  "System file cache emptied: ": {
+    "ro": "Cache fișiere de sistem golit: "
+  },
+  "shut down": {
+    "ro": "oprește sistemul"
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nFirst target: %s\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "ro": "System Informer: permiteți agentului conectat să %s pentru restul acestei sesiuni?\n\nPrima țintă: %s\n\nSolicitat de: %s\n\nConfirmați numai dacă intenționați să efectuați această acțiune."
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "ro": "System Informer: permiteți agentului conectat să %s pentru restul acestei sesiuni?\n\nSolicitat de: %s\n\nConfirmați numai dacă intenționați să efectuați această acțiune."
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\n%s\n\nRequested by: %s\n\nThis request was made by an AI agent through System Informer. Confirm only if you intended it.": {
+    "ro": "System Informer: permiteți agentului conectat să %s%s%s?\n\n%s\n\nSolicitat de: %s\n\nAceastă solicitare a fost făcută de un agent AI prin System Informer. Confirmați numai dacă intenționați să efectuați această acțiune."
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\nRequested by: %s\n\nThis sends the request off this machine to a service on the internet. Confirm only if you intended it.": {
+    "ro": "System Informer: permiteți agentului conectat să %s%s%s?\n\nSolicitat de: %s\n\nAceastă solicitare va fi trimisă de pe acest computer la un serviciu de pe internet. Confirmați numai dacă intenționați să efectuați această acțiune."
+  },
+  "Total free": {
+    "ro": "Total liber"
+  },
+  "Total handles found:": {
+    "ro": "Total handle-uri găsite:"
+  },
+  "Trigger": {
+    "ro": "Declanșator"
+  },
+  "Triggers": {
+    "ro": "Declanșatoare"
+  },
+  "UIAccess:": {
+    "ro": "UIAccess:"
+  },
+  "Unable to capture the thread shadow stack.": {
+    "ro": "Nu se poate captura stiva umbră a firului de execuție."
+  },
+  "Unable to commit detours transaction.": {
+    "ro": "Nu se poate confirma tranzacția Detours."
+  },
+  "Unable to disconnect the session": {
+    "ro": "Nu se poate deconecta sesiunea"
+  },
+  "Unable to enumerate process handles": {
+    "ro": "Nu se pot enumera handle-urile procesului"
+  },
+  "Unable to load the pdb file": {
+    "ro": "Nu se poate încărca fișierul PDB"
+  },
+  "Unable to log off the computer.": {
+    "ro": "Nu se poate deconecta utilizatorul de pe computer."
+  },
+  "Unable to logoff the session": {
+    "ro": "Nu se poate încheia sesiunea"
+  },
+  "Unable to open the timer": {
+    "ro": "Nu se poate deschide temporizatorul"
+  },
+  "Unable to query the current affinity.": {
+    "ro": "Nu se poate interoga afinitatea curentă a procesorului."
+  },
+  "Unable to read the mapped image.": {
+    "ro": "Nu se poate citi imaginea mapată."
+  },
+  "Unable to refresh the stack.": {
+    "ro": "Nu se poate reîmprospăta stiva."
+  },
+  "Unable to remove the reparse point.": {
+    "ro": "Nu se poate elimina punctul de reanalizare."
+  },
+  "Unable to save resource.": {
+    "ro": "Nu se poate salva resursa."
+  },
+  "Unable to save the live kernel dump.": {
+    "ro": "Nu se poate salva dump-ul live al kernelului."
+  },
+  "Unable to shutdown WSL instances.": {
+    "ro": "Nu se pot opri instanțele WSL."
+  },
+  "Unable to terminate the job": {
+    "ro": "Nu se poate încheia obiectul job"
+  },
+  "Undo": {
+    "ro": "Anulează"
+  },
+  "Unicast": {
+    "ro": "Unicast"
+  },
+  "Unloaded Modules": {
+    "ro": "Module descărcate"
+  },
+  "Unsigned": {
+    "ro": "Nesemnat"
+  },
+  "Untrusted": {
+    "ro": "Nu este de încredere"
+  },
+  "Unwind": {
+    "ro": "Derulare stivă"
+  },
+  "Update and shut down": {
+    "ro": "Actualizează și oprește"
+  },
+  "Uptime": {
+    "ro": "Timp de funcționare"
+  },
+  "Thread Context": {
+    "ro": "Contextul firului de execuție"
+  },
+  "Thread Exit": {
+    "ro": "Ieșirea firului de execuție"
+  },
+  "Thread Stack": {
+    "ro": "Stiva firului de execuție"
+  },
+  "Thread Stack Scan": {
+    "ro": "Scanarea stivei firului de execuție"
+  },
+  "Thumbprint": {
+    "ro": "Amprentă"
+  },
+  "Thumbprint (SHA1)": {
+    "ro": "Amprentă (SHA1)"
+  },
+  "Time Stamp": {
+    "ro": "Marcaj de timp"
+  },
+  "Time stamp": {
+    "ro": "Marcaj de timp"
+  },
+  "Timeout": {
+    "ro": "Timp de expirare"
+  },
+  "Timer": {
+    "ro": "Temporizator"
+  },
+  "Timestamp": {
+    "ro": "Marcaj de timp"
+  },
+  "Toggle elevation": {
+    "ro": "Comută elevarea privilegiilor"
+  },
+  "Volume partition identifier(s)": {
+    "ro": "Identificatori de partiție ai volumului"
+  },
+  "Volume trim bytes": {
+    "ro": "Octeți TRIM volum"
+  },
+  "Volume trim skipped bytes": {
+    "ro": "Octeți TRIM omiși ai volumului"
+  },
+  "Volume(s)": {
+    "ro": "Volum(e)"
+  },
+  "WMI Root Namespace": {
+    "ro": "Spațiu de nume rădăcină WMI"
+  },
+  "WS Watch": {
+    "ro": "Monitorizare set de lucru"
+  },
+  "WS watch is enabled.": {
+    "ro": "Monitorizarea setului de lucru este activată."
+  },
+  "Wait Chain Traversal": {
+    "ro": "Parcurgerea lanțurilor de așteptare"
+  },
+  "Waiting exclusive count": {
+    "ro": "Număr de așteptări exclusive"
+  },
+  "Waiting shared count": {
+    "ro": "Număr de așteptări partajate"
+  },
+  "Welcome to the System Informer Setup Wizard": {
+    "ro": "Bun venit la expertul de instalare System Informer"
+  },
+  "Welcome to the System Informer Uninstall Wizard": {
+    "ro": "Bun venit la expertul de dezinstalare System Informer"
+  },
+  "Windows Defender Offline Scan": {
+    "ro": "Scanare offline Windows Defender"
+  },
+  "With AVX state context registers": {
+    "ro": "Cu registrele contextului de stare AVX"
+  },
+  "With full auxiliary state": {
+    "ro": "Cu starea auxiliară completă"
+  },
+  "With handle data": {
+    "ro": "Cu datele handle-urilor"
+  },
+  "With private read-write memory": {
+    "ro": "Cu memorie privată cu acces de citire-scriere"
+  },
+  "With unloaded modules": {
+    "ro": "Cu module descărcate"
+  },
+  "Without auxiliary state": {
+    "ro": "Fără stare auxiliară"
+  },
+  "Worker Factory": {
+    "ro": "Fabrică de fire de lucru"
+  },
+  "Worker thread context: Unknown": {
+    "ro": "Contextul firului de lucru: Necunoscut"
+  },
+  "Worker thread start: Unknown": {
+    "ro": "Pornirea firului de lucru: Necunoscut"
+  },
+  "Write bytes": {
+    "ro": "Octeți scriși"
+  },
+  "Write bytes delta": {
+    "ro": "Delta octeți scriși"
+  },
+  "Write bytes:": {
+    "ro": "Octeți scriși:"
+  },
+  "Writes": {
+    "ro": "Scrieri"
+  },
+  "Writes delta": {
+    "ro": "Delta scrieri"
+  },
+  "critical handle(s)": {
+    "ro": "handle-uri critice"
+  },
+  "critical process handle(s)": {
+    "ro": "handle-uri ale proceselor critice"
+  },
+  "the job": {
+    "ro": "obiectul job"
+  },
+  "the repase point": {
+    "ro": "punctul de reanalizare"
+  },
+  "the selected handle": {
+    "ro": "handle-ul selectat"
+  },
+  "the selected handles": {
+    "ro": "handle-urile selectate"
+  },
+  ".NET Core %lu.%lu.%lu.%lu": {
+    "ro": ".NET Core %lu.%lu.%lu.%lu"
+  },
+  ".NET Framework %lu.%lu.%lu.%lu": {
+    "ro": ".NET Framework %lu.%lu.%lu.%lu"
+  },
+  "Add privilege": {
+    "ro": "Adaugă privilegiu"
+  },
+  "CFG export suppression": {
+    "ro": "Suprimare exporturi CFG"
+  },
+  "CPU history": {
+    "ro": "Istoric CPU"
+  },
+  "Characteristics": {
+    "ro": "Caracteristici"
+  },
+  "Column Set Name": {
+    "ro": "Numele setului de coloane"
+  },
+  "Connect to session": {
+    "ro": "Conectează la sesiune"
+  },
+  "Country": {
+    "ro": "Țară"
+  },
+  "Desktop Windows": {
+    "ro": "Ferestre desktop"
+  },
+  "Display windows for the following desktop:": {
+    "ro": "Afișează ferestrele pentru următorul desktop:"
+  },
+  "Edit entry": {
+    "ro": "Editează intrarea"
+  },
+  "Edit the value:": {
+    "ro": "Editează valoarea:"
+  },
+  "Enter a custom integrity level:": {
+    "ro": "Introduceți un nivel de integritate personalizat:"
+  },
+  "Enter a name for this column set:": {
+    "ro": "Introduceți un nume pentru acest set de coloane:"
+  },
+  "Enter an address:": {
+    "ro": "Introduceți o adresă:"
+  },
+  "Enter an offset:": {
+    "ro": "Introduceți un offset:"
+  },
+  "Enter new Window DPI:": {
+    "ro": "Introduceți noul DPI al ferestrei:"
+  },
+  "Enter the filter pattern:": {
+    "ro": "Introduceți modelul de filtrare:"
+  },
+  "Enter the new value:": {
+    "ro": "Introduceți noua valoare:"
+  },
+  "Forwarded name": {
+    "ro": "Nume redirecționat"
+  },
+  "Go to Offset": {
+    "ro": "Mergi la offset"
+  },
+  "Hint": {
+    "ro": "Hint"
+  },
+  "I/O history": {
+    "ro": "Istoric I/O"
+  },
+  "Integrity Level": {
+    "ro": "Nivel de integritate"
+  },
+  "New entry": {
+    "ro": "Intrare nouă"
+  },
+  "Ordinal": {
+    "ro": "Ordinal"
+  },
+  "Ordinal name": {
+    "ro": "Nume ordinal"
+  },
+  "Ping the Hostname or IP Address": {
+    "ro": "Execută ping la numele gazdei sau adresa IP"
+  },
+  "Private bytes history": {
+    "ro": "Istoric octeți privați"
+  },
+  "RAW (end)": {
+    "ro": "RAW (sfârșit)"
+  },
+  "RAW (size)": {
+    "ro": "RAW (dimensiune)"
+  },
+  "RAW (start)": {
+    "ro": "RAW (început)"
+  },
+  "RVA (size)": {
+    "ro": "RVA (dimensiune)"
+  },
+  "Read/Write Address": {
+    "ro": "Citește/Scrie adresă"
+  },
+  "Select a privilege to add:": {
+    "ro": "Selectați un privilegiu de adăugat:"
+  },
+  "Slack space": {
+    "ro": "Spațiu neutilizat"
+  },
+  "String": {
+    "ro": "Șir"
+  },
+  "Symbol name": {
+    "ro": "Nume simbol"
+  },
+  "System Idle Process": {
+    "ro": "Proces inactiv al sistemului"
+  },
+  "Timeline": {
+    "ro": "Cronologie"
+  },
+  "Tracert the Hostname or IP Address": {
+    "ro": "Trasează ruta către numele gazdei sau adresa IP"
+  },
+  "Undecorated name": {
+    "ro": "Nume fără decorare"
+  },
+  "Whois the Hostname or IP Address": {
+    "ro": "Interoghează Whois pentru numele gazdei sau adresa IP"
+  },
+  "You can use an IPv4 or IPv6 address as the target or a fully qualified domain name (FQDN) or a website URL as the target.": {
+    "ro": "Puteți folosi ca țintă o adresă IPv4 sau IPv6, un nume de domeniu complet calificat (FQDN) sau URL-ul unui site web."
+  },
+  "Thanks to:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Contributors</a> - thank you for your additions!\n    Donors - thank you for your support!\n\nSystem Informer uses the following components:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> by Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> by Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> by Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> by Michael Clark\n    MD5 code by Jouni Malinen\n    SHA1 code by Filip Navara, based on code by Steve Reid\n": {
+    "ro": "Mulțumiri:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Contribuitori</a> - mulțumim pentru contribuții!\n    Donatori - mulțumim pentru sprijin!\n\nSystem Informer folosește următoarele componente:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> de Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> de Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> de Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> de Michael Clark\n    Cod MD5 de Jouni Malinen\n    Cod SHA1 de Filip Navara, bazat pe codul lui Steve Reid\n"
+  },
+  "Possible values:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nModifiers:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n": {
+    "ro": "Valori posibile:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nModificatori:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n"
+  },
+  "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s": {
+    "ro": "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s"
+  },
+  "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu": {
+    "ro": "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu"
+  },
+  "accept: application/json": {
+    "ro": "accept: application/json"
+  },
+  "Winsider Seminars & Solutions Inc.": {
+    "ro": "Winsider Seminars & Solutions Inc."
+  },
+  "Copyright (c) Winsider Seminars && Solutions, Inc.": {
+    "ro": "Copyright (c) Winsider Seminars && Solutions, Inc."
+  },
+  "Enter a full path, for example C:\\Program Files\\SystemInformer.": {
+    "ro": "Introduceți o cale completă, de exemplu C:\\Program Files\\SystemInformer."
+  },
+  "No.": {
+    "ro": "Nr."
+  },
+  "Resuming a process tree will cause the process and its descendants to be resumed.": {
+    "ro": "Reluarea unui arbore de procese va relua execuția procesului și a descendenților săi."
+  },
+  "Setup has finished installing System Informer on your computer. The application may be launched by selecting the installed shortcuts.": {
+    "ro": "Instalarea System Informer pe computer s-a încheiat. Aplicația poate fi pornită folosind comenzile rapide instalate."
+  },
+  "Setup is currently in progress. Cancelling now may leave System Informer partially installed or updated.\r\n\r\nAre you sure you want to cancel?": {
+    "ro": "Instalarea este în curs. Anularea acum poate lăsa System Informer instalat sau actualizat doar parțial.\r\n\r\nSigur doriți să anulați?"
+  },
+  "Terminated due to job limits": {
+    "ro": "Încheiat din cauza limitelor obiectului job"
+  },
+  "Terminating a job will terminate all processes assigned to it.": {
+    "ro": "Încheierea unui obiect job va încheia toate procesele atribuite acestuia."
+  },
+  "The repase point will be permanently deleted.": {
+    "ro": "Punctul de reanalizare va fi șters definitiv."
+  },
+  "Working set watch allows you to monitor page faults that occur in a process. You must enable WS watch for the process to start the monitoring. Once WS watch is enabled, it cannot be disabled.": {
+    "ro": "Monitorizarea setului de lucru permite urmărirea erorilor de pagină dintr-un proces. Trebuie să activați WS Watch pentru proces pentru a începe monitorizarea. După activare, aceasta nu poate fi dezactivată."
+  },
+  "algorithm %lu, %lu byte signature": {
+    "ro": "algoritm %lu, semnătură de %lu octeți"
+  },
+  "algorithm %lu, RSA %lu-bit (exponent %lu bytes, modulus %lu bytes)": {
+    "ro": "algoritm %lu, RSA %lu biți (exponent %lu octeți, modul %lu octeți)"
+  },
+  "🪟 WinDbg (Preview)\n%s": {
+    "ro": "🪟 WinDbg (Preview)\n%s"
+  },
+  "%u h %u m %u s ago": {
+    "ro": "acum %u h %u m %u s"
+  },
+  "%u h %u m ago": {
+    "ro": "acum %u h %u m"
+  },
+  "%u h %u s ago": {
+    "ro": "acum %u h %u s"
+  },
+  "%u h ago": {
+    "ro": "acum %u h"
+  },
+  "%u m %u s ago": {
+    "ro": "acum %u m %u s"
+  },
+  "%u m ago": {
+    "ro": "acum %u m"
+  },
+  "%u s ago": {
+    "ro": "acum %u s"
+  },
+  "ProdID SHA-256 (PE Viewer)": {
+    "ro": "ProdID SHA-256 (PE Viewer)"
+  },
+  "ProdID count SHA-256 (PE Viewer)": {
+    "ro": "ProdID count SHA-256 (PE Viewer)"
+  },
+  "ProdID version SHA-256 (PE Viewer)": {
+    "ro": "ProdID version SHA-256 (PE Viewer)"
+  },
+  "ProdID version count SHA-256 (PE Viewer)": {
+    "ro": "ProdID version count SHA-256 (PE Viewer)"
+  },
+  "Rich header MD5 (deobfuscated)": {
+    "ro": "Antet Rich MD5 (deofuscat)"
+  },
+  "Rich header MD5 (obfuscated)": {
+    "ro": "Antet Rich MD5 (ofuscat)"
+  },
+  "Rich header SHA-1 (deobfuscated)": {
+    "ro": "Antet Rich SHA-1 (deofuscat)"
+  },
+  "Rich header SHA-1 (obfuscated)": {
+    "ro": "Antet Rich SHA-1 (ofuscat)"
+  },
+  "Sorted ProdID SHA-256 (PE Viewer)": {
+    "ro": "Sorted ProdID SHA-256 (PE Viewer)"
+  },
+  "Sorted ProdID count SHA-256 (PE Viewer)": {
+    "ro": "Sorted ProdID count SHA-256 (PE Viewer)"
+  },
+  "Sorted ProdID version SHA-256 (PE Viewer)": {
+    "ro": "Sorted ProdID version SHA-256 (PE Viewer)"
+  },
+  "Sorted ProdID version count SHA-256 (PE Viewer)": {
+    "ro": "Sorted ProdID version count SHA-256 (PE Viewer)"
+  },
+  "Failed to get process start key.": {
+    "ro": "Nu s-a putut obține cheia de pornire a procesului."
+  },
+  "Group processes by application (show group totals)": {
+    "ro": "Grupează procesele după aplicație (afișează totalurile grupurilor)"
+  },
+  "Highlight alert by thread ID": {
+    "ro": "Evidențiază așteptările alertabile după ID-ul firului"
+  },
+  "Image base: 0x%I64x\r\nImage length: 0x%I64x\r\nLink-time address: 0x%I64x\r\nDevice path length: %I64u bytes": {
+    "ro": "Adresa de bază a imaginii: 0x%I64x\r\nLungimea imaginii: 0x%I64x\r\nAdresa la legare: 0x%I64x\r\nLungimea căii dispozitivului: %I64u octeți"
+  },
+  "Select the default process page priority.": {
+    "ro": "Selectați prioritatea implicită a paginilor de memorie ale proceselor."
+  },
+  "Selected private bytes: N/A": {
+    "ro": "Octeți privați selectați: N/A"
+  },
+  "Show commit charge instead of physical memory in summary view": {
+    "ro": "Afișează memoria angajată în locul memoriei fizice în rezumat"
+  },
+  "The IO priority will be applied by Windows even when System Informer isn't currently running. Note: High IO priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "ro": "Prioritatea I/O va fi aplicată de Windows chiar și când System Informer nu rulează. Notă: prioritatea I/O ridicată necesită ca utilizatorul să aibă privilegiul SeIncreaseBasePriorityPrivilege sau ca procesul să ruleze ca administrator."
+  },
+  "The process is in a job, but opening one has no user-mode route: it comes from the System Informer driver, which is not available to this instance (access level: %s).": {
+    "ro": "Procesul aparține unui obiect job, dar acesta nu poate fi deschis în modul utilizator. Este necesar driverul System Informer, indisponibil pentru această instanță (nivel de acces: %s)."
+  },
+  "The process priority will be applied by Windows even when System Informer isn't currently running. Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "ro": "Prioritatea procesului va fi aplicată de Windows chiar și când System Informer nu rulează. Notă: prioritatea în timp real necesită ca utilizatorul să aibă privilegiul SeIncreaseBasePriorityPrivilege sau ca procesul să ruleze ca administrator."
+  },
+  "There are no threads to display.": {
+    "ro": "Nu există fire de execuție de afișat."
+  },
+  "Total memory saved: ": {
+    "ro": "Memorie totală economisită: "
+  },
+  "Unable to add the process to the job": {
+    "ro": "Nu se poate adăuga procesul la obiectul job"
+  },
+  "Unable to enumerate processes": {
+    "ro": "Nu se pot enumera procesele"
+  },
+  "Unable to query process boost.": {
+    "ro": "Nu se poate interoga creșterea priorității procesului."
+  },
+  "Unable to query the thread context.": {
+    "ro": "Nu se poate interoga contextul firului de execuție."
+  },
+  "You can configure processes for which notifications are displayed. Wildcards can be used, and ordering is considered.": {
+    "ro": "Puteți configura procesele pentru care sunt afișate notificări. Se pot folosi metacaractere, iar ordinea regulilor este luată în considerare."
+  },
+  "A license key and account number are required to download GeoLite database updates and either the key or number are not configured.\n\nGeoLite license keys and accounts are free. If you're unsure how to create keys then please review the documentation here: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nOnce you've created the key you can copy/paste the text into the Options window > NetworkTools settings and System Informer can start downloading GeoLite database updates.\n\nSpecial thanks to MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) for continuing free GeoLite services <3": {
+    "ro": "Pentru a descărca actualizările bazei de date GeoLite sunt necesare o cheie de licență și un număr de cont. Cheia sau numărul nu sunt configurate.\n\nCheile de licență și conturile GeoLite sunt gratuite. Dacă nu știți cum să creați o cheie, consultați documentația: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nDupă crearea cheii, copiați și lipiți textul în fereastra Opțiuni > setările NetworkTools. System Informer va putea descărca actualizările bazei de date GeoLite.\n\nMulțumiri speciale MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) pentru menținerea serviciilor GeoLite gratuite <3"
+  },
+  "Unable to query handle information:\n%s": {
+    "ro": "Nu se pot interoga informațiile handle-ului:\n%s"
+  },
+  "This will install System Informer on your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "ro": "System Informer va fi instalat pe computer. System Informer ajută la monitorizarea resurselor sistemului, depanarea software-ului și detectarea programelor malware."
+  },
+  "This will uninstall System Informer from your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "ro": "System Informer va fi dezinstalat de pe computer. System Informer ajută la monitorizarea resurselor sistemului, depanarea software-ului și detectarea programelor malware."
+  },
+  "change the execution required state": {
+    "ro": "schimbă starea de execuție necesară"
+  },
+  "Connected agents will be able to use it without anyone being asked.": {
+    "ro": "Agenții conectați îl vor putea utiliza fără a cere permisiunea nimănui."
+  },
+  "Activity moderation": {
+    "ro": "Moderarea activității"
+  },
+  "Enable cycle-based CPU usage": {
+    "ro": "Calculează utilizarea CPU pe baza ciclurilor"
+  },
+  "Enable fixed graph scaling (experimental)": {
+    "ro": "Activează scalarea fixă a graficelor (experimental)"
+  },
+  "Enable start as admin (experimental)": {
+    "ro": "Activează pornirea ca administrator (experimental)"
+  },
+  "File reads": {
+    "ro": "Citiri de fișiere"
+  },
+  "File trim count": {
+    "ro": "Număr TRIM fișier"
+  },
+  "File writes": {
+    "ro": "Scrieri de fișiere"
+  },
+  "Hash check failed. Click Retry to download the channel again.": {
+    "ro": "Verificarea hash-ului a eșuat. Apăsați Reîncearcă pentru a descărca din nou canalul."
+  },
+  "I/O reads": {
+    "ro": "Citiri I/O"
+  },
+  "I/O writes": {
+    "ro": "Scrieri I/O"
+  },
+  "Reads": {
+    "ro": "Citiri"
+  },
+  "Signature check failed. Click Retry to download the channel again.": {
+    "ro": "Verificarea semnăturii a eșuat. Apăsați Reîncearcă pentru a descărca din nou canalul."
+  },
+  "Disk    R: ": {
+    "ro": "Disc    R: "
+  },
+  "Flush heaps": {
+    "ro": "Golește heap-urile"
+  },
+  "OpFlags: 0x": {
+    "ro": "OpFlags: 0x"
+  },
+  "Ready to switch to the canary channel?": {
+    "ro": "Sunteți gata să treceți la canalul Canary?"
+  },
+  "Unable to preview CLR table rows because CLR metadata is unavailable.": {
+    "ro": "Nu se pot previzualiza rândurile tabelului CLR deoarece metadatele CLR nu sunt disponibile."
+  },
+  "- Process Hacker was renamed System Informer.\n- Process Hacker does not support Windows 10 or 11.\n- Process Hacker will not be updated.\n- Process Hacker will not be uninstalled.\n\nThis update will now install System Informer.\n\nPlease remember to uninstall Process Hacker. Thanks <3": {
+    "ro": "- Process Hacker a fost redenumit System Informer.\n- Process Hacker nu acceptă Windows 10 sau 11.\n- Process Hacker nu va fi actualizat.\n- Process Hacker nu va fi dezinstalat.\n\nAceastă actualizare va instala System Informer.\n\nNu uitați să dezinstalați Process Hacker. Mulțumesc <3"
+  },
+  "Note: FPS monitoring requires either administrative privileges or the current user a member of the \"Performance Log Users\" group.": {
+    "ro": "Notă: monitorizarea FPS necesită privilegii administrative sau ca utilizatorul curent să fie membru al grupului „Performance Log Users“."
+  },
+  "Setting handle attributes requires a connection to the kernel driver.": {
+    "ro": "Setarea atributelor handle-urilor necesită o conexiune la driverul de kernel."
+  },
+  "&Disable all": {
+    "ro": "Dezactivează tot(&D)"
+  },
+  "&Edit columns…": {
+    "ro": "Editează coloanele…(&E)"
+  },
+  "Disable all": {
+    "ro": "Dezactivează tot"
+  },
+  "Choose columns...": {
+    "ro": "Alege coloanele..."
+  },
+  "Hide column": {
+    "ro": "Ascunde coloana"
+  },
+  "Loa&d column set": {
+    "ro": "Încarcă setul de coloane(&d)"
+  },
+  "&Inherit": {
+    "ro": "Moștenește(&I)"
+  },
+  "&Inspect": {
+    "ro": "Inspectează(&I)"
+  },
+  "&Inspect\bEnter": {
+    "ro": "Inspectează(&I)\bEnter"
+  },
+  "&Sleep": {
+    "ro": "Repaus(&S)"
+  },
+  "\nLauncher: %s (self-reported)": {
+    "ro": "\nLansator: %s (declarat de client)"
+  },
+  " (Antimalware)": {
+    "ro": " (Antimalware)"
+  },
+  " bits)": {
+    "ro": " biți)"
+  },
+  "&Open link\bEnter": {
+    "ro": "Deschide legătura(&O)\bEnter"
+  },
+  "&System variables": {
+    "ro": "Variabile de sistem(&S)"
+  },
+  "&User variables": {
+    "ro": "Variabile de utilizator(&U)"
+  },
+  "(unnamed)": {
+    "ro": "(fără nume)"
+  },
+  "Bits": {
+    "ro": "Biți"
+  },
+  "Anon replies: 0": {
+    "ro": "Răspunsuri anonime: 0"
+  },
+  "Attached start key": {
+    "ro": "Cheia de pornire a procesului atașat"
+  },
+  "CodePage data": {
+    "ro": "Datele paginii de coduri"
+  },
+  "Contains...": {
+    "ro": "Conține..."
+  },
+  "Create live kernel dump fi&le": {
+    "ro": "Creează fișier dump live al kernelului(&l)"
+  },
+  "Crypto": {
+    "ro": "Criptografie"
+  },
+  "Current Window Desktop": {
+    "ro": "Desktopul ferestrei curente"
+  },
+  "Check images for coherency": {
+    "ro": "Verifică coerența imaginilor executabile"
+  },
+  "Check images for digital signatures": {
+    "ro": "Verifică semnăturile digitale ale imaginilor executabile"
+  },
+  "Checking for pending platform update...": {
+    "ro": "Se verifică actualizările în așteptare ale platformei..."
+  },
+  "Edit Environment Variable": {
+    "ro": "Editează variabila de mediu"
+  },
+  "Customize Toolbar": {
+    "ro": "Personalizează bara de instrumente"
+  },
+  "Disk monitoring requires System Informer to be restarted with administrative privileges.": {
+    "ro": "Monitorizarea discurilor necesită repornirea System Informer cu privilegii administrative."
+  },
+  "Emptying system file cache ...": {
+    "ro": "Se golește cache-ul fișierelor de sistem ..."
+  },
+  "Enable Disk and Network graphs": {
+    "ro": "Activează graficele pentru disc și rețea"
+  },
+  "Enable actions for stops with errors": {
+    "ro": "Activează acțiunile pentru opriri cu erori"
+  },
+  "Enable icons": {
+    "ro": "Activează pictogramele"
+  },
+  "Enable kernel-mode driver": {
+    "ro": "Activează driverul în mod kernel"
+  },
+  "Enable large toolbar icons": {
+    "ro": "Activează pictogramele mari în bara de instrumente"
+  },
+  "Enable modern icons": {
+    "ro": "Activează pictogramele moderne"
+  },
+  "Enable plugins": {
+    "ro": "Activează pluginurile"
+  },
+  "Enable smooth graphs": {
+    "ro": "Activează graficele fluide"
+  },
+  "Enable status bar": {
+    "ro": "Activează bara de stare"
+  },
+  "Enable theme support": {
+    "ro": "Activează suportul pentru teme"
+  },
+  "Enable theme support (experimental)": {
+    "ro": "Activează suportul pentru teme (experimental)"
+  },
+  "Examples:\nUSB*\n*Keyboard*": {
+    "ro": "Exemple:\nUSB*\n*Keyboard*"
+  },
+  "Graphs": {
+    "ro": "Grafice"
+  },
+  "Freezing does not persist after exiting System Informer.": {
+    "ro": "Înghețarea nu persistă după închiderea System Informer."
+  },
+  "Kickoff time": {
+    "ro": "Ora deconectării forțate"
+  },
+  "Launcher": {
+    "ro": "Lansator"
+  },
+  "Left Edge": {
+    "ro": "Marginea stângă"
+  },
+  "Light": {
+    "ro": "Luminos"
+  },
+  "Linked token": {
+    "ro": "Token asociat"
+  },
+  "Logon server": {
+    "ro": "Server de autentificare"
+  },
+  "Mft reads": {
+    "ro": "Citiri MFT"
+  },
+  "Mft writes": {
+    "ro": "Scrieri MFT"
+  },
+  "Move Down": {
+    "ro": "Mută în jos"
+  },
+  "Move Up": {
+    "ro": "Mută în sus"
+  },
+  "Move down": {
+    "ro": "Mută în jos"
+  },
+  "Move up": {
+    "ro": "Mută în sus"
+  },
+  "NTFS SecurityID": {
+    "ro": "NTFS SecurityID"
+  },
+  "New Environment Variable": {
+    "ro": "Variabilă de mediu nouă"
+  },
+  "Open File...": {
+    "ro": "Deschide fișier..."
+  },
+  "Open recent file": {
+    "ro": "Deschide fișier recent"
+  },
+  "Open a portable executable, library, driver, or debug symbol file.": {
+    "ro": "Deschideți un executabil portabil (PE), o bibliotecă, un driver sau un fișier de simboluri de depanare."
+  },
+  "PE Viewer has crashed :(\r\n\r\n%s": {
+    "ro": "Vizualizatorul PE s-a blocat :(\r\n\r\n%s"
+  },
+  "Peak job usage": {
+    "ro": "Utilizare maximă obiect job"
+  },
+  "Peak process usage": {
+    "ro": "Utilizare maximă proces"
+  },
+  "Peak usage": {
+    "ro": "Utilizare maximă"
+  },
+  "RECT { left: %.0f, top: %.0f, right: %.0f, bottom: %.0f }": {
+    "ro": "RECT { left: %.0f, top: %.0f, right: %.0f, bottom: %.0f }"
+  },
+  "Read data available": {
+    "ro": "Date disponibile pentru citire"
+  },
+  "Read mode": {
+    "ro": "Mod de citire"
+  },
+  "Remote address scope": {
+    "ro": "Domeniul adresei la distanță"
+  },
+  "Revert": {
+    "ro": "Revino"
+  },
+  "Right Edge": {
+    "ro": "Marginea dreaptă"
+  },
+  "Run &as this user...": {
+    "ro": "Execută ca acest utilizator...(&a)"
+  },
+  "Run Container": {
+    "ro": "Execută container"
+  },
+  "Scene Assembly": {
+    "ro": "Asamblare scenă"
+  },
+  "Show tooltips instantly": {
+    "ro": "Afișează instantaneu indiciile"
+  },
+  "Select the default process IO priority.": {
+    "ro": "Selectați prioritatea I/O implicită a proceselor."
+  },
+  "Select the graphics scheduling priority.": {
+    "ro": "Selectați prioritatea de planificare grafică."
+  },
+  "Show update prompt before main window": {
+    "ro": "Afișează solicitarea de actualizare înaintea ferestrei principale"
+  },
+  "Store": {
+    "ro": "Store"
+  },
+  "Table": {
+    "ro": "Tabel"
+  },
+  "This connection will be able to %s, against any target, without being asked again.": {
+    "ro": "Această conexiune va putea %s, asupra oricărei ținte, fără a mai cere permisiunea."
+  },
+  "Unable to create the CLR table preview window.": {
+    "ro": "Nu se poate crea fereastra de previzualizare a tabelului CLR."
+  },
+  "Unable to display Find dialog.": {
+    "ro": "Nu se poate afișa dialogul de căutare."
+  },
+  "Unable to empty the region working set.": {
+    "ro": "Nu se poate goli setul de lucru al regiunii."
+  },
+  "Unable to enable WS watch.": {
+    "ro": "Nu se poate activa monitorizarea setului de lucru."
+  },
+  "Unable to lock the computer.": {
+    "ro": "Nu se poate bloca computerul."
+  },
+  "Unable to map a view of the section.": {
+    "ro": "Nu se poate mapa o vedere a secțiunii."
+  },
+  "Unable to query heap information.": {
+    "ro": "Nu se pot interoga informațiile heap-ului."
+  },
+  "Unable to preview CLR table rows": {
+    "ro": "Nu se pot previzualiza rândurile tabelului CLR"
+  },
+  "Unable to set the environment variable.": {
+    "ro": "Nu se poate seta variabila de mediu."
+  },
+  "Unable to sleep the computer.": {
+    "ro": "Nu se poate pune computerul în repaus."
+  },
+  "Unable to update graphics scheduling priority": {
+    "ro": "Nu se poate actualiza prioritatea de planificare grafică"
+  },
+  "Unavailable": {
+    "ro": "Indisponibil"
+  },
+  "Unaware": {
+    "ro": "Fără recunoaștere DPI"
+  },
+  "Updater Options": {
+    "ro": "Opțiunile actualizatorului"
+  },
+  "Wait time": {
+    "ro": "Timp de așteptare"
+  },
+  "Unaware (GDI scaled)": {
+    "ro": "Fără recunoaștere DPI (scalat GDI)"
+  },
+  "Unnamed file: ": {
+    "ro": "Fișier fără nume: "
+  },
+  "Values (one per line):": {
+    "ro": "Valori (una pe linie):"
+  },
+  "Width: %u, Height: %u, Depth: %u, Size: %s": {
+    "ro": "Lățime: %u, Înălțime: %u, Adâncime: %u, Dimensiune: %s"
+  },
+  "With Intel processor trace data": {
+    "ro": "Cu date Intel Processor Trace"
+  },
+  "With module headers": {
+    "ro": "Cu antetele modulelor"
+  },
+  "the selected environment variable": {
+    "ro": "variabila de mediu selectată"
+  },
+  "the selected privilege(s)": {
+    "ro": "privilegiile selectate"
+  },
+  "&Always on top": {
+    "ro": "Întotdeauna în prim-plan(&A)"
+  },
+  "Always on top": {
+    "ro": "Întotdeauna deasupra"
+  },
+  "Application font:": {
+    "ro": "Fontul aplicației:"
+  },
+  "Executive": {
+    "ro": "Executive"
+  },
+  "File share access": {
+    "ro": "Acces de partajare a fișierelor"
+  },
+  "Filter module paths": {
+    "ro": "Filtrează căile modulelor"
+  },
+  "PCIE Bandwidth": {
+    "ro": "Lățime de bandă PCIE"
+  },
+  "Pure host": {
+    "ro": "Gazdă pură"
+  },
+  "Query: ": {
+    "ro": "Interogare: "
+  },
+  "Re-read": {
+    "ro": "Recitește"
+  },
+  "Start key": {
+    "ro": "Cheie de pornire"
+  },
+  "Themes": {
+    "ro": "Teme"
+  },
+  "Video Encode": {
+    "ro": "Codare video"
+  },
+  "Windows list": {
+    "ro": "Lista ferestrelor"
+  },
+  "Click Check to continue.": {
+    "ro": "Faceți clic pe Verifică pentru a continua."
+  },
+  "Click Next to continue, or Cancel to exit uninstallation.": {
+    "ro": "Faceți clic pe Înainte pentru a continua sau pe Anulează pentru a ieși din dezinstalare."
+  },
+  "Click Retry to download the channel again.": {
+    "ro": "Faceți clic pe Reîncearcă pentru a descărca din nou canalul."
+  },
+  "Click Retry to download the update again.": {
+    "ro": "Faceți clic pe Reîncearcă pentru a descărca din nou actualizarea."
+  },
+  "Installation Folder:\r\n\r\n%s": {
+    "ro": "Folder de instalare:\r\n\r\n%s"
+  },
+  "Installation Folder:\r\n\r\nSelect \"Browse\" to continue.": {
+    "ro": "Folder de instalare:\r\n\r\nSelectați „Răsfoire” pentru a continua."
+  },
+  "To continue, click Next. If you would like to select a different folder, click Browse.": {
+    "ro": "Pentru a continua, faceți clic pe Următorul. Pentru a selecta alt folder, faceți clic pe Răsfoire."
+  },
+  "System Information": {
+    "ro": "Informații despre sistem"
+  },
+  "Clusters per File record segment": {
+    "ro": "Clustere pe segment de înregistrare de fișier"
+  },
+  "Confirm Parent Visibility Change": {
+    "ro": "Confirmă modificarea vizibilității ferestrei părinte"
+  },
+  "Do not create Start Menu shortcuts": {
+    "ro": "Nu crea comenzi rapide în meniul Start"
+  },
+  "Download the latest GeoLite database?": {
+    "ro": "Descărcați cea mai recentă bază de date GeoLite?"
+  },
+  "Downloading release %s...": {
+    "ro": "Se descarcă versiunea %s..."
+  },
+  "Failed to query": {
+    "ro": "Interogarea a eșuat"
+  },
+  "Icon click toggles visibility": {
+    "ro": "Un clic pe pictogramă comută vizibilitatea"
+  },
+  "Invalid Start Menu folder": {
+    "ro": "Folder nevalid pentru meniul Start"
+  },
+  "MFT mirror start": {
+    "ro": "Începutul oglinzii MFT"
+  },
+  "Redirection entry %lu": {
+    "ro": "Intrare de redirecționare %lu"
+  },
+  "Serve agent tools (MCP) for this session": {
+    "ro": "Oferă instrumentele de agent (MCP) pentru această sesiune"
+  },
+  "Server running. Pipe: %s%s%u": {
+    "ro": "Server în execuție. Pipe: %s%s%u"
+  },
+  "Skip check for updates and search automatically": {
+    "ro": "Omite verificarea actualizărilor și caută automat"
+  },
+  "Start when I log on": {
+    "ro": "Pornește la autentificarea mea"
+  },
+  "String #": {
+    "ro": "Șir nr."
+  },
+  "Terminal Server Listener": {
+    "ro": "Ascultător Terminal Server"
+  },
+  "Time until frame rendered": {
+    "ro": "Timp până la randarea cadrului"
+  },
+  "Valid to": {
+    "ro": "Valabil până la"
+  },
+  "⚙ (System Default)\n%s": {
+    "ro": "⚙ (Implicit pentru sistem)\n%s"
+  },
+  "There are no dynamic relocations to display.": {
+    "ro": "Nu există relocări dinamice de afișat."
+  },
+  "There are no handles to display.": {
+    "ro": "Nu există handle-uri de afișat."
+  },
+  "There are no strings to display.": {
+    "ro": "Nu există șiruri de afișat."
+  },
+  "Organize Column Sets": {
+    "ro": "Organizează seturile de coloane"
+  },
+  "Restart to advanced options": {
+    "ro": "Repornește în opțiunile avansate"
+  },
+  "Restart to boot &options": {
+    "ro": "Repornește în opțiunile de pornire(&o)"
+  },
+  "Restart to boot options": {
+    "ro": "Repornește în opțiunile de pornire"
+  },
+  "Restart to firmware options": {
+    "ro": "Repornește în opțiunile firmware"
+  },
+  "Stopping the kernel driver...": {
+    "ro": "Se oprește driverul de kernel..."
+  },
+  "update and shutdown": {
+    "ro": "actualizează și oprește"
+  },
+  "\nCommit: ": {
+    "ro": "\nMemorie angajată: "
+  },
+  " (MFT record: ": {
+    "ro": " (Înregistrare MFT: "
+  },
+  "%s (%s ago)": {
+    "ro": "%s (acum %s)"
+  },
+  "%s ago (%s)": {
+    "ro": "acum %s (%s)"
+  },
+  "&Boost": {
+    "ro": "Intensifică(&B)"
+  },
+  "), Source PID: ": {
+    "ro": "), PID sursă: "
+  },
+  "< Hide": {
+    "ro": "< Ascunde"
+  },
+  "<a>Company Name Link</a>": {
+    "ro": "<a>Legătura numelui companiei</a>"
+  },
+  "<a>Company name link</a>": {
+    "ro": "<a>Legătura numelui companiei</a>"
+  },
+  "App ID": {
+    "ro": "ID aplicație"
+  },
+  "Bottom": {
+    "ro": "Jos"
+  },
+  "Choose Start Menu Folder": {
+    "ro": "Alegeți folderul din meniul Start"
+  },
+  "Checkout <a href=\"\">How-to-generate-a-license-key</a>": {
+    "ro": "Consultați <a href=\"\">Cum se generează o cheie de licență</a>"
+  },
+  "Checkout <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">How-to-generate-a-license-key</a>": {
+    "ro": "Consultați <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Cum se generează o cheie de licență</a>"
+  },
+  "Code range %lu UNKNOWN (%lu)": {
+    "ro": "Interval de cod %lu necunoscut (%lu)"
+  },
+  "Current count:": {
+    "ro": "Număr curent:"
+  },
+  "Current count: %d/%d": {
+    "ro": "Număr curent: %d/%d"
+  },
+  "Current directory": {
+    "ro": "Director curent"
+  },
+  "Current directory:": {
+    "ro": "Director curent:"
+  },
+  "Customize Status Bar": {
+    "ro": "Personalizează bara de stare"
+  },
+  "Developer signed": {
+    "ro": "Semnat de dezvoltator"
+  },
+  "Developer unsigned": {
+    "ro": "Nesemnat de dezvoltator"
+  },
+  "Deviation: 0.00 ms": {
+    "ro": "Abatere: 0.00 ms"
+  },
+  "Disk Drives": {
+    "ro": "Unități de disc"
+  },
+  "Display resource...": {
+    "ro": "Afișează resursa..."
+  },
+  "Enter a valid Start Menu folder name.": {
+    "ro": "Introduceți un nume valid de folder pentru meniul Start."
+  },
+  "Enter the command to start as the specified package.": {
+    "ro": "Introduceți comanda de pornit ca pachetul specificat."
+  },
+  "Enter the command to start as the specified user.": {
+    "ro": "Introduceți comanda de pornit ca utilizatorul specificat."
+  },
+  "Enumerate message-only windows": {
+    "ro": "Enumeră ferestrele destinate exclusiv mesajelor"
+  },
+  "Granted: ": {
+    "ro": "Acordat: "
+  },
+  "H&ybrid shut down": {
+    "ro": "Închidere hibridă(&y)"
+  },
+  "I/O reads delta": {
+    "ro": "Delta citiri I/O"
+  },
+  "Main menu (auto-hide)": {
+    "ro": "Meniu principal (ascundere automată)"
+  },
+  "Network    R: ": {
+    "ro": "Rețea    R: "
+  },
+  "Next update check: N/A": {
+    "ro": "Următoarea verificare a actualizărilor: N/A"
+  },
+  "Not trusted": {
+    "ro": "Nu este de încredere"
+  },
+  "Open GeoIP.conf": {
+    "ro": "Deschide GeoIP.conf"
+  },
+  "Paste the account id here:": {
+    "ro": "Lipiți ID-ul contului aici:"
+  },
+  "Paste the key below:": {
+    "ro": "Lipiți cheia mai jos:"
+  },
+  "Paste the license key below:": {
+    "ro": "Lipiți cheia de licență mai jos:"
+  },
+  "Paste the license key here:": {
+    "ro": "Lipiți cheia de licență aici:"
+  },
+  "Please wait while Setup removes System Informer from your computer.": {
+    "ro": "Așteptați în timp ce programul de instalare elimină System Informer de pe computer."
+  },
+  "Restart computer options...": {
+    "ro": "Opțiuni de repornire a computerului..."
+  },
+  "Restart to firmware application": {
+    "ro": "Repornește în aplicația firmware"
+  },
+  "Results appear in the Hybrid-Analysis column. To show it, right-click any column header and select \"Choose columns...\".": {
+    "ro": "Rezultatele apar în coloana Hybrid-Analysis. Pentru a o afișa, faceți clic dreapta pe orice antet de coloană și selectați „Alege coloanele...“."
+  },
+  "Setup will install System Informer into the following folder.": {
+    "ro": "Programul de instalare va instala System Informer în următorul folder."
+  },
+  "Start &Performance Monitor": {
+    "ro": "Pornește Monitorul de performanță(&P)"
+  },
+  "Start module": {
+    "ro": "Modul de pornire"
+  },
+  "Static": {
+    "ro": "Static"
+  },
+  "System &information": {
+    "ro": "Informații despre sistem(&i)"
+  },
+  "System &information\bCtrl+I": {
+    "ro": "Informații despre sistem(&i)\bCtrl+I"
+  },
+  "Style: %u, Width: %u, Color: 0x%08x": {
+    "ro": "Stil: %u, Lățime: %u, Culoare: 0x%08x"
+  },
+  "Style: 0x%x, Width: %u, Color: 0x%08x": {
+    "ro": "Stil: 0x%x, Lățime: %u, Culoare: 0x%08x"
+  },
+  "TID (hex)": {
+    "ro": "TID (hex)"
+  },
+  "Telemetry coverage map": {
+    "ro": "Harta acoperirii telemetriei"
+  },
+  "Thread Stacks": {
+    "ro": "Stivele firelor de execuție"
+  },
+  "Time until frame displayed": {
+    "ro": "Timp până la afișarea cadrului"
+  },
+  "To end the remote control session, press this key and the modifiers selected below:": {
+    "ro": "Pentru a încheia sesiunea de control la distanță, apăsați această tastă împreună cu tastele modificatoare selectate mai jos:"
+  },
+  "Total CPU time": {
+    "ro": "Timp CPU total"
+  },
+  "Unable to enumerate the objects.": {
+    "ro": "Nu se pot enumera obiectele."
+  },
+  "Unable to shut down the computer.": {
+    "ro": "Nu se poate opri computerul."
+  },
+  "Use old colors (black background)": {
+    "ro": "Folosește culorile vechi (fundal negru)"
+  },
+  "Would you like to download the Release build?": {
+    "ro": "Doriți să descărcați versiunea Release?"
+  },
+  "the computer for Windows Defender Offline Scan": {
+    "ro": "computerul pentru scanarea offline Windows Defender"
+  },
+  "the object identifier": {
+    "ro": "identificatorul obiectului"
+  },
+  "You can configure devices for which notifications are displayed. Wildcards can be used, and ordering is considered.": {
+    "ro": "Puteți configura dispozitivele pentru care sunt afișate notificări. Se pot folosi metacaractere, iar ordinea regulilor este luată în considerare."
+  },
+  "You can configure services for which notifications are displayed. Wildcards can be used, and ordering is considered.": {
+    "ro": "Puteți configura serviciile pentru care sunt afișate notificări. Se pot folosi metacaractere, iar ordinea regulilor este luată în considerare."
+  },
+  " (Audit)": {
+    "ro": " (Audit)"
+  },
+  "Changes will require a restart of System Informer.": {
+    "ro": "Modificările necesită repornirea System Informer."
+  },
+  "Code entry range %lu": {
+    "ro": "Interval de intrare cod %lu"
+  },
+  "Code range %lu": {
+    "ro": "Interval de cod %lu"
+  },
+  "Code range %lu AMD64": {
+    "ro": "Interval de cod %lu AMD64"
+  },
+  "Code range %lu ARM64": {
+    "ro": "Interval de cod %lu ARM64"
+  },
+  "Code range %lu ARM64EC": {
+    "ro": "Interval de cod %lu ARM64EC"
+  },
+  "Enumerate non-visible windows": {
+    "ro": "Enumeră ferestrele invizibile"
+  },
+  "Font...": {
+    "ro": "Font..."
+  },
+  "If this service fails, the computer will restart.\nRecovery actions are not supported for this service.": {
+    "ro": "Dacă acest serviciu eșuează, computerul va reporni.\nAcțiunile de recuperare nu sunt acceptate pentru acest serviciu."
+  },
+  "Sends": {
+    "ro": "Trimiteri"
+  },
+  "Show >": {
+    "ro": "Afișează >"
+  },
+  "Show CPU &below 0.01": {
+    "ro": "Afișează CPU sub 0.01(&b)"
+  },
+  "System activation context data": {
+    "ro": "Datele contextului de activare al sistemului"
+  },
+  "Use screen overlay when finding windows": {
+    "ro": "Folosește o suprapunere pe ecran la căutarea ferestrelor"
+  },
+  "password": {
+    "ro": "parolă"
+  },
+  "Available status bar entries:": {
+    "ro": "Elemente disponibile în bara de stare:"
+  },
+  "Available toolbar buttons:": {
+    "ro": "Butoane disponibile în bara de instrumente:"
+  },
+  "Current status bar entries:": {
+    "ro": "Elemente curente din bara de stare:"
+  },
+  "Enumerate windows by owner": {
+    "ro": "Enumeră ferestrele după proprietar"
+  },
+  "St&arted services": {
+    "ro": "Servicii pornite(&a)"
+  },
+  "Containers": {
+    "ro": "Containere"
+  },
+  "Remote address class": {
+    "ro": "Clasa adresei la distanță"
+  },
+  "Current toolbar buttons:": {
+    "ro": "Butoane curente din bara de instrumente:"
+  },
+  "By name:": {
+    "ro": "După nume:"
+  },
+  "Component": {
+    "ro": "Componentă"
+  },
+  "Enumerate windows by z-order": {
+    "ro": "Enumeră ferestrele în ordinea Z"
+  },
+  "Error downloading GeoLite database.": {
+    "ro": "Eroare la descărcarea bazei de date GeoLite."
+  },
+  "Live kernel dump has been created.": {
+    "ro": "A fost creat dump-ul live al kernelului."
+  },
+  "not connected": {
+    "ro": "neconectat"
+  },
+  "A hard restart does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "ro": "O repornire forțată nu închide Windows în mod ordonat și poate provoca deteriorarea fișierelor sau instabilitatea sistemului."
+  },
+  "A critical restart forces Windows to restart immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "ro": "O repornire critică forțează repornirea imediată a Windows fără o închidere ordonată și poate provoca deteriorarea fișierelor sau instabilitatea sistemului."
+  },
+  "A hard shutdown does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "ro": "O oprire forțată nu închide Windows în mod ordonat și poate provoca deteriorarea fișierelor sau instabilitatea sistemului."
+  },
+  "A critical shutdown forces Windows to shut down immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "ro": "O oprire critică forțează oprirea imediată a Windows fără o închidere ordonată și poate provoca deteriorarea fișierelor sau instabilitatea sistemului."
+  },
+  "This operation will affect one or more system processes.": {
+    "ro": "Această operațiune va afecta unul sau mai multe procese de sistem."
+  },
+  "This operation will affect one or more critical processes.": {
+    "ro": "Această operațiune va afecta unul sau mai multe procese critice."
+  },
+  "Terminating one or more critical processes will shut down the operating system immediately.": {
+    "ro": "Încheierea unuia sau mai multor procese critice va opri imediat sistemul de operare."
+  },
+  "%s (process tree)": {
+    "ro": "%s (arbore de procese)"
+  },
+  "Unable to set the I/O priority of %s": {
+    "ro": "Nu se poate seta prioritatea I/O pentru %s"
+  },
+  "Unable to set the priority class of %s": {
+    "ro": "Nu se poate seta clasa de prioritate pentru %s"
+  },
+  "Action in progress": {
+    "ro": "Acțiune în curs"
+  },
+  "Unable to %s %s.": {
+    "ro": "Acțiunea a eșuat: %s %s."
+  },
+  "the selected service": {
+    "ro": "serviciul selectat"
+  },
+  "the selected services": {
+    "ro": "serviciile selectate"
+  },
+  "services": {
+    "ro": "servicii"
+  },
+  "the selected process": {
+    "ro": "procesul selectat"
+  },
+  "the selected processes": {
+    "ro": "procesele selectate"
+  },
+  "processes": {
+    "ro": "procese"
+  },
+  "Completed": {
+    "ro": "Finalizat"
+  },
+  "One or more selected items could not be processed.": {
+    "ro": "Unul sau mai multe elemente selectate nu au putut fi procesate."
+  },
+  "Starting a service might prevent the system from functioning properly.": {
+    "ro": "Pornirea unui serviciu poate împiedica funcționarea corectă a sistemului."
+  },
+  "Continuing a service might prevent the system from functioning properly.": {
+    "ro": "Reluarea unui serviciu poate împiedica funcționarea corectă a sistemului."
+  },
+  "Pausing a service might prevent the system from functioning properly.": {
+    "ro": "Punerea în pauză a unui serviciu poate împiedica funcționarea corectă a sistemului."
+  },
+  "Stopping a service might prevent the system from functioning properly.": {
+    "ro": "Oprirea unui serviciu poate împiedica funcționarea corectă a sistemului."
+  },
+  "Restarting a service might prevent the system from functioning properly.": {
+    "ro": "Repornirea unui serviciu poate împiedica funcționarea corectă a sistemului."
+  },
+  "start": {
+    "ro": "pornește"
+  },
+  "continue": {
+    "ro": "reia"
+  },
+  "pause": {
+    "ro": "pune în pauză"
+  },
+  "stop": {
+    "ro": "oprește"
+  },
+  "Terminating a process will cause unsaved data to be lost.": {
+    "ro": "Încheierea unui proces va cauza pierderea datelor nesalvate."
+  }
+}

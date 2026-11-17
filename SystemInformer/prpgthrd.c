@@ -27,7 +27,6 @@
 #include <procprv.h>
 #include <thrdprv.h>
 
-static PH_STRINGREF EmptyThreadsText = PH_STRINGREF_INIT(L"There are no threads to display.");
 
 _Function_class_(PH_CALLBACK_FUNCTION)
 static VOID NTAPI ThreadAddedHandler(
@@ -453,7 +452,10 @@ BOOLEAN PhpThreadTreeFilterCallback(
 
     if (threadItem->BasePriority != THREAD_PRIORITY_ERROR_RETURN)
     {
-        if (PhSearchControlMatch(Context->SearchMatchHandle, PhGetBasePrioritySymbolicString(threadItem->BasePriority)))
+        PH_STRINGREF priorityText;
+        PhInitializeStringRef(&priorityText, PhTranslate(PhGetBasePrioritySymbolicString(threadItem->BasePriority)->Buffer));
+
+        if (PhSearchControlMatch(Context->SearchMatchHandle, &priorityText))
             return TRUE;
     }
 
@@ -849,9 +851,9 @@ VOID PhpProcessThreadsSave(
     PPH_PROCESS_ITEM processItem;
 
     processItem = PhReferenceProcessItem(ThreadsContext->Provider->ProcessId);
-    PhInitFormatS(&format[0], L"System Informer (");
+    PhInitFormatS(&format[0], PhTranslate(L"System Informer ("));
     PhInitFormatS(&format[1], PhGetStringOrDefault(processItem->ProcessName, L"Unknown process"));
-    PhInitFormatS(&format[2], L") Threads");
+    PhInitFormatS(&format[2], PhTranslate(L") Threads"));
     PhInitFormatS(&format[3], L".txt");
     if (processItem) PhDereferenceObject(processItem);
 
@@ -1042,7 +1044,9 @@ INT_PTR CALLBACK PhpProcessThreadsDlgProc(
                 SetWindowFont(threadsContext->TreeNewHandle, threadsContext->TreeNewFont, FALSE);
             }
 
-            TreeNew_SetEmptyText(threadsContext->TreeNewHandle, &EmptyThreadsText, 0);
+            PH_STRINGREF emptyText;
+            PhInitializeStringRef(&emptyText, PhTranslate(L"There are no threads to display."));
+            TreeNew_SetEmptyText(threadsContext->TreeNewHandle, &emptyText, 0);
             PhInitializeProviderEventQueue(&threadsContext->EventQueue, 100);
             threadsContext->FilterEntry = PhAddTreeNewFilter(&threadsContext->ListContext.TreeFilterSupport, PhpThreadTreeFilterCallback, threadsContext);
             threadsContext->ListContext.ProcessId = processItem->ProcessId;

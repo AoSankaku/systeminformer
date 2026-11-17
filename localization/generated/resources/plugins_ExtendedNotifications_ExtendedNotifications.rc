@@ -1,0 +1,1392 @@
+﻿// Generated localized templates. Original non-text resources are retained by the including file.
+
+// ja
+LANGUAGE 0x11, 0x01
+IDD_PROCESSES DIALOGEX 0, 0, 286, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "プロセス"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "通知を表示するプロセスを設定できます。ワイルドカードを使用でき、指定順序も考慮されます。",IDC_STATIC,8,7,270,19
+    LISTBOX         IDC_LIST,8,30,209,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "上へ移動",IDC_MOVEUP,222,30,56,14
+    PUSHBUTTON      "下へ移動",IDC_MOVEDOWN,222,47,56,14
+    EDITTEXT        IDC_TEXT,8,152,165,12,ES_AUTOHSCROLL
+    CONTROL         "含む",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,183,153,44,10
+    CONTROL         "除外",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,232,153,46,10
+    PUSHBUTTON      "追加/更新",IDC_ADD,162,168,56,14
+    PUSHBUTTON      "削除",IDC_REMOVE,222,168,56,14
+    LTEXT           "例:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*",IDC_INFO,8,186,270,36
+END
+
+IDD_SERVICES DIALOGEX 0, 0, 286, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "サービス"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "通知を表示するサービスを設定できます。ワイルドカードを使用でき、指定順序も考慮されます。",IDC_STATIC,8,7,270,19
+    LISTBOX         IDC_LIST,8,30,209,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "上へ移動",IDC_MOVEUP,222,30,56,14
+    PUSHBUTTON      "下へ移動",IDC_MOVEDOWN,222,47,56,14
+    EDITTEXT        IDC_TEXT,8,152,165,12,ES_AUTOHSCROLL
+    CONTROL         "含む",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,183,153,44,10
+    CONTROL         "除外",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,232,153,46,10
+    PUSHBUTTON      "追加/更新",IDC_ADD,162,168,56,14
+    PUSHBUTTON      "削除",IDC_REMOVE,222,168,56,14
+    LTEXT           "例:\nWdi*\nseclogon",IDC_INFO,8,186,270,36
+END
+
+IDD_DEVICES DIALOGEX 0, 0, 286, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "デバイス"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "通知を表示するデバイスを設定できます。ワイルドカードを使用でき、指定順序も考慮されます。",IDC_STATIC,8,7,270,19
+    LISTBOX         IDC_LIST,8,30,209,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "上へ移動",IDC_MOVEUP,222,30,56,14
+    PUSHBUTTON      "下へ移動",IDC_MOVEDOWN,222,47,56,14
+    EDITTEXT        IDC_TEXT,8,152,165,12,ES_AUTOHSCROLL
+    CONTROL         "含む",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,183,153,44,10
+    CONTROL         "除外",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,232,153,46,10
+    PUSHBUTTON      "追加/更新",IDC_ADD,162,168,56,14
+    PUSHBUTTON      "削除",IDC_REMOVE,222,168,56,14
+    LTEXT           "例:\nUSB*\n*Keyboard*",IDC_INFO,8,186,270,36
+END
+
+IDD_LOGGING DIALOGEX 0, 0, 286, 69
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "ログ記録"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "ファイル",IDC_INFO,8,7,270,53
+    LTEXT           "すべてのイベントを次のファイルに記録 (空欄で無効):",IDC_STATIC,15,18,220,8
+    EDITTEXT        IDC_LOGFILENAME,15,29,199,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "参照...",IDC_BROWSE,217,28,56,14
+    LTEXT           "変更を反映するには System Informer の再起動が必要です。",IDC_STATIC,16,45,235,8
+END
+
+
+// zh-CN
+LANGUAGE 0x04, 0x02
+IDD_PROCESSES DIALOGEX 0, 0, 286, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "进程"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "您可以设置通知显示的进程. Wildcards 可使用,订单可考虑.",IDC_STATIC,8,7,270,19
+    LISTBOX         IDC_LIST,8,30,209,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "移动上",IDC_MOVEUP,222,30,56,14
+    PUSHBUTTON      "移动下",IDC_MOVEDOWN,222,47,56,14
+    EDITTEXT        IDC_TEXT,8,152,165,12,ES_AUTOHSCROLL
+    CONTROL         "包括",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,183,153,44,10
+    CONTROL         "排除",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,232,153,46,10
+    PUSHBUTTON      "添加/更新",IDC_ADD,162,168,56,14
+    PUSHBUTTON      "移除",IDC_REMOVE,222,168,56,14
+    LTEXT           "示例:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*",IDC_INFO,8,186,270,36
+END
+
+IDD_SERVICES DIALOGEX 0, 0, 286, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "服务"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "您可以设置显示通知的服务. Wildcards 可使用,订单可考虑.",IDC_STATIC,8,7,270,19
+    LISTBOX         IDC_LIST,8,30,209,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "移动上",IDC_MOVEUP,222,30,56,14
+    PUSHBUTTON      "移动下",IDC_MOVEDOWN,222,47,56,14
+    EDITTEXT        IDC_TEXT,8,152,165,12,ES_AUTOHSCROLL
+    CONTROL         "包括",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,183,153,44,10
+    CONTROL         "排除",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,232,153,46,10
+    PUSHBUTTON      "添加/更新",IDC_ADD,162,168,56,14
+    PUSHBUTTON      "移除",IDC_REMOVE,222,168,56,14
+    LTEXT           "示例:\nWdi*\nseclogon",IDC_INFO,8,186,270,36
+END
+
+IDD_DEVICES DIALOGEX 0, 0, 286, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "设备"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "您可以设置显示通知的设备. Wildcards 可使用,订单可考虑.",IDC_STATIC,8,7,270,19
+    LISTBOX         IDC_LIST,8,30,209,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "移动上",IDC_MOVEUP,222,30,56,14
+    PUSHBUTTON      "移动下",IDC_MOVEDOWN,222,47,56,14
+    EDITTEXT        IDC_TEXT,8,152,165,12,ES_AUTOHSCROLL
+    CONTROL         "包括",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,183,153,44,10
+    CONTROL         "排除",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,232,153,46,10
+    PUSHBUTTON      "添加/更新",IDC_ADD,162,168,56,14
+    PUSHBUTTON      "移除",IDC_REMOVE,222,168,56,14
+    LTEXT           "例子:\nUSB*\n*键盘*",IDC_INFO,8,186,270,36
+END
+
+IDD_LOGGING DIALOGEX 0, 0, 286, 69
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "日志记录"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "文件",IDC_INFO,8,7,270,53
+    LTEXT           "将所有事件记录到此文件 (留空可禁用此功能):",IDC_STATIC,15,18,220,8
+    EDITTEXT        IDC_LOGFILENAME,15,29,199,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "浏览...",IDC_BROWSE,217,28,56,14
+    LTEXT           "改变需要重新启动 System Informer.",IDC_STATIC,16,45,235,8
+END
+
+
+// zh-TW
+LANGUAGE 0x04, 0x01
+IDD_PROCESSES DIALOGEX 0, 0, 286, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "處理程序"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "您可以設定通知顯示的處理程序. Wildcards 可使用,訂單可考慮.",IDC_STATIC,8,7,270,19
+    LISTBOX         IDC_LIST,8,30,209,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "移動上",IDC_MOVEUP,222,30,56,14
+    PUSHBUTTON      "移動下",IDC_MOVEDOWN,222,47,56,14
+    EDITTEXT        IDC_TEXT,8,152,165,12,ES_AUTOHSCROLL
+    CONTROL         "包括",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,183,153,44,10
+    CONTROL         "排除",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,232,153,46,10
+    PUSHBUTTON      "新增/更新",IDC_ADD,162,168,56,14
+    PUSHBUTTON      "移除",IDC_REMOVE,222,168,56,14
+    LTEXT           "範例:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*",IDC_INFO,8,186,270,36
+END
+
+IDD_SERVICES DIALOGEX 0, 0, 286, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "服務"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "您可以設定顯示通知的服務. Wildcards 可使用,訂單可考慮.",IDC_STATIC,8,7,270,19
+    LISTBOX         IDC_LIST,8,30,209,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "移動上",IDC_MOVEUP,222,30,56,14
+    PUSHBUTTON      "移動下",IDC_MOVEDOWN,222,47,56,14
+    EDITTEXT        IDC_TEXT,8,152,165,12,ES_AUTOHSCROLL
+    CONTROL         "包括",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,183,153,44,10
+    CONTROL         "排除",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,232,153,46,10
+    PUSHBUTTON      "新增/更新",IDC_ADD,162,168,56,14
+    PUSHBUTTON      "移除",IDC_REMOVE,222,168,56,14
+    LTEXT           "範例:\nWdi*\nseclogon",IDC_INFO,8,186,270,36
+END
+
+IDD_DEVICES DIALOGEX 0, 0, 286, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "裝置"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "您可以設定顯示通知的裝置. Wildcards 可使用,訂單可考慮.",IDC_STATIC,8,7,270,19
+    LISTBOX         IDC_LIST,8,30,209,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "移動上",IDC_MOVEUP,222,30,56,14
+    PUSHBUTTON      "移動下",IDC_MOVEDOWN,222,47,56,14
+    EDITTEXT        IDC_TEXT,8,152,165,12,ES_AUTOHSCROLL
+    CONTROL         "包括",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,183,153,44,10
+    CONTROL         "排除",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,232,153,46,10
+    PUSHBUTTON      "新增/更新",IDC_ADD,162,168,56,14
+    PUSHBUTTON      "移除",IDC_REMOVE,222,168,56,14
+    LTEXT           "例子:\nUSB*\n*鍵盤*",IDC_INFO,8,186,270,36
+END
+
+IDD_LOGGING DIALOGEX 0, 0, 286, 69
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "記錄"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "檔案",IDC_INFO,8,7,270,53
+    LTEXT           "將所有事件記錄至此檔案 (留空可停用此功能):",IDC_STATIC,15,18,220,8
+    EDITTEXT        IDC_LOGFILENAME,15,29,199,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "瀏覽...",IDC_BROWSE,217,28,56,14
+    LTEXT           "改變需要重新啟動 System Informer.",IDC_STATIC,16,45,235,8
+END
+
+
+// zh-HK
+LANGUAGE 0x04, 0x03
+IDD_PROCESSES DIALOGEX 0, 0, 286, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "處理程序"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "您可以設置通知顯示的處理程序. Wildcards 可使用,訂單可考慮.",IDC_STATIC,8,7,270,19
+    LISTBOX         IDC_LIST,8,30,209,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "移動上",IDC_MOVEUP,222,30,56,14
+    PUSHBUTTON      "移動下",IDC_MOVEDOWN,222,47,56,14
+    EDITTEXT        IDC_TEXT,8,152,165,12,ES_AUTOHSCROLL
+    CONTROL         "包括",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,183,153,44,10
+    CONTROL         "排除",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,232,153,46,10
+    PUSHBUTTON      "添加/更新",IDC_ADD,162,168,56,14
+    PUSHBUTTON      "移除",IDC_REMOVE,222,168,56,14
+    LTEXT           "範例:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*",IDC_INFO,8,186,270,36
+END
+
+IDD_SERVICES DIALOGEX 0, 0, 286, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "服務"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "您可以設置顯示通知的服務. Wildcards 可使用,訂單可考慮.",IDC_STATIC,8,7,270,19
+    LISTBOX         IDC_LIST,8,30,209,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "移動上",IDC_MOVEUP,222,30,56,14
+    PUSHBUTTON      "移動下",IDC_MOVEDOWN,222,47,56,14
+    EDITTEXT        IDC_TEXT,8,152,165,12,ES_AUTOHSCROLL
+    CONTROL         "包括",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,183,153,44,10
+    CONTROL         "排除",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,232,153,46,10
+    PUSHBUTTON      "添加/更新",IDC_ADD,162,168,56,14
+    PUSHBUTTON      "移除",IDC_REMOVE,222,168,56,14
+    LTEXT           "範例:\nWdi*\nseclogon",IDC_INFO,8,186,270,36
+END
+
+IDD_DEVICES DIALOGEX 0, 0, 286, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "設備"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "您可以設置顯示通知的設備. Wildcards 可使用,訂單可考慮.",IDC_STATIC,8,7,270,19
+    LISTBOX         IDC_LIST,8,30,209,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "移動上",IDC_MOVEUP,222,30,56,14
+    PUSHBUTTON      "移動下",IDC_MOVEDOWN,222,47,56,14
+    EDITTEXT        IDC_TEXT,8,152,165,12,ES_AUTOHSCROLL
+    CONTROL         "包括",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,183,153,44,10
+    CONTROL         "排除",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,232,153,46,10
+    PUSHBUTTON      "添加/更新",IDC_ADD,162,168,56,14
+    PUSHBUTTON      "移除",IDC_REMOVE,222,168,56,14
+    LTEXT           "例子:\nUSB*\n*鍵盤*",IDC_INFO,8,186,270,36
+END
+
+IDD_LOGGING DIALOGEX 0, 0, 286, 69
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "記錄"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "檔案",IDC_INFO,8,7,270,53
+    LTEXT           "將所有事件記錄至此檔案 (留空可停用此功能):",IDC_STATIC,15,18,220,8
+    EDITTEXT        IDC_LOGFILENAME,15,29,199,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "瀏覽...",IDC_BROWSE,217,28,56,14
+    LTEXT           "改變需要重新啓動 System Informer.",IDC_STATIC,16,45,235,8
+END
+
+
+// hi
+LANGUAGE 0x39, 0x01
+IDD_PROCESSES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "प्रक्रियाएँ"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "आप प्रक्रियाओं को सेट कर सकते हैं जिनके लिए सूचनाएं प्रदर्शित की जाती हैं. Wildcards का उपयोग किया जा सकता है, और ऑर्डर माना जाता है.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "ऊपर ले जाएँ",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "नीचे ले जाएँ",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "शामिल है",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "बाहर",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Add / अद्यतन",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "निकालें",IDC_REMOVE,257,168,65,14
+    LTEXT           "उदाहरण:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*",IDC_INFO,9,186,313,36
+END
+
+IDD_SERVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "सेवाएँ"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "आप उन सेवाओं को सेट कर सकते हैं जिनके लिए सूचनाएं प्रदर्शित की जाती हैं. Wildcards का उपयोग किया जा सकता है, और ऑर्डर माना जाता है.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "ऊपर ले जाएँ",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "नीचे ले जाएँ",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "शामिल है",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "बाहर",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Add / अद्यतन",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "निकालें",IDC_REMOVE,257,168,65,14
+    LTEXT           "उदाहरण:\nWdi*\nseclogon",IDC_INFO,9,186,313,36
+END
+
+IDD_DEVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "उपकरण"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "आप डिवाइस सेट कर सकते हैं जिसके लिए सूचनाएं प्रदर्शित की जाती हैं. Wildcards का उपयोग किया जा सकता है, और ऑर्डर माना जाता है.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "ऊपर ले जाएँ",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "नीचे ले जाएँ",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "शामिल है",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "बाहर",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Add / अद्यतन",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "निकालें",IDC_REMOVE,257,168,65,14
+    LTEXT           "उदाहरण:\nUSB*\n*Keyboard*",IDC_INFO,9,186,313,36
+END
+
+IDD_LOGGING DIALOGEX 0, 0, 332, 69
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "लॉगिंग"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "फ़ाइल",IDC_INFO,9,7,313,53
+    LTEXT           "सभी घटनाएँ इस फ़ाइल में लॉग करें (अक्षम करने के लिए खाली छोड़ें):",IDC_STATIC,17,18,255,8
+    EDITTEXT        IDC_LOGFILENAME,17,29,231,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "ब्राउज़ करें...",IDC_BROWSE,252,28,65,14
+    LTEXT           "बदलाव के लिए फिर से शुरू करने की आवश्यकता होगी System Informer.",IDC_STATIC,18,45,273,8
+END
+
+
+// es
+LANGUAGE 0x0a, 0x03
+IDD_PROCESSES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Procesos"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Puede configurar los procesos para los que se muestran notificaciones. Se permiten comodines y se tiene en cuenta el orden.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Moverse arriba",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Moviendo hacia abajo",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Incluye",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Exclusión",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Añadir/Actualizar",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Quitar",IDC_REMOVE,257,168,65,14
+    LTEXT           "Ejemplos:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*",IDC_INFO,9,186,313,36
+END
+
+IDD_SERVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Servicios"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Puede configurar los servicios para los que se muestran notificaciones. Se permiten comodines y se tiene en cuenta el orden.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Moverse arriba",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Moviendo hacia abajo",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Incluye",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Exclusión",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Añadir/Actualizar",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Quitar",IDC_REMOVE,257,168,65,14
+    LTEXT           "Ejemplos:\nWdi*\nseclogon",IDC_INFO,9,186,313,36
+END
+
+IDD_DEVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Dispositivo"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Puede configurar los dispositivos para los que se muestran notificaciones. Se permiten comodines y se tiene en cuenta el orden.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Moverse arriba",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Moviendo hacia abajo",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Incluye",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Exclusión",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Añadir/Actualizar",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Quitar",IDC_REMOVE,257,168,65,14
+    LTEXT           "Ejemplos:\nUSB*\n*Keyboard*",IDC_INFO,9,186,313,36
+END
+
+IDD_LOGGING DIALOGEX 0, 0, 332, 69
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Registro"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "Archivo",IDC_INFO,9,7,313,53
+    LTEXT           "Registrar todos los eventos en este archivo (dejar en blanco para desactivar esta función):",IDC_STATIC,17,18,255,8
+    EDITTEXT        IDC_LOGFILENAME,17,29,231,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "Examinar...",IDC_BROWSE,252,28,65,14
+    LTEXT           "Los cambios necesitarán un reinicio de System Informer.",IDC_STATIC,18,45,273,8
+END
+
+
+// fr
+LANGUAGE 0x0c, 0x01
+IDD_PROCESSES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Processus"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Vous pouvez configurer les processus pour lesquels les notifications sont affichées. Les caractères génériques sont acceptés et l’ordre des règles est pris en compte.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Monter",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Descendre",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Inclut",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Exclusion",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Ajouter/Mettre à jour",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Retirer",IDC_REMOVE,257,168,65,14
+    LTEXT           "Exemples:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*",IDC_INFO,9,186,313,36
+END
+
+IDD_SERVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Services"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Vous pouvez configurer les services pour lesquels les notifications sont affichées. Les caractères génériques sont acceptés et l’ordre des règles est pris en compte.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Monter",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Descendre",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Inclut",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Exclusion",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Ajouter/Mettre à jour",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Retirer",IDC_REMOVE,257,168,65,14
+    LTEXT           "Exemples:\nWdi*\nseclogon",IDC_INFO,9,186,313,36
+END
+
+IDD_DEVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Les appareils"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Vous pouvez configurer les appareils pour lesquels les notifications sont affichées. Les caractères génériques sont acceptés et l’ordre des règles est pris en compte.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Monter",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Descendre",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Inclut",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Exclusion",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Ajouter/Mettre à jour",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Retirer",IDC_REMOVE,257,168,65,14
+    LTEXT           "Exemples:\nUSB*\n*Keyboard*",IDC_INFO,9,186,313,36
+END
+
+IDD_LOGGING DIALOGEX 0, 0, 332, 69
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Journalisation"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "Fichier",IDC_INFO,9,7,313,53
+    LTEXT           "Journaliser tous les événements dans ce fichier (laisser vide pour désactiver cette fonction) :",IDC_STATIC,17,18,255,8
+    EDITTEXT        IDC_LOGFILENAME,17,29,231,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "Parcourir...",IDC_BROWSE,252,28,65,14
+    LTEXT           "Les modifications nécessitent un redémarrage de System Informer.",IDC_STATIC,18,45,273,8
+END
+
+
+// de
+LANGUAGE 0x07, 0x01
+IDD_PROCESSES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Prozesse"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Sie können Prozesse festlegen, für die Benachrichtigungen angezeigt werden. Platzhalter sind erlaubt und die Reihenfolge wird berücksichtigt.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Nach oben verschieben",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Bewegung nach unten",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Inbegriffen",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Ausnahme",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Hinzufügen/Aktualisieren",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Entfernen",IDC_REMOVE,257,168,65,14
+    LTEXT           "Beispiele:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*",IDC_INFO,9,186,313,36
+END
+
+IDD_SERVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Dienste"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Sie können Dienste festlegen, für die Benachrichtigungen angezeigt werden. Platzhalter sind erlaubt und die Reihenfolge wird berücksichtigt.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Nach oben verschieben",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Bewegung nach unten",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Inbegriffen",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Ausnahme",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Hinzufügen/Aktualisieren",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Entfernen",IDC_REMOVE,257,168,65,14
+    LTEXT           "Beispiele:\nWdi*\nseclogon",IDC_INFO,9,186,313,36
+END
+
+IDD_DEVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Geräte"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Sie können Geräte festlegen, für die Benachrichtigungen angezeigt werden. Platzhalter sind erlaubt und die Reihenfolge wird berücksichtigt.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Nach oben verschieben",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Bewegung nach unten",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Inbegriffen",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Ausnahme",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Hinzufügen/Aktualisieren",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Entfernen",IDC_REMOVE,257,168,65,14
+    LTEXT           "Beispiele:\nUSB*\n*Keyboard*",IDC_INFO,9,186,313,36
+END
+
+IDD_LOGGING DIALOGEX 0, 0, 332, 69
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Und Logging"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "Datei",IDC_INFO,9,7,313,53
+    LTEXT           "Alle Ereignisse in dieser Datei protokollieren (zum Deaktivieren leer lassen):",IDC_STATIC,17,18,255,8
+    EDITTEXT        IDC_LOGFILENAME,17,29,231,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "Durchsuchen...",IDC_BROWSE,252,28,65,14
+    LTEXT           "Die Änderungen erfordern einen Neustart von System Informer.",IDC_STATIC,18,45,273,8
+END
+
+
+// pt-BR
+LANGUAGE 0x16, 0x01
+IDD_PROCESSES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Processos"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Você pode configurar os processos para os quais são exibidas notificações. Caracteres curinga são permitidos, e a ordem é considerada.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Mover para cima",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Movendo para baixo",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Incluindo",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "excluindo",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Adicionar / atualizar",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Remover",IDC_REMOVE,257,168,65,14
+    LTEXT           "Exemplos:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*",IDC_INFO,9,186,313,36
+END
+
+IDD_SERVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Serviços"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Você pode configurar os serviços para os quais são exibidas notificações. Caracteres curinga são permitidos, e a ordem é considerada.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Mover para cima",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Movendo para baixo",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Incluindo",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "excluindo",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Adicionar / atualizar",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Remover",IDC_REMOVE,257,168,65,14
+    LTEXT           "Exemplos:\nWdi*\nseclogon",IDC_INFO,9,186,313,36
+END
+
+IDD_DEVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Dispositivos"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Você pode configurar os dispositivos para os quais são exibidas notificações. Caracteres curinga são permitidos, e a ordem é considerada.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Mover para cima",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Movendo para baixo",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Incluindo",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "excluindo",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Adicionar / atualizar",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Remover",IDC_REMOVE,257,168,65,14
+    LTEXT           "Exemplos:\nUSB*\n*Keyboard*",IDC_INFO,9,186,313,36
+END
+
+IDD_LOGGING DIALOGEX 0, 0, 332, 69
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Logar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "Arquivo",IDC_INFO,9,7,313,53
+    LTEXT           "Registrar todos os eventos neste arquivo (deixe em branco para desativar esta função):",IDC_STATIC,17,18,255,8
+    EDITTEXT        IDC_LOGFILENAME,17,29,231,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "Procurar...",IDC_BROWSE,252,28,65,14
+    LTEXT           "As mudanças exigirão um reinicio de System Informer.",IDC_STATIC,18,45,273,8
+END
+
+
+// pt-PT
+LANGUAGE 0x16, 0x02
+IDD_PROCESSES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Processos"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Pode configurar os processos para os quais são mostradas notificações. São permitidos carateres universais, e a ordem é considerada.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Mover para cima",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Movendo para baixo",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Incluindo",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "excluindo",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Adicionar / atualizar",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Remover",IDC_REMOVE,257,168,65,14
+    LTEXT           "Exemplos:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*",IDC_INFO,9,186,313,36
+END
+
+IDD_SERVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Serviços"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Pode configurar os serviços para os quais são mostradas notificações. São permitidos carateres universais, e a ordem é considerada.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Mover para cima",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Movendo para baixo",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Incluindo",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "excluindo",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Adicionar / atualizar",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Remover",IDC_REMOVE,257,168,65,14
+    LTEXT           "Exemplos:\nWdi*\nseclogon",IDC_INFO,9,186,313,36
+END
+
+IDD_DEVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Dispositivos"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Pode configurar os dispositivos para os quais são mostradas notificações. São permitidos carateres universais, e a ordem é considerada.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Mover para cima",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Movendo para baixo",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Incluindo",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "excluindo",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Adicionar / atualizar",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Remover",IDC_REMOVE,257,168,65,14
+    LTEXT           "Exemplos:\nUSB*\n*Keyboard*",IDC_INFO,9,186,313,36
+END
+
+IDD_LOGGING DIALOGEX 0, 0, 332, 69
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Logar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "Ficheiro",IDC_INFO,9,7,313,53
+    LTEXT           "Registar todos os eventos neste ficheiro (deixe em branco para desativar esta função):",IDC_STATIC,17,18,255,8
+    EDITTEXT        IDC_LOGFILENAME,17,29,231,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "Procurar...",IDC_BROWSE,252,28,65,14
+    LTEXT           "As mudanças exigirão um reinicio de System Informer.",IDC_STATIC,18,45,273,8
+END
+
+
+// ru
+LANGUAGE 0x19, 0x01
+IDD_PROCESSES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Процессы"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Вы можете конфигурировать процессы, для которых отображаются уведомления. можно использовать Wildcards, а заказ рассматривается.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Переместить вверх",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Переместить вниз",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Включает",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Исключение",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Добавить / обновлять",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Убрать",IDC_REMOVE,257,168,65,14
+    LTEXT           "Примеры:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*",IDC_INFO,9,186,313,36
+END
+
+IDD_SERVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Службы"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Вы можете настроить сервисы, для которых отображаются уведомления. Wildcards могут быть использованы, а заказ рассматривается.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Переместить вверх",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Переместить вниз",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Включает",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Исключение",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Добавить / обновлять",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Убрать",IDC_REMOVE,257,168,65,14
+    LTEXT           "Примеры:\nWdi*\nseclogon",IDC_INFO,9,186,313,36
+END
+
+IDD_DEVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Устройства"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Вы можете конфигурировать устройства, для которых отображаются уведомления. можно использовать Wildcards, а заказ рассматривается.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Переместить вверх",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Переместить вниз",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Включает",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Исключение",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Добавить / обновлять",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Убрать",IDC_REMOVE,257,168,65,14
+    LTEXT           "Примеры:\nUSB*\n*Keyboard*",IDC_INFO,9,186,313,36
+END
+
+IDD_LOGGING DIALOGEX 0, 0, 332, 69
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Запись журнала"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "Файл",IDC_INFO,9,7,313,53
+    LTEXT           "Записывать все события в этот файл (оставьте пустым для отключения):",IDC_STATIC,17,18,255,8
+    EDITTEXT        IDC_LOGFILENAME,17,29,231,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "Обзор...",IDC_BROWSE,252,28,65,14
+    LTEXT           "Изменения требуют перезапуска System Informer.",IDC_STATIC,18,45,273,8
+END
+
+
+// ar
+LANGUAGE 0x01, 0x01
+IDD_PROCESSES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "العمليات"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "يمكنك تكوين العمليات التي يتم عرض الإشعارات.يمكن استخدام البطاقات البرية، ويتم النظر في الطلب.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "تحريك لأعلى",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "تحريك لأسفل",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "إدراج",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "استبعاد",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "إضافة / تحديث",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "إزالة",IDC_REMOVE,257,168,65,14
+    LTEXT           "أمثلة:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*",IDC_INFO,9,186,313,36
+END
+
+IDD_SERVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "الخدمات"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "يمكنك تكوين الخدمات التي يتم عرض الإشعارات.يمكن استخدام بطاقات البرية، ويتم النظر في الطلب.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "تحريك لأعلى",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "تحريك لأسفل",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "إدراج",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "استبعاد",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "إضافة / تحديث",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "إزالة",IDC_REMOVE,257,168,65,14
+    LTEXT           "أمثلة:\nWdi*\nseclogon",IDC_INFO,9,186,313,36
+END
+
+IDD_DEVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "أجهزة"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "يمكنك تكوين الأجهزة التي يتم عرض الإشعارات.يمكن استخدام البطاقات البرية، ويتم النظر في الطلب.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "تحريك لأعلى",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "تحريك لأسفل",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "إدراج",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "استبعاد",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "إضافة / تحديث",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "إزالة",IDC_REMOVE,257,168,65,14
+    LTEXT           "أمثلة:\nUSB*\n*Keyboard*",IDC_INFO,9,186,313,36
+END
+
+IDD_LOGGING DIALOGEX 0, 0, 332, 69
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "تسجيل السجل"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "ملف",IDC_INFO,9,7,313,53
+    LTEXT           "تسجيل جميع الأحداث في هذا الملف (اتركه فارغًا للتعطيل):",IDC_STATIC,17,18,255,8
+    EDITTEXT        IDC_LOGFILENAME,17,29,231,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "استعراض...",IDC_BROWSE,252,28,65,14
+    LTEXT           "وتتطلب التغييرات إعادة تشغيل System Informer.",IDC_STATIC,18,45,273,8
+END
+
+
+// id
+LANGUAGE 0x21, 0x01
+IDD_PROCESSES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Proses"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Anda dapat mengkonfigurasi proses untuk yang pemberitahuan dipaparkan. Wildcards dapat digunakan, dan pesanan dipertimbangkan.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "bergerak ke atas",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "bergerak ke bawah",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Termasuk",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Pengecualian",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Tambahkan / Update",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Hapus",IDC_REMOVE,257,168,65,14
+    LTEXT           "Contoh:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*",IDC_INFO,9,186,313,36
+END
+
+IDD_SERVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Layanan"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Anda dapat mengkonfigurasi layanan yang pemberitahuan dipaparkan. Wildcards dapat digunakan, dan pesanan dipertimbangkan.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "bergerak ke atas",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "bergerak ke bawah",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Termasuk",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Pengecualian",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Tambahkan / Update",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Hapus",IDC_REMOVE,257,168,65,14
+    LTEXT           "Contoh:\nWdi*\nseclogon",IDC_INFO,9,186,313,36
+END
+
+IDD_DEVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "peralatan"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Anda dapat mengkonfigurasi perangkat yang pemberitahuan dipaparkan. Wildcards dapat digunakan, dan pesanan dipertimbangkan.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "bergerak ke atas",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "bergerak ke bawah",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Termasuk",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Pengecualian",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Tambahkan / Update",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Hapus",IDC_REMOVE,257,168,65,14
+    LTEXT           "Contohnya:\nUSB*\n*Dengan keyboard*",IDC_INFO,9,186,313,36
+END
+
+IDD_LOGGING DIALOGEX 0, 0, 332, 69
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Pencatatan log"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "File",IDC_INFO,9,7,313,53
+    LTEXT           "Catat semua peristiwa ke file ini (biarkan kosong untuk menonaktifkan fitur ini):",IDC_STATIC,17,18,255,8
+    EDITTEXT        IDC_LOGFILENAME,17,29,231,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "Telusuri...",IDC_BROWSE,252,28,65,14
+    LTEXT           "Perubahan akan membutuhkan pemulihan System Informer.",IDC_STATIC,18,45,273,8
+END
+
+
+// ko
+LANGUAGE 0x12, 0x01
+IDD_PROCESSES DIALOGEX 0, 0, 286, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "프로세스"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "알림이 표시되는 프로세스를 설정할 수 있습니다.Wildcards는 사용할 수 있으며 주문은 고려됩니다.",IDC_STATIC,8,7,270,19
+    LISTBOX         IDC_LIST,8,30,209,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "움직이기",IDC_MOVEUP,222,30,56,14
+    PUSHBUTTON      "아래로 이동",IDC_MOVEDOWN,222,47,56,14
+    EDITTEXT        IDC_TEXT,8,152,165,12,ES_AUTOHSCROLL
+    CONTROL         "포함",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,183,153,44,10
+    CONTROL         "제외",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,232,153,46,10
+    PUSHBUTTON      "추가 / 업데이트",IDC_ADD,162,168,56,14
+    PUSHBUTTON      "제거",IDC_REMOVE,222,168,56,14
+    LTEXT           "예:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*",IDC_INFO,8,186,270,36
+END
+
+IDD_SERVICES DIALOGEX 0, 0, 286, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "서비스"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "알림이 표시되는 서비스를 설정할 수 있습니다.Wildcards는 사용할 수 있으며 주문은 고려됩니다.",IDC_STATIC,8,7,270,19
+    LISTBOX         IDC_LIST,8,30,209,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "움직이기",IDC_MOVEUP,222,30,56,14
+    PUSHBUTTON      "아래로 이동",IDC_MOVEDOWN,222,47,56,14
+    EDITTEXT        IDC_TEXT,8,152,165,12,ES_AUTOHSCROLL
+    CONTROL         "포함",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,183,153,44,10
+    CONTROL         "제외",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,232,153,46,10
+    PUSHBUTTON      "추가 / 업데이트",IDC_ADD,162,168,56,14
+    PUSHBUTTON      "제거",IDC_REMOVE,222,168,56,14
+    LTEXT           "예:\nWdi*\nseclogon",IDC_INFO,8,186,270,36
+END
+
+IDD_DEVICES DIALOGEX 0, 0, 286, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "장치"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "알림이 표시되는 장치를 설정할 수 있습니다.Wildcards는 사용할 수 있으며 주문은 고려됩니다.",IDC_STATIC,8,7,270,19
+    LISTBOX         IDC_LIST,8,30,209,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "움직이기",IDC_MOVEUP,222,30,56,14
+    PUSHBUTTON      "아래로 이동",IDC_MOVEDOWN,222,47,56,14
+    EDITTEXT        IDC_TEXT,8,152,165,12,ES_AUTOHSCROLL
+    CONTROL         "포함",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,183,153,44,10
+    CONTROL         "제외",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,232,153,46,10
+    PUSHBUTTON      "추가 / 업데이트",IDC_ADD,162,168,56,14
+    PUSHBUTTON      "제거",IDC_REMOVE,222,168,56,14
+    LTEXT           "예제들:\nUSB*\n*키보드*",IDC_INFO,8,186,270,36
+END
+
+IDD_LOGGING DIALOGEX 0, 0, 286, 69
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "로깅"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "파일",IDC_INFO,8,7,270,53
+    LTEXT           "모든 이벤트를 이 파일에 기록 (이 기능을 사용하지 않으려면 비워 두세요):",IDC_STATIC,15,18,220,8
+    EDITTEXT        IDC_LOGFILENAME,15,29,199,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "찾아보기...",IDC_BROWSE,217,28,56,14
+    LTEXT           "변화는 다시 시작할 필요가 있다 System Informer.",IDC_STATIC,16,45,235,8
+END
+
+
+// vi
+LANGUAGE 0x2a, 0x01
+IDD_PROCESSES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Tiến trình"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Bạn có thể thiết lập các tiến trình mà thông báo được hiển thị. Wildcards có thể được sử dụng, và đặt hàng được xem xét.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "di chuyển lên",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "di chuyển xuống",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "bao gồm",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Ngoại trừ",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Add / Cập nhật",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Gỡ bỏ",IDC_REMOVE,257,168,65,14
+    LTEXT           "Ví dụ:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*",IDC_INFO,9,186,313,36
+END
+
+IDD_SERVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Dịch vụ"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Bạn có thể thiết lập các dịch vụ mà thông báo được hiển thị. Wildcards có thể được sử dụng, và đặt hàng được xem xét.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "di chuyển lên",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "di chuyển xuống",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "bao gồm",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Ngoại trừ",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Add / Cập nhật",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Gỡ bỏ",IDC_REMOVE,257,168,65,14
+    LTEXT           "Ví dụ:\nWdi*\nseclogon",IDC_INFO,9,186,313,36
+END
+
+IDD_DEVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "thiết bị"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Bạn có thể thiết lập các thiết bị mà thông báo được hiển thị. Wildcards có thể được sử dụng, và đặt hàng được xem xét.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "di chuyển lên",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "di chuyển xuống",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "bao gồm",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Ngoại trừ",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Add / Cập nhật",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Gỡ bỏ",IDC_REMOVE,257,168,65,14
+    LTEXT           "Ví dụ:\nUSB*\n*Bàn phím*",IDC_INFO,9,186,313,36
+END
+
+IDD_LOGGING DIALOGEX 0, 0, 332, 69
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Ghi nhật ký"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "Tệp",IDC_INFO,9,7,313,53
+    LTEXT           "Ghi tất cả sự kiện vào tệp này (để trống để tắt tính năng):",IDC_STATIC,17,18,255,8
+    EDITTEXT        IDC_LOGFILENAME,17,29,231,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "Duyệt...",IDC_BROWSE,252,28,65,14
+    LTEXT           "Thay đổi sẽ yêu cầu khởi động lại System Informer.",IDC_STATIC,18,45,273,8
+END
+
+
+// tr
+LANGUAGE 0x1f, 0x01
+IDD_PROCESSES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "İşlemler"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Bildirimlerin görüntülendiği süreçleri ayarlayabilirsiniz. Wildcards kullanılabilir ve sipariş dikkate alınır.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Yukarı taşı",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Aşağı taşı",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "dahil",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "dışlanma",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Add / Güncelleştirme",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Kaldır",IDC_REMOVE,257,168,65,14
+    LTEXT           "Örnekler:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*",IDC_INFO,9,186,313,36
+END
+
+IDD_SERVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Hizmetler"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Bildirimlerin görüntülendiği hizmetleri ayarlayabilirsiniz. Wildcards kullanılabilir ve sipariş dikkate alınır.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Yukarı taşı",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Aşağı taşı",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "dahil",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "dışlanma",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Add / Güncelleştirme",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Kaldır",IDC_REMOVE,257,168,65,14
+    LTEXT           "Örnekler:\nWdi*\nseclogon",IDC_INFO,9,186,313,36
+END
+
+IDD_DEVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "cihazlar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Bildirimlerin görüntülendiği cihazları ayarlayabilirsiniz. Wildcards kullanılabilir ve sipariş dikkate alınır.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Yukarı taşı",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Aşağı taşı",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "dahil",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "dışlanma",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Add / Güncelleştirme",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Kaldır",IDC_REMOVE,257,168,65,14
+    LTEXT           "Örnekler:\nUSB*\n*Keyboard*",IDC_INFO,9,186,313,36
+END
+
+IDD_LOGGING DIALOGEX 0, 0, 332, 69
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Günlük kaydı"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "Dosya",IDC_INFO,9,7,313,53
+    LTEXT           "Tüm olayları bu dosyaya kaydet (devre dışı bırakmak için boş bırakın):",IDC_STATIC,17,18,255,8
+    EDITTEXT        IDC_LOGFILENAME,17,29,231,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "Gözat...",IDC_BROWSE,252,28,65,14
+    LTEXT           "Değişiklikler yeniden başlatılmalıdır System Informer.",IDC_STATIC,18,45,273,8
+END
+
+
+// it
+LANGUAGE 0x10, 0x01
+IDD_PROCESSES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Processi"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "È possibile configurare i processi per i quali vengono visualizzate le notifiche. Wildcards possono essere utilizzati, e l'ordine è considerato.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Move in alto",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Movimento verso il basso",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Includono",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Esclusi",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Aggiungi/Aggiorna",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Rimuovi",IDC_REMOVE,257,168,65,14
+    LTEXT           "Esempi:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*",IDC_INFO,9,186,313,36
+END
+
+IDD_SERVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Servizi"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "È possibile configurare i servizi per i quali vengono visualizzate le notifiche. Wildcards possono essere utilizzati, e l'ordine è considerato.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Move in alto",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Movimento verso il basso",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Includono",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Esclusi",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Aggiungi/Aggiorna",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Rimuovi",IDC_REMOVE,257,168,65,14
+    LTEXT           "Esempi:\nWdi*\nseclogon",IDC_INFO,9,186,313,36
+END
+
+IDD_DEVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Dispositivi"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "È possibile configurare dispositivi per i quali vengono visualizzate le notifiche. Wildcards possono essere utilizzati, e l'ordine è considerato.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Move in alto",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Movimento verso il basso",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Includono",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Esclusi",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Aggiungi/Aggiorna",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Rimuovi",IDC_REMOVE,257,168,65,14
+    LTEXT           "Esempi:\nUSB*\n*Keyboard*",IDC_INFO,9,186,313,36
+END
+
+IDD_LOGGING DIALOGEX 0, 0, 332, 69
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Il logging"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "File",IDC_INFO,9,7,313,53
+    LTEXT           "Registra tutti gli eventi in questo file (lascia vuoto per disabilitare questa funzione):",IDC_STATIC,17,18,255,8
+    EDITTEXT        IDC_LOGFILENAME,17,29,231,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "Sfoglia...",IDC_BROWSE,252,28,65,14
+    LTEXT           "Le modifiche richiedono il riavvio di System Informer.",IDC_STATIC,18,45,273,8
+END
+
+
+// pl
+LANGUAGE 0x15, 0x01
+IDD_PROCESSES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Procesy"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Możesz skonfigurować procesy, dla których wyświetlane są powiadomienia.Wildcards mogą być używane, a zamówienie jest rozpatrywane.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Przenieś w górę",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Przenieś w dół",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Włącz",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "wykluczenie",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Dodaj / Aktualizuj",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Usuń",IDC_REMOVE,257,168,65,14
+    LTEXT           "Przykłady:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*",IDC_INFO,9,186,313,36
+END
+
+IDD_SERVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Usługi"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Możesz skonfigurować usługi, dla których wyświetlane są powiadomienia.Wildcards mogą być używane, a zamówienie jest brane pod uwagę.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Przenieś w górę",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Przenieś w dół",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Włącz",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "wykluczenie",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Dodaj / Aktualizuj",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Usuń",IDC_REMOVE,257,168,65,14
+    LTEXT           "Przykłady:\nWdi*\nseclogon",IDC_INFO,9,186,313,36
+END
+
+IDD_DEVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Urządzenia"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Możesz skonfigurować urządzenia, dla których wyświetlane są powiadomienia.Wildcards mogą być używane, a zamówienie jest rozpatrywane.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Przenieś w górę",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Przenieś w dół",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Włącz",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "wykluczenie",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Dodaj / Aktualizuj",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Usuń",IDC_REMOVE,257,168,65,14
+    LTEXT           "Przykłady:\nUSB*\n*Keyboard*",IDC_INFO,9,186,313,36
+END
+
+IDD_LOGGING DIALOGEX 0, 0, 332, 69
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Rejestrowanie"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "Plik",IDC_INFO,9,7,313,53
+    LTEXT           "Zapisuj wszystkie zdarzenia do tego pliku (pozostaw puste, aby wyłączyć):",IDC_STATIC,17,18,255,8
+    EDITTEXT        IDC_LOGFILENAME,17,29,231,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "Przeglądaj...",IDC_BROWSE,252,28,65,14
+    LTEXT           "Zmiany wymagają ponownego uruchomienia System Informer.",IDC_STATIC,18,45,273,8
+END
+
+
+// cs
+LANGUAGE 0x05, 0x01
+IDD_PROCESSES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Procesy"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Můžete nastavit procesy, pro které jsou zobrazeny oznámení. Wildcards lze použít a objednávka je považována za.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Posunout nahoru",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Posunout dolů",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "zahrnuje",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "vyloučení",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Přidat / Aktualizovat",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Odebrat",IDC_REMOVE,257,168,65,14
+    LTEXT           "Příklady:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*",IDC_INFO,9,186,313,36
+END
+
+IDD_SERVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Služby"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Můžete nastavit služby, pro které jsou zobrazeny oznámení. Wildcards lze použít a objednávka je považována za.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Posunout nahoru",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Posunout dolů",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "zahrnuje",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "vyloučení",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Přidat / Aktualizovat",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Odebrat",IDC_REMOVE,257,168,65,14
+    LTEXT           "Příklady:\nWdi*\nseclogon",IDC_INFO,9,186,313,36
+END
+
+IDD_DEVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "zařízení"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Můžete nastavit zařízení, pro které jsou zobrazeny oznámení. Wildcards lze použít a objednávka je považována za.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Posunout nahoru",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Posunout dolů",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "zahrnuje",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "vyloučení",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Přidat / Aktualizovat",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Odebrat",IDC_REMOVE,257,168,65,14
+    LTEXT           "Příklady:\nUSB*\n*Keyboard*",IDC_INFO,9,186,313,36
+END
+
+IDD_LOGGING DIALOGEX 0, 0, 332, 69
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Záznam protokolu"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "Soubor",IDC_INFO,9,7,313,53
+    LTEXT           "Zaznamenávat všechny události do tohoto souboru (prázdné pro vypnutí):",IDC_STATIC,17,18,255,8
+    EDITTEXT        IDC_LOGFILENAME,17,29,231,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "Procházet...",IDC_BROWSE,252,28,65,14
+    LTEXT           "Změny budou vyžadovat restart System Informer.",IDC_STATIC,18,45,273,8
+END
+
+
+// ms
+LANGUAGE 0x3e, 0x01
+IDD_PROCESSES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Proses"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Anda boleh mengkonfigurasi proses untuk mana pemberitahuan dipaparkan. Wildcards boleh digunakan, dan pesanan dipertimbangkan.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "bergerak ke atas",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "bergerak ke bawah",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "termasuk",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Pengecualian",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Menambah / Update",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Alih keluar",IDC_REMOVE,257,168,65,14
+    LTEXT           "Contoh:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*",IDC_INFO,9,186,313,36
+END
+
+IDD_SERVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Perkhidmatan"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Anda boleh mengkonfigurasi perkhidmatan yang pemberitahuan dipaparkan. Wildcards boleh digunakan, dan pesanan dipertimbangkan.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "bergerak ke atas",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "bergerak ke bawah",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "termasuk",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Pengecualian",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Menambah / Update",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Alih keluar",IDC_REMOVE,257,168,65,14
+    LTEXT           "Contoh:\nWdi*\nseclogon",IDC_INFO,9,186,313,36
+END
+
+IDD_DEVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Peralatan"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Anda boleh mengkonfigurasi peranti yang pemberitahuan dipaparkan. Wildcards boleh digunakan, dan pesanan dipertimbangkan.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "bergerak ke atas",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "bergerak ke bawah",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "termasuk",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "Pengecualian",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Menambah / Update",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Alih keluar",IDC_REMOVE,257,168,65,14
+    LTEXT           "contoh:\nUSB*\n*Keyboard yang*",IDC_INFO,9,186,313,36
+END
+
+IDD_LOGGING DIALOGEX 0, 0, 332, 69
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Pengelogan"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "Fail",IDC_INFO,9,7,313,53
+    LTEXT           "Log semua peristiwa ke fail ini (biarkan kosong untuk menyahdayakan ciri ini):",IDC_STATIC,17,18,255,8
+    EDITTEXT        IDC_LOGFILENAME,17,29,231,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "Semak imbas...",IDC_BROWSE,252,28,65,14
+    LTEXT           "Perubahan akan memerlukan permulaan semula System Informer.",IDC_STATIC,18,45,273,8
+END
+
+
+// ro
+LANGUAGE 0x18, 0x01
+IDD_PROCESSES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Procese"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Puteți configura procesele pentru care sunt afișate notificări. Se pot folosi metacaractere, iar ordinea regulilor este luată în considerare.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Mută în sus",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Mută în jos",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Include în",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "excluderea",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Adăugare / Actualizare",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Elimină",IDC_REMOVE,257,168,65,14
+    LTEXT           "Exemple:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*",IDC_INFO,9,186,313,36
+END
+
+IDD_SERVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Servicii"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Puteți configura serviciile pentru care sunt afișate notificări. Se pot folosi metacaractere, iar ordinea regulilor este luată în considerare.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Mută în sus",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Mută în jos",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Include în",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "excluderea",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Adăugare / Actualizare",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Elimină",IDC_REMOVE,257,168,65,14
+    LTEXT           "Exemple:\nWdi*\nseclogon",IDC_INFO,9,186,313,36
+END
+
+IDD_DEVICES DIALOGEX 0, 0, 332, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Dispozitivele"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Puteți configura dispozitivele pentru care sunt afișate notificări. Se pot folosi metacaractere, iar ordinea regulilor este luată în considerare.",IDC_STATIC,9,7,313,19
+    LISTBOX         IDC_LIST,9,30,243,118,LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Mută în sus",IDC_MOVEUP,257,30,65,14
+    PUSHBUTTON      "Mută în jos",IDC_MOVEDOWN,257,47,65,14
+    EDITTEXT        IDC_TEXT,9,152,191,12,ES_AUTOHSCROLL
+    CONTROL         "Include în",IDC_INCLUDE,"Button",BS_AUTORADIOBUTTON,212,153,51,10
+    CONTROL         "excluderea",IDC_EXCLUDE,"Button",BS_AUTORADIOBUTTON,269,153,53,10
+    PUSHBUTTON      "Adăugare / Actualizare",IDC_ADD,188,168,65,14
+    PUSHBUTTON      "Elimină",IDC_REMOVE,257,168,65,14
+    LTEXT           "Exemple:\nUSB*\n*Keyboard*",IDC_INFO,9,186,313,36
+END
+
+IDD_LOGGING DIALOGEX 0, 0, 332, 69
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "înregistrare"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    GROUPBOX        "Fișier",IDC_INFO,9,7,313,53
+    LTEXT           "Înregistrează toate evenimentele în acest fișier (lasă gol pentru a dezactiva această funcție):",IDC_STATIC,17,18,255,8
+    EDITTEXT        IDC_LOGFILENAME,17,29,231,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "Răsfoire...",IDC_BROWSE,252,28,65,14
+    LTEXT           "Modificările necesită repornirea System Informer.",IDC_STATIC,18,45,273,8
+END
+
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US

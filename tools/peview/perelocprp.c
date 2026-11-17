@@ -50,25 +50,25 @@ VOID PvEnumerateRelocationEntries(
             switch (entry->Record.Type)
             {
             case IMAGE_REL_BASED_ABSOLUTE:
-                PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, L"ABS");
+                PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, PhTranslate(L"ABS"));
                 break;
             case IMAGE_REL_BASED_HIGH:
-                PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, L"HIGH");
+                PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, PhTranslate(L"HIGH"));
                 break;
             case IMAGE_REL_BASED_LOW:
-                PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, L"LOW");
+                PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, PhTranslate(L"LOW"));
                 break;
             case IMAGE_REL_BASED_HIGHLOW:
-                PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, L"HIGHLOW");
+                PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, PhTranslate(L"HIGHLOW"));
                 break;
             case IMAGE_REL_BASED_DIR64:
-                PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, L"DIR64");
+                PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, PhTranslate(L"DIR64"));
                 break;
             case IMAGE_REL_BASED_ARM_MOV32:
-                PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, L"MOV32");
+                PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, PhTranslate(L"MOV32"));
                 break;
             case IMAGE_REL_BASED_THUMB_MOV32:
-                PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, L"MOV32(T)");
+                PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, PhTranslate(L"MOV32(T)"));
                 break;
             }
 

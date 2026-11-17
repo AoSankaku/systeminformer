@@ -1,0 +1,3299 @@
+{
+  "\n\nRevoke grants on the Agents options page, or disconnecting the agent, undoes it.": {
+    "ms": "\n\nBatalkan pemberian kebenaran pada halaman pilihan Ejen, atau putuskan sambungan ejen, untuk membatalkan tindakan ini."
+  },
+  "\nBroker: %s (verified)": {
+    "ms": "\nBroker: %s (disahkan)"
+  },
+  "\nClient: ": {
+    "ms": "\nKlien: "
+  },
+  "\nClient: a console": {
+    "ms": "\nKlien: konsol"
+  },
+  "\nClient: not verified": {
+    "ms": "\nKlien: belum disahkan"
+  },
+  "\nInstance: ": {
+    "ms": "\nInstans: "
+  },
+  "\nSigner: Trusted (": {
+    "ms": "\nPenandatangan: Dipercayai ("
+  },
+  "\nSigner: not trusted": {
+    "ms": "\nPenandatangan: tidak dipercayai"
+  },
+  "\nSigner: not verified": {
+    "ms": "\nPenandatangan: belum disahkan"
+  },
+  "\nState: %s": {
+    "ms": "\nStatus: %s"
+  },
+  " (Arg0: 0x": {
+    "ms": " (Arg0: 0x"
+  },
+  " (Authenticode)": {
+    "ms": " (Authenticode)"
+  },
+  " (unverified)": {
+    "ms": " (belum disahkan)"
+  },
+  " (unverified) launched via ": {
+    "ms": " (belum disahkan) dilancarkan melalui "
+  },
+  " D1 latency": {
+    "ms": " Kependaman D1"
+  },
+  " D2 latency": {
+    "ms": " Kependaman D2"
+  },
+  " D3 latency": {
+    "ms": " Kependaman D3"
+  },
+  " Referenced handle": {
+    "ms": " Handle yang dirujuk"
+  },
+  " String": {
+    "ms": " Rentetan"
+  },
+  " bytes)": {
+    "ms": " bait)"
+  },
+  " mA": {
+    "ms": " mA"
+  },
+  " mV": {
+    "ms": " mV"
+  },
+  " mW*s": {
+    "ms": " mW*s"
+  },
+  " mtCO2e": {
+    "ms": " mtCO2e"
+  },
+  " nJ": {
+    "ms": " nJ"
+  },
+  " seconds.": {
+    "ms": " saat."
+  },
+  " strings": {
+    "ms": " Rentetan"
+  },
+  " uJ": {
+    "ms": " uJ"
+  },
+  "%lu bytes": {
+    "ms": "%lu bait"
+  },
+  "%lu frames, symbols loaded": {
+    "ms": "%lu bingkai, simbol dimuatkan"
+  },
+  "%s\r\n\r\nSelect Close to exit setup.": {
+    "ms": "%s\r\n\r\nPilih Tutup untuk keluar daripada persediaan."
+  },
+  "%s\r\n\r\nThe folder could not be resolved, or it points to the root of a drive.": {
+    "ms": "%s\r\n\r\nFolder tidak dapat diselesaikan atau menghala ke direktori akar pemacu."
+  },
+  "%s\r\n\r\nUninstalling System Informer will delete this folder and everything in it, including files that were not installed by setup. Continue?": {
+    "ms": "%s\r\n\r\nMenyahpasang System Informer akan memadamkan folder ini dan semua kandungannya, termasuk fail yang tidak dipasang oleh program persediaan. Teruskan?"
+  },
+  "%s\r\n\r\nUninstalling removes the entire install folder. Choose a dedicated folder, for example C:\\Program Files\\SystemInformer.": {
+    "ms": "%s\r\n\r\nPenyahpasangan memadamkan seluruh folder pemasangan. Pilih folder khusus, contohnya C:\\Program Files\\SystemInformer."
+  },
+  "%s\r\n\r\npoints to\r\n\r\n%s\r\n\r\nSystem Informer will be installed into the target folder, and uninstalling will delete the target folder and everything in it. Continue?": {
+    "ms": "%s\r\n\r\nmenghala ke\r\n\r\n%s\r\n\r\nSystem Informer akan dipasang dalam folder sasaran. Penyahpasangan akan memadamkan folder sasaran dan semua kandungannya. Teruskan?"
+  },
+  "%s (%lu entries)": {
+    "ms": "%s (%lu entri)"
+  },
+  "%s (%s) (deterministic)": {
+    "ms": "%s (%s) (deterministik)"
+  },
+  "%s (0x%lx) (0x%s) (deterministic)": {
+    "ms": "%s (0x%lx) (0x%s) (deterministik)"
+  },
+  "%s (Forwarded)": {
+    "ms": "%s (Dimajukan)"
+  },
+  "%s (deterministic)": {
+    "ms": "%s (deterministik)"
+  },
+  "%s (incorrect, %s) (overlay, %s - %s)": {
+    "ms": "%s (salah, %s) (overlay, %s - %s)"
+  },
+  "%s [Alias: %s]": {
+    "ms": "%s [Alias: %s]"
+  },
+  "%s complete.": {
+    "ms": "%s selesai."
+  },
+  "%s referred the request to %s\n": {
+    "ms": "%s memajukan permintaan kepada %s\n"
+  },
+  "%s strings found...": {
+    "ms": "%s rentetan ditemui..."
+  },
+  "%u bytes": {
+    "ms": "%u bait"
+  },
+  "%u epilogues, %u bytes, %u branches (%u byte elems)": {
+    "ms": "%u epilog, %u bait, %u cabang (elemen %u bait)"
+  },
+  "C&lose": {
+    "ms": "Tutup(&L)"
+  },
+  "C&lose\bDel": {
+    "ms": "Tutup(&L)\bDel"
+  },
+  "P&roperties": {
+    "ms": "Sifat(&R)"
+  },
+  "P&roperties\bEnter": {
+    "ms": "Sifat(&R)\bEnter"
+  },
+  "Pa&ge priority": {
+    "ms": "Keutamaan halaman memori(&G)"
+  },
+  "Per&missions": {
+    "ms": "Kebenaran(&M)"
+  },
+  "Prope&rties": {
+    "ms": "Sifat(&R)"
+  },
+  "Prope&rties\bEnter": {
+    "ms": "Sifat(&R)\bEnter"
+  },
+  "Prope&rties\bShift+Enter": {
+    "ms": "Sifat(&R)\bShift+Enter"
+  },
+  "R&estart": {
+    "ms": "Mula semula(&E)"
+  },
+  "R&estart (Critical)": {
+    "ms": "Mula semula (proses kritikal)(&E)"
+  },
+  "R&estart (Native)": {
+    "ms": "Mula semula (native)(&E)"
+  },
+  "Res&tart": {
+    "ms": "Mula semula(&T)"
+  },
+  "Res&ume": {
+    "ms": "Sambung semula(&U)"
+  },
+  "S&tatistics": {
+    "ms": "Statistik(&T)"
+  },
+  "S&top": {
+    "ms": "Hentikan(&T)"
+  },
+  "T&erminate": {
+    "ms": "Tamatkan(&E)"
+  },
+  "T&erminate\bDel": {
+    "ms": "Tamatkan(&E)\bDel"
+  },
+  "&Above normal": {
+    "ms": "Melebihi biasa(&A)"
+  },
+  "&Below normal": {
+    "ms": "Di bawah biasa(&B)"
+  },
+  "&Below normal (2s)": {
+    "ms": "Di bawah biasa (2s)(&B)"
+  },
+  "&Collapse all": {
+    "ms": "Runtuhkan semua(&C)"
+  },
+  "&Combine memory pages": {
+    "ms": "Gabungkan halaman ingatan(&C)"
+  },
+  "&Critical": {
+    "ms": "Kritikal(&C)"
+  },
+  "&Custom...": {
+    "ms": "Tersuai...(&C)"
+  },
+  "&Decommit": {
+    "ms": "Nyahkomit ingatan(&D)"
+  },
+  "&Detach from debugger": {
+    "ms": "Tanggalkan daripada penyahpepijat(&D)"
+  },
+  "&Disable": {
+    "ms": "Nyahdayakan(&D)"
+  },
+  "&Disconnect": {
+    "ms": "Putuskan sambungan(&D)"
+  },
+  "&Empty": {
+    "ms": "Kosongkan(&E)"
+  },
+  "&Empty working set...": {
+    "ms": "Kosongkan set kerja...(&E)"
+  },
+  "&Enable": {
+    "ms": "Dayakan(&E)"
+  },
+  "&Enable all": {
+    "ms": "Dayakan semua(&E)"
+  },
+  "&Expand all": {
+    "ms": "Kembangkan semua(&E)"
+  },
+  "&Fast (0.5s)": {
+    "ms": "Pantas (0.5s)(&F)"
+  },
+  "&Find handles or DLLs...\bCtrl+F": {
+    "ms": "Cari handle atau DLL...(&F)\bCtrl+F"
+  },
+  "&Free": {
+    "ms": "Bebaskan(&F)"
+  },
+  "&Freeze": {
+    "ms": "Bekukan(&F)"
+  },
+  "&Go to device driver": {
+    "ms": "Pergi ke pemacu peranti(&G)"
+  },
+  "&Go to lower device driver": {
+    "ms": "Pergi ke pemacu peranti lapisan bawah(&G)"
+  },
+  "&Group processes by application": {
+    "ms": "Kumpulkan proses mengikut aplikasi(&G)"
+  },
+  "&Group services by": {
+    "ms": "Kumpulkan perkhidmatan mengikut(&G)"
+  },
+  "&Hide driver services": {
+    "ms": "Sembunyikan perkhidmatan pemacu(&H)"
+  },
+  "&Hide processes from other users": {
+    "ms": "Sembunyikan proses pengguna lain(&H)"
+  },
+  "&Idle": {
+    "ms": "Melahu(&I)"
+  },
+  "&Load order group": {
+    "ms": "Kumpulan tertib pemuatan(&L)"
+  },
+  "&Lock": {
+    "ms": "Kunci(&L)"
+  },
+  "&Logoff": {
+    "ms": "Log keluar(&L)"
+  },
+  "&Medium": {
+    "ms": "Sederhana(&M)"
+  },
+  "&Miscellaneous": {
+    "ms": "Pelbagai(&M)"
+  },
+  "&Normal (1s)": {
+    "ms": "Biasa (1s)(&N)"
+  },
+  "&One graph per row": {
+    "ms": "Satu graf setiap baris(&O)"
+  },
+  "&Opacity": {
+    "ms": "Kelegapan(&O)"
+  },
+  "&Opaque": {
+    "ms": "Legap(&O)"
+  },
+  "&Open file location": {
+    "ms": "Buka lokasi fail(&O)"
+  },
+  "&Pagefiles": {
+    "ms": "Fail halaman(&P)"
+  },
+  "&Pause": {
+    "ms": "Jeda(&P)"
+  },
+  "&Ping": {
+    "ms": "Ping(&P)"
+  },
+  "&Process monitor": {
+    "ms": "Pemantau proses(&P)"
+  },
+  ".NET assemblies": {
+    "ms": "Assembly .NET"
+  },
+  ".NET performance": {
+    "ms": "Prestasi .NET"
+  },
+  "ACPI Tables": {
+    "ms": "Jadual ACPI"
+  },
+  "API key:": {
+    "ms": "Kunci API:"
+  },
+  "Above normal": {
+    "ms": "Melebihi biasa"
+  },
+  "Acquire": {
+    "ms": "Peroleh"
+  },
+  "Activation context data": {
+    "ms": "Data konteks pengaktifan"
+  },
+  "Active columns...": {
+    "ms": "Lajur aktif..."
+  },
+  "Active columns:": {
+    "ms": "Lajur aktif:"
+  },
+  "Below normal": {
+    "ms": "Di bawah biasa"
+  },
+  "Collapse all": {
+    "ms": "Runtuhkan semua"
+  },
+  "Critical": {
+    "ms": "Kritikal"
+  },
+  "Custom": {
+    "ms": "Tersuai"
+  },
+  "Custom...": {
+    "ms": "Tersuai..."
+  },
+  "Disable": {
+    "ms": "Nyahdayakan"
+  },
+  "Disconnect": {
+    "ms": "Putuskan sambungan"
+  },
+  "Enable": {
+    "ms": "Dayakan"
+  },
+  "Enable all": {
+    "ms": "Dayakan semua"
+  },
+  "Expand all": {
+    "ms": "Kembangkan semua"
+  },
+  "Find Handles or DLLs": {
+    "ms": "Cari handle atau DLL"
+  },
+  "Free": {
+    "ms": "Kosong"
+  },
+  "Freeze": {
+    "ms": "Bekukan"
+  },
+  "Go to &process...": {
+    "ms": "Pergi ke proses...(&P)"
+  },
+  "Go to Thread...": {
+    "ms": "Pergi ke thread..."
+  },
+  "Idle": {
+    "ms": "Melahu"
+  },
+  "Medium": {
+    "ms": "Sederhana"
+  },
+  "Opaque": {
+    "ms": "Legap"
+  },
+  "Open &file location": {
+    "ms": "Buka lokasi fail(&F)"
+  },
+  "Open &file location\bCtrl+Enter": {
+    "ms": "Buka lokasi fail(&F)\bCtrl+Enter"
+  },
+  "Open &file location\bEnter": {
+    "ms": "Buka lokasi fail(&F)\bEnter"
+  },
+  "Pagefiles": {
+    "ms": "Fail halaman"
+  },
+  "Pause": {
+    "ms": "Jeda"
+  },
+  "Ping": {
+    "ms": "Ping"
+  },
+  "Process Monitor": {
+    "ms": "Pemantau proses"
+  },
+  "disable": {
+    "ms": "Nyahdayakan"
+  },
+  "enable": {
+    "ms": "Dayakan"
+  },
+  "freeze": {
+    "ms": "Bekukan"
+  },
+  "logoff": {
+    "ms": "Log keluar"
+  },
+  "&Read/Write memory": {
+    "ms": "Baca/tulis ingatan(&R)"
+  },
+  "&Read/Write memory...": {
+    "ms": "Baca/tulis ingatan...(&R)"
+  },
+  "&Registers...": {
+    "ms": "Daftar...(&R)"
+  },
+  "&Removed devices": {
+    "ms": "Peranti yang dialih keluar(&R)"
+  },
+  "&Reset sort": {
+    "ms": "Tetapkan semula isihan(&R)"
+  },
+  "&Run as...": {
+    "ms": "Jalankan sebagai...(&R)"
+  },
+  "&Search thread stacks": {
+    "ms": "Cari tindanan thread(&S)"
+  },
+  "&Show one graph per CPU": {
+    "ms": "Tunjukkan satu graf bagi setiap CPU(&S)"
+  },
+  "&Show/Hide System Informer": {
+    "ms": "Tunjukkan/sembunyikan System Informer(&S)"
+  },
+  "&Slow (5s)": {
+    "ms": "Perlahan (5s)(&S)"
+  },
+  "&Thaw": {
+    "ms": "Nyahbeku(&T)"
+  },
+  "&Traceroute": {
+    "ms": "Traceroute(&T)"
+  },
+  "&Tray icons": {
+    "ms": "Ikon dulang(&T)"
+  },
+  "&Two graphs per row": {
+    "ms": "Dua graf setiap baris(&T)"
+  },
+  "&Unload\bDel": {
+    "ms": "Nyahmuat(&U)\bDel"
+  },
+  "&Very slow (10s)": {
+    "ms": "Sangat perlahan (10s)(&V)"
+  },
+  "&Whois": {
+    "ms": "Whois(&W)"
+  },
+  "&Zombie processes": {
+    "ms": "Proses zombi(&Z)"
+  },
+  "Read/Write memory": {
+    "ms": "Baca/tulis ingatan"
+  },
+  "Registe&rs": {
+    "ms": "Daftar(&R)"
+  },
+  "Reset sort": {
+    "ms": "Tetapkan semula isihan"
+  },
+  "Run &as...\bCtrl+Shift+R": {
+    "ms": "Jalankan sebagai...(&A)\bCtrl+Shift+R"
+  },
+  "Run As": {
+    "ms": "Jalankan sebagai"
+  },
+  "Thaw": {
+    "ms": "Nyahbeku"
+  },
+  "Traceroute": {
+    "ms": "Traceroute"
+  },
+  "Un&load": {
+    "ms": "Nyahmuat(&L)"
+  },
+  "Unload": {
+    "ms": "Nyahmuat"
+  },
+  "Whois": {
+    "ms": "Whois"
+  },
+  "Zombie Processes": {
+    "ms": "Proses zombi"
+  },
+  ") (Arg0: 0x": {
+    "ms": ") (Arg0: 0x"
+  },
+  ", ActiveConsoleId: ": {
+    "ms": ", ActiveConsoleId: "
+  },
+  ", HostSilo: Yes": {
+    "ms": ", HostSilo: Ya"
+  },
+  ", ServerActiveConsoleId: ": {
+    "ms": ", ServerActiveConsoleId: "
+  },
+  ", ServerContainerId: ": {
+    "ms": ", ServerContainerId: "
+  },
+  ", ServerHostSilo: Yes": {
+    "ms": ", ServerHostSilo: Ya"
+  },
+  ", ServerServiceSessionId: ": {
+    "ms": ", ServerServiceSessionId: "
+  },
+  ", ServerSiloIdentifier: ": {
+    "ms": ", ServerSiloIdentifier: "
+  },
+  ", ServerSiloName: ": {
+    "ms": ", ServerSiloName: "
+  },
+  ", ServiceSessionId: ": {
+    "ms": ", ServiceSessionId: "
+  },
+  ", ShareMode: ": {
+    "ms": ", ShareMode: "
+  },
+  ", SiloIdentifier: ": {
+    "ms": ", SiloIdentifier: "
+  },
+  "%u zombie process(es), %u terminated process(es).": {
+    "ms": "%u proses zombi, %u proses yang ditamatkan."
+  },
+  "(Octet string of ": {
+    "ms": "(Rentetan oktet sepanjang "
+  },
+  "(Repurposed)": {
+    "ms": "(Ditukar kegunaan)"
+  },
+  ") exited with 0x": {
+    "ms": ") keluar dengan 0x"
+  },
+  ") started by ": {
+    "ms": ") dimulakan oleh "
+  },
+  ", Base: 0x": {
+    "ms": ", Alamat asas: 0x"
+  },
+  ", Dest PID: ": {
+    "ms": ", PID destinasi: "
+  },
+  ", Dest: ": {
+    "ms": ", Destinasi: "
+  },
+  ", Kernel handle: Yes": {
+    "ms": ", Handle kernel: Ya"
+  },
+  ", memory-mapped": {
+    "ms": ", dipetakan ke ingatan"
+  },
+  "0x0 (real 0x%I32x)": {
+    "ms": "0x0 (sebenar 0x%I32x)"
+  },
+  ": line ": {
+    "ms": ": baris "
+  },
+  "; running as %s at %s integrity": {
+    "ms": "; berjalan sebagai %s pada integriti %s"
+  },
+  "A newer build of System Informer is available.": {
+    "ms": "Binaan System Informer yang lebih baharu tersedia."
+  },
+  "A reboot is required to complete the uninstall.": {
+    "ms": "But semula diperlukan untuk melengkapkan penyahpasangan."
+  },
+  "Adapter Details": {
+    "ms": "Butiran penyesuai"
+  },
+  "Advanced": {
+    "ms": "Lanjutan"
+  },
+  "Alertable": {
+    "ms": "Boleh menerima amaran"
+  },
+  "Alias": {
+    "ms": "Alias"
+  },
+  "Allocation base": {
+    "ms": "Alamat asas peruntukan"
+  },
+  "Allocations (delta)": {
+    "ms": "Peruntukan (delta)"
+  },
+  "Allocations (total)": {
+    "ms": "Jumlah peruntukan"
+  },
+  "Allocs delta": {
+    "ms": "Delta peruntukan"
+  },
+  "Allow only one instance": {
+    "ms": "Benarkan satu instans sahaja"
+  },
+  "Attach": {
+    "ms": "Lampirkan"
+  },
+  "Attach to Process": {
+    "ms": "Lampirkan pada proses"
+  },
+  "Attached PID": {
+    "ms": "PID yang dilampirkan"
+  },
+  "Attached process": {
+    "ms": "Proses yang dilampirkan"
+  },
+  "Auth rights": {
+    "ms": "Hak pengesahan"
+  },
+  "Base Address": {
+    "ms": "Alamat asas"
+  },
+  "Base address": {
+    "ms": "Alamat asas"
+  },
+  "Base priority (actual)": {
+    "ms": "Keutamaan asas (sebenar)"
+  },
+  "Batch": {
+    "ms": "Kelompok"
+  },
+  "Bitmap": {
+    "ms": "Bitmap"
+  },
+  "Boot Configuration Log": {
+    "ms": "Log konfigurasi but"
+  },
+  "Bytes (delta)": {
+    "ms": "Bait (delta)"
+  },
+  "Bytes (total)": {
+    "ms": "Jumlah bait"
+  },
+  "Bytes delta": {
+    "ms": "Delta bait"
+  },
+  "Bytes per cluster": {
+    "ms": "Bait setiap kluster"
+  },
+  "Bytes per file record segment": {
+    "ms": "Bait setiap segmen rekod fail"
+  },
+  "Bytes per sector": {
+    "ms": "Bait setiap sektor"
+  },
+  "Bytes total": {
+    "ms": "Jumlah bait"
+  },
+  "CF Guard": {
+    "ms": "CF Guard"
+  },
+  "CFG bitmap": {
+    "ms": "Bitmap CFG"
+  },
+  "CFG bitmap...": {
+    "ms": "Bitmap CFG..."
+  },
+  "CLR Imports": {
+    "ms": "Import CLR"
+  },
+  "COM Access Permissions": {
+    "ms": "Kebenaran capaian COM"
+  },
+  "COM Launch Permissions": {
+    "ms": "Kebenaran pelancaran COM"
+  },
+  "COM apartment": {
+    "ms": "Apartment COM"
+  },
+  "COM flags": {
+    "ms": "Bendera COM"
+  },
+  "CPU cores": {
+    "ms": "Teras CPU"
+  },
+  "Cache Latency": {
+    "ms": "Kependaman cache"
+  },
+  "Cache WS": {
+    "ms": "Set kerja cache"
+  },
+  "Call VA": {
+    "ms": "VA panggilan"
+  },
+  "Cancel Setup?": {
+    "ms": "Batalkan persediaan?"
+  },
+  "Changelog": {
+    "ms": "Log perubahan"
+  },
+  "Checksum": {
+    "ms": "Checksum"
+  },
+  "Checksum valid": {
+    "ms": "Checksum sah"
+  },
+  "Clear": {
+    "ms": "Kosongkan"
+  },
+  "Clear &list": {
+    "ms": "Kosongkan senarai(&l)"
+  },
+  "Client": {
+    "ms": "Klien"
+  },
+  "Client configuration": {
+    "ms": "Konfigurasi klien"
+  },
+  "Collapse": {
+    "ms": "Runtuhkan"
+  },
+  "Collapse services on start": {
+    "ms": "Runtuhkan perkhidmatan semasa mula"
+  },
+  "Commandline": {
+    "ms": "Baris perintah"
+  },
+  "Comment": {
+    "ms": "Komen"
+  },
+  "Committed": {
+    "ms": "Dikomit"
+  },
+  "Compartment ID": {
+    "ms": "ID petak"
+  },
+  "Completing the System Informer Setup Wizard": {
+    "ms": "Melengkapkan bestari persediaan System Informer"
+  },
+  "Compress memory pages": {
+    "ms": "Mampatkan halaman ingatan"
+  },
+  "Config": {
+    "ms": "Konfigurasi"
+  },
+  "Contains (case-insensitive)...": {
+    "ms": "Mengandungi (tidak peka huruf besar/kecil)..."
+  },
+  "Contention count": {
+    "ms": "Bilangan perebutan"
+  },
+  "Context Switches": {
+    "ms": "Pertukaran konteks"
+  },
+  "Context switches": {
+    "ms": "Pertukaran konteks"
+  },
+  "Context switches delta": {
+    "ms": "Delta pertukaran konteks"
+  },
+  "Cores": {
+    "ms": "Teras"
+  },
+  "Count": {
+    "ms": "Bilangan"
+  },
+  "Count:": {
+    "ms": "Bilangan:"
+  },
+  "Counter": {
+    "ms": "Pembilang"
+  },
+  "Create suspended": {
+    "ms": "Cipta dalam keadaan digantung"
+  },
+  "Creating shortcuts...": {
+    "ms": "Mencipta pintasan..."
+  },
+  "Creating uninstall files...": {
+    "ms": "Mencipta fail penyahpasangan..."
+  },
+  "Credits.": {
+    "ms": "Penghargaan."
+  },
+  "Critical section": {
+    "ms": "Bahagian kritikal"
+  },
+  "Current (delta)": {
+    "ms": "Semasa (delta)"
+  },
+  "Current (total)": {
+    "ms": "Jumlah semasa"
+  },
+  "Current Power Scheme": {
+    "ms": "Skim kuasa semasa"
+  },
+  "Current instances": {
+    "ms": "Instans semasa"
+  },
+  "Customize...": {
+    "ms": "Sesuaikan..."
+  },
+  "Cycles delta": {
+    "ms": "Delta kitaran"
+  },
+  "D3DKMT scheduling priority": {
+    "ms": "Keutamaan penjadualan D3DKMT"
+  },
+  "AddressSection: %lu, Flags: %s%s%s": {
+    "ms": "Bahagian alamat: %lu, bendera: %s%s%s"
+  },
+  "Affinity controls which CPUs threads are allowed to execute on.": {
+    "ms": "Afiniti mengawal CPU yang dibenarkan untuk menjalankan thread."
+  },
+  "AgentTools: connection %u (%s, client %s) %s on %s%s%s: %s": {
+    "ms": "AgentTools: sambungan %u (%s, klien %s) %s pada %s%s%s: %s"
+  },
+  "AgentTools: connection %u (%s, client %s) %s: %s": {
+    "ms": "AgentTools: sambungan %u (%s, klien %s) %s: %s"
+  },
+  "Altering the integrity label for a process may produce undesirable results, instability or data corruption.": {
+    "ms": "Mengubah label integriti proses boleh menyebabkan hasil yang tidak diingini, ketidakstabilan atau kerosakan data."
+  },
+  "AppUserModelId:": {
+    "ms": "AppUserModelId:"
+  },
+  "Append /fail=%1% to pass the fail count to the program.": {
+    "ms": "Tambahkan /fail=%1% untuk menghantar bilangan kegagalan kepada program."
+  },
+  "Auto-hide main menu (Alt or F10 key toggle)": {
+    "ms": "Sembunyikan menu utama secara automatik (togol dengan kekunci Alt atau F10)"
+  },
+  "Automatically denied in %u seconds.": {
+    "ms": "Ditolak secara automatik dalam %u saat."
+  },
+  "Average display latency": {
+    "ms": "Kependaman paparan purata"
+  },
+  "Base: 0x": {
+    "ms": "Alamat asas: 0x"
+  },
+  "Blob base: 0x%I64x\r\nBlob length: 0x%I64x": {
+    "ms": "Alamat asas blob: 0x%I64x\r\nPanjang blob: 0x%I64x"
+  },
+  "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)": {
+    "ms": "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)"
+  },
+  "Check for an updated System Informer release?": {
+    "ms": "Semak keluaran System Informer yang lebih baharu?"
+  },
+  "Choose a Start Menu folder for System Informer shortcuts.": {
+    "ms": "Pilih folder Menu Mula untuk pintasan System Informer."
+  },
+  "Click Retry to try again, or Cancel to exit Setup.": {
+    "ms": "Klik Cuba Semula untuk mencuba lagi, atau Batal untuk keluar daripada persediaan."
+  },
+  "Click close to exit setup.": {
+    "ms": "Klik Tutup untuk keluar daripada persediaan."
+  },
+  "Click retry to try again or close to exit setup.": {
+    "ms": "Klik Cuba Semula untuk mencuba lagi, atau Tutup untuk keluar daripada persediaan."
+  },
+  "Closing handles may cause system instability and data corruption.": {
+    "ms": "Menutup handle boleh menyebabkan ketidakstabilan sistem dan kerosakan data."
+  },
+  "Code range %lu Native": {
+    "ms": "Julat kod %lu Asli"
+  },
+  "Commit is Private Bytes: privately committed memory. It can include memory that is not currently resident in RAM, so it differs from RAM usage. Group rows show the total for the grouped processes.": {
+    "ms": "Komit ialah Private Bytes, iaitu ingatan yang dikomit secara peribadi. Ia boleh merangkumi ingatan yang kini tidak berada dalam RAM, jadi ia berbeza daripada penggunaan RAM. Baris kumpulan menunjukkan jumlah proses dalam kumpulan itu."
+  },
+  "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx": {
+    "ms": "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx"
+  },
+  "ContainerId: ": {
+    "ms": "ContainerId: "
+  },
+  "DPCs delta": {
+    "ms": "Delta DPC"
+  },
+  "DanS signature present": {
+    "ms": "Tandatangan DanS wujud"
+  },
+  "De&bug": {
+    "ms": "Nyahpepijat(&b)"
+  },
+  "Debu&g console": {
+    "ms": "Konsol nyahpepijat(&g)"
+  },
+  "Debug": {
+    "ms": "Nyahpepijat"
+  },
+  "Debug Print": {
+    "ms": "Output nyahpepijat"
+  },
+  "Debugger": {
+    "ms": "Penyahpepijat"
+  },
+  "Default token": {
+    "ms": "Token lalai"
+  },
+  "Deferred procedure calls": {
+    "ms": "Panggilan prosedur tertunda"
+  },
+  "Delegate to client uses the client's prompt. Not required never asks.": {
+    "ms": "Wakilkan kepada klien menggunakan gesaan klien. Tidak diperlukan tidak pernah meminta pengesahan."
+  },
+  "Deltas": {
+    "ms": "Delta"
+  },
+  "Deselect all": {
+    "ms": "Nyahpilih semua"
+  },
+  "Desktop heap": {
+    "ms": "Heap desktop"
+  },
+  "Detect Unicode": {
+    "ms": "Kesan Unicode"
+  },
+  "Digest": {
+    "ms": "Digest"
+  },
+  "Digest value": {
+    "ms": "Nilai digest"
+  },
+  "Directories": {
+    "ms": "Direktori"
+  },
+  "Disabled": {
+    "ms": "Dinyahdayakan"
+  },
+  "Disabled (modified)": {
+    "ms": "Dinyahdayakan (diubah suai)"
+  },
+  "Disabled / Hyper-V": {
+    "ms": "Dinyahdayakan / Hyper-V"
+  },
+  "Disabled Plugins": {
+    "ms": "Pemalam yang dinyahdayakan"
+  },
+  "Disabled plugins (0)": {
+    "ms": "Pemalam yang dinyahdayakan (0)"
+  },
+  "Disconnected": {
+    "ms": "Terputus"
+  },
+  "Downloaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s": {
+    "ms": "Dimuat turun: ~ daripada ~ (0%)\r\nKelajuan: ~ KB/s"
+  },
+  "Downloaded: ~ of ~ (~%%)\r\nSpeed: ~/s": {
+    "ms": "Dimuat turun: ~ daripada ~ (~%%)\r\nKelajuan: ~/s"
+  },
+  "Driver": {
+    "ms": "Pemacu"
+  },
+  "Driver Date": {
+    "ms": "Tarikh pemacu"
+  },
+  "Driver Version": {
+    "ms": "Versi pemacu"
+  },
+  "Driver WS": {
+    "ms": "Set kerja pemacu"
+  },
+  "Dynamic Relocations": {
+    "ms": "Penempatan semula dinamik"
+  },
+  "ELAM Driver": {
+    "ms": "Pemacu ELAM"
+  },
+  "Elevated:": {
+    "ms": "Keistimewaan ditingkatkan:"
+  },
+  "Elevation": {
+    "ms": "Peningkatan keistimewaan"
+  },
+  "Empty &all": {
+    "ms": "Kosongkan semua(&a)"
+  },
+  "Empty &compression cache": {
+    "ms": "Kosongkan cache mampatan(&c)"
+  },
+  "Empty &modified file cache": {
+    "ms": "Kosongkan cache fail yang diubah suai(&m)"
+  },
+  "Empty &modified page list": {
+    "ms": "Kosongkan senarai halaman yang diubah suai(&m)"
+  },
+  "Empty &priority 0 standby list": {
+    "ms": "Kosongkan senarai tunggu keutamaan 0(&p)"
+  },
+  "Empty &registry cache": {
+    "ms": "Kosongkan cache daftaran(&r)"
+  },
+  "Empty &standby list": {
+    "ms": "Kosongkan senarai tunggu(&s)"
+  },
+  "Empty &working sets": {
+    "ms": "Kosongkan set kerja(&w)"
+  },
+  "Empty system &file cache": {
+    "ms": "Kosongkan cache fail sistem(&f)"
+  },
+  "Emptying compression store...": {
+    "ms": "Mengosongkan stor mampatan..."
+  },
+  "Emptying modified file cache...": {
+    "ms": "Mengosongkan cache fail yang diubah suai..."
+  },
+  "Emptying modified page list...": {
+    "ms": "Mengosongkan senarai halaman yang diubah suai..."
+  },
+  "Emptying priority 0 standby list...": {
+    "ms": "Mengosongkan senarai tunggu keutamaan 0..."
+  },
+  "Emptying registry cache...": {
+    "ms": "Mengosongkan cache daftaran..."
+  },
+  "Emptying standby list...": {
+    "ms": "Mengosongkan senarai tunggu..."
+  },
+  "Emptying working sets...": {
+    "ms": "Mengosongkan set kerja..."
+  },
+  "Enabled": {
+    "ms": "Didayakan"
+  },
+  "Enabled (modified)": {
+    "ms": "Didayakan (diubah suai)"
+  },
+  "Enclave base address": {
+    "ms": "Alamat asas enclave"
+  },
+  "Entries": {
+    "ms": "Entri"
+  },
+  "Entries: %u, Size: %s": {
+    "ms": "Entri: %u, Saiz: %s"
+  },
+  "Entropy": {
+    "ms": "Entropi"
+  },
+  "Enable AVX extensions (experimental)": {
+    "ms": "Dayakan sambungan AVX (percubaan)"
+  },
+  "Enable FPS monitoring": {
+    "ms": "Dayakan pemantauan FPS"
+  },
+  "Enable GPU monitoring": {
+    "ms": "Dayakan pemantauan GPU"
+  },
+  "Enable NPU monitoring": {
+    "ms": "Dayakan pemantauan NPU"
+  },
+  "Enable column header totals (experimental)": {
+    "ms": "Dayakan jumlah pengepala lajur (percubaan)"
+  },
+  "Enable column remaining space resize": {
+    "ms": "Dayakan pelarasan saiz lajur mengikut ruang yang tinggal"
+  },
+  "Enable extended TCP statistics": {
+    "ms": "Dayakan statistik TCP lanjutan"
+  },
+  "Enable initialization delay": {
+    "ms": "Dayakan kelewatan pemulaan"
+  },
+  "Enable legacy properties window": {
+    "ms": "Dayakan tetingkap sifat lama"
+  },
+  "Enable low-latency mode (experimental)": {
+    "ms": "Dayakan mod kependaman rendah (percubaan)"
+  },
+  "Enable monospace fonts": {
+    "ms": "Dayakan fon monospace"
+  },
+  "Enable new memory strings dialog": {
+    "ms": "Dayakan dialog rentetan ingatan baharu"
+  },
+  "Enable per-process GPU adapter statistics": {
+    "ms": "Dayakan statistik penyesuai GPU bagi setiap proses"
+  },
+  "Enable process monitor (experimental)": {
+    "ms": "Dayakan pemantau proses (percubaan)"
+  },
+  "Enable streamer mode (disable window capture) (experimental)": {
+    "ms": "Dayakan mod penstrim (nyahdayakan tangkapan tetingkap) (percubaan)"
+  },
+  "Enable tray information window": {
+    "ms": "Dayakan tetingkap maklumat dulang"
+  },
+  "Enable undecorated symbols": {
+    "ms": "Dayakan simbol tanpa hiasan"
+  },
+  "Enable view borders": {
+    "ms": "Dayakan sempadan paparan"
+  },
+  "Event Pair": {
+    "ms": "Pasangan peristiwa"
+  },
+  "Examples:\nWdi*\nseclogon": {
+    "ms": "Contoh:\nWdi*\nseclogon"
+  },
+  "Examples:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*": {
+    "ms": "Contoh:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*"
+  },
+  "Exception dispatches": {
+    "ms": "Penghantaran pengecualian"
+  },
+  "Exit: 0x": {
+    "ms": "Status keluar: 0x"
+  },
+  "Exited": {
+    "ms": "Telah keluar"
+  },
+  "Face: %s, Height: %d": {
+    "ms": "Fon: %s, tinggi: %d"
+  },
+  "Fiber": {
+    "ms": "Fiber"
+  },
+  "Filename": {
+    "ms": "Nama fail"
+  },
+  "Filter write-combined memory": {
+    "ms": "Tapis ingatan write-combined"
+  },
+  "Free clusters": {
+    "ms": "Kluster kosong"
+  },
+  "Free memory: ": {
+    "ms": "Ingatan kosong: "
+  },
+  "Frees (delta)": {
+    "ms": "Pembebasan (delta)"
+  },
+  "Frees (total)": {
+    "ms": "Jumlah pembebasan"
+  },
+  "Frees delta": {
+    "ms": "Delta pembebasan"
+  },
+  "FsControlCode: 0x": {
+    "ms": "FsControlCode: 0x"
+  },
+  "GDI shared handle table": {
+    "ms": "Jadual handle kongsi GDI"
+  },
+  "GPU Adapter Details": {
+    "ms": "Butiran penyesuai GPU"
+  },
+  "GPU Nodes": {
+    "ms": "Nod GPU"
+  },
+  "GetProcAddress": {
+    "ms": "GetProcAddress"
+  },
+  "Go to &upper device driver": {
+    "ms": "Pergi ke pemacu peranti lapisan atas(&u)"
+  },
+  "Granted access (symbolic)": {
+    "ms": "Capaian diberikan (simbolik)"
+  },
+  "Guid": {
+    "ms": "GUID"
+  },
+  "Guid Name": {
+    "ms": "Nama GUID"
+  },
+  "Guid: ": {
+    "ms": "GUID: "
+  },
+  "Handle Create (Desktop)": {
+    "ms": "Penciptaan handle (desktop)"
+  },
+  "Handle Create (Process)": {
+    "ms": "Penciptaan handle (proses)"
+  },
+  "Handle Create (Thread)": {
+    "ms": "Penciptaan handle (thread)"
+  },
+  "Handle Duplicate (Desktop)": {
+    "ms": "Penduaan handle (desktop)"
+  },
+  "Handle Duplicate (Process)": {
+    "ms": "Penduaan handle (proses)"
+  },
+  "Handle Duplicate (Thread)": {
+    "ms": "Penduaan handle (thread)"
+  },
+  "Handle Statistics": {
+    "ms": "Statistik handle"
+  },
+  "Handle count": {
+    "ms": "Bilangan handle"
+  },
+  "Handle snapshots": {
+    "ms": "Petikan handle"
+  },
+  "Handler": {
+    "ms": "Pengendali"
+  },
+  "Hashes": {
+    "ms": "Cincangan"
+  },
+  "Headers": {
+    "ms": "Pengepala"
+  },
+  "Heap Counters": {
+    "ms": "Pembilang heap"
+  },
+  "Hide &system processes": {
+    "ms": "Sembunyikan proses sistem(&s)"
+  },
+  "Hide cmd": {
+    "ms": "Sembunyikan cmd"
+  },
+  "Hide default": {
+    "ms": "Sembunyikan item lalai"
+  },
+  "Hide default namespace": {
+    "ms": "Sembunyikan ruang nama lalai"
+  },
+  "Hide default services": {
+    "ms": "Sembunyikan perkhidmatan lalai"
+  },
+  "Hide dynamic": {
+    "ms": "Sembunyikan item dinamik"
+  },
+  "Hide etw handles": {
+    "ms": "Sembunyikan handle ETW"
+  },
+  "Hide executable": {
+    "ms": "Sembunyikan item boleh laku"
+  },
+  "Hide exports with invalid RVA": {
+    "ms": "Sembunyikan eksport dengan RVA tidak sah"
+  },
+  "Hide free pages": {
+    "ms": "Sembunyikan halaman kosong"
+  },
+  "Hide guard pages": {
+    "ms": "Sembunyikan halaman kawalan"
+  },
+  "Hide gui": {
+    "ms": "Sembunyikan GUI"
+  },
+  "Hide inherit handles": {
+    "ms": "Sembunyikan handle boleh diwarisi"
+  },
+  "Hide inline frames": {
+    "ms": "Sembunyikan bingkai sebaris"
+  },
+  "Hide knowndlls images": {
+    "ms": "Sembunyikan imej KnownDlls"
+  },
+  "Hide low image coherency": {
+    "ms": "Sembunyikan item dengan kesepaduan imej rendah"
+  },
+  "Hide mapped": {
+    "ms": "Sembunyikan item yang dipetakan"
+  },
+  "Hide modified": {
+    "ms": "Sembunyikan item yang diubah suai"
+  },
+  "Hide native": {
+    "ms": "Sembunyikan item asli"
+  },
+  "Hide process": {
+    "ms": "Sembunyikan proses"
+  },
+  "Hide protected handles": {
+    "ms": "Sembunyikan handle yang dilindungi"
+  },
+  "Hide readable": {
+    "ms": "Sembunyikan item boleh dibaca"
+  },
+  "Hide reserved pages": {
+    "ms": "Sembunyikan halaman rizab"
+  },
+  "Hide si&gned processes": {
+    "ms": "Sembunyikan proses yang ditandatangani(&g)"
+  },
+  "Hide static": {
+    "ms": "Sembunyikan item statik"
+  },
+  "Hide suspended": {
+    "ms": "Sembunyikan item yang digantung"
+  },
+  "Hide system": {
+    "ms": "Sembunyikan item sistem"
+  },
+  "Hide system frames": {
+    "ms": "Sembunyikan bingkai sistem"
+  },
+  "Hide unnamed handles": {
+    "ms": "Sembunyikan handle tanpa nama"
+  },
+  "Hide user": {
+    "ms": "Sembunyikan item pengguna"
+  },
+  "Hide user frames": {
+    "ms": "Sembunyikan bingkai pengguna"
+  },
+  "Hide verified": {
+    "ms": "Sembunyikan item yang disahkan"
+  },
+  "Hide writable": {
+    "ms": "Sembunyikan item boleh ditulis"
+  },
+  "Highlight .NET modules": {
+    "ms": "Serlahkan modul .NET"
+  },
+  "Highlight CFG pages": {
+    "ms": "Serlahkan halaman CFG"
+  },
+  "Highlight cmd": {
+    "ms": "Serlahkan cmd"
+  },
+  "Highlight code": {
+    "ms": "Serlahkan kod"
+  },
+  "Highlight default": {
+    "ms": "Serlahkan item lalai"
+  },
+  "Highlight default IME windows": {
+    "ms": "Serlahkan tetingkap IME lalai"
+  },
+  "Highlight default namespace": {
+    "ms": "Serlahkan ruang nama lalai"
+  },
+  "Highlight delay execution": {
+    "ms": "Serlahkan item pelaksanaan tertunda"
+  },
+  "Highlight dynamic": {
+    "ms": "Serlahkan item dinamik"
+  },
+  "Highlight executable": {
+    "ms": "Serlahkan item boleh laku"
+  },
+  "Highlight executable pages": {
+    "ms": "Serlahkan halaman boleh laku"
+  },
+  "Highlight executive": {
+    "ms": "Serlahkan item Executive"
+  },
+  "Highlight forwarded exports": {
+    "ms": "Serlahkan eksport yang dimajukan"
+  },
+  "Highlight gui": {
+    "ms": "Serlahkan GUI"
+  },
+  "Highlight immersive modules": {
+    "ms": "Serlahkan modul imersif"
+  },
+  "Highlight inherit handles": {
+    "ms": "Serlahkan handle boleh diwarisi"
+  },
+  "Highlight inline frames": {
+    "ms": "Serlahkan bingkai sebaris"
+  },
+  "Highlight knowndlls images": {
+    "ms": "Serlahkan imej KnownDlls"
+  },
+  "Highlight low image coherency": {
+    "ms": "Serlahkan item dengan kesepaduan imej rendah"
+  },
+  "Highlight mapped modules": {
+    "ms": "Serlahkan modul yang dipetakan"
+  },
+  "Highlight message-only windows": {
+    "ms": "Serlahkan tetingkap mesej sahaja"
+  },
+  "Highlight modified": {
+    "ms": "Serlahkan item yang diubah suai"
+  },
+  "Highlight modified/COW pages": {
+    "ms": "Serlahkan halaman diubah suai/COW"
+  },
+  "Highlight native": {
+    "ms": "Serlahkan item asli"
+  },
+  "Highlight native modules": {
+    "ms": "Serlahkan modul asli"
+  },
+  "Highlight ordinal exports": {
+    "ms": "Serlahkan eksport ordinal"
+  },
+  "Highlight private pages": {
+    "ms": "Serlahkan halaman peribadi"
+  },
+  "Highlight process": {
+    "ms": "Serlahkan proses"
+  },
+  "Highlight protected handles": {
+    "ms": "Serlahkan handle yang dilindungi"
+  },
+  "Highlight queue": {
+    "ms": "Serlahkan item baris gilir"
+  },
+  "Highlight readable": {
+    "ms": "Serlahkan item boleh dibaca"
+  },
+  "Highlight relocated modules": {
+    "ms": "Serlahkan modul yang ditempatkan semula"
+  },
+  "Highlight suspended": {
+    "ms": "Serlahkan item yang digantung"
+  },
+  "Highlight system": {
+    "ms": "Serlahkan item sistem"
+  },
+  "Highlight system frames": {
+    "ms": "Serlahkan bingkai sistem"
+  },
+  "Highlight system modules": {
+    "ms": "Serlahkan modul sistem"
+  },
+  "Highlight system pages": {
+    "ms": "Serlahkan halaman sistem"
+  },
+  "Highlight untrusted modules": {
+    "ms": "Serlahkan modul yang tidak dipercayai"
+  },
+  "Highlight user": {
+    "ms": "Serlahkan item pengguna"
+  },
+  "Highlight user frames": {
+    "ms": "Serlahkan bingkai pengguna"
+  },
+  "Highlight user request": {
+    "ms": "Serlahkan item permintaan pengguna"
+  },
+  "Highlight writable": {
+    "ms": "Serlahkan item boleh ditulis"
+  },
+  "Highlight": {
+    "ms": "Serlahkan"
+  },
+  "Highlighting": {
+    "ms": "Penyerlahan"
+  },
+  "Highlighting duration:": {
+    "ms": "Tempoh penyerlahan:"
+  },
+  "Home directory": {
+    "ms": "Direktori utama"
+  },
+  "Home directory drive": {
+    "ms": "Pemacu direktori utama"
+  },
+  "Hostname": {
+    "ms": "Nama hos"
+  },
+  "I/O deltas": {
+    "ms": "Delta I/O"
+  },
+  "I/O other bytes": {
+    "ms": "Bait I/O lain"
+  },
+  "I/O read+other rate": {
+    "ms": "Kadar I/O baca+lain"
+  },
+  "I/O writes delta": {
+    "ms": "Delta penulisan I/O"
+  },
+  "IAT %05x reg x%u%ls%ls": {
+    "ms": "IAT %05x reg x%u%ls%ls"
+  },
+  "IAT Slot": {
+    "ms": "Slot IAT"
+  },
+  "IATEntry": {
+    "ms": "Entri IAT"
+  },
+  "Id": {
+    "ms": "ID"
+  },
+  "Id: %lu, ChecksumType: %lu": {
+    "ms": "Id: %lu, ChecksumType: %lu"
+  },
+  "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s": {
+    "ms": "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s"
+  },
+  "Image Load": {
+    "ms": "Pemuatan imej"
+  },
+  "Impersonation": {
+    "ms": "Penyamaran"
+  },
+  "Implicit MTA": {
+    "ms": "MTA tersirat"
+  },
+  "Inactive columns...": {
+    "ms": "Lajur tidak aktif..."
+  },
+  "Inactive columns:": {
+    "ms": "Lajur tidak aktif:"
+  },
+  "Include usage of collapsed processes": {
+    "ms": "Sertakan penggunaan proses yang diruntuhkan"
+  },
+  "Index": {
+    "ms": "Indeks"
+  },
+  "Index: ": {
+    "ms": "Indeks: "
+  },
+  "Initialized": {
+    "ms": "Dimulakan"
+  },
+  "Initializing System Informer kernel driver...": {
+    "ms": "Memulakan pemacu kernel System Informer..."
+  },
+  "Initializing kernelbase symbols...": {
+    "ms": "Memulakan simbol kernelbase..."
+  },
+  "Initializing...": {
+    "ms": "Memulakan..."
+  },
+  "Input": {
+    "ms": "Input"
+  },
+  "Input Prompt": {
+    "ms": "Gesaan input"
+  },
+  "Internal state directory:": {
+    "ms": "Direktori keadaan dalaman:"
+  },
+  "Internal state key:": {
+    "ms": "Kunci keadaan dalaman:"
+  },
+  "Interrupts and DPCs": {
+    "ms": "Sampukan dan DPC"
+  },
+  "Interrupts delta": {
+    "ms": "Delta sampukan"
+  },
+  "Invalid hash": {
+    "ms": "Cincangan tidak sah"
+  },
+  "Invalid install location.": {
+    "ms": "Lokasi pemasangan tidak sah."
+  },
+  "IoControlCode: 0x": {
+    "ms": "IoControlCode: 0x"
+  },
+  "Issuer": {
+    "ms": "Pengeluar"
+  },
+  "Job Object ID": {
+    "ms": "ID objek job"
+  },
+  "Kernel time (period)": {
+    "ms": "Masa kernel (tempoh)"
+  },
+  "Key modified time": {
+    "ms": "Masa kunci diubah suai"
+  },
+  "Known Bad": {
+    "ms": "Diketahui berbahaya"
+  },
+  "Known Bad (Boot Critical)": {
+    "ms": "Diketahui berbahaya (penting untuk but)"
+  },
+  "Known Good": {
+    "ms": "Diketahui selamat"
+  },
+  "KsiOsBuild: ": {
+    "ms": "KsiOsBuild: "
+  },
+  "Large Pool Allocations": {
+    "ms": "Peruntukan kumpulan besar"
+  },
+  "Last failed logon": {
+    "ms": "Log masuk gagal terakhir"
+  },
+  "Lazy start": {
+    "ms": "Mula tertunda"
+  },
+  "Line number": {
+    "ms": "Nombor baris"
+  },
+  "Link state": {
+    "ms": "Keadaan pautan"
+  },
+  "Linklocal": {
+    "ms": "Pautan setempat"
+  },
+  "Links": {
+    "ms": "Pautan"
+  },
+  "Live kernel dump": {
+    "ms": "Longgokan kernel langsung"
+  },
+  "Load config": {
+    "ms": "Konfigurasi pemuatan"
+  },
+  "Load count": {
+    "ms": "Bilangan pemuatan"
+  },
+  "Load module...": {
+    "ms": "Muat modul..."
+  },
+  "Load reason": {
+    "ms": "Sebab pemuatan"
+  },
+  "Load time": {
+    "ms": "Masa pemuatan"
+  },
+  "Loading strings...": {
+    "ms": "Memuatkan rentetan..."
+  },
+  "Loading symbols...": {
+    "ms": "Memuatkan simbol..."
+  },
+  "Loading...": {
+    "ms": "Memuatkan..."
+  },
+  "Loadlibrary": {
+    "ms": "Loadlibrary"
+  },
+  "Local address scope": {
+    "ms": "Skop alamat setempat"
+  },
+  "Local hostname": {
+    "ms": "Nama hos setempat"
+  },
+  "Local port": {
+    "ms": "Port setempat"
+  },
+  "Local port service": {
+    "ms": "Perkhidmatan port setempat"
+  },
+  "Lock the toolbar": {
+    "ms": "Kunci bar alat"
+  },
+  "Locked WS": {
+    "ms": "Set kerja dikunci"
+  },
+  "Locks...": {
+    "ms": "Kunci..."
+  },
+  "Logging": {
+    "ms": "Pengelogan"
+  },
+  "Logoff time": {
+    "ms": "Masa log keluar"
+  },
+  "Longon script": {
+    "ms": "Skrip log masuk"
+  },
+  "Loopback": {
+    "ms": "Gelung balik"
+  },
+  "Mapped": {
+    "ms": "Dipetakan"
+  },
+  "Mapped IO": {
+    "ms": "I/O dipetakan"
+  },
+  "Mapped file": {
+    "ms": "Fail dipetakan"
+  },
+  "Mapped reads": {
+    "ms": "Bacaan dipetakan"
+  },
+  "Mapped writes": {
+    "ms": "Penulisan dipetakan"
+  },
+  "Mapped writes delta": {
+    "ms": "Delta penulisan dipetakan"
+  },
+  "Mappings": {
+    "ms": "Pemetaan"
+  },
+  "Max Tracert Hops:": {
+    "ms": "Hop Tracert maksimum:"
+  },
+  "Max instances": {
+    "ms": "Instans maksimum"
+  },
+  "Memory Bandwidth": {
+    "ms": "Lebar jalur ingatan"
+  },
+  "Monospace...": {
+    "ms": "Monospace..."
+  },
+  "Multicast": {
+    "ms": "Multisiar"
+  },
+  "Mutant": {
+    "ms": "Mutant"
+  },
+  "NPU Adapter Details": {
+    "ms": "Butiran penyesuai NPU"
+  },
+  "NPU Nodes": {
+    "ms": "Nod NPU"
+  },
+  "NT Heap (Lookaside)": {
+    "ms": "Heap NT (Lookaside)"
+  },
+  "NTFS Reparse Points": {
+    "ms": "Titik huraian semula NTFS"
+  },
+  "Named Pipes": {
+    "ms": "Paip bernama"
+  },
+  "Namespace": {
+    "ms": "Ruang nama"
+  },
+  "Native image path": {
+    "ms": "Laluan imej asli"
+  },
+  "Loading directories from image...": {
+    "ms": "Memuatkan direktori daripada imej..."
+  },
+  "Loading dynamic relocations from image...": {
+    "ms": "Memuatkan penempatan semula dinamik daripada imej..."
+  },
+  "Loading exports from image...": {
+    "ms": "Memuatkan eksport daripada imej..."
+  },
+  "Loading imports from image...": {
+    "ms": "Memuatkan import daripada imej..."
+  },
+  "Loading resources from image...": {
+    "ms": "Memuatkan sumber daripada imej..."
+  },
+  "Loading sections from image...": {
+    "ms": "Memuatkan bahagian daripada imej..."
+  },
+  "Loading strings from image...": {
+    "ms": "Memuatkan rentetan daripada imej..."
+  },
+  "Log all events to this file (leave blank to disable this feature):": {
+    "ms": "Log semua peristiwa ke fail ini (biarkan kosong untuk menyahdayakan ciri ini):"
+  },
+  "Memory (Node: ": {
+    "ms": "Ingatan (nod: "
+  },
+  "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu": {
+    "ms": "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu"
+  },
+  "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s": {
+    "ms": "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s"
+  },
+  "MinorFunction: 0x": {
+    "ms": "MinorFunction: 0x"
+  },
+  "New credentials": {
+    "ms": "Kelayakan baharu"
+  },
+  "No-Execute-Up": {
+    "ms": "Larang pelaksanaan ke tahap lebih tinggi"
+  },
+  "No-Read-Up": {
+    "ms": "Larang baca ke tahap lebih tinggi"
+  },
+  "No-Write-Up": {
+    "ms": "Larang tulis ke tahap lebih tinggi"
+  },
+  "Nodes": {
+    "ms": "Nod"
+  },
+  "Non-paged allocations (delta)": {
+    "ms": "peruntukan pool tidak berhalaman (delta)"
+  },
+  "Non-paged allocations (total)": {
+    "ms": "peruntukan pool tidak berhalaman (jumlah)"
+  },
+  "Non-paged bytes (delta)": {
+    "ms": "bait pool tidak berhalaman (delta)"
+  },
+  "Non-paged bytes (total)": {
+    "ms": "bait pool tidak berhalaman (jumlah)"
+  },
+  "Non-paged current (delta)": {
+    "ms": "semasa pool tidak berhalaman (delta)"
+  },
+  "Non-paged current (total)": {
+    "ms": "semasa pool tidak berhalaman (jumlah)"
+  },
+  "Non-paged frees (delta)": {
+    "ms": "pembebasan pool tidak berhalaman (delta)"
+  },
+  "Non-paged frees (total)": {
+    "ms": "pembebasan pool tidak berhalaman (jumlah)"
+  },
+  "Nonpaged size": {
+    "ms": "Saiz tidak berhalaman"
+  },
+  "Ntdll handles": {
+    "ms": "Handle Ntdll"
+  },
+  "Offset": {
+    "ms": "Ofset"
+  },
+  "Offset: ": {
+    "ms": "Ofset: "
+  },
+  "Open &key": {
+    "ms": "Buka kunci daftaran(&k)"
+  },
+  "Open &source link": {
+    "ms": "Buka pautan sumber(&s)"
+  },
+  "Open key": {
+    "ms": "Buka kunci daftaran"
+  },
+  "Open native file location": {
+    "ms": "Buka lokasi fail asli"
+  },
+  "OpenResult: ": {
+    "ms": "OpenResult: "
+  },
+  "Ordinal/Hint": {
+    "ms": "Ordinal/Petunjuk"
+  },
+  "Other bytes": {
+    "ms": "Bait lain"
+  },
+  "Other bytes delta": {
+    "ms": "Delta bait lain"
+  },
+  "Other bytes:": {
+    "ms": "Bait lain:"
+  },
+  "Outbound quota": {
+    "ms": "Kuota keluar"
+  },
+  "Overlay": {
+    "ms": "Data tindanan"
+  },
+  "Overwritten": {
+    "ms": "Ditulis ganti"
+  },
+  "PCR bank:": {
+    "ms": "Bank PCR:"
+  },
+  "PCR state": {
+    "ms": "Keadaan PCR"
+  },
+  "PE Viewer": {
+    "ms": "Pemapar PE"
+  },
+  "PE viewer:": {
+    "ms": "Pemapar PE:"
+  },
+  "Package": {
+    "ms": "Pakej"
+  },
+  "Package:": {
+    "ms": "Pakej:"
+  },
+  "Package: ": {
+    "ms": "Pakej: "
+  },
+  "Page faults delta": {
+    "ms": "Delta ralat halaman"
+  },
+  "Page reads delta": {
+    "ms": "Delta bacaan halaman"
+  },
+  "Paged allocations (delta)": {
+    "ms": "peruntukan pool berhalaman (delta)"
+  },
+  "Paged allocations (total)": {
+    "ms": "peruntukan pool berhalaman (jumlah)"
+  },
+  "Paged bytes (delta)": {
+    "ms": "bait pool berhalaman (delta)"
+  },
+  "Paged bytes (total)": {
+    "ms": "bait pool berhalaman (jumlah)"
+  },
+  "Paged current (delta)": {
+    "ms": "semasa pool berhalaman (delta)"
+  },
+  "Paged current (total)": {
+    "ms": "semasa pool berhalaman (jumlah)"
+  },
+  "Paged frees (delta)": {
+    "ms": "pembebasan pool berhalaman (delta)"
+  },
+  "Paged frees (total)": {
+    "ms": "pembebasan pool berhalaman (jumlah)"
+  },
+  "Paged size": {
+    "ms": "Saiz berhalaman"
+  },
+  "Pagefile writes delta": {
+    "ms": "Delta penulisan fail halaman"
+  },
+  "Paging": {
+    "ms": "Penghalamanan"
+  },
+  "Parent": {
+    "ms": "Induk"
+  },
+  "Parent PID": {
+    "ms": "PID induk"
+  },
+  "Parent base address": {
+    "ms": "Alamat asas induk"
+  },
+  "Parent console PID": {
+    "ms": "PID konsol induk"
+  },
+  "Parent console:": {
+    "ms": "Konsol induk:"
+  },
+  "Parent:": {
+    "ms": "Induk:"
+  },
+  "Password last set": {
+    "ms": "Masa kata laluan kali terakhir ditetapkan"
+  },
+  "Paste": {
+    "ms": "Tampal"
+  },
+  "Path": {
+    "ms": "Laluan"
+  },
+  "Peak non-paged pool": {
+    "ms": "Puncak pool tidak berhalaman"
+  },
+  "Peak paged pool": {
+    "ms": "Puncak pool berhalaman"
+  },
+  "Peak private bytes": {
+    "ms": "Puncak bait peribadi"
+  },
+  "Peak virtual size": {
+    "ms": "Saiz maya puncak"
+  },
+  "Pending IRP": {
+    "ms": "IRP belum selesai"
+  },
+  "Pending...": {
+    "ms": "Belum selesai..."
+  },
+  "Per-monitor V2": {
+    "ms": "Setiap monitor V2"
+  },
+  "Per-monitor aware": {
+    "ms": "Peka DPI setiap monitor"
+  },
+  "Persist tray icon layout": {
+    "ms": "Kekalkan susun atur ikon dulang"
+  },
+  "Pids": {
+    "ms": "PID"
+  },
+  "Pings lost: 0 (0%)": {
+    "ms": "Ping hilang: 0 (0%)"
+  },
+  "Policy": {
+    "ms": "Dasar"
+  },
+  "Pool Table": {
+    "ms": "Jadual pool"
+  },
+  "Power Policies": {
+    "ms": "Dasar kuasa"
+  },
+  "Power throttling": {
+    "ms": "Pendikitan kuasa"
+  },
+  "Present duration": {
+    "ms": "Tempoh persembahan"
+  },
+  "Present interval": {
+    "ms": "Sela persembahan"
+  },
+  "Preshutdown timeout:": {
+    "ms": "Tamat masa prapenutupan:"
+  },
+  "Preview": {
+    "ms": "Pratonton"
+  },
+  "Principal": {
+    "ms": "Prinsipal"
+  },
+  "Priority (symbolic)": {
+    "ms": "Keutamaan (simbolik)"
+  },
+  "Private WS": {
+    "ms": "Set kerja peribadi"
+  },
+  "Private bytes delta": {
+    "ms": "Delta bait peribadi"
+  },
+  "Process activation context data": {
+    "ms": "Data konteks pengaktifan proses"
+  },
+  "Process handles": {
+    "ms": "Handle proses"
+  },
+  "Processes in job:": {
+    "ms": "Proses dalam job:"
+  },
+  "Processing stack frames...": {
+    "ms": "Memproses bingkai tindanan..."
+  },
+  "ProdID": {
+    "ms": "ProdID"
+  },
+  "Program:": {
+    "ms": "Program:"
+  },
+  "Property": {
+    "ms": "Sifat"
+  },
+  "Property Editor": {
+    "ms": "Penyunting sifat"
+  },
+  "Property Storage": {
+    "ms": "Storan sifat"
+  },
+  "PublicKeyToken:": {
+    "ms": "PublicKeyToken:"
+  },
+  "Queue delta": {
+    "ms": "Delta baris gilir"
+  },
+  "Read bytes delta": {
+    "ms": "Delta bait dibaca"
+  },
+  "Read rate average": {
+    "ms": "Kadar bacaan purata"
+  },
+  "Reads delta": {
+    "ms": "Delta bacaan"
+  },
+  "Receive bytes delta": {
+    "ms": "Delta bait diterima"
+  },
+  "Receives delta": {
+    "ms": "Delta penerimaan"
+  },
+  "Recursion count": {
+    "ms": "Bilangan rekursi"
+  },
+  "Refresh a&utomatically\bF6": {
+    "ms": "Segar semula secara automatik(&u)\bF6"
+  },
+  "Refresh i&nterval": {
+    "ms": "Sela penyegaran(&n)"
+  },
+  "Regex (case-insensitive)...": {
+    "ms": "Regex (tidak peka huruf besar/kecil)..."
+  },
+  "Regex...": {
+    "ms": "Regex..."
+  },
+  "Region base": {
+    "ms": "Alamat asas kawasan"
+  },
+  "Register": {
+    "ms": "Daftar"
+  },
+  "Register %u": {
+    "ms": "Daftar %u"
+  },
+  "Registry": {
+    "ms": "Daftaran"
+  },
+  "Registry handles": {
+    "ms": "Handle daftaran"
+  },
+  "Relocations": {
+    "ms": "Penempatan semula"
+  },
+  "Remote clients": {
+    "ms": "Klien jauh"
+  },
+  "Remote hostname": {
+    "ms": "Nama hos jauh"
+  },
+  "Remote port": {
+    "ms": "Port jauh"
+  },
+  "Remote port service": {
+    "ms": "Perkhidmatan port jauh"
+  },
+  "No answer in %u seconds keeps asking each time.": {
+    "ms": "Jika tiada jawapan dalam %u saat, pengesahan terus diminta setiap kali."
+  },
+  "Private RAM is the private working set: RAM-resident memory that is not shared. It differs from Private Bytes, which measures private committed memory whether or not it is currently in RAM. Group rows show the total for the grouped processes.": {
+    "ms": "RAM peribadi ialah set kerja peribadi: ingatan yang berada dalam RAM dan tidak dikongsi. Ia berbeza daripada Private Bytes, yang mengukur ingatan dikomit peribadi sama ada ia kini berada dalam RAM atau tidak. Baris kumpulan menunjukkan jumlah proses dalam kumpulan itu."
+  },
+  "RAM (WS) is the working set: memory currently resident in RAM, including private and shared pages. It differs from Private Bytes (private commit). Shared pages can appear in multiple processes, so process and group totals overlap and do not represent unique system RAM use. Group rows show the same total whether expanded or collapsed.": {
+    "ms": "RAM (WS) ialah set kerja: ingatan yang kini berada dalam RAM, termasuk halaman peribadi dan kongsi. Ia berbeza daripada Private Bytes (komit peribadi). Halaman kongsi boleh muncul dalam pelbagai proses, jadi jumlah proses dan kumpulan bertindih dan tidak mewakili penggunaan RAM sistem yang unik. Baris kumpulan menunjukkan jumlah yang sama sama ada dikembangkan atau diruntuhkan."
+  },
+  "&Reset": {
+    "ms": "Tetapkan semula(&R)"
+  },
+  "Re&set": {
+    "ms": "Tetapkan semula(&s)"
+  },
+  "Removing previous shortcuts...": {
+    "ms": "Mengalih keluar pintasan lama..."
+  },
+  "Rename": {
+    "ms": "Namakan semula"
+  },
+  "Reparse tag": {
+    "ms": "Tag huraian semula"
+  },
+  "Required State Failure": {
+    "ms": "Kegagalan keadaan diperlukan"
+  },
+  "Reset": {
+    "ms": "Tetapkan semula"
+  },
+  "Reset persistent layout": {
+    "ms": "Tetapkan semula susun atur yang disimpan"
+  },
+  "Resolve DNS over HTTPS (DoH)": {
+    "ms": "Selesaikan DNS melalui HTTPS (DoH)"
+  },
+  "Resolve ghost windows to hung windows": {
+    "ms": "Selesaikan tetingkap hantu kepada tetingkap tidak responsif"
+  },
+  "Resolving symbols...": {
+    "ms": "Menyelesaikan simbol..."
+  },
+  "Revoke grants": {
+    "ms": "Batalkan pemberian kebenaran"
+  },
+  "Run as &package...\bCtrl+Shift+P": {
+    "ms": "Jalankan sebagai pakej...(&p)\bCtrl+Shift+P"
+  },
+  "Run program": {
+    "ms": "Jalankan program"
+  },
+  "Running": {
+    "ms": "Berjalan"
+  },
+  "Runtime Debug": {
+    "ms": "Nyahpepijat masa jalan"
+  },
+  "S&hadow stack...": {
+    "ms": "Tindanan bayang...(&h)"
+  },
+  "SEH Handler": {
+    "ms": "Pengendali SEH"
+  },
+  "Save resource...": {
+    "ms": "Simpan sumber..."
+  },
+  "Scanning disabled": {
+    "ms": "Pengimbasan dinyahdayakan"
+  },
+  "Scroll Down": {
+    "ms": "Tatal ke bawah"
+  },
+  "Search Assemblies (Ctrl+K)": {
+    "ms": "Cari assembly (Ctrl+K)"
+  },
+  "Search Windows (Ctrl+K)": {
+    "ms": "Cari tetingkap (Ctrl+K)"
+  },
+  "Search disabled": {
+    "ms": "Carian dinyahdayakan"
+  },
+  "Searching memory strings...": {
+    "ms": "Mencari rentetan ingatan..."
+  },
+  "Secure Boot Certificates": {
+    "ms": "Sijil but selamat"
+  },
+  "Segment Heap (Lookaside)": {
+    "ms": "Heap segmen (Lookaside)"
+  },
+  "Select Close to exit setup.": {
+    "ms": "Pilih Tutup untuk keluar daripada persediaan."
+  },
+  "Select Close to exit.": {
+    "ms": "Pilih Tutup untuk keluar."
+  },
+  "Selected private bytes: ": {
+    "ms": "Bait peribadi dipilih: "
+  },
+  "Semaphore": {
+    "ms": "Semaphore"
+  },
+  "Send bytes delta": {
+    "ms": "Delta bait dihantar"
+  },
+  "Session": {
+    "ms": "Sesi"
+  },
+  "Session ID": {
+    "ms": "ID sesi"
+  },
+  "Session ID:": {
+    "ms": "ID sesi:"
+  },
+  "Session grants": {
+    "ms": "Kebenaran sesi"
+  },
+  "Session:": {
+    "ms": "Sesi:"
+  },
+  "Setting Editor": {
+    "ms": "Penyunting tetapan"
+  },
+  "Shadow Stack": {
+    "ms": "Tindanan bayang"
+  },
+  "Shadow stack": {
+    "ms": "Tindanan bayang"
+  },
+  "Shadow stack...": {
+    "ms": "Tindanan bayang..."
+  },
+  "Severity": {
+    "ms": "Keterukan"
+  },
+  "Shadow stack (thread %lu)": {
+    "ms": "Tindanan bayang (thread %lu)"
+  },
+  "Shareable WS": {
+    "ms": "Set kerja boleh kongsi"
+  },
+  "Shared WS": {
+    "ms": "Set kerja kongsi"
+  },
+  "Shared commit": {
+    "ms": "Komit kongsi"
+  },
+  "Shared state directory:": {
+    "ms": "Direktori keadaan kongsi:"
+  },
+  "Shared state key:": {
+    "ms": "Kunci keadaan kongsi:"
+  },
+  "Shortcut Options": {
+    "ms": "Pilihan pintasan"
+  },
+  "Show all-valid (no CFG) ranges": {
+    "ms": "Tunjukkan julat semua sah (tanpa CFG)"
+  },
+  "Shu&t down": {
+    "ms": "Tutup sistem(&t)"
+  },
+  "Shu&t down (Critical)": {
+    "ms": "Tutup sistem (kritikal)(&t)"
+  },
+  "Shu&t down (Native)": {
+    "ms": "Tutup sistem (asli)(&t)"
+  },
+  "Silo": {
+    "ms": "Silo"
+  },
+  "Size all columns to fit": {
+    "ms": "Laraskan lebar semua lajur"
+  },
+  "Size column to fit": {
+    "ms": "Laraskan lebar lajur"
+  },
+  "Sizes in bytes": {
+    "ms": "Saiz dalam bait"
+  },
+  "Skip .text section": {
+    "ms": "Langkau bahagian .text"
+  },
+  "Skip strings with numbers": {
+    "ms": "Langkau rentetan dengan nombor"
+  },
+  "Skip strings with symbols": {
+    "ms": "Langkau rentetan dengan simbol"
+  },
+  "Sort &child processes": {
+    "ms": "Isih proses anak(&c)"
+  },
+  "Sort &root processes": {
+    "ms": "Isih proses akar(&r)"
+  },
+  "Standby": {
+    "ms": "Tunggu"
+  },
+  "Start address (Native)": {
+    "ms": "Alamat mula (asli)"
+  },
+  "Start program when setup exits": {
+    "ms": "Mulakan program apabila persediaan keluar"
+  },
+  "Startup delay (seconds):": {
+    "ms": "Kelewatan permulaan (saat):"
+  },
+  "State": {
+    "ms": "Keadaan"
+  },
+  "String Search": {
+    "ms": "Carian rentetan"
+  },
+  "String/Ordinal": {
+    "ms": "Rentetan/Ordinal"
+  },
+  "Strings": {
+    "ms": "Rentetan"
+  },
+  "Strings...": {
+    "ms": "Rentetan..."
+  },
+  "Superseded": {
+    "ms": "Digantikan"
+  },
+  "System Informer Setup": {
+    "ms": "Persediaan System Informer"
+  },
+  "System Informer Setup Wizard failed": {
+    "ms": "Bestari persediaan System Informer gagal"
+  },
+  "System calls delta": {
+    "ms": "Delta panggilan sistem"
+  },
+  "System file cache emptied: ": {
+    "ms": "Cache fail sistem dikosongkan: "
+  },
+  "shut down": {
+    "ms": "Tutup sistem"
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nFirst target: %s\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "ms": "System Informer: benarkan ejen yang disambungkan untuk %s sepanjang baki sesi ini?\n\nSasaran pertama: %s\n\nDiminta oleh: %s\n\nSahkan hanya jika anda memang berniat melakukannya."
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "ms": "System Informer: benarkan ejen yang disambungkan untuk %s sepanjang baki sesi ini?\n\nDiminta oleh: %s\n\nSahkan hanya jika anda memang berniat melakukannya."
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\n%s\n\nRequested by: %s\n\nThis request was made by an AI agent through System Informer. Confirm only if you intended it.": {
+    "ms": "System Informer: benarkan ejen yang disambungkan untuk %s%s%s?\n\n%s\n\nDiminta oleh: %s\n\nPermintaan ini dibuat oleh ejen AI melalui System Informer. Sahkan hanya jika anda memang berniat melakukannya."
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\nRequested by: %s\n\nThis sends the request off this machine to a service on the internet. Confirm only if you intended it.": {
+    "ms": "System Informer: benarkan ejen yang disambungkan untuk %s%s%s?\n\nDiminta oleh: %s\n\nIni menghantar permintaan keluar daripada komputer ini kepada perkhidmatan di Internet. Sahkan hanya jika anda memang berniat melakukannya."
+  },
+  "Total clusters": {
+    "ms": "Jumlah kluster"
+  },
+  "Total free": {
+    "ms": "Jumlah kosong"
+  },
+  "Total handles found:": {
+    "ms": "Jumlah handle ditemui:"
+  },
+  "Transparent tray icons": {
+    "ms": "Ikon dulang lutsinar"
+  },
+  "Tray Icon": {
+    "ms": "Ikon dulang"
+  },
+  "Trigger": {
+    "ms": "Pencetus"
+  },
+  "Triggers": {
+    "ms": "Pencetus"
+  },
+  "UIAccess:": {
+    "ms": "UIAccess:"
+  },
+  "Unable to commit detours transaction.": {
+    "ms": "Tidak dapat mengkomit transaksi Detours."
+  },
+  "Unable to enumerate process handles": {
+    "ms": "Tidak boleh menyenaraikan handle proses"
+  },
+  "Unable to enumerate the CFG bitmap.": {
+    "ms": "Tidak boleh menyenaraikan bitmap CFG."
+  },
+  "Unable to load the archive file": {
+    "ms": "Tidak boleh memuatkan fail arkib"
+  },
+  "Unable to load the stack.": {
+    "ms": "Tidak dapat memuatkan tindanan."
+  },
+  "Unable to locate routines.": {
+    "ms": "Tidak dapat mencari rutin."
+  },
+  "Unable to log off the computer.": {
+    "ms": "Tidak dapat log keluar komputer."
+  },
+  "Unable to logoff the session": {
+    "ms": "Tidak boleh log keluar sesi"
+  },
+  "Unable to query pagefile information.": {
+    "ms": "Tidak boleh mendapatkan maklumat fail halaman."
+  },
+  "Unable to query the current affinity.": {
+    "ms": "Tidak dapat mendapatkan afiniti CPU semasa."
+  },
+  "Unable to read the mapped image.": {
+    "ms": "Tidak boleh membaca imej dipetakan."
+  },
+  "Unable to refresh the stack.": {
+    "ms": "Tidak boleh menyegar semula tindanan."
+  },
+  "Unable to remove the reparse point.": {
+    "ms": "Tidak dapat mengalih keluar titik huraian semula."
+  },
+  "Unable to save resource.": {
+    "ms": "Tidak dapat menyimpan sumber."
+  },
+  "Unable to save the live kernel dump.": {
+    "ms": "Tidak dapat menyimpan longgokan kernel langsung."
+  },
+  "Unable to shutdown WSL instances.": {
+    "ms": "Tidak boleh menutup instans WSL."
+  },
+  "Unable to terminate the job": {
+    "ms": "Tidak dapat menamatkan job"
+  },
+  "Unable to terminate the task.": {
+    "ms": "Tidak dapat menamatkan tugas."
+  },
+  "Unable to unload the module": {
+    "ms": "Tidak dapat menyahmuat modul"
+  },
+  "Undo": {
+    "ms": "Buat asal"
+  },
+  "Unicast": {
+    "ms": "Unisiar"
+  },
+  "Uninstall complete.": {
+    "ms": "Penyahpasangan selesai."
+  },
+  "Uninstall failed.": {
+    "ms": "Penyahpasangan gagal."
+  },
+  "Uninstalling": {
+    "ms": "Menyahpasang"
+  },
+  "Uninstalling System Informer...": {
+    "ms": "Menyahpasang System Informer..."
+  },
+  "Unloaded Modules": {
+    "ms": "Modul dinyahmuat"
+  },
+  "Unwind": {
+    "ms": "Unwind"
+  },
+  "Update and shut down": {
+    "ms": "Kemas kini dan tutup sistem"
+  },
+  "Uptime": {
+    "ms": "Masa beroperasi"
+  },
+  "User time (period)": {
+    "ms": "Masa pengguna (tempoh)"
+  },
+  "Verified signer": {
+    "ms": "Penandatangan disahkan"
+  },
+  "Thread Context": {
+    "ms": "Konteks thread"
+  },
+  "Thread Stack": {
+    "ms": "Tindanan thread"
+  },
+  "Thread Stack Scan": {
+    "ms": "Imbasan tindanan thread"
+  },
+  "Thumbprint": {
+    "ms": "Cap jari"
+  },
+  "Thumbprint (SHA1)": {
+    "ms": "Cap jari (SHA1)"
+  },
+  "Time Stamp": {
+    "ms": "Cap masa"
+  },
+  "Time stamp": {
+    "ms": "Cap masa"
+  },
+  "Timeout": {
+    "ms": "Tamat masa"
+  },
+  "Timeout (s):": {
+    "ms": "Tamat masa (s):"
+  },
+  "Timer": {
+    "ms": "Pemasa"
+  },
+  "Timestamp": {
+    "ms": "Cap masa"
+  },
+  "Toggle elevation": {
+    "ms": "Togol peningkatan keistimewaan"
+  },
+  "Volume": {
+    "ms": "Volum"
+  },
+  "Volume partition identifier(s)": {
+    "ms": "Pengecam petak volum"
+  },
+  "Volume serial number": {
+    "ms": "Nombor siri volum"
+  },
+  "Volume trim bytes": {
+    "ms": "Bait TRIM volum"
+  },
+  "Volume trim count": {
+    "ms": "Bilangan TRIM volum"
+  },
+  "Volume trim skipped bytes": {
+    "ms": "Bait dilangkau TRIM volum"
+  },
+  "Volume trim skipped count": {
+    "ms": "Bilangan TRIM volum dilangkau"
+  },
+  "Volume trim time": {
+    "ms": "Masa TRIM volum"
+  },
+  "Volume unique identifier": {
+    "ms": "Pengecam unik volum"
+  },
+  "Volume(s)": {
+    "ms": "Volum"
+  },
+  "WMI Root Namespace": {
+    "ms": "Ruang nama akar WMI"
+  },
+  "WS Watch": {
+    "ms": "Pemantauan set kerja"
+  },
+  "WS watch is enabled.": {
+    "ms": "Pemantauan set kerja didayakan."
+  },
+  "Wait Chain Traversal": {
+    "ms": "Traversal rantaian tunggu"
+  },
+  "Waiting exclusive count": {
+    "ms": "Bilangan penunggu eksklusif"
+  },
+  "Waiting shared count": {
+    "ms": "Bilangan penunggu kongsi"
+  },
+  "Welcome to the System Informer Setup Wizard": {
+    "ms": "Selamat datang ke bestari persediaan System Informer"
+  },
+  "Welcome to the System Informer Uninstall Wizard": {
+    "ms": "Selamat datang ke bestari penyahpasangan System Informer"
+  },
+  "Windows Defender Offline Scan": {
+    "ms": "Imbasan luar talian Windows Defender"
+  },
+  "With AVX state context registers": {
+    "ms": "Sertakan daftar konteks keadaan AVX"
+  },
+  "With full auxiliary state": {
+    "ms": "Sertakan keadaan tambahan penuh"
+  },
+  "With handle data": {
+    "ms": "Sertakan data handle"
+  },
+  "With private write-copy memory": {
+    "ms": "Sertakan ingatan salin semasa tulis peribadi"
+  },
+  "With unloaded modules": {
+    "ms": "Sertakan modul dinyahmuat"
+  },
+  "Without auxiliary state": {
+    "ms": "Tanpa keadaan tambahan"
+  },
+  "Worker Factory": {
+    "ms": "Worker Factory"
+  },
+  "Worker thread start: Unknown": {
+    "ms": "Permulaan thread pekerja: Tidak diketahui"
+  },
+  "Write rate average": {
+    "ms": "Kadar penulisan purata"
+  },
+  "Writes delta": {
+    "ms": "Delta penulisan"
+  },
+  "critical handle(s)": {
+    "ms": "Handle kritikal"
+  },
+  "critical process handle(s)": {
+    "ms": "Handle proses kritikal"
+  },
+  "milliseconds": {
+    "ms": "Milisaat"
+  },
+  "the job": {
+    "ms": "Objek job"
+  },
+  "the repase point": {
+    "ms": "Titik huraian semula"
+  },
+  "the selected handle": {
+    "ms": "Handle dipilih"
+  },
+  "the selected handles": {
+    "ms": "Handle dipilih"
+  },
+  "the window property": {
+    "ms": "Sifat tetingkap"
+  },
+  ".NET Core %lu.%lu.%lu.%lu": {
+    "ms": ".NET Core %lu.%lu.%lu.%lu"
+  },
+  ".NET Framework %lu.%lu.%lu.%lu": {
+    "ms": ".NET Framework %lu.%lu.%lu.%lu"
+  },
+  "Add privilege": {
+    "ms": "Tambah keistimewaan"
+  },
+  "CFG export suppression": {
+    "ms": "Penindasan eksport CFG"
+  },
+  "CPU history": {
+    "ms": "Sejarah CPU"
+  },
+  "Characteristics": {
+    "ms": "Ciri"
+  },
+  "Column Set Name": {
+    "ms": "Nama set lajur"
+  },
+  "Connect to session": {
+    "ms": "Sambung ke sesi"
+  },
+  "Country": {
+    "ms": "Negara"
+  },
+  "Desktop Windows": {
+    "ms": "Tetingkap desktop"
+  },
+  "Display windows for the following desktop:": {
+    "ms": "Paparkan tetingkap untuk desktop berikut:"
+  },
+  "Edit entry": {
+    "ms": "Sunting entri"
+  },
+  "Edit the value:": {
+    "ms": "Sunting nilai:"
+  },
+  "Enter a custom integrity level:": {
+    "ms": "Masukkan tahap integriti tersuai:"
+  },
+  "Enter a name for this column set:": {
+    "ms": "Masukkan nama untuk set lajur ini:"
+  },
+  "Enter an address:": {
+    "ms": "Masukkan alamat:"
+  },
+  "Enter an offset:": {
+    "ms": "Masukkan ofset:"
+  },
+  "Enter new Window DPI:": {
+    "ms": "Masukkan DPI tetingkap baharu:"
+  },
+  "Enter the filter pattern:": {
+    "ms": "Masukkan corak penapis:"
+  },
+  "Enter the new value:": {
+    "ms": "Masukkan nilai baharu:"
+  },
+  "Forwarded name": {
+    "ms": "Nama dimajukan"
+  },
+  "Go to Offset": {
+    "ms": "Pergi ke ofset"
+  },
+  "Hint": {
+    "ms": "Petunjuk"
+  },
+  "I/O history": {
+    "ms": "Sejarah I/O"
+  },
+  "Integrity Level": {
+    "ms": "Tahap integriti"
+  },
+  "New entry": {
+    "ms": "Entri baharu"
+  },
+  "Ordinal": {
+    "ms": "Ordinal"
+  },
+  "Ordinal name": {
+    "ms": "Nama ordinal"
+  },
+  "Ping the Hostname or IP Address": {
+    "ms": "Ping nama hos atau alamat IP"
+  },
+  "Private bytes history": {
+    "ms": "Sejarah bait peribadi"
+  },
+  "RAW (end)": {
+    "ms": "RAW (akhir)"
+  },
+  "RAW (size)": {
+    "ms": "RAW (saiz)"
+  },
+  "RAW (start)": {
+    "ms": "RAW (mula)"
+  },
+  "RVA (size)": {
+    "ms": "RVA (saiz)"
+  },
+  "Read/Write Address": {
+    "ms": "Baca/tulis alamat"
+  },
+  "Select a privilege to add:": {
+    "ms": "Pilih keistimewaan untuk ditambah:"
+  },
+  "Slack space": {
+    "ms": "Ruang lebihan"
+  },
+  "String": {
+    "ms": "Rentetan"
+  },
+  "Symbol name": {
+    "ms": "Nama simbol"
+  },
+  "System Idle Process": {
+    "ms": "Proses melahu sistem"
+  },
+  "Timeline": {
+    "ms": "Garis masa"
+  },
+  "Tracert the Hostname or IP Address": {
+    "ms": "Tracert nama hos atau alamat IP"
+  },
+  "Undecorated name": {
+    "ms": "Nama tanpa hiasan"
+  },
+  "Whois the Hostname or IP Address": {
+    "ms": "Whois nama hos atau alamat IP"
+  },
+  "You can use an IPv4 or IPv6 address as the target or a fully qualified domain name (FQDN) or a website URL as the target.": {
+    "ms": "Anda boleh menggunakan alamat IPv4 atau IPv6, nama domain layak sepenuhnya (FQDN) atau URL laman web sebagai sasaran."
+  },
+  "Thanks to:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Contributors</a> - thank you for your additions!\n    Donors - thank you for your support!\n\nSystem Informer uses the following components:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> by Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> by Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> by Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> by Michael Clark\n    MD5 code by Jouni Malinen\n    SHA1 code by Filip Navara, based on code by Steve Reid\n": {
+    "ms": "Terima kasih kepada:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Penyumbang</a> - terima kasih atas sumbangan anda!\n    Penderma - terima kasih atas sokongan anda!\n\nSystem Informer menggunakan komponen berikut:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> oleh Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> oleh Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> oleh Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> oleh Michael Clark\n    MD5 oleh Jouni Malinen\n    Kod SHA1 oleh Filip Navara, berdasarkan kod Steve Reid\n"
+  },
+  "Possible values:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nModifiers:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n": {
+    "ms": "Nilai yang mungkin:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nPengubah:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n"
+  },
+  "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s": {
+    "ms": "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s"
+  },
+  "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu": {
+    "ms": "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu"
+  },
+  "accept: application/json": {
+    "ms": "accept: application/json"
+  },
+  "Winsider Seminars & Solutions Inc.": {
+    "ms": "Winsider Seminars & Solutions Inc."
+  },
+  "Copyright (c) Winsider Seminars && Solutions, Inc.": {
+    "ms": "Hak cipta (c) Winsider Seminars && Solutions, Inc."
+  },
+  "Enter a full path, for example C:\\Program Files\\SystemInformer.": {
+    "ms": "Masukkan laluan penuh, contohnya C:\\Program Files\\SystemInformer."
+  },
+  "False": {
+    "ms": "Palsu"
+  },
+  "Hide when minimized": {
+    "ms": "Sembunyikan apabila diminimumkan"
+  },
+  "No.": {
+    "ms": "No."
+  },
+  "Release": {
+    "ms": "Keluaran"
+  },
+  "Resuming a process tree will cause the process and its descendants to be resumed.": {
+    "ms": "Menyambung semula pepohon proses akan menyambung semula proses itu dan semua proses turunannya."
+  },
+  "Setup has finished installing System Informer on your computer. The application may be launched by selecting the installed shortcuts.": {
+    "ms": "Persediaan telah selesai memasang System Informer pada komputer anda. Aplikasi boleh dilancarkan melalui pintasan yang dipasang."
+  },
+  "Setup is currently in progress. Cancelling now may leave System Informer partially installed or updated.\r\n\r\nAre you sure you want to cancel?": {
+    "ms": "Persediaan sedang berjalan. Pembatalan sekarang boleh menyebabkan System Informer hanya dipasang atau dikemas kini sebahagian.\r\n\r\nAdakah anda pasti mahu membatalkan?"
+  },
+  "Terminated due to job limits": {
+    "ms": "Ditamatkan kerana had job"
+  },
+  "Terminating a job will terminate all processes assigned to it.": {
+    "ms": "Menamatkan job akan menamatkan semua proses yang ditetapkan kepadanya."
+  },
+  "The repase point will be permanently deleted.": {
+    "ms": "Titik huraian semula akan dipadamkan secara kekal."
+  },
+  "True": {
+    "ms": "Benar"
+  },
+  "Working set watch allows you to monitor page faults that occur in a process. You must enable WS watch for the process to start the monitoring. Once WS watch is enabled, it cannot be disabled.": {
+    "ms": "Pemantauan set kerja membolehkan anda memantau ralat halaman dalam proses. Anda mesti mendayakannya untuk proses itu bagi memulakan pemantauan. Setelah didayakan, pemantauan set kerja tidak boleh dinyahdayakan."
+  },
+  "algorithm %lu, %lu byte signature": {
+    "ms": "Algoritma %lu, tandatangan %lu bait"
+  },
+  "algorithm %lu, RSA %lu-bit (exponent %lu bytes, modulus %lu bytes)": {
+    "ms": "Algoritma %lu, RSA %lu-bit (eksponen %lu bait, modulus %lu bait)"
+  },
+  "false": {
+    "ms": "Palsu"
+  },
+  "true": {
+    "ms": "Benar"
+  },
+  "🪟 WinDbg (Preview)\n%s": {
+    "ms": "🪟 WinDbg (Pratonton)\n%s"
+  },
+  "%u h %u m %u s ago": {
+    "ms": "%u h %u m %u s lalu"
+  },
+  "%u h %u m ago": {
+    "ms": "%u h %u m lalu"
+  },
+  "%u h %u s ago": {
+    "ms": "%u h %u s lalu"
+  },
+  "%u h ago": {
+    "ms": "%u h lalu"
+  },
+  "%u m %u s ago": {
+    "ms": "%u m %u s lalu"
+  },
+  "%u m ago": {
+    "ms": "%u m lalu"
+  },
+  "%u s ago": {
+    "ms": "%u s lalu"
+  },
+  "ProdID SHA-256 (PE Viewer)": {
+    "ms": "ProdID SHA-256 (Pemapar PE)"
+  },
+  "ProdID count SHA-256 (PE Viewer)": {
+    "ms": "ProdID bilangan SHA-256 (Pemapar PE)"
+  },
+  "ProdID version SHA-256 (PE Viewer)": {
+    "ms": "ProdID versi SHA-256 (Pemapar PE)"
+  },
+  "ProdID version count SHA-256 (PE Viewer)": {
+    "ms": "ProdID versi bilangan SHA-256 (Pemapar PE)"
+  },
+  "Rich header MD5 (deobfuscated)": {
+    "ms": "Pengepala Rich MD5 (dinyahkaburkan)"
+  },
+  "Rich header MD5 (obfuscated)": {
+    "ms": "Pengepala Rich MD5 (dikaburkan)"
+  },
+  "Rich header SHA-1 (deobfuscated)": {
+    "ms": "Pengepala Rich SHA-1 (dinyahkaburkan)"
+  },
+  "Rich header SHA-1 (obfuscated)": {
+    "ms": "Pengepala Rich SHA-1 (dikaburkan)"
+  },
+  "Sorted ProdID SHA-256 (PE Viewer)": {
+    "ms": "Diisih ProdID SHA-256 (Pemapar PE)"
+  },
+  "Sorted ProdID count SHA-256 (PE Viewer)": {
+    "ms": "Diisih ProdID bilangan SHA-256 (Pemapar PE)"
+  },
+  "Sorted ProdID version SHA-256 (PE Viewer)": {
+    "ms": "Diisih ProdID versi SHA-256 (Pemapar PE)"
+  },
+  "Sorted ProdID version count SHA-256 (PE Viewer)": {
+    "ms": "Diisih ProdID versi bilangan SHA-256 (Pemapar PE)"
+  },
+  "Highlight alert by thread ID": {
+    "ms": "Serlahkan amaran mengikut ID thread"
+  },
+  "Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "ms": "Nota: untuk keutamaan masa nyata, pengguna mesti mempunyai SeIncreaseBasePriorityPrivilege atau proses mesti berjalan sebagai Pentadbir."
+  },
+  "Select the process activity moderation throttling state.": {
+    "ms": "Pilih keadaan pendikitan penyederhanaan aktiviti proses."
+  },
+  "Selected private bytes: N/A": {
+    "ms": "Bait peribadi dipilih: N/A"
+  },
+  "Show commit charge instead of physical memory in summary view": {
+    "ms": "Tunjukkan ingatan dikomit menggantikan ingatan fizikal dalam paparan ringkasan"
+  },
+  "The IO priority will be applied by Windows even when System Informer isn't currently running. Note: High IO priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "ms": "Keutamaan I/O akan digunakan oleh Windows walaupun System Informer tidak sedang berjalan. Nota: untuk keutamaan I/O tinggi, pengguna mesti mempunyai SeIncreaseBasePriorityPrivilege atau proses mesti berjalan sebagai Pentadbir."
+  },
+  "The process is in a job, but opening one has no user-mode route: it comes from the System Informer driver, which is not available to this instance (access level: %s).": {
+    "ms": "Proses ini dalam job, tetapi tiada cara mod pengguna untuk membuka job itu. Ia memerlukan pemacu System Informer, yang tidak tersedia untuk instans ini (tahap capaian: %s)."
+  },
+  "The process priority will be applied by Windows even when System Informer isn't currently running. Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "ms": "Keutamaan proses akan digunakan oleh Windows walaupun System Informer tidak sedang berjalan. Nota: untuk keutamaan masa nyata, pengguna mesti mempunyai SeIncreaseBasePriorityPrivilege atau proses mesti berjalan sebagai Pentadbir."
+  },
+  "A license key and account number are required to download GeoLite database updates and either the key or number are not configured.\n\nGeoLite license keys and accounts are free. If you're unsure how to create keys then please review the documentation here: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nOnce you've created the key you can copy/paste the text into the Options window > NetworkTools settings and System Informer can start downloading GeoLite database updates.\n\nSpecial thanks to MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) for continuing free GeoLite services <3": {
+    "ms": "Kunci lesen dan nombor akaun diperlukan untuk memuat turun kemas kini pangkalan data GeoLite, dan salah satunya belum dikonfigurasi.\n\nKunci lesen dan akaun GeoLite adalah percuma. Jika anda tidak pasti cara mencipta kunci, lihat dokumentasi: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nSelepas mencipta kunci, salin dan tampal teksnya ke tetingkap Pilihan > tetapan NetworkTools supaya System Informer boleh memuat turun kemas kini pangkalan data GeoLite.\n\nTerima kasih khas kepada MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) kerana terus menyediakan perkhidmatan GeoLite percuma <3"
+  },
+  "Later requests to %s are confirmed by the connected client instead of by System Informer, which cannot check how the client presents them.": {
+    "ms": "Permintaan %s seterusnya disahkan oleh klien yang disambungkan, bukannya System Informer, yang tidak dapat menyemak cara klien membentangkannya."
+  },
+  "Unable to query handle information:\n%s": {
+    "ms": "Tidak boleh mendapatkan maklumat handle:\n%s"
+  },
+  "This will install System Informer on your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "ms": "Ini akan memasang System Informer pada komputer anda. System Informer membantu anda memantau sumber sistem, menyahpepijat perisian dan mengesan perisian hasad."
+  },
+  "This will uninstall System Informer from your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "ms": "Ini akan menyahpasang System Informer daripada komputer anda. System Informer membantu anda memantau sumber sistem, menyahpepijat perisian dan mengesan perisian hasad."
+  },
+  "Unable to retrieve unload event trace information.": {
+    "ms": "Tidak dapat mendapatkan maklumat surihan peristiwa nyahmuat."
+  },
+  "change the execution required state": {
+    "ms": "Ubah keadaan pelaksanaan diperlukan"
+  },
+  "•  Files unknown to Hybrid-Analysis are uploaded for full analysis": {
+    "ms": "•  Fail yang belum dikenali Hybrid-Analysis dimuat naik untuk analisis penuh"
+  },
+  "an MCP client that did not identify itself": {
+    "ms": "klien MCP yang tidak mengenal pasti dirinya"
+  },
+  "an unidentified client": {
+    "ms": "klien yang tidak dikenal pasti"
+  },
+  "Activity moderation": {
+    "ms": "Penyederhanaan aktiviti"
+  },
+  "File trim count": {
+    "ms": "Bilangan TRIM fail"
+  },
+  "Hash check failed. Click Retry to download the channel again.": {
+    "ms": "Semakan cincangan gagal. Klik Cuba lagi untuk memuat turun saluran semula."
+  },
+  "The page priority will be applied by Windows even when System Informer isn't currently running.": {
+    "ms": "Keutamaan halaman akan digunakan oleh Windows walaupun System Informer tidak sedang berjalan."
+  },
+  "Disk    R: ": {
+    "ms": "Cakera    R: "
+  },
+  "Disposition: Created": {
+    "ms": "Hasil: Dicipta"
+  },
+  "Disposition: Opened": {
+    "ms": "Hasil: Dibuka"
+  },
+  "Extended character set": {
+    "ms": "Set aksara lanjutan"
+  },
+  "Flush heaps": {
+    "ms": "Flush heap"
+  },
+  "OpFlags: 0x": {
+    "ms": "OpFlags: 0x"
+  },
+  "Ready to switch to the canary channel?": {
+    "ms": "Sedia beralih ke saluran Canary?"
+  },
+  "Stack parameter #1": {
+    "ms": "Parameter tindanan #1"
+  },
+  "Stack parameter #2": {
+    "ms": "Parameter tindanan #2"
+  },
+  "Stack parameter #3": {
+    "ms": "Parameter tindanan #3"
+  },
+  "Stack parameter #4": {
+    "ms": "Parameter tindanan #4"
+  },
+  "Time per frame": {
+    "ms": "Masa setiap bingkai"
+  },
+  "Unable to preview CLR table rows because CLR metadata is unavailable.": {
+    "ms": "Tidak dapat pratonton baris jadual CLR kerana metadata CLR tidak tersedia."
+  },
+  "- Process Hacker was renamed System Informer.\n- Process Hacker does not support Windows 10 or 11.\n- Process Hacker will not be updated.\n- Process Hacker will not be uninstalled.\n\nThis update will now install System Informer.\n\nPlease remember to uninstall Process Hacker. Thanks <3": {
+    "ms": "- Process Hacker telah dinamakan semula sebagai System Informer.\n- Process Hacker tidak menyokong Windows 10 atau 11.\n- Process Hacker tidak akan dikemas kini.\n- Process Hacker tidak akan dinyahpasang.\n\nKemas kini ini akan memasang System Informer.\n\nSila ingat untuk menyahpasang Process Hacker. Terima kasih <3"
+  },
+  "Line %lu": {
+    "ms": "Baris %lu"
+  },
+  "Note: FPS monitoring requires either administrative privileges or the current user a member of the \"Performance Log Users\" group.": {
+    "ms": "Nota: pemantauan FPS memerlukan keistimewaan pentadbir atau pengguna semasa ahli kumpulan \"Performance Log Users\"."
+  },
+  "Setting handle attributes requires a connection to the kernel driver.": {
+    "ms": "Menetapkan atribut handle memerlukan sambungan ke pemacu kernel."
+  },
+  "&Disable all": {
+    "ms": "Nyahdayakan semua(&D)"
+  },
+  "&Edit columns…": {
+    "ms": "Sunting lajur…(&E)"
+  },
+  "Disable all": {
+    "ms": "Nyahdayakan semua"
+  },
+  "Choose Columns": {
+    "ms": "Pilih lajur"
+  },
+  "Choose columns...": {
+    "ms": "Pilih lajur..."
+  },
+  "Hide column": {
+    "ms": "Sembunyikan lajur"
+  },
+  "Hide parameters": {
+    "ms": "Sembunyikan parameter"
+  },
+  "Loa&d column set": {
+    "ms": "Muat set lajur(&d)"
+  },
+  "Allow sandboxed clients (AppContainer or low integrity)": {
+    "ms": "Membolehkan klien sandboxed (AppContainer atau integriti rendah)"
+  },
+  "Hide code": {
+    "ms": "Sembunyikan kod"
+  },
+  "&Inherit": {
+    "ms": "Warisi(&I)"
+  },
+  "Inherit": {
+    "ms": "Warisi"
+  },
+  "\nLauncher: %s (self-reported)": {
+    "ms": "\nPelancar: %s (dilaporkan sendiri)"
+  },
+  " bits)": {
+    "ms": " bit)"
+  },
+  ", Core ": {
+    "ms": ", Teras "
+  },
+  "Authorization": {
+    "ms": "Pemberian kuasa"
+  },
+  "AppDomain: ": {
+    "ms": "AppDomain: "
+  },
+  "Create this task with TrustedInstaller privileges.": {
+    "ms": "Cipta tugas ini dengan keistimewaan TrustedInstaller."
+  },
+  "Display name": {
+    "ms": "Nama paparan"
+  },
+  "Display name:": {
+    "ms": "Nama paparan:"
+  },
+  "Edit Environment Variable": {
+    "ms": "Sunting pemboleh ubah persekitaran"
+  },
+  "File propert&ies": {
+    "ms": "Sifat fail(&i)"
+  },
+  "Graph layout": {
+    "ms": "Susun atur graf"
+  },
+  "Hash": {
+    "ms": "Cincangan"
+  },
+  "Interrupts": {
+    "ms": "Sampukan"
+  },
+  "Latency": {
+    "ms": "Kependaman"
+  },
+  "Launcher": {
+    "ms": "Pelancar"
+  },
+  "Logon ID": {
+    "ms": "ID log masuk"
+  },
+  "Logon domain": {
+    "ms": "Domain log masuk"
+  },
+  "NTFS SecurityID": {
+    "ms": "NTFS SecurityID"
+  },
+  "New Environment Variable": {
+    "ms": "Pemboleh ubah persekitaran baharu"
+  },
+  "Right Edge": {
+    "ms": "Tepi kanan"
+  },
+  "Run Container": {
+    "ms": "Jalankan bekas"
+  },
+  "Signature owner": {
+    "ms": "Pemilik tandatangan"
+  },
+  "Unable to create the window property.": {
+    "ms": "Tidak boleh mencipta sifat tetingkap."
+  },
+  "Variable": {
+    "ms": "Pemboleh ubah"
+  },
+  "Width: %u, Height: %u, Depth: %u, Size: %s": {
+    "ms": "Lebar: %u, Tinggi: %u, Kedalaman: %u, Saiz: %s"
+  },
+  "&About": {
+    "ms": "Perihal(&A)"
+  },
+  "About": {
+    "ms": "Perihal"
+  },
+  "Automatic submission": {
+    "ms": "Penghantaran automatik"
+  },
+  "Keep enabled": {
+    "ms": "Kekalkan didayakan"
+  },
+  "UEFI Variable": {
+    "ms": "Pemboleh ubah UEFI"
+  },
+  "XFG Hash": {
+    "ms": "Cincangan XFG"
+  },
+  "Windows list": {
+    "ms": "Senarai tetingkap"
+  },
+  "Reset layout": {
+    "ms": "Tetapkan semula susun atur"
+  },
+  "Core:": {
+    "ms": "Teras:"
+  },
+  "Granted: ": {
+    "ms": "Diberikan: "
+  },
+  "Style: %u, Width: %u, Color: 0x%08x": {
+    "ms": "Gaya: %u, Lebar: %u, Warna: 0x%08x"
+  },
+  "Style: 0x%x, Width: %u, Color: 0x%08x": {
+    "ms": "Gaya: 0x%x, Lebar: %u, Warna: 0x%08x"
+  },
+  "Thread Stacks": {
+    "ms": "Tindanan thread"
+  },
+  " (Audit)": {
+    "ms": " (Audit)"
+  },
+  "Font...": {
+    "ms": "Fon..."
+  },
+  "DISK": {
+    "ms": "Cakera"
+  },
+  "\nSequence: %I64u": {
+    "ms": "\nJujukan: %I64u"
+  },
+  " (Sequence number: ": {
+    "ms": " (Nombor jujukan: "
+  },
+  "Desktop": {
+    "ms": "Desktop"
+  },
+  "Desktop:": {
+    "ms": "Desktop:"
+  },
+  "Desktops": {
+    "ms": "Desktop"
+  },
+  "%s [sequence %I64u, %s]": {
+    "ms": "%s [jujukan %I64u, %s]"
+  },
+  "Direction": {
+    "ms": "Arah"
+  },
+  "Disk": {
+    "ms": "Cakera"
+  },
+  "Disk ": {
+    "ms": "Cakera "
+  },
+  "Update Key": {
+    "ms": "Kemas kini kunci"
+  },
+  "%s (Delay)": {
+    "ms": "%s (Tertunda)"
+  },
+  "Downloading": {
+    "ms": "Memuat turun"
+  },
+  "Interval: N/A": {
+    "ms": "Sela: N/A"
+  },
+  "A hard restart does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "ms": "Mula semula paksa tidak menutup Windows secara teratur dan boleh menyebabkan kerosakan fail atau ketidakstabilan sistem."
+  },
+  "A critical restart forces Windows to restart immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "ms": "Mula semula kritikal memaksa Windows dimulakan semula serta-merta tanpa penutupan teratur dan boleh menyebabkan kerosakan fail atau ketidakstabilan sistem."
+  },
+  "A hard shutdown does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "ms": "Penutupan paksa tidak menutup Windows secara teratur dan boleh menyebabkan kerosakan fail atau ketidakstabilan sistem."
+  },
+  "A critical shutdown forces Windows to shut down immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "ms": "Penutupan kritikal memaksa Windows ditutup serta-merta tanpa penutupan teratur dan boleh menyebabkan kerosakan fail atau ketidakstabilan sistem."
+  },
+  "This operation will affect one or more system processes.": {
+    "ms": "Operasi ini akan menjejaskan satu atau lebih proses sistem."
+  },
+  "This operation will affect one or more critical processes.": {
+    "ms": "Operasi ini akan menjejaskan satu atau lebih proses kritikal."
+  },
+  "Terminating one or more critical processes will shut down the operating system immediately.": {
+    "ms": "Menamatkan satu atau lebih proses kritikal akan menutup sistem pengendalian serta-merta."
+  },
+  "%s (process tree)": {
+    "ms": "%s (pepohon proses)"
+  },
+  "Unable to set the I/O priority of %s": {
+    "ms": "Tidak dapat menetapkan keutamaan I/O bagi %s"
+  },
+  "Unable to set the priority class of %s": {
+    "ms": "Tidak dapat menetapkan kelas keutamaan bagi %s"
+  },
+  "Action in progress": {
+    "ms": "Operasi sedang dijalankan"
+  },
+  "Unable to %s %s.": {
+    "ms": "Tidak dapat %s %s."
+  },
+  "the selected service": {
+    "ms": "perkhidmatan yang dipilih"
+  },
+  "the selected services": {
+    "ms": "perkhidmatan yang dipilih"
+  },
+  "services": {
+    "ms": "perkhidmatan"
+  },
+  "the selected process": {
+    "ms": "proses yang dipilih"
+  },
+  "the selected processes": {
+    "ms": "proses yang dipilih"
+  },
+  "processes": {
+    "ms": "proses"
+  },
+  "Completed": {
+    "ms": "Selesai"
+  },
+  "One or more selected items could not be processed.": {
+    "ms": "Satu atau lebih item yang dipilih tidak dapat diproses."
+  },
+  "Starting a service might prevent the system from functioning properly.": {
+    "ms": "Memulakan perkhidmatan mungkin menghalang sistem daripada berfungsi dengan betul."
+  },
+  "Continuing a service might prevent the system from functioning properly.": {
+    "ms": "Meneruskan perkhidmatan mungkin menghalang sistem daripada berfungsi dengan betul."
+  },
+  "Pausing a service might prevent the system from functioning properly.": {
+    "ms": "Menjeda perkhidmatan mungkin menghalang sistem daripada berfungsi dengan betul."
+  },
+  "Stopping a service might prevent the system from functioning properly.": {
+    "ms": "Menghentikan perkhidmatan mungkin menghalang sistem daripada berfungsi dengan betul."
+  },
+  "Restarting a service might prevent the system from functioning properly.": {
+    "ms": "Memulakan semula perkhidmatan mungkin menghalang sistem daripada berfungsi dengan betul."
+  },
+  "start": {
+    "ms": "mulakan"
+  },
+  "continue": {
+    "ms": "teruskan"
+  },
+  "pause": {
+    "ms": "jeda"
+  },
+  "stop": {
+    "ms": "hentikan"
+  },
+  "Terminating a process will cause unsaved data to be lost.": {
+    "ms": "Menamatkan proses akan menyebabkan data yang belum disimpan hilang."
+  }
+}

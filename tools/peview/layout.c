@@ -590,7 +590,7 @@ PPH_STRING PvLayoutGetRelativeTimeString(
     PhLargeIntegerToLocalSystemTime(&timeFields, &time);
     timeString = PH_AUTO(PvLayoutPeFormatDateTime(&timeFields));
 
-    return PhFormatString(L"%s (%s ago)", timeString->Buffer, timeRelativeString->Buffer);
+    return PhFormatString(PhTranslate(L"%s (%s ago)"), timeString->Buffer, timeRelativeString->Buffer);
 }
 
 PWSTR PvLayoutNameFlagsToString(

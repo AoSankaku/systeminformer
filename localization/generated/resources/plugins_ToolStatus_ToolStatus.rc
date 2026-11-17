@@ -1,0 +1,1496 @@
+﻿// Generated localized templates. Original non-text resources are retained by the including file.
+
+// ja
+LANGUAGE 0x11, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 259, 195
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "オプション"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "ツールバーを有効にする",IDC_ENABLE_TOOLBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,16,42,69,10
+    CONTROL         "ステータスバーを有効にする",IDC_ENABLE_STATUSBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,16,54,81,10
+    CONTROL         "ゴーストウィンドウの元の応答停止ウィンドウを特定",IDC_RESOLVEGHOSTWINDOWS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,66,152,10
+    CONTROL         "メインメニューを自動的に隠す (Alt または F10 キーで切り替え)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,78,157,10
+    CONTROL         "ツールバーのメニューバーを有効にする",IDC_ENABLE_MENUBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,16,90,127,10
+    CONTROL         "検索ボックスに自動的にフォーカスを移す",IDC_ENABLE_AUTOFOCUS_SEARCH,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,102,210,10
+    LTEXT           "注: メインウィンドウのツールバーを右クリックすると、アイコンとグラフをカスタマイズできます。",IDC_STATIC,8,7,176,18
+    COMBOBOX        IDC_CURRENT,16,174,133,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "タスクバーで表示するグラフを選択:",IDC_STATIC,16,163,148,8
+    CONTROL         "大きなツールバーアイコンを有効にする",IDC_ENABLE_LARGETOOLBARICON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,114,98,10
+    CONTROL         "ウィンドウを見つける際にスクリーンオーバーレイを使用する",IDC_FINDWINDOW_OVERLAY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,126,180,10
+    CONTROL         "ウィンドウを見つける際のスナップショットピッカーを使用する",IDC_FINDWINDOW_SNAPSHOT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,138,180,10
+    GROUPBOX        "ツールバー構成",IDC_STATIC,8,29,243,122
+    GROUPBOX        "タスクバー構成",IDC_STATIC,8,151,243,45
+END
+
+IDD_CUSTOMIZE_TB DIALOGEX 0, 0, 413, 188
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "ツールバーのカスタマイズ"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "利用可能ツールバーボタン:",IDC_STATIC,8,7,95,8
+    LISTBOX         IDC_AVAILABLE,8,18,137,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "追加 >",IDC_ADD,149,50,56,14
+    PUSHBUTTON      "< 削除",IDC_REMOVE,149,68,56,14
+    LTEXT           "現在のツールバーボタン:",IDC_STATIC,211,7,91,8
+    LISTBOX         IDC_CURRENT,209,18,137,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "上へ移動",IDC_MOVEUP,349,18,56,14
+    PUSHBUTTON      "下へ移動",IDC_MOVEDOWN,349,36,56,14
+    LTEXT           "テキストオプション:",IDC_STATIC,8,142,49,8
+    COMBOBOX        IDC_TEXTOPTIONS,63,139,127,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "検索ボックス:",IDC_STATIC,8,158,50,8
+    COMBOBOX        IDC_SEARCHOPTIONS,63,155,127,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "新しいアイコンを有効にする",IDC_ENABLE_MODERN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,211,139,93,10
+    CONTROL         "メインメニューを自動的に隠す (Alt または F10 キーで切り替え)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,188,152,157,10
+    PUSHBUTTON      "リセット",IDC_RESET,289,167,56,14
+    DEFPUSHBUTTON   "閉じる",IDCANCEL,349,167,56,14
+END
+
+IDD_CUSTOMIZE_SB DIALOGEX 0, 0, 418, 142
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "ステータスバーのカスタマイズ"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "利用可能なステータスバーの項目:",-1,7,8,91,8
+    LISTBOX         IDC_AVAILABLE,8,18,137,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "追加 >",IDC_ADD,149,50,56,14
+    PUSHBUTTON      "< 削除",IDC_REMOVE,149,68,56,14
+    LTEXT           "現在のステータスバーの項目:",-1,188,8,87,8
+    LISTBOX         IDC_CURRENT,209,18,137,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "上へ移動",IDC_MOVEUP,354,18,56,14
+    PUSHBUTTON      "下へ移動",IDC_MOVEDOWN,354,36,56,14
+    PUSHBUTTON      "リセット",IDC_RESET,354,103,56,14
+    DEFPUSHBUTTON   "閉じる",IDCANCEL,354,121,56,14
+END
+
+
+// zh-CN
+LANGUAGE 0x04, 0x02
+IDD_OPTIONS DIALOGEX 0, 0, 259, 195
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "选项"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "启用工具栏",IDC_ENABLE_TOOLBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,16,42,69,10
+    CONTROL         "允许状态栏",IDC_ENABLE_STATUSBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,16,54,81,10
+    CONTROL         "将幽灵窗口解析为无响应窗口",IDC_RESOLVEGHOSTWINDOWS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,66,152,10
+    CONTROL         "自动隐藏主菜单 (按 Alt 或 F10 切换)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,78,157,10
+    CONTROL         "启用工具栏菜单栏",IDC_ENABLE_MENUBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,16,90,127,10
+    CONTROL         "允许自动焦点到搜索框",IDC_ENABLE_AUTOFOCUS_SEARCH,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,102,210,10
+    LTEXT           "注意:右键单击主窗口的工具栏以自定义图标和图表.",IDC_STATIC,8,7,176,18
+    COMBOBOX        IDC_CURRENT,16,174,133,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "选择图表在任务栏上显示:",IDC_STATIC,16,163,148,8
+    CONTROL         "允许大工具栏图标",IDC_ENABLE_LARGETOOLBARICON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,114,98,10
+    CONTROL         "使用屏幕上滑,在找到窗口时",IDC_FINDWINDOW_OVERLAY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,126,180,10
+    CONTROL         "使用Snapshot Picker在寻找窗口时",IDC_FINDWINDOW_SNAPSHOT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,138,180,10
+    GROUPBOX        "Toolbar 配置",IDC_STATIC,8,29,243,122
+    GROUPBOX        "Taskbar 配置",IDC_STATIC,8,151,243,45
+END
+
+IDD_CUSTOMIZE_TB DIALOGEX 0, 0, 413, 188
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "定制工具栏"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "可用的工具栏按钮:",IDC_STATIC,8,7,95,8
+    LISTBOX         IDC_AVAILABLE,8,18,137,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "添加 >",IDC_ADD,149,50,56,14
+    PUSHBUTTON      "< 移除",IDC_REMOVE,149,68,56,14
+    LTEXT           "现行工具栏按钮:",IDC_STATIC,211,7,91,8
+    LISTBOX         IDC_CURRENT,209,18,137,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "移动上",IDC_MOVEUP,349,18,56,14
+    PUSHBUTTON      "移动下",IDC_MOVEDOWN,349,36,56,14
+    LTEXT           "文本选项:",IDC_STATIC,8,142,49,8
+    COMBOBOX        IDC_TEXTOPTIONS,63,139,127,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "搜索盒子:",IDC_STATIC,8,158,50,8
+    COMBOBOX        IDC_SEARCHOPTIONS,63,155,127,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "可用现代图标",IDC_ENABLE_MODERN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,211,139,93,10
+    CONTROL         "自动隐藏主菜单 (按 Alt 或 F10 切换)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,188,152,157,10
+    PUSHBUTTON      "重置",IDC_RESET,289,167,56,14
+    DEFPUSHBUTTON   "关闭",IDCANCEL,349,167,56,14
+END
+
+IDD_CUSTOMIZE_SB DIALOGEX 0, 0, 418, 142
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "定制状态栏"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "可用的状态栏输入:",-1,7,8,91,8
+    LISTBOX         IDC_AVAILABLE,8,18,137,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "添加 >",IDC_ADD,149,50,56,14
+    PUSHBUTTON      "< 移除",IDC_REMOVE,149,68,56,14
+    LTEXT           "现行状态栏输入:",-1,188,8,87,8
+    LISTBOX         IDC_CURRENT,209,18,137,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "移动上",IDC_MOVEUP,354,18,56,14
+    PUSHBUTTON      "移动下",IDC_MOVEDOWN,354,36,56,14
+    PUSHBUTTON      "重置",IDC_RESET,354,103,56,14
+    DEFPUSHBUTTON   "关闭",IDCANCEL,354,121,56,14
+END
+
+
+// zh-TW
+LANGUAGE 0x04, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 259, 195
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "選項"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "啟用工具欄",IDC_ENABLE_TOOLBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,16,42,69,10
+    CONTROL         "允許狀態列",IDC_ENABLE_STATUSBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,16,54,81,10
+    CONTROL         "將幽靈視窗解析為無回應視窗",IDC_RESOLVEGHOSTWINDOWS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,66,152,10
+    CONTROL         "自動隱藏主選單 (按 Alt 或 F10 切換)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,78,157,10
+    CONTROL         "啟用工具欄選單欄",IDC_ENABLE_MENUBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,16,90,127,10
+    CONTROL         "允許自動焦點到搜尋框",IDC_ENABLE_AUTOFOCUS_SEARCH,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,102,210,10
+    LTEXT           "注意:右鍵單擊主視窗的工具欄以自定義圖示和圖表.",IDC_STATIC,8,7,176,18
+    COMBOBOX        IDC_CURRENT,16,174,133,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "選擇圖表在工作列上顯示:",IDC_STATIC,16,163,148,8
+    CONTROL         "允許大工具欄圖示",IDC_ENABLE_LARGETOOLBARICON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,114,98,10
+    CONTROL         "使用螢幕上滑,在找到視窗時",IDC_FINDWINDOW_OVERLAY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,126,180,10
+    CONTROL         "使用Snapshot Picker在尋找視窗時",IDC_FINDWINDOW_SNAPSHOT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,138,180,10
+    GROUPBOX        "Toolbar 配置",IDC_STATIC,8,29,243,122
+    GROUPBOX        "Taskbar 配置",IDC_STATIC,8,151,243,45
+END
+
+IDD_CUSTOMIZE_TB DIALOGEX 0, 0, 413, 188
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "定製工具欄"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "可用的工具欄按鈕:",IDC_STATIC,8,7,95,8
+    LISTBOX         IDC_AVAILABLE,8,18,137,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "新增 >",IDC_ADD,149,50,56,14
+    PUSHBUTTON      "< 移除",IDC_REMOVE,149,68,56,14
+    LTEXT           "現行工具欄按鈕:",IDC_STATIC,211,7,91,8
+    LISTBOX         IDC_CURRENT,209,18,137,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "移動上",IDC_MOVEUP,349,18,56,14
+    PUSHBUTTON      "移動下",IDC_MOVEDOWN,349,36,56,14
+    LTEXT           "文字選項:",IDC_STATIC,8,142,49,8
+    COMBOBOX        IDC_TEXTOPTIONS,63,139,127,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "搜尋盒子:",IDC_STATIC,8,158,50,8
+    COMBOBOX        IDC_SEARCHOPTIONS,63,155,127,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "可用現代圖示",IDC_ENABLE_MODERN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,211,139,93,10
+    CONTROL         "自動隱藏主選單 (按 Alt 或 F10 切換)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,188,152,157,10
+    PUSHBUTTON      "重設",IDC_RESET,289,167,56,14
+    DEFPUSHBUTTON   "關閉",IDCANCEL,349,167,56,14
+END
+
+IDD_CUSTOMIZE_SB DIALOGEX 0, 0, 418, 142
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "定製狀態列"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "可用的狀態列輸入:",-1,7,8,91,8
+    LISTBOX         IDC_AVAILABLE,8,18,137,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "新增 >",IDC_ADD,149,50,56,14
+    PUSHBUTTON      "< 移除",IDC_REMOVE,149,68,56,14
+    LTEXT           "現行狀態列輸入:",-1,188,8,87,8
+    LISTBOX         IDC_CURRENT,209,18,137,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "移動上",IDC_MOVEUP,354,18,56,14
+    PUSHBUTTON      "移動下",IDC_MOVEDOWN,354,36,56,14
+    PUSHBUTTON      "重設",IDC_RESET,354,103,56,14
+    DEFPUSHBUTTON   "關閉",IDCANCEL,354,121,56,14
+END
+
+
+// zh-HK
+LANGUAGE 0x04, 0x03
+IDD_OPTIONS DIALOGEX 0, 0, 259, 195
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "選項"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "啓用工具欄",IDC_ENABLE_TOOLBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,16,42,69,10
+    CONTROL         "允許狀態欄",IDC_ENABLE_STATUSBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,16,54,81,10
+    CONTROL         "將幽靈視窗解析為無回應視窗",IDC_RESOLVEGHOSTWINDOWS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,66,152,10
+    CONTROL         "自動隱藏主選單 (按 Alt 或 F10 切換)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,78,157,10
+    CONTROL         "啓用工具欄菜單欄",IDC_ENABLE_MENUBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,16,90,127,10
+    CONTROL         "允許自動焦點到搜索框",IDC_ENABLE_AUTOFOCUS_SEARCH,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,102,210,10
+    LTEXT           "注意:右鍵單擊主窗口的工具欄以自定義圖標和圖表.",IDC_STATIC,8,7,176,18
+    COMBOBOX        IDC_CURRENT,16,174,133,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "選擇圖表在任務欄上顯示:",IDC_STATIC,16,163,148,8
+    CONTROL         "允許大工具欄圖標",IDC_ENABLE_LARGETOOLBARICON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,114,98,10
+    CONTROL         "使用屏幕上滑,在找到窗口時",IDC_FINDWINDOW_OVERLAY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,126,180,10
+    CONTROL         "使用Snapshot Picker在尋找窗口時",IDC_FINDWINDOW_SNAPSHOT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,138,180,10
+    GROUPBOX        "Toolbar 配置",IDC_STATIC,8,29,243,122
+    GROUPBOX        "Taskbar 配置",IDC_STATIC,8,151,243,45
+END
+
+IDD_CUSTOMIZE_TB DIALOGEX 0, 0, 413, 188
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "定製工具欄"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "可用的工具欄按鈕:",IDC_STATIC,8,7,95,8
+    LISTBOX         IDC_AVAILABLE,8,18,137,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "添加 >",IDC_ADD,149,50,56,14
+    PUSHBUTTON      "< 移除",IDC_REMOVE,149,68,56,14
+    LTEXT           "現行工具欄按鈕:",IDC_STATIC,211,7,91,8
+    LISTBOX         IDC_CURRENT,209,18,137,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "移動上",IDC_MOVEUP,349,18,56,14
+    PUSHBUTTON      "移動下",IDC_MOVEDOWN,349,36,56,14
+    LTEXT           "文本選項:",IDC_STATIC,8,142,49,8
+    COMBOBOX        IDC_TEXTOPTIONS,63,139,127,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "搜索盒子:",IDC_STATIC,8,158,50,8
+    COMBOBOX        IDC_SEARCHOPTIONS,63,155,127,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "可用現代圖標",IDC_ENABLE_MODERN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,211,139,93,10
+    CONTROL         "自動隱藏主選單 (按 Alt 或 F10 切換)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,188,152,157,10
+    PUSHBUTTON      "重設",IDC_RESET,289,167,56,14
+    DEFPUSHBUTTON   "關閉",IDCANCEL,349,167,56,14
+END
+
+IDD_CUSTOMIZE_SB DIALOGEX 0, 0, 418, 142
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "定製狀態欄"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "可用的狀態欄輸入:",-1,7,8,91,8
+    LISTBOX         IDC_AVAILABLE,8,18,137,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "添加 >",IDC_ADD,149,50,56,14
+    PUSHBUTTON      "< 移除",IDC_REMOVE,149,68,56,14
+    LTEXT           "現行狀態欄輸入:",-1,188,8,87,8
+    LISTBOX         IDC_CURRENT,209,18,137,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "移動上",IDC_MOVEUP,354,18,56,14
+    PUSHBUTTON      "移動下",IDC_MOVEDOWN,354,36,56,14
+    PUSHBUTTON      "重設",IDC_RESET,354,103,56,14
+    DEFPUSHBUTTON   "關閉",IDCANCEL,354,121,56,14
+END
+
+
+// hi
+LANGUAGE 0x39, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 300, 195
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "विकल्प"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "टूलबार सक्षम करें",IDC_ENABLE_TOOLBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,42,81,10
+    CONTROL         "स्टेटस बार सक्षम करें",IDC_ENABLE_STATUSBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,54,94,10
+    CONTROL         "घोस्ट विंडो से मूल प्रतिक्रिया-रहित विंडो पहचानें",IDC_RESOLVEGHOSTWINDOWS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,66,152,10
+    CONTROL         "मुख्य मेनू स्वतः छिपाएँ (Alt या F10 से टॉगल करें)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,78,157,10
+    CONTROL         "टूलबार मेनू बार सक्षम करें",IDC_ENABLE_MENUBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,90,147,10
+    CONTROL         "खोज बॉक्स पर स्वतः फ़ोकस सक्षम करें",IDC_ENABLE_AUTOFOCUS_SEARCH,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,102,210,10
+    LTEXT           "नोट: मुख्य विंडो में टूलबार पर दाईं क्लिक करें आइकन और चार्ट को अनुकूलित करने के लिए.",IDC_STATIC,9,7,204,18
+    COMBOBOX        IDC_CURRENT,18,174,155,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "कार्य पट्टी पर दिखाने के लिए चार्ट का चयन करें:",IDC_STATIC,18,163,172,8
+    CONTROL         "बड़े टूलबार आइकन सक्षम करें",IDC_ENABLE_LARGETOOLBARICON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,114,98,10
+    CONTROL         "खिड़कियों को खोजने के लिए स्क्रीन ओवरले का उपयोग करें",IDC_FINDWINDOW_OVERLAY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,126,180,10
+    CONTROL         "विंडो खोजने के लिए स्नैपशॉट पिकर का उपयोग करें",IDC_FINDWINDOW_SNAPSHOT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,138,180,10
+    GROUPBOX        "टूलबार्स कॉन्फ़िगर",IDC_STATIC,9,29,282,122
+    GROUPBOX        "Taskbar सेटअप",IDC_STATIC,9,151,282,45
+END
+
+IDD_CUSTOMIZE_TB DIALOGEX 0, 0, 480, 188
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "टूलबार अनुकूलित करें"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "उपलब्ध टूलबार बटन:",IDC_STATIC,9,7,110,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "जोड़ें >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< निकालें",IDC_REMOVE,173,68,65,14
+    LTEXT           "वर्तमान टूलबार बटन:",IDC_STATIC,244,7,105,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "ऊपर ले जाएँ",IDC_MOVEUP,406,18,65,14
+    PUSHBUTTON      "नीचे ले जाएँ",IDC_MOVEDOWN,406,36,65,14
+    LTEXT           "पाठ विकल्प:",IDC_STATIC,9,142,57,8
+    COMBOBOX        IDC_TEXTOPTIONS,73,139,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "खोज बॉक्स:",IDC_STATIC,9,158,58,8
+    COMBOBOX        IDC_SEARCHOPTIONS,73,155,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "आधुनिक आइकन सक्षम करें",IDC_ENABLE_MODERN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,244,139,108,10
+    CONTROL         "मुख्य मेनू स्वतः छिपाएँ (Alt या F10 से टॉगल करें)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,188,152,157,10
+    PUSHBUTTON      "रीसेट करें",IDC_RESET,335,167,65,14
+    DEFPUSHBUTTON   "बंद करें",IDCANCEL,406,167,65,14
+END
+
+IDD_CUSTOMIZE_SB DIALOGEX 0, 0, 485, 142
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Status Bar के बारे में जानकारी"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "उपलब्ध स्टेट बार इनपुट:",-1,7,9,91,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "जोड़ें >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< निकालें",IDC_REMOVE,173,68,65,14
+    LTEXT           "वर्तमान स्टेट बार इनपुट:",-1,188,9,87,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "ऊपर ले जाएँ",IDC_MOVEUP,411,18,65,14
+    PUSHBUTTON      "नीचे ले जाएँ",IDC_MOVEDOWN,411,36,65,14
+    PUSHBUTTON      "रीसेट करें",IDC_RESET,411,103,65,14
+    DEFPUSHBUTTON   "बंद करें",IDCANCEL,411,121,65,14
+END
+
+
+// es
+LANGUAGE 0x0a, 0x03
+IDD_OPTIONS DIALOGEX 0, 0, 300, 195
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Opciones"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Permite la barra de herramientas",IDC_ENABLE_TOOLBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,42,81,10
+    CONTROL         "Activar barra de estado",IDC_ENABLE_STATUSBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,54,94,10
+    CONTROL         "Asociar ventanas fantasma a ventanas bloqueadas",IDC_RESOLVEGHOSTWINDOWS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,66,152,10
+    CONTROL         "Ocultar automáticamente el menú principal (alternar con Alt o F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,78,157,10
+    CONTROL         "Activar la barra de menú de herramientas",IDC_ENABLE_MENUBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,90,147,10
+    CONTROL         "Permite el foco automático a la búsqueda",IDC_ENABLE_AUTOFOCUS_SEARCH,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,102,210,10
+    LTEXT           "Nota: haga clic derecho en la barra de herramientas en la ventana principal para personalizar las iconas y gráficos.",IDC_STATIC,9,7,204,18
+    COMBOBOX        IDC_CURRENT,18,174,155,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Seleccione el gráfico para mostrar en la barra de tareas:",IDC_STATIC,18,163,172,8
+    CONTROL         "Activar iconos grandes de la barra de herramientas",IDC_ENABLE_LARGETOOLBARICON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,114,98,10
+    CONTROL         "Utilice la pantalla sobrelay al encontrar las ventanas",IDC_FINDWINDOW_OVERLAY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,126,180,10
+    CONTROL         "Utilice un picador de snapshot cuando encuentra las ventanas",IDC_FINDWINDOW_SNAPSHOT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,138,180,10
+    GROUPBOX        "Configuración de Toolbar",IDC_STATIC,9,29,282,122
+    GROUPBOX        "Configuración de Taskbar",IDC_STATIC,9,151,282,45
+END
+
+IDD_CUSTOMIZE_TB DIALOGEX 0, 0, 480, 188
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Personalizar barra de herramientas"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Botones de barra de herramientas disponibles:",IDC_STATIC,9,7,110,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Añadir >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Quitar",IDC_REMOVE,173,68,65,14
+    LTEXT           "Botones de la barra de herramientas actuales:",IDC_STATIC,244,7,105,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Moverse arriba",IDC_MOVEUP,406,18,65,14
+    PUSHBUTTON      "Moviendo hacia abajo",IDC_MOVEDOWN,406,36,65,14
+    LTEXT           "Opciones de texto:",IDC_STATIC,9,142,57,8
+    COMBOBOX        IDC_TEXTOPTIONS,73,139,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "búsqueda box:",IDC_STATIC,9,158,58,8
+    COMBOBOX        IDC_SEARCHOPTIONS,73,155,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Activar iconos modernos",IDC_ENABLE_MODERN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,244,139,108,10
+    CONTROL         "Ocultar automáticamente el menú principal (alternar con Alt o F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,188,152,157,10
+    PUSHBUTTON      "Restablecer",IDC_RESET,335,167,65,14
+    DEFPUSHBUTTON   "Cerrar",IDCANCEL,406,167,65,14
+END
+
+IDD_CUSTOMIZE_SB DIALOGEX 0, 0, 485, 142
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Personalizar barra de estado"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Entradas de la barra de estado disponibles:",-1,7,9,91,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Añadir >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Quitar",IDC_REMOVE,173,68,65,14
+    LTEXT           "Entradas actuales de la barra de estado:",-1,188,9,87,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Moverse arriba",IDC_MOVEUP,411,18,65,14
+    PUSHBUTTON      "Moviendo hacia abajo",IDC_MOVEDOWN,411,36,65,14
+    PUSHBUTTON      "Restablecer",IDC_RESET,411,103,65,14
+    DEFPUSHBUTTON   "Cerrar",IDCANCEL,411,121,65,14
+END
+
+
+// fr
+LANGUAGE 0x0c, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 300, 195
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Options"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Utiliser le toolbar",IDC_ENABLE_TOOLBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,42,81,10
+    CONTROL         "Activer la barre d’état",IDC_ENABLE_STATUSBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,54,94,10
+    CONTROL         "Associer les fenêtres fantômes aux fenêtres bloquées",IDC_RESOLVEGHOSTWINDOWS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,66,152,10
+    CONTROL         "Masquer automatiquement le menu principal (afficher/masquer avec Alt ou F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,78,157,10
+    CONTROL         "Utiliser la barre de menu",IDC_ENABLE_MENUBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,90,147,10
+    CONTROL         "Permet de focaliser automatiquement la boîte de recherche",IDC_ENABLE_AUTOFOCUS_SEARCH,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,102,210,10
+    LTEXT           "Remarque : Cliquez droit sur la barre d'outils dans la fenêtre principale pour personnaliser les icônes et les graphiques.",IDC_STATIC,9,7,204,18
+    COMBOBOX        IDC_CURRENT,18,174,155,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Sélectionnez le graphique pour afficher sur la barre de tâches:",IDC_STATIC,18,163,172,8
+    CONTROL         "Activer les grandes icônes de barre d’outils",IDC_ENABLE_LARGETOOLBARICON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,114,98,10
+    CONTROL         "Utiliser une superposition à l’écran pour rechercher les fenêtres",IDC_FINDWINDOW_OVERLAY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,126,180,10
+    CONTROL         "Utilisez le picker snapshot lors de la recherche des fenêtres",IDC_FINDWINDOW_SNAPSHOT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,138,180,10
+    GROUPBOX        "Configuration Toolbar",IDC_STATIC,9,29,282,122
+    GROUPBOX        "Configuration de Taskbar",IDC_STATIC,9,151,282,45
+END
+
+IDD_CUSTOMIZE_TB DIALOGEX 0, 0, 480, 188
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Personnaliser la barre d’outils"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Les boutons de barre d'outils disponibles:",IDC_STATIC,9,7,110,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Ajouter >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Retirer",IDC_REMOVE,173,68,65,14
+    LTEXT           "Les boutons actuels de la barre d'outils:",IDC_STATIC,244,7,105,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Monter",IDC_MOVEUP,406,18,65,14
+    PUSHBUTTON      "Descendre",IDC_MOVEDOWN,406,36,65,14
+    LTEXT           "Options de texte:",IDC_STATIC,9,142,57,8
+    COMBOBOX        IDC_TEXTOPTIONS,73,139,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "La boîte de recherche:",IDC_STATIC,9,158,58,8
+    COMBOBOX        IDC_SEARCHOPTIONS,73,155,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Activer les icônes modernes",IDC_ENABLE_MODERN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,244,139,108,10
+    CONTROL         "Masquer automatiquement le menu principal (afficher/masquer avec Alt ou F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,188,152,157,10
+    PUSHBUTTON      "Réinitialiser",IDC_RESET,335,167,65,14
+    DEFPUSHBUTTON   "Fermer",IDCANCEL,406,167,65,14
+END
+
+IDD_CUSTOMIZE_SB DIALOGEX 0, 0, 485, 142
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Personnaliser la barre d’état"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Entrées de la barre d'état disponibles:",-1,7,9,91,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Ajouter >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Retirer",IDC_REMOVE,173,68,65,14
+    LTEXT           "Entrées actuelles de la barre de statut:",-1,188,9,87,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Monter",IDC_MOVEUP,411,18,65,14
+    PUSHBUTTON      "Descendre",IDC_MOVEDOWN,411,36,65,14
+    PUSHBUTTON      "Réinitialiser",IDC_RESET,411,103,65,14
+    DEFPUSHBUTTON   "Fermer",IDCANCEL,411,121,65,14
+END
+
+
+// de
+LANGUAGE 0x07, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 300, 195
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Optionen"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Toolbar ermöglichen",IDC_ENABLE_TOOLBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,42,81,10
+    CONTROL         "Statusleiste aktivieren",IDC_ENABLE_STATUSBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,54,94,10
+    CONTROL         "Geisterfenster den nicht reagierenden Fenstern zuordnen",IDC_RESOLVEGHOSTWINDOWS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,66,152,10
+    CONTROL         "Hauptmenü automatisch ausblenden (mit Alt oder F10 umschalten)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,78,157,10
+    CONTROL         "Aktivieren Sie Toolbar Menu Bar",IDC_ENABLE_MENUBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,90,147,10
+    CONTROL         "Automatische Fokus auf die Suchbox ermöglichen",IDC_ENABLE_AUTOFOCUS_SEARCH,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,102,210,10
+    LTEXT           "Hinweis: Rechte Klicken Sie auf die Werkzeuge in der Hauptfenster, um die Ikonen und Grafiken anzupassen.",IDC_STATIC,9,7,204,18
+    COMBOBOX        IDC_CURRENT,18,174,155,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Wählen Sie das Grafik aus, um auf der Taskbar anzuzeigen:",IDC_STATIC,18,163,172,8
+    CONTROL         "Große Symbolleistensymbole aktivieren",IDC_ENABLE_LARGETOOLBARICON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,114,98,10
+    CONTROL         "Verwenden Sie Screen Overlay, wenn Sie Fenster finden",IDC_FINDWINDOW_OVERLAY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,126,180,10
+    CONTROL         "Nutzen Sie Snapshot Picker, wenn Sie Fenster finden",IDC_FINDWINDOW_SNAPSHOT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,138,180,10
+    GROUPBOX        "Toolbar Konfiguration",IDC_STATIC,9,29,282,122
+    GROUPBOX        "Taskbar Konfiguration",IDC_STATIC,9,151,282,45
+END
+
+IDD_CUSTOMIZE_TB DIALOGEX 0, 0, 480, 188
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Symbolleiste anpassen"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Verfügbare Symbolleistenschaltflächen:",IDC_STATIC,9,7,110,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Hinzufügen >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Entfernen",IDC_REMOVE,173,68,65,14
+    LTEXT           "Aktuelle Toolbar-Button:",IDC_STATIC,244,7,105,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Nach oben verschieben",IDC_MOVEUP,406,18,65,14
+    PUSHBUTTON      "Bewegung nach unten",IDC_MOVEDOWN,406,36,65,14
+    LTEXT           "Textoptionen:",IDC_STATIC,9,142,57,8
+    COMBOBOX        IDC_TEXTOPTIONS,73,139,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Suche Box:",IDC_STATIC,9,158,58,8
+    COMBOBOX        IDC_SEARCHOPTIONS,73,155,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Moderne Symbole aktivieren",IDC_ENABLE_MODERN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,244,139,108,10
+    CONTROL         "Hauptmenü automatisch ausblenden (mit Alt oder F10 umschalten)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,188,152,157,10
+    PUSHBUTTON      "Zurücksetzen",IDC_RESET,335,167,65,14
+    DEFPUSHBUTTON   "Schließen",IDCANCEL,406,167,65,14
+END
+
+IDD_CUSTOMIZE_SB DIALOGEX 0, 0, 485, 142
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Statusleiste anpassen"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Verfügbare Statusleisteneinträge:",-1,7,9,91,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Hinzufügen >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Entfernen",IDC_REMOVE,173,68,65,14
+    LTEXT           "Aktuelle Statusleisteneinträge:",-1,188,9,87,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Nach oben verschieben",IDC_MOVEUP,411,18,65,14
+    PUSHBUTTON      "Bewegung nach unten",IDC_MOVEDOWN,411,36,65,14
+    PUSHBUTTON      "Zurücksetzen",IDC_RESET,411,103,65,14
+    DEFPUSHBUTTON   "Schließen",IDCANCEL,411,121,65,14
+END
+
+
+// pt-BR
+LANGUAGE 0x16, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 300, 195
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Opções"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Ativar o Toolbar",IDC_ENABLE_TOOLBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,42,81,10
+    CONTROL         "Ativar barra de status",IDC_ENABLE_STATUSBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,54,94,10
+    CONTROL         "Associar janelas fantasma a janelas sem resposta",IDC_RESOLVEGHOSTWINDOWS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,66,152,10
+    CONTROL         "Ocultar automaticamente o menu principal (alternar com Alt ou F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,78,157,10
+    CONTROL         "Ativar o menu Bar",IDC_ENABLE_MENUBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,90,147,10
+    CONTROL         "Permite o foco automático na caixa de busca",IDC_ENABLE_AUTOFOCUS_SEARCH,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,102,210,10
+    LTEXT           "Nota: Clique direito na barra de ferramentas na janela principal para personalizar os ícones e gráficos.",IDC_STATIC,9,7,204,18
+    COMBOBOX        IDC_CURRENT,18,174,155,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Selecione o gráfico para exibir na barra de tarefas:",IDC_STATIC,18,163,172,8
+    CONTROL         "Ativar ícones grandes na barra de ferramentas",IDC_ENABLE_LARGETOOLBARICON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,114,98,10
+    CONTROL         "Use o ecran sobrelay ao encontrar janelas",IDC_FINDWINDOW_OVERLAY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,126,180,10
+    CONTROL         "Usar o Snapshot Picker quando encontrar janelas",IDC_FINDWINDOW_SNAPSHOT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,138,180,10
+    GROUPBOX        "Configuração Toolbar",IDC_STATIC,9,29,282,122
+    GROUPBOX        "Configuração Taskbar",IDC_STATIC,9,151,282,45
+END
+
+IDD_CUSTOMIZE_TB DIALOGEX 0, 0, 480, 188
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Customização de Toolbar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Botões disponíveis na barra de ferramentas:",IDC_STATIC,9,7,110,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Adicionar >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Remover",IDC_REMOVE,173,68,65,14
+    LTEXT           "Atuais botões de barra de ferramentas:",IDC_STATIC,244,7,105,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Mover para cima",IDC_MOVEUP,406,18,65,14
+    PUSHBUTTON      "Movendo para baixo",IDC_MOVEDOWN,406,36,65,14
+    LTEXT           "Opções de texto:",IDC_STATIC,9,142,57,8
+    COMBOBOX        IDC_TEXTOPTIONS,73,139,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Caixa de busca:",IDC_STATIC,9,158,58,8
+    COMBOBOX        IDC_SEARCHOPTIONS,73,155,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Ativar ícones modernos",IDC_ENABLE_MODERN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,244,139,108,10
+    CONTROL         "Ocultar automaticamente o menu principal (alternar com Alt ou F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,188,152,157,10
+    PUSHBUTTON      "Redefinir",IDC_RESET,335,167,65,14
+    DEFPUSHBUTTON   "Fechar",IDCANCEL,406,167,65,14
+END
+
+IDD_CUSTOMIZE_SB DIALOGEX 0, 0, 485, 142
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Personalizar o status bar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Itens disponíveis da barra de status:",-1,7,9,91,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Adicionar >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Remover",IDC_REMOVE,173,68,65,14
+    LTEXT           "Entradas do status bar:",-1,188,9,87,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Mover para cima",IDC_MOVEUP,411,18,65,14
+    PUSHBUTTON      "Movendo para baixo",IDC_MOVEDOWN,411,36,65,14
+    PUSHBUTTON      "Redefinir",IDC_RESET,411,103,65,14
+    DEFPUSHBUTTON   "Fechar",IDCANCEL,411,121,65,14
+END
+
+
+// pt-PT
+LANGUAGE 0x16, 0x02
+IDD_OPTIONS DIALOGEX 0, 0, 300, 195
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Opções"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Ativar o Toolbar",IDC_ENABLE_TOOLBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,42,81,10
+    CONTROL         "Ativar barra de estado",IDC_ENABLE_STATUSBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,54,94,10
+    CONTROL         "Associar janelas fantasma a janelas sem resposta",IDC_RESOLVEGHOSTWINDOWS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,66,152,10
+    CONTROL         "Ocultar automaticamente o menu principal (alternar com Alt ou F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,78,157,10
+    CONTROL         "Ativar o menu Bar",IDC_ENABLE_MENUBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,90,147,10
+    CONTROL         "Permite o foco automático na caixa de busca",IDC_ENABLE_AUTOFOCUS_SEARCH,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,102,210,10
+    LTEXT           "Nota: Clique direito na barra de ferramentas na janela principal para personalizar os ícones e gráficos.",IDC_STATIC,9,7,204,18
+    COMBOBOX        IDC_CURRENT,18,174,155,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Selecione o gráfico para exibir na barra de tarefas:",IDC_STATIC,18,163,172,8
+    CONTROL         "Ativar ícones grandes na barra de ferramentas",IDC_ENABLE_LARGETOOLBARICON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,114,98,10
+    CONTROL         "Use o ecran sobrelay ao encontrar janelas",IDC_FINDWINDOW_OVERLAY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,126,180,10
+    CONTROL         "Usar o Snapshot Picker quando encontrar janelas",IDC_FINDWINDOW_SNAPSHOT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,138,180,10
+    GROUPBOX        "Configuração Toolbar",IDC_STATIC,9,29,282,122
+    GROUPBOX        "Configuração Taskbar",IDC_STATIC,9,151,282,45
+END
+
+IDD_CUSTOMIZE_TB DIALOGEX 0, 0, 480, 188
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Customização de Toolbar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Botões disponíveis na barra de ferramentas:",IDC_STATIC,9,7,110,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Adicionar >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Remover",IDC_REMOVE,173,68,65,14
+    LTEXT           "Atuais botões de barra de ferramentas:",IDC_STATIC,244,7,105,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Mover para cima",IDC_MOVEUP,406,18,65,14
+    PUSHBUTTON      "Movendo para baixo",IDC_MOVEDOWN,406,36,65,14
+    LTEXT           "Opções de texto:",IDC_STATIC,9,142,57,8
+    COMBOBOX        IDC_TEXTOPTIONS,73,139,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Caixa de busca:",IDC_STATIC,9,158,58,8
+    COMBOBOX        IDC_SEARCHOPTIONS,73,155,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Ativar ícones modernos",IDC_ENABLE_MODERN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,244,139,108,10
+    CONTROL         "Ocultar automaticamente o menu principal (alternar com Alt ou F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,188,152,157,10
+    PUSHBUTTON      "Repor",IDC_RESET,335,167,65,14
+    DEFPUSHBUTTON   "Fechar",IDCANCEL,406,167,65,14
+END
+
+IDD_CUSTOMIZE_SB DIALOGEX 0, 0, 485, 142
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Personalizar o status bar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Entradas disponíveis da barra de estado:",-1,7,9,91,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Adicionar >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Remover",IDC_REMOVE,173,68,65,14
+    LTEXT           "Entradas do status bar:",-1,188,9,87,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Mover para cima",IDC_MOVEUP,411,18,65,14
+    PUSHBUTTON      "Movendo para baixo",IDC_MOVEDOWN,411,36,65,14
+    PUSHBUTTON      "Repor",IDC_RESET,411,103,65,14
+    DEFPUSHBUTTON   "Fechar",IDCANCEL,411,121,65,14
+END
+
+
+// ru
+LANGUAGE 0x19, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 300, 195
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Параметры"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Включить панель инструментов",IDC_ENABLE_TOOLBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,42,81,10
+    CONTROL         "Включить строку состояния",IDC_ENABLE_STATUSBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,54,94,10
+    CONTROL         "Находить зависшие окна по их призрачным окнам",IDC_RESOLVEGHOSTWINDOWS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,66,152,10
+    CONTROL         "Автоматически скрывать главное меню (Alt или F10 для переключения)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,78,157,10
+    CONTROL         "Включить строку меню панели инструментов",IDC_ENABLE_MENUBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,90,147,10
+    CONTROL         "Включить автофокус поля поиска",IDC_ENABLE_AUTOFOCUS_SEARCH,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,102,210,10
+    LTEXT           "Примечание: правой кнопкой на панель инструментов в главном окне для настройки икон и графиков.",IDC_STATIC,9,7,204,18
+    COMBOBOX        IDC_CURRENT,18,174,155,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Выберите график, чтобы показать на рабочей панели:",IDC_STATIC,18,163,172,8
+    CONTROL         "Включить крупные значки панели инструментов",IDC_ENABLE_LARGETOOLBARICON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,114,98,10
+    CONTROL         "Используйте экранный перекрытие при поиске окон",IDC_FINDWINDOW_OVERLAY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,126,180,10
+    CONTROL         "Используйте snapshot picker при поиске окон",IDC_FINDWINDOW_SNAPSHOT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,138,180,10
+    GROUPBOX        "Конфигурация Toolbar",IDC_STATIC,9,29,282,122
+    GROUPBOX        "Конфигурация Taskbar",IDC_STATIC,9,151,282,45
+END
+
+IDD_CUSTOMIZE_TB DIALOGEX 0, 0, 480, 188
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Настроить панель инструментов"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Доступные кнопки инструмента:",IDC_STATIC,9,7,110,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Добавить >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Убрать",IDC_REMOVE,173,68,65,14
+    LTEXT           "Текущие кнопки панели инструментов:",IDC_STATIC,244,7,105,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Переместить вверх",IDC_MOVEUP,406,18,65,14
+    PUSHBUTTON      "Переместить вниз",IDC_MOVEDOWN,406,36,65,14
+    LTEXT           "Опции текста:",IDC_STATIC,9,142,57,8
+    COMBOBOX        IDC_TEXTOPTIONS,73,139,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Поле поиска:",IDC_STATIC,9,158,58,8
+    COMBOBOX        IDC_SEARCHOPTIONS,73,155,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Включить современные значки",IDC_ENABLE_MODERN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,244,139,108,10
+    CONTROL         "Автоматически скрывать главное меню (Alt или F10 для переключения)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,188,152,157,10
+    PUSHBUTTON      "Сбросить",IDC_RESET,335,167,65,14
+    DEFPUSHBUTTON   "Закрыть",IDCANCEL,406,167,65,14
+END
+
+IDD_CUSTOMIZE_SB DIALOGEX 0, 0, 485, 142
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Статус бар"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Доступные вставки Status Bar:",-1,7,9,91,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Добавить >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Убрать",IDC_REMOVE,173,68,65,14
+    LTEXT           "Вход в текущий статус бар:",-1,188,9,87,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Переместить вверх",IDC_MOVEUP,411,18,65,14
+    PUSHBUTTON      "Переместить вниз",IDC_MOVEDOWN,411,36,65,14
+    PUSHBUTTON      "Сбросить",IDC_RESET,411,103,65,14
+    DEFPUSHBUTTON   "Закрыть",IDCANCEL,411,121,65,14
+END
+
+
+// ar
+LANGUAGE 0x01, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 300, 195
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "الخيارات"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "تمكين شريط الأدوات",IDC_ENABLE_TOOLBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,42,81,10
+    CONTROL         "تمكين شريط الحالة",IDC_ENABLE_STATUSBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,54,94,10
+    CONTROL         "تحديد النوافذ المتوقفة عن الاستجابة من نوافذها البديلة",IDC_RESOLVEGHOSTWINDOWS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,66,152,10
+    CONTROL         "إخفاء القائمة الرئيسية تلقائيًا (التبديل بمفتاح Alt أو F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,78,157,10
+    CONTROL         "تمكين شريط قائمة شريط الأدوات",IDC_ENABLE_MENUBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,90,147,10
+    CONTROL         "تمكين التركيز التلقائي على مربع البحث",IDC_ENABLE_AUTOFOCUS_SEARCH,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,102,210,10
+    LTEXT           "ملاحظة: انقر بالضغط الأيمن على شريط الأدوات في النافذة الرئيسية لتخصيص الأيقونات والرسومات.",IDC_STATIC,9,7,204,18
+    COMBOBOX        IDC_CURRENT,18,174,155,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "اختر الرسم البياني لعرضه على شريط المهام:",IDC_STATIC,18,163,172,8
+    CONTROL         "تمكين الأيقونات الكبيرة لشريط الأدوات",IDC_ENABLE_LARGETOOLBARICON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,114,98,10
+    CONTROL         "استخدم الشاشة عند العثور على النوافذ",IDC_FINDWINDOW_OVERLAY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,126,180,10
+    CONTROL         "استخدام snapshot picker عند العثور على النوافذ",IDC_FINDWINDOW_SNAPSHOT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,138,180,10
+    GROUPBOX        "تكوين Toolbar",IDC_STATIC,9,29,282,122
+    GROUPBOX        "تكوين Taskbar",IDC_STATIC,9,151,282,45
+END
+
+IDD_CUSTOMIZE_TB DIALOGEX 0, 0, 480, 188
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "تخصيص شريط الأدوات"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "أزرار أدوات متوفرة:",IDC_STATIC,9,7,110,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "إضافة >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< إزالة",IDC_REMOVE,173,68,65,14
+    LTEXT           "أزرار شريط الأدوات الحالية:",IDC_STATIC,244,7,105,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "تحريك لأعلى",IDC_MOVEUP,406,18,65,14
+    PUSHBUTTON      "تحريك لأسفل",IDC_MOVEDOWN,406,36,65,14
+    LTEXT           "خيارات النص:",IDC_STATIC,9,142,57,8
+    COMBOBOX        IDC_TEXTOPTIONS,73,139,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "مربع البحث:",IDC_STATIC,9,158,58,8
+    COMBOBOX        IDC_SEARCHOPTIONS,73,155,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "تمكين الأيقونات الحديثة",IDC_ENABLE_MODERN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,244,139,108,10
+    CONTROL         "إخفاء القائمة الرئيسية تلقائيًا (التبديل بمفتاح Alt أو F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,188,152,157,10
+    PUSHBUTTON      "إعادة تعيين",IDC_RESET,335,167,65,14
+    DEFPUSHBUTTON   "إغلاق",IDCANCEL,406,167,65,14
+END
+
+IDD_CUSTOMIZE_SB DIALOGEX 0, 0, 485, 142
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "تحديد حالة البار"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "إدخال شريط الحالة المتاحة:",-1,7,9,91,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "إضافة >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< إزالة",IDC_REMOVE,173,68,65,14
+    LTEXT           "إدخال شريط الحالة الحالية:",-1,188,9,87,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "تحريك لأعلى",IDC_MOVEUP,411,18,65,14
+    PUSHBUTTON      "تحريك لأسفل",IDC_MOVEDOWN,411,36,65,14
+    PUSHBUTTON      "إعادة تعيين",IDC_RESET,411,103,65,14
+    DEFPUSHBUTTON   "إغلاق",IDCANCEL,411,121,65,14
+END
+
+
+// id
+LANGUAGE 0x21, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 300, 195
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Opsi"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Memungkinkan toolbar",IDC_ENABLE_TOOLBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,42,81,10
+    CONTROL         "Memungkinkan status bar",IDC_ENABLE_STATUSBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,54,94,10
+    CONTROL         "Temukan jendela tidak merespons dari jendela ghost",IDC_RESOLVEGHOSTWINDOWS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,66,152,10
+    CONTROL         "Sembunyikan menu utama secara otomatis (alih dengan tombol Alt atau F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,78,157,10
+    CONTROL         "Menggunakan toolbar menu bar",IDC_ENABLE_MENUBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,90,147,10
+    CONTROL         "Memungkinkan fokus otomatis ke kotak pencarian",IDC_ENABLE_AUTOFOCUS_SEARCH,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,102,210,10
+    LTEXT           "Catatan: Klik kanan pada bar alat di jendela utama untuk menyesuaikan ikon dan grafis.",IDC_STATIC,9,7,204,18
+    COMBOBOX        IDC_CURRENT,18,174,155,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Pilih grafis untuk ditampilkan di tab tugas:",IDC_STATIC,18,163,172,8
+    CONTROL         "Memungkinkan ikon toolbar besar",IDC_ENABLE_LARGETOOLBARICON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,114,98,10
+    CONTROL         "Gunakan overlay layar saat menemukan jendela",IDC_FINDWINDOW_OVERLAY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,126,180,10
+    CONTROL         "Gunakan snapshot picker ketika menemukan jendela",IDC_FINDWINDOW_SNAPSHOT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,138,180,10
+    GROUPBOX        "Konfigurasi Toolbar",IDC_STATIC,9,29,282,122
+    GROUPBOX        "Konfigurasi Taskbar",IDC_STATIC,9,151,282,45
+END
+
+IDD_CUSTOMIZE_TB DIALOGEX 0, 0, 480, 188
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Cara Menggunakan Toolbar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Tombol Toolbar yang tersedia:",IDC_STATIC,9,7,110,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Tambah >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Hapus",IDC_REMOVE,173,68,65,14
+    LTEXT           "Tombol Toolbar saat ini:",IDC_STATIC,244,7,105,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "bergerak ke atas",IDC_MOVEUP,406,18,65,14
+    PUSHBUTTON      "bergerak ke bawah",IDC_MOVEDOWN,406,36,65,14
+    LTEXT           "Pilihan teks:",IDC_STATIC,9,142,57,8
+    COMBOBOX        IDC_TEXTOPTIONS,73,139,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Kotak pencarian:",IDC_STATIC,9,158,58,8
+    COMBOBOX        IDC_SEARCHOPTIONS,73,155,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Memungkinkan ikon modern",IDC_ENABLE_MODERN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,244,139,108,10
+    CONTROL         "Sembunyikan menu utama secara otomatis (alih dengan tombol Alt atau F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,188,152,157,10
+    PUSHBUTTON      "Reset kembali",IDC_RESET,335,167,65,14
+    DEFPUSHBUTTON   "Tutup",IDCANCEL,406,167,65,14
+END
+
+IDD_CUSTOMIZE_SB DIALOGEX 0, 0, 485, 142
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Cara Mengatur Status Bar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Status Bar yang tersedia:",-1,7,9,91,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Tambah >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Hapus",IDC_REMOVE,173,68,65,14
+    LTEXT           "Status bar entri saat ini:",-1,188,9,87,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "bergerak ke atas",IDC_MOVEUP,411,18,65,14
+    PUSHBUTTON      "bergerak ke bawah",IDC_MOVEDOWN,411,36,65,14
+    PUSHBUTTON      "Reset kembali",IDC_RESET,411,103,65,14
+    DEFPUSHBUTTON   "Tutup",IDCANCEL,411,121,65,14
+END
+
+
+// ko
+LANGUAGE 0x12, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 259, 195
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "옵션"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "도구를 활성화",IDC_ENABLE_TOOLBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,16,42,69,10
+    CONTROL         "상태 바를 활성화",IDC_ENABLE_STATUSBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,16,54,81,10
+    CONTROL         "고스트 창을 응답 없는 창으로 확인",IDC_RESOLVEGHOSTWINDOWS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,66,152,10
+    CONTROL         "주 메뉴 자동 숨기기 (Alt 또는 F10 키로 전환)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,78,157,10
+    CONTROL         "도구 바 메뉴 바 활성화",IDC_ENABLE_MENUBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,16,90,127,10
+    CONTROL         "자동으로 검색 상자에 초점을 맞출 수 있습니다",IDC_ENABLE_AUTOFOCUS_SEARCH,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,102,210,10
+    LTEXT           "참고: 메인 창의 도구 탭을 오른쪽으로 클릭하여 아이콘과 그래픽을 사용자 정의하십시오.",IDC_STATIC,8,7,176,18
+    COMBOBOX        IDC_CURRENT,16,174,133,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "작업 바에서 표시하려면 차트를 선택합니다:",IDC_STATIC,16,163,148,8
+    CONTROL         "대형 도구 바 아이콘을 활성화",IDC_ENABLE_LARGETOOLBARICON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,114,98,10
+    CONTROL         "창을 찾을 때 스크린 오버레이를 사용하십시오",IDC_FINDWINDOW_OVERLAY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,126,180,10
+    CONTROL         "윈도우를 찾을 때 Snapshot Picker를 사용합니다",IDC_FINDWINDOW_SNAPSHOT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,138,180,10
+    GROUPBOX        "Toolbar 설정",IDC_STATIC,8,29,243,122
+    GROUPBOX        "Taskbar 구성",IDC_STATIC,8,151,243,45
+END
+
+IDD_CUSTOMIZE_TB DIALOGEX 0, 0, 413, 188
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "사용자 정의 Toolbar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "사용 가능한 도구 바 버튼:",IDC_STATIC,8,7,95,8
+    LISTBOX         IDC_AVAILABLE,8,18,137,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "추가 >",IDC_ADD,149,50,56,14
+    PUSHBUTTON      "< 제거",IDC_REMOVE,149,68,56,14
+    LTEXT           "현재 도구 바 버튼:",IDC_STATIC,211,7,91,8
+    LISTBOX         IDC_CURRENT,209,18,137,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "움직이기",IDC_MOVEUP,349,18,56,14
+    PUSHBUTTON      "아래로 이동",IDC_MOVEDOWN,349,36,56,14
+    LTEXT           "텍스트 선택:",IDC_STATIC,8,142,49,8
+    COMBOBOX        IDC_TEXTOPTIONS,63,139,127,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "검색 박스:",IDC_STATIC,8,158,50,8
+    COMBOBOX        IDC_SEARCHOPTIONS,63,155,127,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "현대 아이콘을 사용하십시오",IDC_ENABLE_MODERN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,211,139,93,10
+    CONTROL         "주 메뉴 자동 숨기기 (Alt 또는 F10 키로 전환)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,188,152,157,10
+    PUSHBUTTON      "재설정",IDC_RESET,289,167,56,14
+    DEFPUSHBUTTON   "닫기",IDCANCEL,349,167,56,14
+END
+
+IDD_CUSTOMIZE_SB DIALOGEX 0, 0, 418, 142
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "스테이션 스테이션 바"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "사용 가능한 상태 바 입력:",-1,7,8,91,8
+    LISTBOX         IDC_AVAILABLE,8,18,137,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "추가 >",IDC_ADD,149,50,56,14
+    PUSHBUTTON      "< 제거",IDC_REMOVE,149,68,56,14
+    LTEXT           "현재 상태 바 입력:",-1,188,8,87,8
+    LISTBOX         IDC_CURRENT,209,18,137,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "움직이기",IDC_MOVEUP,354,18,56,14
+    PUSHBUTTON      "아래로 이동",IDC_MOVEDOWN,354,36,56,14
+    PUSHBUTTON      "재설정",IDC_RESET,354,103,56,14
+    DEFPUSHBUTTON   "닫기",IDCANCEL,354,121,56,14
+END
+
+
+// vi
+LANGUAGE 0x2a, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 300, 195
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Tùy chọn"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Tạo Toolbar",IDC_ENABLE_TOOLBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,42,81,10
+    CONTROL         "Tùy chọn Status Bar",IDC_ENABLE_STATUSBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,54,94,10
+    CONTROL         "Xác định cửa sổ bị treo từ cửa sổ bóng",IDC_RESOLVEGHOSTWINDOWS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,66,152,10
+    CONTROL         "Tự động ẩn trình đơn chính (chuyển bằng phím Alt hoặc F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,78,157,10
+    CONTROL         "Tùy chọn Toolbar Menu Bar",IDC_ENABLE_MENUBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,90,147,10
+    CONTROL         "- Khả năng tự động tập trung vào hộp tìm kiếm",IDC_ENABLE_AUTOFOCUS_SEARCH,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,102,210,10
+    LTEXT           "Lưu ý: Bấm vào thanh công cụ ở cửa sổ chính để tùy chỉnh biểu tượng và biểu đồ.",IDC_STATIC,9,7,204,18
+    COMBOBOX        IDC_CURRENT,18,174,155,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Chọn biểu đồ để hiển thị trên thanh nhiệm vụ:",IDC_STATIC,18,163,172,8
+    CONTROL         "Tạo các biểu tượng toolbar lớn",IDC_ENABLE_LARGETOOLBARICON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,114,98,10
+    CONTROL         "Sử dụng màn hình overlay khi tìm thấy cửa sổ",IDC_FINDWINDOW_OVERLAY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,126,180,10
+    CONTROL         "Sử dụng snapshot picker khi tìm thấy cửa sổ",IDC_FINDWINDOW_SNAPSHOT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,138,180,10
+    GROUPBOX        "Toolbar cấu hình",IDC_STATIC,9,29,282,122
+    GROUPBOX        "Taskbar cấu hình",IDC_STATIC,9,151,282,45
+END
+
+IDD_CUSTOMIZE_TB DIALOGEX 0, 0, 480, 188
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Tùy chỉnh Toolbar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Các nút Toolbar có sẵn:",IDC_STATIC,9,7,110,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Thêm >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Gỡ bỏ",IDC_REMOVE,173,68,65,14
+    LTEXT           "Các nút Toolbar hiện tại:",IDC_STATIC,244,7,105,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "di chuyển lên",IDC_MOVEUP,406,18,65,14
+    PUSHBUTTON      "di chuyển xuống",IDC_MOVEDOWN,406,36,65,14
+    LTEXT           "Tựa chọn văn bản:",IDC_STATIC,9,142,57,8
+    COMBOBOX        IDC_TEXTOPTIONS,73,139,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Tìm kiếm box:",IDC_STATIC,9,158,58,8
+    COMBOBOX        IDC_SEARCHOPTIONS,73,155,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Bật biểu tượng hiện đại",IDC_ENABLE_MODERN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,244,139,108,10
+    CONTROL         "Tự động ẩn trình đơn chính (chuyển bằng phím Alt hoặc F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,188,152,157,10
+    PUSHBUTTON      "Đặt lại",IDC_RESET,335,167,65,14
+    DEFPUSHBUTTON   "Đóng",IDCANCEL,406,167,65,14
+END
+
+IDD_CUSTOMIZE_SB DIALOGEX 0, 0, 485, 142
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Tính năng Status Bar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Các entry status bar có sẵn:",-1,7,9,91,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Thêm >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Gỡ bỏ",IDC_REMOVE,173,68,65,14
+    LTEXT           "Bảng Status Bar hiện tại:",-1,188,9,87,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "di chuyển lên",IDC_MOVEUP,411,18,65,14
+    PUSHBUTTON      "di chuyển xuống",IDC_MOVEDOWN,411,36,65,14
+    PUSHBUTTON      "Đặt lại",IDC_RESET,411,103,65,14
+    DEFPUSHBUTTON   "Đóng",IDCANCEL,411,121,65,14
+END
+
+
+// tr
+LANGUAGE 0x1f, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 300, 195
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Seçenekler"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "araç çubuğu etkinleştir",IDC_ENABLE_TOOLBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,42,81,10
+    CONTROL         "durum çubuğu etkinleştir",IDC_ENABLE_STATUSBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,54,94,10
+    CONTROL         "Hayalet pencerelerden asıl yanıt vermeyen pencereyi bul",IDC_RESOLVEGHOSTWINDOWS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,66,152,10
+    CONTROL         "Ana menüyü otomatik gizle (Alt veya F10 ile aç/kapat)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,78,157,10
+    CONTROL         "araç çubuğu menü çubuğu etkinleştir",IDC_ENABLE_MENUBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,90,147,10
+    CONTROL         "arama kutusuna otomatik odaklanma etkinleştir",IDC_ENABLE_AUTOFOCUS_SEARCH,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,102,210,10
+    LTEXT           "Not: Ana penceredeki araç çubuğuna sağ tıklayın, simgeleri ve grafikleri özelleştirin.",IDC_STATIC,9,7,204,18
+    COMBOBOX        IDC_CURRENT,18,174,155,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Görev çubuğunda göstermek için grafik seçin:",IDC_STATIC,18,163,172,8
+    CONTROL         "büyük araç çubuğu simgeleri etkinleştir",IDC_ENABLE_LARGETOOLBARICON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,114,98,10
+    CONTROL         "Ekran üstü kullanın pencereleri bulmak için",IDC_FINDWINDOW_OVERLAY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,126,180,10
+    CONTROL         "Snapshot picker kullanın pencereleri bulmak için",IDC_FINDWINDOW_SNAPSHOT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,138,180,10
+    GROUPBOX        "Toolbar yapılandırması",IDC_STATIC,9,29,282,122
+    GROUPBOX        "Taskbar Konfigürasyonu",IDC_STATIC,9,151,282,45
+END
+
+IDD_CUSTOMIZE_TB DIALOGEX 0, 0, 480, 188
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Araç çubuğunu özelleştir"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Kullanılabilir Toolbar düğmeleri:",IDC_STATIC,9,7,110,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Ekle >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Kaldır",IDC_REMOVE,173,68,65,14
+    LTEXT           "Geçerli araç çubuğu düğmeleri:",IDC_STATIC,244,7,105,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Yukarı taşı",IDC_MOVEUP,406,18,65,14
+    PUSHBUTTON      "Aşağı taşı",IDC_MOVEDOWN,406,36,65,14
+    LTEXT           "Metin Seçenekleri:",IDC_STATIC,9,142,57,8
+    COMBOBOX        IDC_TEXTOPTIONS,73,139,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Arama kutusu:",IDC_STATIC,9,158,58,8
+    COMBOBOX        IDC_SEARCHOPTIONS,73,155,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "modern simgeler etkinleştir",IDC_ENABLE_MODERN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,244,139,108,10
+    CONTROL         "Ana menüyü otomatik gizle (Alt veya F10 ile aç/kapat)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,188,152,157,10
+    PUSHBUTTON      "Sıfırla",IDC_RESET,335,167,65,14
+    DEFPUSHBUTTON   "Kapat",IDCANCEL,406,167,65,14
+END
+
+IDD_CUSTOMIZE_SB DIALOGEX 0, 0, 485, 142
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Status Bar Özelleştirme"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Mevcut status bar girişleri:",-1,7,9,91,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Ekle >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Kaldır",IDC_REMOVE,173,68,65,14
+    LTEXT           "Şimdiki Status Bar girişleri:",-1,188,9,87,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Yukarı taşı",IDC_MOVEUP,411,18,65,14
+    PUSHBUTTON      "Aşağı taşı",IDC_MOVEDOWN,411,36,65,14
+    PUSHBUTTON      "Sıfırla",IDC_RESET,411,103,65,14
+    DEFPUSHBUTTON   "Kapat",IDCANCEL,411,121,65,14
+END
+
+
+// it
+LANGUAGE 0x10, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 300, 195
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Opzioni"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Permesso di toolbar",IDC_ENABLE_TOOLBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,42,81,10
+    CONTROL         "Abilita barra di stato",IDC_ENABLE_STATUSBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,54,94,10
+    CONTROL         "Associa finestre fantasma a finestre bloccate",IDC_RESOLVEGHOSTWINDOWS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,66,152,10
+    CONTROL         "Nascondi automaticamente il menu principale (mostra/nascondi con Alt o F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,78,157,10
+    CONTROL         "Utilizzo di toolbar menu",IDC_ENABLE_MENUBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,90,147,10
+    CONTROL         "Permette di concentrarsi automaticamente nella casella di ricerca",IDC_ENABLE_AUTOFOCUS_SEARCH,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,102,210,10
+    LTEXT           "Nota: clicca a destra sulla barra degli strumenti nella finestra principale per personalizzare le icone e i grafici.",IDC_STATIC,9,7,204,18
+    COMBOBOX        IDC_CURRENT,18,174,155,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Selezionare il grafico per visualizzare sulla barra delle attività:",IDC_STATIC,18,163,172,8
+    CONTROL         "Abilita icone grandi della barra degli strumenti",IDC_ENABLE_LARGETOOLBARICON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,114,98,10
+    CONTROL         "Utilizzare lo overlay dello schermo per trovare le finestre",IDC_FINDWINDOW_OVERLAY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,126,180,10
+    CONTROL         "Utilizzare snapshot picker quando si trovano le finestre",IDC_FINDWINDOW_SNAPSHOT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,138,180,10
+    GROUPBOX        "Configurazione Toolbar",IDC_STATIC,9,29,282,122
+    GROUPBOX        "Configurazione Taskbar",IDC_STATIC,9,151,282,45
+END
+
+IDD_CUSTOMIZE_TB DIALOGEX 0, 0, 480, 188
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Personalizzazione Toolbar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Pulsanti disponibili della barra degli strumenti:",IDC_STATIC,9,7,110,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Aggiungi >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Rimuovi",IDC_REMOVE,173,68,65,14
+    LTEXT           "I pulsanti di toolbar attuali:",IDC_STATIC,244,7,105,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Move in alto",IDC_MOVEUP,406,18,65,14
+    PUSHBUTTON      "Movimento verso il basso",IDC_MOVEDOWN,406,36,65,14
+    LTEXT           "Opzioni di testo:",IDC_STATIC,9,142,57,8
+    COMBOBOX        IDC_TEXTOPTIONS,73,139,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "La scatola di ricerca:",IDC_STATIC,9,158,58,8
+    COMBOBOX        IDC_SEARCHOPTIONS,73,155,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Abilita icone moderne",IDC_ENABLE_MODERN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,244,139,108,10
+    CONTROL         "Nascondi automaticamente il menu principale (mostra/nascondi con Alt o F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,188,152,157,10
+    PUSHBUTTON      "Ripristina",IDC_RESET,335,167,65,14
+    DEFPUSHBUTTON   "Chiudi",IDCANCEL,406,167,65,14
+END
+
+IDD_CUSTOMIZE_SB DIALOGEX 0, 0, 485, 142
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Personalizzazione di Status Bar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Voci disponibili della barra di stato:",-1,7,9,91,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Aggiungi >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Rimuovi",IDC_REMOVE,173,68,65,14
+    LTEXT           "Voci attuali della barra di stato:",-1,188,9,87,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Move in alto",IDC_MOVEUP,411,18,65,14
+    PUSHBUTTON      "Movimento verso il basso",IDC_MOVEDOWN,411,36,65,14
+    PUSHBUTTON      "Ripristina",IDC_RESET,411,103,65,14
+    DEFPUSHBUTTON   "Chiudi",IDCANCEL,411,121,65,14
+END
+
+
+// pl
+LANGUAGE 0x15, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 300, 195
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Opcje"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Włącz pasek narzędzi",IDC_ENABLE_TOOLBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,42,81,10
+    CONTROL         "Włącz pasek stanu",IDC_ENABLE_STATUSBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,54,94,10
+    CONTROL         "Rozpoznawaj zawieszone okna na podstawie okien zastępczych",IDC_RESOLVEGHOSTWINDOWS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,66,152,10
+    CONTROL         "Automatycznie ukrywaj menu główne (przełączanie klawiszem Alt lub F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,78,157,10
+    CONTROL         "Włącz menu paska narzędzi",IDC_ENABLE_MENUBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,90,147,10
+    CONTROL         "Włącz automatyczne uaktywnianie pola wyszukiwania",IDC_ENABLE_AUTOFOCUS_SEARCH,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,102,210,10
+    LTEXT           "Uwaga: Kliknij prawym przyciskiem pasek narzędzi w głównym oknie, aby dostosować ikony i wykresy.",IDC_STATIC,9,7,204,18
+    COMBOBOX        IDC_CURRENT,18,174,155,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Wybierz wykres, aby wyświetlić na pasku zadań:",IDC_STATIC,18,163,172,8
+    CONTROL         "Włącz duże ikony paska narzędzi",IDC_ENABLE_LARGETOOLBARICON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,114,98,10
+    CONTROL         "Użyj ekranu przy znalezieniu okien",IDC_FINDWINDOW_OVERLAY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,126,180,10
+    CONTROL         "Wykorzystuj snapshot picker, gdy znajdziesz okna",IDC_FINDWINDOW_SNAPSHOT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,138,180,10
+    GROUPBOX        "Konfiguracja narzędzi",IDC_STATIC,9,29,282,122
+    GROUPBOX        "Konfiguracja Taskbar",IDC_STATIC,9,151,282,45
+END
+
+IDD_CUSTOMIZE_TB DIALOGEX 0, 0, 480, 188
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Dostosuj pasek narzędzi"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Dostępne przyciski narzędzi:",IDC_STATIC,9,7,110,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Dodaj >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Usuń",IDC_REMOVE,173,68,65,14
+    LTEXT           "Bieżące przyciski paska narzędzi:",IDC_STATIC,244,7,105,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Przenieś w górę",IDC_MOVEUP,406,18,65,14
+    PUSHBUTTON      "Przenieś w dół",IDC_MOVEDOWN,406,36,65,14
+    LTEXT           "Opcje tekstu:",IDC_STATIC,9,142,57,8
+    COMBOBOX        IDC_TEXTOPTIONS,73,139,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Pole wyszukiwania:",IDC_STATIC,9,158,58,8
+    COMBOBOX        IDC_SEARCHOPTIONS,73,155,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Włącz nowoczesne ikony",IDC_ENABLE_MODERN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,244,139,108,10
+    CONTROL         "Automatycznie ukrywaj menu główne (przełączanie klawiszem Alt lub F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,188,152,157,10
+    PUSHBUTTON      "Resetuj",IDC_RESET,335,167,65,14
+    DEFPUSHBUTTON   "Zamknij",IDCANCEL,406,167,65,14
+END
+
+IDD_CUSTOMIZE_SB DIALOGEX 0, 0, 485, 142
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Dostosuj status bar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Dostępne wpisy statusu:",-1,7,9,91,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Dodaj >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Usuń",IDC_REMOVE,173,68,65,14
+    LTEXT           "Aktualne wpisy w status bar:",-1,188,9,87,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Przenieś w górę",IDC_MOVEUP,411,18,65,14
+    PUSHBUTTON      "Przenieś w dół",IDC_MOVEDOWN,411,36,65,14
+    PUSHBUTTON      "Resetuj",IDC_RESET,411,103,65,14
+    DEFPUSHBUTTON   "Zamknij",IDCANCEL,411,121,65,14
+END
+
+
+// cs
+LANGUAGE 0x05, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 300, 195
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Možnosti"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Povolit panel nástrojů",IDC_ENABLE_TOOLBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,42,81,10
+    CONTROL         "Povolit stavový řádek",IDC_ENABLE_STATUSBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,54,94,10
+    CONTROL         "Najít neodpovídající okna podle jejich náhradních oken",IDC_RESOLVEGHOSTWINDOWS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,66,152,10
+    CONTROL         "Automaticky skrývat hlavní nabídku (přepínání klávesou Alt nebo F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,78,157,10
+    CONTROL         "Povolit nabídku panelu nástrojů",IDC_ENABLE_MENUBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,90,147,10
+    CONTROL         "Povolit automatické zaměření vyhledávacího pole",IDC_ENABLE_AUTOFOCUS_SEARCH,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,102,210,10
+    LTEXT           "Poznámka: Pravým kliknutím na řádek nástrojů v hlavním okně přizpůsobíte ikony a grafy.",IDC_STATIC,9,7,204,18
+    COMBOBOX        IDC_CURRENT,18,174,155,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Vyberte graf, který se zobrazí na řádku úkolů:",IDC_STATIC,18,163,172,8
+    CONTROL         "Povolit velké ikony panelu nástrojů",IDC_ENABLE_LARGETOOLBARICON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,114,98,10
+    CONTROL         "Použijte obrazovku při hledání oken",IDC_FINDWINDOW_OVERLAY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,126,180,10
+    CONTROL         "Použijte snapshot picker při hledání oken",IDC_FINDWINDOW_SNAPSHOT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,138,180,10
+    GROUPBOX        "Konfigurace Toolbar",IDC_STATIC,9,29,282,122
+    GROUPBOX        "Taskbar konfigurace",IDC_STATIC,9,151,282,45
+END
+
+IDD_CUSTOMIZE_TB DIALOGEX 0, 0, 480, 188
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Přizpůsobit panel nástrojů"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "K dispozici tlačítko Toolbar:",IDC_STATIC,9,7,110,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Přidat >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Odebrat",IDC_REMOVE,173,68,65,14
+    LTEXT           "Aktuální tlačítka panelu nástrojů:",IDC_STATIC,244,7,105,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Posunout nahoru",IDC_MOVEUP,406,18,65,14
+    PUSHBUTTON      "Posunout dolů",IDC_MOVEDOWN,406,36,65,14
+    LTEXT           "Textové možnosti:",IDC_STATIC,9,142,57,8
+    COMBOBOX        IDC_TEXTOPTIONS,73,139,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Vyhledávací pole:",IDC_STATIC,9,158,58,8
+    COMBOBOX        IDC_SEARCHOPTIONS,73,155,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Povolit moderní ikony",IDC_ENABLE_MODERN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,244,139,108,10
+    CONTROL         "Automaticky skrývat hlavní nabídku (přepínání klávesou Alt nebo F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,188,152,157,10
+    PUSHBUTTON      "Obnovit výchozí",IDC_RESET,335,167,65,14
+    DEFPUSHBUTTON   "Zavřít",IDCANCEL,406,167,65,14
+END
+
+IDD_CUSTOMIZE_SB DIALOGEX 0, 0, 485, 142
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Přizpůsobení stavu bar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Dostupné vstupy do stavu:",-1,7,9,91,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Přidat >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Odebrat",IDC_REMOVE,173,68,65,14
+    LTEXT           "Aktuální vstupní řádek:",-1,188,9,87,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Posunout nahoru",IDC_MOVEUP,411,18,65,14
+    PUSHBUTTON      "Posunout dolů",IDC_MOVEDOWN,411,36,65,14
+    PUSHBUTTON      "Obnovit výchozí",IDC_RESET,411,103,65,14
+    DEFPUSHBUTTON   "Zavřít",IDCANCEL,411,121,65,14
+END
+
+
+// ms
+LANGUAGE 0x3e, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 300, 195
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Pilihan"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Membolehkan Toolbar",IDC_ENABLE_TOOLBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,42,81,10
+    CONTROL         "Membolehkan status bar",IDC_ENABLE_STATUSBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,54,94,10
+    CONTROL         "Selesaikan tetingkap hantu kepada tetingkap tidak responsif",IDC_RESOLVEGHOSTWINDOWS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,66,152,10
+    CONTROL         "Sembunyikan menu utama secara automatik (togol dengan kekunci Alt atau F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,78,157,10
+    CONTROL         "Mengaktifkan toolbar menu bar",IDC_ENABLE_MENUBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,90,147,10
+    CONTROL         "Membolehkan fokus automatik ke kotak carian",IDC_ENABLE_AUTOFOCUS_SEARCH,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,102,210,10
+    LTEXT           "Nota: Klik kanan pada bar alat pada tetingkap utama untuk menyesuaikan ikon dan grafik.",IDC_STATIC,9,7,204,18
+    COMBOBOX        IDC_CURRENT,18,174,155,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Pilih graf untuk dipaparkan pada bar tugas:",IDC_STATIC,18,163,172,8
+    CONTROL         "Membolehkan ikon bar alat yang besar",IDC_ENABLE_LARGETOOLBARICON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,114,98,10
+    CONTROL         "Gunakan overlay skrin apabila mencari tetingkap",IDC_FINDWINDOW_OVERLAY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,126,180,10
+    CONTROL         "Gunakan snapshot picker apabila mencari tetingkap",IDC_FINDWINDOW_SNAPSHOT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,138,180,10
+    GROUPBOX        "Konfigurasi Toolbar",IDC_STATIC,9,29,282,122
+    GROUPBOX        "Konfigurasi Taskbar",IDC_STATIC,9,151,282,45
+END
+
+IDD_CUSTOMIZE_TB DIALOGEX 0, 0, 480, 188
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Penyesuaian Toolbar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Tombol Toolbar yang tersedia:",IDC_STATIC,9,7,110,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Tambah >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Alih keluar",IDC_REMOVE,173,68,65,14
+    LTEXT           "Tombol alat semasa:",IDC_STATIC,244,7,105,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "bergerak ke atas",IDC_MOVEUP,406,18,65,14
+    PUSHBUTTON      "bergerak ke bawah",IDC_MOVEDOWN,406,36,65,14
+    LTEXT           "Pilihan teks:",IDC_STATIC,9,142,57,8
+    COMBOBOX        IDC_TEXTOPTIONS,73,139,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Kotak Pencarian:",IDC_STATIC,9,158,58,8
+    COMBOBOX        IDC_SEARCHOPTIONS,73,155,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Membolehkan ikon moden",IDC_ENABLE_MODERN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,244,139,108,10
+    CONTROL         "Sembunyikan menu utama secara automatik (togol dengan kekunci Alt atau F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,188,152,157,10
+    PUSHBUTTON      "Tetapkan semula",IDC_RESET,335,167,65,14
+    DEFPUSHBUTTON   "Tutup",IDCANCEL,406,167,65,14
+END
+
+IDD_CUSTOMIZE_SB DIALOGEX 0, 0, 485, 142
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Meningkatkan Status Bar"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Status bar kemasukan yang tersedia:",-1,7,9,91,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Tambah >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Alih keluar",IDC_REMOVE,173,68,65,14
+    LTEXT           "Status bar entri semasa:",-1,188,9,87,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "bergerak ke atas",IDC_MOVEUP,411,18,65,14
+    PUSHBUTTON      "bergerak ke bawah",IDC_MOVEDOWN,411,36,65,14
+    PUSHBUTTON      "Tetapkan semula",IDC_RESET,411,103,65,14
+    DEFPUSHBUTTON   "Tutup",IDCANCEL,411,121,65,14
+END
+
+
+// ro
+LANGUAGE 0x18, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 300, 195
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Opțiuni"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Permiteți un toolbar",IDC_ENABLE_TOOLBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,42,81,10
+    CONTROL         "Activează bara de stare",IDC_ENABLE_STATUSBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,54,94,10
+    CONTROL         "Asociază ferestrele fantomă cu ferestrele blocate",IDC_RESOLVEGHOSTWINDOWS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,66,152,10
+    CONTROL         "Ascunde automat meniul principal (comută cu Alt sau F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,78,157,10
+    CONTROL         "Activarea barului de meniuri",IDC_ENABLE_MENUBAR,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,90,147,10
+    CONTROL         "Permite focalizarea automată în caseta de căutare",IDC_ENABLE_AUTOFOCUS_SEARCH,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,102,210,10
+    LTEXT           "Notă: Faceți clic dreapta pe barra de instrumente din fereastra principală pentru a personaliza pictograme și grafice.",IDC_STATIC,9,7,204,18
+    COMBOBOX        IDC_CURRENT,18,174,155,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Selectați graficul pentru a afișa pe bara de sarcini:",IDC_STATIC,18,163,172,8
+    CONTROL         "Activează pictogramele mari în bara de instrumente",IDC_ENABLE_LARGETOOLBARICON,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,114,98,10
+    CONTROL         "Folosește o suprapunere pe ecran la căutarea ferestrelor",IDC_FINDWINDOW_OVERLAY,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,126,180,10
+    CONTROL         "Utilizați pictorul snapshot atunci când găsiți ferestrele",IDC_FINDWINDOW_SNAPSHOT,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,14,138,180,10
+    GROUPBOX        "Configurație Toolbar",IDC_STATIC,9,29,282,122
+    GROUPBOX        "Configurație Taskbar",IDC_STATIC,9,151,282,45
+END
+
+IDD_CUSTOMIZE_TB DIALOGEX 0, 0, 480, 188
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Personalizează bara de instrumente"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Butoane disponibile în bara de instrumente:",IDC_STATIC,9,7,110,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Adăugare >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Elimină",IDC_REMOVE,173,68,65,14
+    LTEXT           "Butoane curente din bara de instrumente:",IDC_STATIC,244,7,105,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Mută în sus",IDC_MOVEUP,406,18,65,14
+    PUSHBUTTON      "Mută în jos",IDC_MOVEDOWN,406,36,65,14
+    LTEXT           "Opțiuni de text:",IDC_STATIC,9,142,57,8
+    COMBOBOX        IDC_TEXTOPTIONS,73,139,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Cutia de căutare:",IDC_STATIC,9,158,58,8
+    COMBOBOX        IDC_SEARCHOPTIONS,73,155,147,30,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Activează pictogramele moderne",IDC_ENABLE_MODERN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,244,139,108,10
+    CONTROL         "Ascunde automat meniul principal (comută cu Alt sau F10)",IDC_ENABLE_AUTOHIDE_MENU,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,188,152,157,10
+    PUSHBUTTON      "Resetează",IDC_RESET,335,167,65,14
+    DEFPUSHBUTTON   "Închide",IDCANCEL,406,167,65,14
+END
+
+IDD_CUSTOMIZE_SB DIALOGEX 0, 0, 485, 142
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Personalizează bara de stare"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "Elemente disponibile în bara de stare:",-1,7,9,91,8
+    LISTBOX         IDC_AVAILABLE,9,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Adăugare >",IDC_ADD,173,50,65,14
+    PUSHBUTTON      "< Elimină",IDC_REMOVE,173,68,65,14
+    LTEXT           "Elemente curente din bara de stare:",-1,188,9,87,8
+    LISTBOX         IDC_CURRENT,243,18,159,117,LBS_OWNERDRAWFIXED | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Mută în sus",IDC_MOVEUP,411,18,65,14
+    PUSHBUTTON      "Mută în jos",IDC_MOVEDOWN,411,36,65,14
+    PUSHBUTTON      "Resetează",IDC_RESET,411,103,65,14
+    DEFPUSHBUTTON   "Închide",IDCANCEL,411,121,65,14
+END
+
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US

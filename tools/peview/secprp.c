@@ -889,7 +889,7 @@ PPH_STRING PvpPeGetRelativeTimeString(
     PhLargeIntegerToLocalSystemTime(&timeFields, &time);
     timeString = PH_AUTO(PvpPeFormatDateTime(&timeFields));
 
-    return PhFormatString(L"%s (%s ago)", timeString->Buffer, timeRelativeString->Buffer);
+    return PhFormatString(PhTranslate(L"%s (%s ago)"), timeString->Buffer, timeRelativeString->Buffer);
 }
 
 typedef BOOLEAN (CALLBACK* PH_CERT_ENUM_CALLBACK)(

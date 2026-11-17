@@ -1624,7 +1624,7 @@ VOID PvPeHashesAddListViewItem(
     }
     else
     {
-        PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, ErrorText ? ErrorText : L"ERROR");
+        PhSetListViewSubItem(ListViewHandle, lvItemIndex, 2, ErrorText ? ErrorText : PhTranslate(L"ERROR"));
     }
 }
 

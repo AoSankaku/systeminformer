@@ -227,7 +227,7 @@ PPH_STRING PhGetProcessProtectionString(
 
         if (IsSecureProcess)
         {
-            PhInitFormatS(&format[count++], L"Secure ");
+            PhInitFormatS(&format[count++], PhTranslate(L"Secure "));
         }
 
         if (PhIndexStringSiKeyValuePairs(
@@ -241,7 +241,7 @@ PPH_STRING PhGetProcessProtectionString(
         }
         else
         {
-            PhInitFormatS(&format[count++], L"Unknown");
+            PhInitFormatS(&format[count++], PhTranslate(L"Unknown"));
         }
 
         if (PhIndexStringSiKeyValuePairs(
@@ -258,13 +258,13 @@ PPH_STRING PhGetProcessProtectionString(
         else
         {
             PhInitFormatS(&format[count++], L" (");
-            PhInitFormatS(&format[count++], L"Unknown");
+            PhInitFormatS(&format[count++], PhTranslate(L"Unknown"));
             PhInitFormatS(&format[count++], L")");
         }
 
         if (Protection.Audit)
         {
-            PhInitFormatS(&format[count++], L" (Audit)");
+            PhInitFormatS(&format[count++], PhTranslate(L" (Audit)"));
         }
 
         return PhFormat(format, count, 10);
@@ -1030,9 +1030,13 @@ VOID PhShellExecuteUserString(
     PH_STRINGREF stringBefore;
     PH_STRINGREF stringAfter;
     PPH_STRING ntMessage;
+    BOOLEAN propagatePeViewLanguage;
 
     // Get the execute command. (dmex)
     executeString = PhGetStringSetting(Setting);
+    propagatePeViewLanguage =
+        wcscmp(Setting, SETTING_PROGRAM_INSPECT_EXECUTABLES) == 0 &&
+        PhEqualString2(executeString, L"peview.exe \"%s\"", TRUE);
 
     if (PhEqualString2(executeString, L"%SystemRoot%\\explorer.exe /select,\"%s\"", TRUE))
     {
@@ -1161,6 +1165,14 @@ VOID PhShellExecuteUserString(
 
             PhMoveReference(&executeString, PhConcatStringRef3(&stringBefore, &stringMiddle, &stringAfter));
         }
+    }
+
+    if (propagatePeViewLanguage)
+    {
+        PPH_STRING languageArgument = PhFormatString(L" -language %s", PhGetUILanguage());
+
+        PhMoveReference(&executeString, PhConcatStringRef2(&executeString->sr, &languageArgument->sr));
+        PhDereferenceObject(languageArgument);
     }
 
     if (UseShellExecute)
@@ -2221,7 +2233,7 @@ BOOLEAN PhInsertCopyCellEMenuItem(
 
     PhInitializeStringRefLongHint(&columnText, Column->Text);
     escapedText = PhEscapeStringForMenuPrefix(&columnText);
-    PhInitFormatS(&format[0], L"Copy \""); // Copy \"%s\"
+    PhInitFormatS(&format[0], PhTranslate(L"Copy \"")); // Copy \"%s\"
     PhInitFormatSR(&format[1], escapedText->sr);
     PhInitFormatS(&format[2], L"\"");
     menuItemText = PhFormat(format, RTL_NUMBER_OF(format), 0);
@@ -2355,7 +2367,7 @@ BOOLEAN PhInsertCopyListViewEMenuItem(
     indexInParent++;
 
     escapedText = PhEscapeStringForMenuPrefix(&columnText);
-    PhInitFormatS(&format[0], L"Copy \""); // Copy \"%s\"
+    PhInitFormatS(&format[0], PhTranslate(L"Copy \"")); // Copy \"%s\"
     PhInitFormatSR(&format[1], escapedText->sr);
     PhInitFormatS(&format[2], L"\"");
     menuItemText = PhFormat(format, RTL_NUMBER_OF(format), 0);

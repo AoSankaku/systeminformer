@@ -347,6 +347,7 @@ EXT ULONG PhCsProcessMonitorCacheLimit;
 #define SETTING_FONT                                                L"Font"
 #define SETTING_FONT_MONOSPACE                                      L"FontMonospace"
 #define SETTING_FONT_QUALITY                                        L"FontQuality"
+#define SETTING_LANGUAGE                                            L"Language"
 #define SETTING_FORCE_NO_PARENT                                     L"ForceNoParent"
 #define SETTING_HANDLE_TREE_LIST_COLUMNS                            L"HandleTreeListColumns"
 #define SETTING_HANDLE_TREE_LIST_SORT                               L"HandleTreeListSort"

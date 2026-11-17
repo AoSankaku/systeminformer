@@ -1338,7 +1338,7 @@ VOID WepRefreshWindowGeneralInfoSymbols(
     else if (Context->WndProc != 0)
         PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_WNDPROC, 1, PhaFormatString(L"0x%Ix", Context->WndProc)->Buffer);
     else
-        PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_WNDPROC, 1, L"Unknown");
+        PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_WNDPROC, 1, PhTranslate(L"Unknown"));
 
     if (Context->DlgProcResolving != 0)
         PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_DLGPROC, 1, PhaFormatString(L"0x%Ix (resolving...)", Context->DlgProc)->Buffer);
@@ -1349,7 +1349,7 @@ VOID WepRefreshWindowGeneralInfoSymbols(
     else if (Context->WndProc != 0)
         PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_DLGPROC, 1, L"N/A");
     else
-        PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_DLGPROC, 1, L"Unknown");
+        PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_DLGPROC, 1, PhTranslate(L"Unknown"));
 }
 
 VOID WepRefreshWindowGeneralInfo(
@@ -1452,7 +1452,7 @@ VOID WepRefreshWindowGeneralInfo(
 
     PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_MENUHANDLE, 1, PhaFormatString(L"0x%Ix", (ULONG_PTR)menuHandle)->Buffer);
     PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_USERDATA, 1, PhaFormatString(L"0x%Ix", (ULONG_PTR)userdataHandle)->Buffer);
-    PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_UNICODE, 1, IsWindowUnicode(Context->WindowHandle) ? L"Yes" : L"No");
+    PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_UNICODE, 1, IsWindowUnicode(Context->WindowHandle) ? PhTranslate(L"Yes") : PhTranslate(L"No"));
     //PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_WNDTEXT, 1, Context->MessageOnlyWindow ? L"N/A" : PhGetStringOrEmpty(PH_AUTO(PhGetWindowText(Context->WindowHandle))));
     PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_WNDHANDLE, 1, PhaFormatString(L"0x%Ix", (ULONG_PTR)Context->WindowHandle)->Buffer);
     PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_WNDUNIQID, 1, PhaFormatString(L"0x%x", PhGetWindowUniqueId(Context->WindowHandle))->Buffer);
@@ -1536,11 +1536,11 @@ VOID WepRefreshWindowGeneralInfo(
     {
         if (WeIsTopLevelWindow(Context->WindowHandle))
         {
-            PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_TOPLEVEL, 1, L"Yes");
+            PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_TOPLEVEL, 1, PhTranslate(L"Yes"));
         }
         else
         {
-            PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_TOPLEVEL, 1, L"No");
+            PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_TOPLEVEL, 1, PhTranslate(L"No"));
         }
     }
 
@@ -1548,11 +1548,11 @@ VOID WepRefreshWindowGeneralInfo(
     {
         if (WeIsWindowCloaked(Context->WindowHandle))
         {
-            PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_CLOAKED, 1, L"Yes");
+            PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_CLOAKED, 1, PhTranslate(L"Yes"));
         }
         else
         {
-            PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_CLOAKED, 1, L"No");
+            PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_CLOAKED, 1, PhTranslate(L"No"));
         }
     }
 
@@ -1719,7 +1719,7 @@ VOID WepRefreshControlStyles(
         PPH_STRING string;
 
         if (controlStyle)
-            string = PhFormatString(L"0x%x (unknown)", controlStyle);
+            string = PhFormatString(PhTranslate(L"0x%x (unknown)"), controlStyle);
         else
             string = PhFormatString(L"0x%x", controlStyle);
 
@@ -1884,8 +1884,8 @@ VOID WepRefreshClassStyles(
     PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_CLASS_STYLES, 1, PhFinalStringBuilderString(&stringBuilder)->Buffer);
     PhDeleteStringBuilder(&stringBuilder);
 
-    PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_CLASS_DROPSHADOW, 1, (Context->ClassInfo.style & CS_DROPSHADOW) ? L"Yes" : L"No");
-    PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_CLASS_SAVEBITS, 1, (Context->ClassInfo.style & CS_SAVEBITS) ? L"Yes" : L"No");
+    PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_CLASS_DROPSHADOW, 1, (Context->ClassInfo.style & CS_DROPSHADOW) ? PhTranslate(L"Yes") : PhTranslate(L"No"));
+    PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_CLASS_SAVEBITS, 1, (Context->ClassInfo.style & CS_SAVEBITS) ? PhTranslate(L"Yes") : PhTranslate(L"No"));
 }
 
 VOID WepRefreshClassModule(
@@ -1955,7 +1955,7 @@ VOID WepRefreshWindowClassInfoSymbols(
     }
     else
     {
-        PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_CLASS_WNDPROC, 1, L"Unknown");
+        PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_CLASS_WNDPROC, 1, PhTranslate(L"Unknown"));
     }
 }
 
@@ -2080,9 +2080,9 @@ VOID WepRefreshAutomationProvider(
     //else
     {
         if (WeWindowHasAutomationProvider(Context->WindowHandle))
-            PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_AUTOMATION, 1, L"Yes");
+            PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_AUTOMATION, 1, PhTranslate(L"Yes"));
         else
-            PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_AUTOMATION, 1, L"No");
+            PhSetListViewSubItem(ListViewHandle, WINDOW_PROPERTIES_INDEX_AUTOMATION, 1, PhTranslate(L"No"));
     }
 }
 
@@ -2123,7 +2123,7 @@ VOID WepRefreshDpiContext(
                 ListViewHandle,
                 WINDOW_PROPERTIES_INDEX_DPICONTEXT,
                 1,
-                L"Unaware"
+                PhTranslate(L"Unaware")
                 );
         }
         else if (AreDpiAwarenessContextsEqual_I(dpiContext, DPI_AWARENESS_CONTEXT_SYSTEM_AWARE))
@@ -2132,7 +2132,7 @@ VOID WepRefreshDpiContext(
                 ListViewHandle,
                 WINDOW_PROPERTIES_INDEX_DPICONTEXT,
                 1,
-                L"System aware"
+                PhTranslate(L"System aware")
                 );
         }
         else if (AreDpiAwarenessContextsEqual_I(dpiContext,DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE))
@@ -2141,7 +2141,7 @@ VOID WepRefreshDpiContext(
                 ListViewHandle,
                 WINDOW_PROPERTIES_INDEX_DPICONTEXT,
                 1,
-                L"Per-monitor aware"
+                PhTranslate(L"Per-monitor aware")
                 );
         }
         else if (AreDpiAwarenessContextsEqual_I(dpiContext, DPI_AWARENESS_CONTEXT_PER_MONITOR_AWARE_V2))
@@ -2150,7 +2150,7 @@ VOID WepRefreshDpiContext(
                 ListViewHandle,
                 WINDOW_PROPERTIES_INDEX_DPICONTEXT,
                 1,
-                L"Per-monitor V2"
+                PhTranslate(L"Per-monitor V2")
                 );
         }
         else if (AreDpiAwarenessContextsEqual_I(dpiContext, DPI_AWARENESS_CONTEXT_UNAWARE_GDISCALED))
@@ -2159,7 +2159,7 @@ VOID WepRefreshDpiContext(
                 ListViewHandle,
                 WINDOW_PROPERTIES_INDEX_DPICONTEXT,
                 1,
-                L"Unaware (GDI scaled)"
+                PhTranslate(L"Unaware (GDI scaled)")
                 );
         }
         else
@@ -2571,7 +2571,7 @@ static INT_PTR CALLBACK WepWindowPropEditDlgProc(
 
             PhSetApplicationWindowIcon(WindowHandle);
 
-            PhSetWindowText(WindowHandle, L"Property Editor");
+            PhSetWindowText(WindowHandle, PhTranslate(L"Property Editor"));
             PhCenterWindow(WindowHandle, GetParent(WindowHandle));
 
             PhSetWindowContext(WindowHandle, PH_WINDOW_CONTEXT_DEFAULT, context);
@@ -3020,7 +3020,7 @@ VOID WepRefreshWindowPropertyStorage(
                         if (SUCCEEDED(PSStringFromPropertyKey(&propkey, propKeyString, RTL_NUMBER_OF(propKeyString))))
                             PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 1, propKeyString);
                         else
-                            PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 1, L"Unknown");
+                            PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 1, PhTranslate(L"Unknown"));
                     }
 
                     if (SUCCEEDED(IPropertyStore_GetValue(propstore, &propkey, &propKeyVariant)))
@@ -3222,7 +3222,7 @@ VOID WepQueryWindowAttributes(
         }
         else
         {
-            PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 2, *(PBOOL)buffer ? L"true" : L"false");
+            PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 2, *(PBOOL)buffer ? PhTranslate(L"true") : PhTranslate(L"false"));
         }
     }
     else
@@ -3594,7 +3594,7 @@ PPH_STRING WepFormatUiaPropertyValue(
         {
             SafeArrayGetElement(sa, &idx, &vals[idx - lbound]);
         }
-        return PhFormatString(L"RECT { left: %.0f, top: %.0f, right: %.0f, bottom: %.0f }",
+        return PhFormatString(PhTranslate(L"RECT { left: %.0f, top: %.0f, right: %.0f, bottom: %.0f }"),
                               vals[0], vals[1], vals[0] + vals[2], vals[1] + vals[3]);
     }
 
@@ -3611,7 +3611,7 @@ PPH_STRING WepFormatUiaPropertyValue(
         {
             SafeArrayGetElement(sa, &idx, &vals[idx - lbound]);
         }
-        return PhFormatString(L"POINT { x: %.0f, y: %.0f }", vals[0], vals[1]);
+        return PhFormatString(PhTranslate(L"POINT { x: %.0f, y: %.0f }"), vals[0], vals[1]);
     }
 
     if (PropertyId == UIA_LabeledByPropertyId && (Value->vt == VT_UNKNOWN || Value->vt == VT_DISPATCH))
@@ -3667,7 +3667,7 @@ PPH_STRING WepFormatUiaPropertyValue(
         return PhFormatString(L"%.2f", Value->dblVal);
     }
 
-    return PhFormatString(L"Type: %d", Value->vt);
+    return PhFormatString(PhTranslate(L"Type: %d"), Value->vt);
 }
 
 VOID WepUiaAddListViewItemGroups(
@@ -3748,7 +3748,7 @@ VOID WepRefreshWindowUiaProperties(
                 }
                 else
                 {
-                    PhSetListViewSubItem(Context->ListViewHandle, i, 1, L"Failed to query");
+                    PhSetListViewSubItem(Context->ListViewHandle, i, 1, PhTranslate(L"Failed to query"));
                 }
             }
             IUIAutomationElement_Release(element);
@@ -3757,7 +3757,7 @@ VOID WepRefreshWindowUiaProperties(
         {
             for (ULONG i = 0; i < RTL_NUMBER_OF(WndUiaProperties); i++)
             {
-                PhSetListViewSubItem(Context->ListViewHandle, i, 1, L"Error: No automation element");
+                PhSetListViewSubItem(Context->ListViewHandle, i, 1, PhTranslate(L"Error: No automation element"));
             }
         }
         IUIAutomation_Release(uia);
@@ -3766,7 +3766,7 @@ VOID WepRefreshWindowUiaProperties(
     {
         for (ULONG i = 0; i < RTL_NUMBER_OF(WndUiaProperties); i++)
         {
-            PhSetListViewSubItem(Context->ListViewHandle, i, 1, L"Error: UIA COM creation failed");
+            PhSetListViewSubItem(Context->ListViewHandle, i, 1, PhTranslate(L"Error: UIA COM creation failed"));
         }
     }
 

@@ -457,7 +457,7 @@ NTSTATUS CALLBACK SetupUninstallBuild(
     // Show the uninstall completed page.
     //
 
-    SetupSetProgressText(Context, L"Uninstall complete.", NULL);
+    SetupSetProgressText(Context, PhTranslate(L"Uninstall complete."), NULL);
     SetupSetProgressValue(Context, 100);
     Context->SetupProgressActive = FALSE;
     PostMessage(Context->DialogHandle, SETUP_SHOWUNINSTALLFINAL, 0, 0);
@@ -468,7 +468,7 @@ NTSTATUS CALLBACK SetupUninstallBuild(
     //
 
 CleanupExit:
-    SetupSetProgressText(Context, L"Uninstall failed.", NULL);
+    SetupSetProgressText(Context, PhTranslate(L"Uninstall failed."), NULL);
     Context->SetupProgressActive = FALSE;
     PostMessage(Context->DialogHandle, SETUP_SHOWUNINSTALLERROR, 0, 0);
     return STATUS_UNSUCCESSFUL;
@@ -520,6 +520,7 @@ HRESULT CALLBACK TaskDialogUninstallConfirmCallbackProc(
                 {
                     NTSTATUS status;
                     PPH_STRING applicationFileName;
+                    PPH_STRING elevatedCommandLine;
                     PH_STRINGREF applicationCommandLine;
 
                     if (!NT_SUCCESS(status = PhGetProcessCommandLineStringRef(&applicationCommandLine)))
@@ -533,23 +534,27 @@ HRESULT CALLBACK TaskDialogUninstallConfirmCallbackProc(
                         return S_FALSE;
                     }
 
-                    if (NT_SUCCESS(status = PhShellExecuteEx(
+                    elevatedCommandLine = SetupGetLanguageCommandLine(context, &applicationCommandLine);
+                    status = PhShellExecuteEx(
                         hwndDlg,
                         PhGetString(applicationFileName),
-                        PhGetStringRefZ(&applicationCommandLine),
+                        PhGetString(elevatedCommandLine),
                         NULL,
                         SW_SHOW,
                         PH_SHELL_EXECUTE_ADMIN,
                         0,
                         &context->SubProcessHandle
-                        )))
+                        );
+                    PhDereferenceObject(elevatedCommandLine);
+                    PhDereferenceObject(applicationFileName);
+
+                    if (NT_SUCCESS(status))
                     {
                         ShowWindow(hwndDlg, SW_HIDE);
                     }
                     else
                     {
                         context->LastStatus = status;
-                        PhDereferenceObject(applicationFileName);
                         return S_FALSE;
                     }
                 }
@@ -686,18 +691,20 @@ VOID ShowUninstallCompletedPageDialog(
     memset(&config, 0, sizeof(TASKDIALOGCONFIG));
     config.cbSize = sizeof(TASKDIALOGCONFIG);
     config.dwFlags = TDF_USE_HICON_MAIN | TDF_ALLOW_DIALOG_CANCELLATION | TDF_CAN_BE_MINIMIZED | TDF_SHOW_PROGRESS_BAR;
+    if (SetupIsLanguageRightToLeft())
+        config.dwFlags |= TDF_RTL_LAYOUT;
     config.dwCommonButtons = TDCBF_CLOSE_BUTTON;
     config.hMainIcon = Context->IconLargeHandle;
     config.pfCallback = TaskDialogUninstallCompleteCallbackProc;
     config.lpCallbackData = (LONG_PTR)Context;
 
     config.cxWidth = 200;
-    config.pszWindowTitle = PhApplicationName;
-    config.pszMainInstruction = L"System Informer has been uninstalled.";
+    config.pszWindowTitle = PhTranslate(L"System Informer Setup");
+    config.pszMainInstruction = PhTranslate(L"System Informer has been uninstalled.");
     if (Context->NeedsReboot)
-        config.pszContent = L"A reboot is required to complete the uninstall.";
+        config.pszContent = PhTranslate(L"A reboot is required to complete the uninstall.");
     else
-        config.pszContent = L"Click close to exit setup.";
+        config.pszContent = PhTranslate(L"Click close to exit setup.");
 
     PhTaskDialogNavigatePage(Context->DialogHandle, &config);
 }
@@ -716,14 +723,16 @@ VOID ShowUninstallingPageDialog(
     memset(&config, 0, sizeof(TASKDIALOGCONFIG));
     config.cbSize = sizeof(TASKDIALOGCONFIG);
     config.dwFlags = TDF_USE_HICON_MAIN | TDF_ALLOW_DIALOG_CANCELLATION | TDF_CAN_BE_MINIMIZED | TDF_SHOW_MARQUEE_PROGRESS_BAR;
+    if (SetupIsLanguageRightToLeft())
+        config.dwFlags |= TDF_RTL_LAYOUT;
     config.dwCommonButtons = TDCBF_CANCEL_BUTTON;
     config.hMainIcon = Context->IconLargeHandle;
     config.pfCallback = TaskDialogUninstallCallbackProc;
     config.lpCallbackData = (LONG_PTR)Context;
 
     config.cxWidth = 200;
-    config.pszWindowTitle = PhApplicationName;
-    config.pszMainInstruction = L"Uninstalling System Informer...";
+    config.pszWindowTitle = PhTranslate(L"System Informer Setup");
+    config.pszMainInstruction = PhTranslate(L"Uninstalling System Informer...");
 
     PhTaskDialogNavigatePage(Context->DialogHandle, &config);
 }
@@ -742,13 +751,15 @@ VOID ShowUninstallErrorPageDialog(
     memset(&config, 0, sizeof(TASKDIALOGCONFIG));
     config.cbSize = sizeof(TASKDIALOGCONFIG);
     config.dwFlags = TDF_USE_HICON_MAIN | TDF_ALLOW_DIALOG_CANCELLATION | TDF_CAN_BE_MINIMIZED;
+    if (SetupIsLanguageRightToLeft())
+        config.dwFlags |= TDF_RTL_LAYOUT;
     config.dwCommonButtons = TDCBF_RETRY_BUTTON | TDCBF_CLOSE_BUTTON;
     config.hMainIcon = Context->IconLargeHandle;
     config.pfCallback = TaskDialogUninstallErrorCallbackProc;
     config.lpCallbackData = (LONG_PTR)Context;
 
     config.cxWidth = 200;
-    config.pszWindowTitle = PhApplicationName;
+    config.pszWindowTitle = PhTranslate(L"System Informer Setup");
     PPH_STRING statusMessage = NULL;
 
     if (Context->LastStatus)
@@ -756,8 +767,8 @@ VOID ShowUninstallErrorPageDialog(
     if (statusMessage)
         config.pszMainInstruction = statusMessage->Buffer;
     else
-        config.pszMainInstruction = L"Uninstall failed with an error.";
-    config.pszContent = L"Click retry to try again or close to exit setup.";
+        config.pszMainInstruction = PhTranslate(L"Uninstall failed with an error.");
+    config.pszContent = PhTranslate(L"Click retry to try again or close to exit setup.");
 
     PhTaskDialogNavigatePage(Context->DialogHandle, &config);
 }
@@ -773,13 +784,15 @@ VOID ShowUninstallPageDialog(
 {
     TASKDIALOG_BUTTON buttonArray[] =
     {
-        { IDYES, L"Uninstall" }
+        { IDYES, PhTranslate(L"Uninstall") }
     };
     TASKDIALOGCONFIG config;
 
     memset(&config, 0, sizeof(TASKDIALOGCONFIG));
     config.cbSize = sizeof(TASKDIALOGCONFIG);
     config.dwFlags = TDF_USE_HICON_MAIN | TDF_ALLOW_DIALOG_CANCELLATION | TDF_CAN_BE_MINIMIZED;
+    if (SetupIsLanguageRightToLeft())
+        config.dwFlags |= TDF_RTL_LAYOUT;
     config.hMainIcon = Context->IconLargeHandle;
     config.pButtons = buttonArray;
     config.cButtons = ARRAYSIZE(buttonArray);
@@ -787,11 +800,11 @@ VOID ShowUninstallPageDialog(
     config.lpCallbackData = (LONG_PTR)Context;
 
     config.cxWidth = 200;
-    config.pszWindowTitle = PhApplicationName;
+    config.pszWindowTitle = PhTranslate(L"System Informer Setup");
     config.pszMainInstruction = PhApplicationName;
-    config.pszContent = L"Are you sure you want to uninstall System Informer?";
+    config.pszContent = PhTranslate(L"Are you sure you want to uninstall System Informer?");
     if (PhGetOwnTokenAttributes().Elevated)
-        config.pszVerificationText = L"Remove application settings";
+        config.pszVerificationText = PhTranslate(L"Remove application settings");
     config.dwCommonButtons = TDCBF_CANCEL_BUTTON;
     config.nDefaultButton = IDCANCEL;
 

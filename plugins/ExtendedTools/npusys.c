@@ -874,7 +874,7 @@ PPH_STRING EtpNpuFanRpmGraphLabelYFunction(
     PH_FORMAT format[2];
 
     PhInitFormatU(&format[0], (ULONG)(Value * Parameter));
-    PhInitFormatS(&format[1], L" RPM\n");
+    PhInitFormatS(&format[1], PhTranslate(L" RPM\n"));
 
     return PhFormat(format, RTL_NUMBER_OF(format), 0);
 }
@@ -1360,7 +1360,7 @@ VOID EtpNotifyFanRpmNpuGraph(
                     rpm = PhGetItemCircularBuffer_ULONG64(&EtNpuFanRpmHistory, getTooltipText->Index);
 
                     PhInitFormatI64U(&format[0], rpm);
-                    PhInitFormatS(&format[1], L" RPM\n");
+                    PhInitFormatS(&format[1], PhTranslate(L" RPM\n"));
                     PhInitFormatSR(&format[2], PH_AUTO_T(PH_STRING, PhGetStatisticsTimeString(NULL, getTooltipText->Index))->sr);
 
                     PhMoveReference(&FanRpmGraphState.TooltipText, PhFormat(format, RTL_NUMBER_OF(format), 0));

@@ -1,0 +1,1265 @@
+﻿// Generated localized templates. Original non-text resources are retained by the including file.
+
+// ja
+LANGUAGE 0x11, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 351, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "オプション"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "スキャンを有効にする",IDC_ENABLE_SCANNING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,7,134,10
+    RTEXT           "起動時の遅延 (秒):",IDC_SCAN_DELAY_LABEL,197,8,116,8
+    EDITTEXT        IDC_SCAN_DELAY,316,6,27,12,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Hybrid-Analysis",IDC_HA_GROUP,8,19,336,44
+    CONTROL         "自動スキャン",IDC_HA_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,31,112,10
+    CONTROL         "自動送信",IDC_HA_SUBMIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,134,31,123,10
+    PUSHBUTTON      "変更",IDC_APIKEYIDBTN,18,45,56,14
+    LTEXT           "API キー:",IDC_STATIC,81,48,34,8
+    LTEXT           "",IDC_HA_KEY_STATUS,115,48,223,8
+    GROUPBOX        "VirusTotal",IDC_VT_GROUP,8,67,336,44
+    CONTROL         "自動スキャン",IDC_VT_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,79,146,10
+    PUSHBUTTON      "変更",IDC_VTKEYIDBTN,18,93,56,14
+    LTEXT           "API キー:",IDC_STATIC,81,96,34,8
+    LTEXT           "",IDC_VT_KEY_STATUS,115,96,223,8
+    GROUPBOX        "スキャン除外",IDC_EXCLUDE_GROUP,8,115,336,111
+    LTEXT           "完全なファイルパスに対して正規表現を照合します。自動スキャンにのみ適用されます。",IDC_STATIC,18,126,318,8
+    LISTBOX         IDC_EXCLUDE_LIST,18,138,251,66,LBS_NOINTEGRALHEIGHT | LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "削除",IDC_EXCLUDE_REMOVE,276,138,60,14
+    EDITTEXT        IDC_EXCLUDE_TEXT,18,208,251,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "追加",IDC_EXCLUDE_ADD,276,208,60,14
+END
+
+IDD_OPTIONSKEY DIALOGEX 0, 0, 346, 68
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "キーを更新"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "保存",IDYES,222,47,56,14
+    PUSHBUTTON      "キャンセル",IDCANCEL,282,47,56,14
+    EDITTEXT        IDC_KEY_EDIT,8,24,330,14,ES_AUTOHSCROLL
+    LTEXT           "キーを以下に貼り付けてください:",IDC_KEYTEXT_L,8,7,193,8
+    CONTROL         "<a href="""">ライセンスキーの生成方法</a>を参照してください",IDC_HELPLINK,
+                    "SysLink",WS_TABSTOP,7,47,136,14
+END
+
+IDD_PARTNER DIALOGEX 0, 0, 358, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_PARTNER_BANNER,"Static",SS_OWNERDRAW,78,10,202,50
+    LTEXT           "ファイル評判分析",IDC_PARTNER_TITLE,8,66,343,12,SS_CENTER
+    LTEXT           "System Informer は Hybrid-Analysis と提携し、プロセス、読み込まれたモジュール、サービスの評判を自動的に分析します。",IDC_STATIC,34,84,291,20
+    GROUPBOX        "Hybrid-Analysis と共有される情報",IDC_STATIC,34,110,291,42
+    LTEXT           "•  評判の照会のため、スキャンしたイメージの SHA-256 ハッシュを共有します",IDC_STATIC,43,124,273,9
+    LTEXT           "•  Hybrid-Analysis に未登録のファイルは、完全な分析のためにアップロードされます",IDC_STATIC,43,138,273,9
+    LTEXT           "結果は Hybrid-Analysis 列に表示されます。表示するには、列ヘッダーを右クリックし、［列の選択...］を選んでください。",IDC_STATIC,34,159,291,18
+    CONTROL         "Hybrid-Analysis",IDC_PARTNER_LINK,"SysLink",WS_TABSTOP,8,187,101,10
+    PUSHBUTTON      "設定",IDC_PARTNER_CONFIGURE,212,184,65,14
+    DEFPUSHBUTTON   "有効のままにする",IDOK,281,184,69,14
+END
+
+
+// zh-CN
+LANGUAGE 0x04, 0x02
+IDD_OPTIONS DIALOGEX 0, 0, 351, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "选项"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "可扫描",IDC_ENABLE_SCANNING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,7,134,10
+    RTEXT           "启动延迟 (秒):",IDC_SCAN_DELAY_LABEL,197,8,116,8
+    EDITTEXT        IDC_SCAN_DELAY,316,6,27,12,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Hybrid-Analysis",IDC_HA_GROUP,8,19,336,44
+    CONTROL         "自动扫描",IDC_HA_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,31,112,10
+    CONTROL         "自动提交",IDC_HA_SUBMIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,134,31,123,10
+    PUSHBUTTON      "改变",IDC_APIKEYIDBTN,18,45,56,14
+    LTEXT           "API 密钥:",IDC_STATIC,81,48,34,8
+    LTEXT           "",IDC_HA_KEY_STATUS,115,48,223,8
+    GROUPBOX        "VirusTotal",IDC_VT_GROUP,8,67,336,44
+    CONTROL         "自动扫描",IDC_VT_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,79,146,10
+    PUSHBUTTON      "改变",IDC_VTKEYIDBTN,18,93,56,14
+    LTEXT           "API 密钥:",IDC_STATIC,81,96,34,8
+    LTEXT           "",IDC_VT_KEY_STATUS,115,96,223,8
+    GROUPBOX        "扫描排除",IDC_EXCLUDE_GROUP,8,115,336,111
+    LTEXT           "Regex 与完整文件路径相匹配;仅自动扫描.",IDC_STATIC,18,126,318,8
+    LISTBOX         IDC_EXCLUDE_LIST,18,138,251,66,LBS_NOINTEGRALHEIGHT | LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "移除",IDC_EXCLUDE_REMOVE,276,138,60,14
+    EDITTEXT        IDC_EXCLUDE_TEXT,18,208,251,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "添加",IDC_EXCLUDE_ADD,276,208,60,14
+END
+
+IDD_OPTIONSKEY DIALOGEX 0, 0, 346, 68
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "更新密钥"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "保存",IDYES,222,47,56,14
+    PUSHBUTTON      "取消",IDCANCEL,282,47,56,14
+    EDITTEXT        IDC_KEY_EDIT,8,24,330,14,ES_AUTOHSCROLL
+    LTEXT           "把钥匙放在下面:",IDC_KEYTEXT_L,8,7,193,8
+    CONTROL         "支票 <a href="""">How-to-generate-a-license-key 如何创建</a>",IDC_HELPLINK,
+                    "SysLink",WS_TABSTOP,7,47,136,14
+END
+
+IDD_PARTNER DIALOGEX 0, 0, 358, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_PARTNER_BANNER,"Static",SS_OWNERDRAW,78,10,202,50
+    LTEXT           "文件名声分析",IDC_PARTNER_TITLE,8,66,343,12,SS_CENTER
+    LTEXT           "System Informer 与合作的 Hybrid-Analysis 为进程、充电模块和服务提供自动声誉分析.",IDC_STATIC,34,84,291,20
+    GROUPBOX        "与什么共享 Hybrid-Analysis",IDC_STATIC,34,110,291,42
+    LTEXT           "•  已扫描映像的 SHA-256 哈希，用于信誉查询",IDC_STATIC,43,124,273,9
+    LTEXT           "•  Hybrid-Analysis 尚未收录的文件将被上传以进行完整分析",IDC_STATIC,43,138,273,9
+    LTEXT           "结果显示在 Hybrid-Analysis 要显示它,右键单击任何列标题,然后选择“选择列..."".",IDC_STATIC,34,159,291,18
+    CONTROL         "Hybrid-Analysis",IDC_PARTNER_LINK,"SysLink",WS_TABSTOP,8,187,101,10
+    PUSHBUTTON      "设置",IDC_PARTNER_CONFIGURE,212,184,65,14
+    DEFPUSHBUTTON   "保持启用",IDOK,281,184,69,14
+END
+
+
+// zh-TW
+LANGUAGE 0x04, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 351, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "選項"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "可掃描",IDC_ENABLE_SCANNING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,7,134,10
+    RTEXT           "啟動延遲 (秒):",IDC_SCAN_DELAY_LABEL,197,8,116,8
+    EDITTEXT        IDC_SCAN_DELAY,316,6,27,12,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Hybrid-Analysis",IDC_HA_GROUP,8,19,336,44
+    CONTROL         "自動掃描",IDC_HA_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,31,112,10
+    CONTROL         "自動提交",IDC_HA_SUBMIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,134,31,123,10
+    PUSHBUTTON      "改變",IDC_APIKEYIDBTN,18,45,56,14
+    LTEXT           "API 金鑰:",IDC_STATIC,81,48,34,8
+    LTEXT           "",IDC_HA_KEY_STATUS,115,48,223,8
+    GROUPBOX        "VirusTotal",IDC_VT_GROUP,8,67,336,44
+    CONTROL         "自動掃描",IDC_VT_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,79,146,10
+    PUSHBUTTON      "改變",IDC_VTKEYIDBTN,18,93,56,14
+    LTEXT           "API 金鑰:",IDC_STATIC,81,96,34,8
+    LTEXT           "",IDC_VT_KEY_STATUS,115,96,223,8
+    GROUPBOX        "掃描排除",IDC_EXCLUDE_GROUP,8,115,336,111
+    LTEXT           "Regex 與完整檔案路徑相匹配;僅自動掃描.",IDC_STATIC,18,126,318,8
+    LISTBOX         IDC_EXCLUDE_LIST,18,138,251,66,LBS_NOINTEGRALHEIGHT | LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "移除",IDC_EXCLUDE_REMOVE,276,138,60,14
+    EDITTEXT        IDC_EXCLUDE_TEXT,18,208,251,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "新增",IDC_EXCLUDE_ADD,276,208,60,14
+END
+
+IDD_OPTIONSKEY DIALOGEX 0, 0, 346, 68
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "更新金鑰"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "儲存",IDYES,222,47,56,14
+    PUSHBUTTON      "取消",IDCANCEL,282,47,56,14
+    EDITTEXT        IDC_KEY_EDIT,8,24,330,14,ES_AUTOHSCROLL
+    LTEXT           "把鑰匙放在下面:",IDC_KEYTEXT_L,8,7,193,8
+    CONTROL         "支票 <a href="""">How-to-generate-a-license-key 如何建立</a>",IDC_HELPLINK,
+                    "SysLink",WS_TABSTOP,7,47,136,14
+END
+
+IDD_PARTNER DIALOGEX 0, 0, 358, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_PARTNER_BANNER,"Static",SS_OWNERDRAW,78,10,202,50
+    LTEXT           "檔名聲分析",IDC_PARTNER_TITLE,8,66,343,12,SS_CENTER
+    LTEXT           "System Informer 與合作的 Hybrid-Analysis 為處理程序、充電模組和服務提供自動聲譽分析.",IDC_STATIC,34,84,291,20
+    GROUPBOX        "與什麼共享 Hybrid-Analysis",IDC_STATIC,34,110,291,42
+    LTEXT           "•  已掃描映像的 SHA-256 雜湊，用於信譽查詢",IDC_STATIC,43,124,273,9
+    LTEXT           "•  Hybrid-Analysis 尚未收錄的檔案將上傳以進行完整分析",IDC_STATIC,43,138,273,9
+    LTEXT           "結果顯示在 Hybrid-Analysis 要顯示它,右鍵單擊任何列標題,然後選擇“選擇列..."".",IDC_STATIC,34,159,291,18
+    CONTROL         "Hybrid-Analysis",IDC_PARTNER_LINK,"SysLink",WS_TABSTOP,8,187,101,10
+    PUSHBUTTON      "設定",IDC_PARTNER_CONFIGURE,212,184,65,14
+    DEFPUSHBUTTON   "保持啟用",IDOK,281,184,69,14
+END
+
+
+// zh-HK
+LANGUAGE 0x04, 0x03
+IDD_OPTIONS DIALOGEX 0, 0, 351, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "選項"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "可掃描",IDC_ENABLE_SCANNING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,7,134,10
+    RTEXT           "啟動延遲 (秒):",IDC_SCAN_DELAY_LABEL,197,8,116,8
+    EDITTEXT        IDC_SCAN_DELAY,316,6,27,12,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Hybrid-Analysis",IDC_HA_GROUP,8,19,336,44
+    CONTROL         "自動掃描",IDC_HA_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,31,112,10
+    CONTROL         "自動提交",IDC_HA_SUBMIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,134,31,123,10
+    PUSHBUTTON      "改變",IDC_APIKEYIDBTN,18,45,56,14
+    LTEXT           "API 金鑰:",IDC_STATIC,81,48,34,8
+    LTEXT           "",IDC_HA_KEY_STATUS,115,48,223,8
+    GROUPBOX        "VirusTotal",IDC_VT_GROUP,8,67,336,44
+    CONTROL         "自動掃描",IDC_VT_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,79,146,10
+    PUSHBUTTON      "改變",IDC_VTKEYIDBTN,18,93,56,14
+    LTEXT           "API 金鑰:",IDC_STATIC,81,96,34,8
+    LTEXT           "",IDC_VT_KEY_STATUS,115,96,223,8
+    GROUPBOX        "掃描排除",IDC_EXCLUDE_GROUP,8,115,336,111
+    LTEXT           "Regex 與完整文件路徑相匹配;僅自動掃描.",IDC_STATIC,18,126,318,8
+    LISTBOX         IDC_EXCLUDE_LIST,18,138,251,66,LBS_NOINTEGRALHEIGHT | LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "移除",IDC_EXCLUDE_REMOVE,276,138,60,14
+    EDITTEXT        IDC_EXCLUDE_TEXT,18,208,251,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "新增",IDC_EXCLUDE_ADD,276,208,60,14
+END
+
+IDD_OPTIONSKEY DIALOGEX 0, 0, 346, 68
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "更新密鑰"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "儲存",IDYES,222,47,56,14
+    PUSHBUTTON      "取消",IDCANCEL,282,47,56,14
+    EDITTEXT        IDC_KEY_EDIT,8,24,330,14,ES_AUTOHSCROLL
+    LTEXT           "把鑰匙放在下面:",IDC_KEYTEXT_L,8,7,193,8
+    CONTROL         "支票 <a href="""">How-to-generate-a-license-key 如何創建</a>",IDC_HELPLINK,
+                    "SysLink",WS_TABSTOP,7,47,136,14
+END
+
+IDD_PARTNER DIALOGEX 0, 0, 358, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_PARTNER_BANNER,"Static",SS_OWNERDRAW,78,10,202,50
+    LTEXT           "文件名聲分析",IDC_PARTNER_TITLE,8,66,343,12,SS_CENTER
+    LTEXT           "System Informer 與合作的 Hybrid-Analysis 為處理程序、充電模塊和服務提供自動聲譽分析.",IDC_STATIC,34,84,291,20
+    GROUPBOX        "與什麼共享 Hybrid-Analysis",IDC_STATIC,34,110,291,42
+    LTEXT           "•  已掃描映像的 SHA-256 雜湊，用於信譽查詢",IDC_STATIC,43,124,273,9
+    LTEXT           "•  Hybrid-Analysis 尚未收錄的檔案將上傳以進行完整分析",IDC_STATIC,43,138,273,9
+    LTEXT           "結果顯示在 Hybrid-Analysis 要顯示它,右鍵單擊任何列標題,然後選擇“選擇列..."".",IDC_STATIC,34,159,291,18
+    CONTROL         "Hybrid-Analysis",IDC_PARTNER_LINK,"SysLink",WS_TABSTOP,8,187,101,10
+    PUSHBUTTON      "設置",IDC_PARTNER_CONFIGURE,212,184,65,14
+    DEFPUSHBUTTON   "保持啓用",IDOK,281,184,69,14
+END
+
+
+// hi
+LANGUAGE 0x39, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 407, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "विकल्प"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "स्कैनिंग सक्षम करें",IDC_ENABLE_SCANNING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,9,7,156,10
+    RTEXT           "प्रारंभ में देरी (seconds)):",IDC_SCAN_DELAY_LABEL,229,8,135,8
+    EDITTEXT        IDC_SCAN_DELAY,367,6,31,12,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Hybrid-Analysis",IDC_HA_GROUP,9,19,390,44
+    CONTROL         "स्वचालित स्कैन",IDC_HA_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,31,130,10
+    CONTROL         "स्वतः भेजना",IDC_HA_SUBMIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,156,31,143,10
+    PUSHBUTTON      "बदलाव",IDC_APIKEYIDBTN,21,45,65,14
+    LTEXT           "API कुंजी:",IDC_STATIC,94,48,39,8
+    LTEXT           "",IDC_HA_KEY_STATUS,134,48,259,8
+    GROUPBOX        "VirusTotal",IDC_VT_GROUP,9,67,390,44
+    CONTROL         "स्वचालित स्कैन",IDC_VT_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,79,169,10
+    PUSHBUTTON      "बदलाव",IDC_VTKEYIDBTN,21,93,65,14
+    LTEXT           "API कुंजी:",IDC_STATIC,94,96,39,8
+    LTEXT           "",IDC_VT_KEY_STATUS,134,96,259,8
+    GROUPBOX        "स्कैन अपवाद",IDC_EXCLUDE_GROUP,9,115,390,111
+    LTEXT           "Regex पूरे फ़ाइल मार्ग के खिलाफ फिट; केवल स्वचालित स्कैन.",IDC_STATIC,21,126,369,8
+    LISTBOX         IDC_EXCLUDE_LIST,21,138,291,66,LBS_NOINTEGRALHEIGHT | LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "निकालें",IDC_EXCLUDE_REMOVE,320,138,70,14
+    EDITTEXT        IDC_EXCLUDE_TEXT,21,208,291,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "जोड़ें",IDC_EXCLUDE_ADD,320,208,70,14
+END
+
+IDD_OPTIONSKEY DIALOGEX 0, 0, 402, 68
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Update कुंजी"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "सहेजें",IDYES,257,47,65,14
+    PUSHBUTTON      "रद्द करें",IDCANCEL,328,47,65,14
+    EDITTEXT        IDC_KEY_EDIT,9,24,384,14,ES_AUTOHSCROLL
+    LTEXT           "नीचे कुंजी रखें:",IDC_KEYTEXT_L,9,7,224,8
+    CONTROL         "चेकअप <a href="""">How-to-generate-a-license-key के बारे में टिप्पणियाँ</a>",IDC_HELPLINK,
+                    "SysLink",WS_TABSTOP,7,47,136,14
+END
+
+IDD_PARTNER DIALOGEX 0, 0, 416, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_PARTNER_BANNER,"Static",SS_OWNERDRAW,91,10,234,50
+    LTEXT           "फ़ाइल प्रतिष्ठा विश्लेषण",IDC_PARTNER_TITLE,9,66,398,12,SS_CENTER
+    LTEXT           "System Informer साथ साझेदारी कर रहे हैं Hybrid-Analysis प्रक्रियाओं, लोड मॉड्यूल और सेवाओं के लिए स्वचालित प्रतिष्ठा विश्लेषण प्रदान करने के लिए.",IDC_STATIC,39,84,338,20
+    GROUPBOX        "Hybrid-Analysis से क्या साझा होता है",IDC_STATIC,39,110,338,42
+    LTEXT           "•  प्रतिष्ठा जाँच के लिए स्कैन की गई इमेज के SHA-256 हैश",IDC_STATIC,49,124,317,9
+    LTEXT           "•  Hybrid-Analysis को अज्ञात फ़ाइलें पूर्ण विश्लेषण के लिए अपलोड की जाती हैं",IDC_STATIC,49,138,317,9
+    LTEXT           "परिणाम में दिखाई देते हैं Hybrid-Analysis इसे दिखाने के लिए, किसी भी स्तंभ शीर्षक पर दाएं क्लिक करें और ""स्तंभों का चयन करें"" का चयन करें..."".",IDC_STATIC,39,159,338,18
+    CONTROL         "Hybrid-Analysis",IDC_PARTNER_LINK,"SysLink",WS_TABSTOP,9,187,117,10
+    PUSHBUTTON      "कॉन्फ़िगर करें",IDC_PARTNER_CONFIGURE,246,184,75,14
+    DEFPUSHBUTTON   "सक्षम रखें",IDOK,326,184,81,14
+END
+
+
+// es
+LANGUAGE 0x0a, 0x03
+IDD_OPTIONS DIALOGEX 0, 0, 407, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Opciones"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Permite el escaneo",IDC_ENABLE_SCANNING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,9,7,156,10
+    RTEXT           "Retardo de inicio (segundos):",IDC_SCAN_DELAY_LABEL,229,8,135,8
+    EDITTEXT        IDC_SCAN_DELAY,367,6,31,12,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Hybrid-Analysis",IDC_HA_GROUP,9,19,390,44
+    CONTROL         "Escaneamiento automático",IDC_HA_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,31,130,10
+    CONTROL         "Envío automático",IDC_HA_SUBMIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,156,31,143,10
+    PUSHBUTTON      "Cambios",IDC_APIKEYIDBTN,21,45,65,14
+    LTEXT           "API clave:",IDC_STATIC,94,48,39,8
+    LTEXT           "",IDC_HA_KEY_STATUS,134,48,259,8
+    GROUPBOX        "VirusTotal",IDC_VT_GROUP,9,67,390,44
+    CONTROL         "Escaneamiento automático",IDC_VT_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,79,169,10
+    PUSHBUTTON      "Cambios",IDC_VTKEYIDBTN,21,93,65,14
+    LTEXT           "API clave:",IDC_STATIC,94,96,39,8
+    LTEXT           "",IDC_VT_KEY_STATUS,134,96,259,8
+    GROUPBOX        "Escanear exclusiones",IDC_EXCLUDE_GROUP,9,115,390,111
+    LTEXT           "Regex se ajusta contra el camino de archivo completo; solo escanear automáticamente.",IDC_STATIC,21,126,369,8
+    LISTBOX         IDC_EXCLUDE_LIST,21,138,291,66,LBS_NOINTEGRALHEIGHT | LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Quitar",IDC_EXCLUDE_REMOVE,320,138,70,14
+    EDITTEXT        IDC_EXCLUDE_TEXT,21,208,291,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Añadir",IDC_EXCLUDE_ADD,320,208,70,14
+END
+
+IDD_OPTIONSKEY DIALOGEX 0, 0, 402, 68
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Actualización clave"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "Guardar",IDYES,257,47,65,14
+    PUSHBUTTON      "Cancelar",IDCANCEL,328,47,65,14
+    EDITTEXT        IDC_KEY_EDIT,9,24,384,14,ES_AUTOHSCROLL
+    LTEXT           "Pegue la clave abajo:",IDC_KEYTEXT_L,9,7,224,8
+    CONTROL         "Consulte <a href="""">Cómo generar una clave de licencia</a>",IDC_HELPLINK,
+                    "SysLink",WS_TABSTOP,7,47,136,14
+END
+
+IDD_PARTNER DIALOGEX 0, 0, 416, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_PARTNER_BANNER,"Static",SS_OWNERDRAW,91,10,234,50
+    LTEXT           "Análisis de la reputación de archivos",IDC_PARTNER_TITLE,9,66,398,12,SS_CENTER
+    LTEXT           "System Informer ha asociado con Hybrid-Analysis para proporcionar análisis de reputación automático para procesos, módulos cargados y servicios.",IDC_STATIC,39,84,338,20
+    GROUPBOX        "Lo que se comparte con Hybrid-Analysis",IDC_STATIC,39,110,338,42
+    LTEXT           "•  SHA-256 hashes de imágenes escaneadas, para la reputación",IDC_STATIC,49,124,317,9
+    LTEXT           "•  Los archivos desconocidos para Hybrid-Analysis se suben para un análisis completo",IDC_STATIC,49,138,317,9
+    LTEXT           "Los resultados aparecen en la columna Hybrid-Analysis. Para mostrarla, haga clic derecho en cualquier encabezado de columna y seleccione «Elegir columnas...».",IDC_STATIC,39,159,338,18
+    CONTROL         "Hybrid-Analysis",IDC_PARTNER_LINK,"SysLink",WS_TABSTOP,9,187,117,10
+    PUSHBUTTON      "Configuración",IDC_PARTNER_CONFIGURE,246,184,75,14
+    DEFPUSHBUTTON   "Mantenga activado",IDOK,326,184,81,14
+END
+
+
+// fr
+LANGUAGE 0x0c, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 407, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Options"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Permet de scanner",IDC_ENABLE_SCANNING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,9,7,156,10
+    RTEXT           "Délai de démarrage (secondes) :",IDC_SCAN_DELAY_LABEL,229,8,135,8
+    EDITTEXT        IDC_SCAN_DELAY,367,6,31,12,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Hybrid-Analysis",IDC_HA_GROUP,9,19,390,44
+    CONTROL         "scanner automatique",IDC_HA_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,31,130,10
+    CONTROL         "Soumission automatique",IDC_HA_SUBMIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,156,31,143,10
+    PUSHBUTTON      "Changement",IDC_APIKEYIDBTN,21,45,65,14
+    LTEXT           "API La clé:",IDC_STATIC,94,48,39,8
+    LTEXT           "",IDC_HA_KEY_STATUS,134,48,259,8
+    GROUPBOX        "VirusTotal",IDC_VT_GROUP,9,67,390,44
+    CONTROL         "scanner automatique",IDC_VT_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,79,169,10
+    PUSHBUTTON      "Changement",IDC_VTKEYIDBTN,21,93,65,14
+    LTEXT           "API La clé:",IDC_STATIC,94,96,39,8
+    LTEXT           "",IDC_VT_KEY_STATUS,134,96,259,8
+    GROUPBOX        "Les exclusions de scan",IDC_EXCLUDE_GROUP,9,115,390,111
+    LTEXT           "Regex matché contre le chemin de fichier complet; scanner automatique seulement.",IDC_STATIC,21,126,369,8
+    LISTBOX         IDC_EXCLUDE_LIST,21,138,291,66,LBS_NOINTEGRALHEIGHT | LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Retirer",IDC_EXCLUDE_REMOVE,320,138,70,14
+    EDITTEXT        IDC_EXCLUDE_TEXT,21,208,291,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Ajouter",IDC_EXCLUDE_ADD,320,208,70,14
+END
+
+IDD_OPTIONSKEY DIALOGEX 0, 0, 402, 68
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Mise à jour clé"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "Enregistrer",IDYES,257,47,65,14
+    PUSHBUTTON      "Annuler",IDCANCEL,328,47,65,14
+    EDITTEXT        IDC_KEY_EDIT,9,24,384,14,ES_AUTOHSCROLL
+    LTEXT           "Collez la clé ci-dessous :",IDC_KEYTEXT_L,9,7,224,8
+    CONTROL         "Consultez <a href="""">Comment générer une clé de licence</a>",IDC_HELPLINK,
+                    "SysLink",WS_TABSTOP,7,47,136,14
+END
+
+IDD_PARTNER DIALOGEX 0, 0, 416, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_PARTNER_BANNER,"Static",SS_OWNERDRAW,91,10,234,50
+    LTEXT           "Analyse de la réputation des fichiers",IDC_PARTNER_TITLE,9,66,398,12,SS_CENTER
+    LTEXT           "System Informer Il a collaboré avec Hybrid-Analysis fournir une analyse automatique de la réputation pour les processus, modules chargés et services.",IDC_STATIC,39,84,338,20
+    GROUPBOX        "Ce qui est partagé avec Hybrid-Analysis",IDC_STATIC,39,110,338,42
+    LTEXT           "•  SHA-256 hashes d'images scannés, pour la réputation",IDC_STATIC,49,124,317,9
+    LTEXT           "•  Les fichiers inconnus de Hybrid-Analysis sont envoyés pour une analyse complète",IDC_STATIC,49,138,317,9
+    LTEXT           "Les résultats apparaissent dans la colonne Hybrid-Analysis. Pour l’afficher, faites un clic droit sur un en-tête de colonne et sélectionnez « Choisir les colonnes... ».",IDC_STATIC,39,159,338,18
+    CONTROL         "Hybrid-Analysis",IDC_PARTNER_LINK,"SysLink",WS_TABSTOP,9,187,117,10
+    PUSHBUTTON      "Configurer",IDC_PARTNER_CONFIGURE,246,184,75,14
+    DEFPUSHBUTTON   "Garder en activité",IDOK,326,184,81,14
+END
+
+
+// de
+LANGUAGE 0x07, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 407, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Optionen"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "ermöglicht Scannen",IDC_ENABLE_SCANNING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,9,7,156,10
+    RTEXT           "Startverzögerung (Sekunden):",IDC_SCAN_DELAY_LABEL,229,8,135,8
+    EDITTEXT        IDC_SCAN_DELAY,367,6,31,12,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Hybrid-Analysis",IDC_HA_GROUP,9,19,390,44
+    CONTROL         "automatische Scan",IDC_HA_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,31,130,10
+    CONTROL         "Automatisches Übermitteln",IDC_HA_SUBMIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,156,31,143,10
+    PUSHBUTTON      "Veränderung",IDC_APIKEYIDBTN,21,45,65,14
+    LTEXT           "API Schlüssel:",IDC_STATIC,94,48,39,8
+    LTEXT           "",IDC_HA_KEY_STATUS,134,48,259,8
+    GROUPBOX        "VirusTotal",IDC_VT_GROUP,9,67,390,44
+    CONTROL         "automatische Scan",IDC_VT_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,79,169,10
+    PUSHBUTTON      "Veränderung",IDC_VTKEYIDBTN,21,93,65,14
+    LTEXT           "API Schlüssel:",IDC_STATIC,94,96,39,8
+    LTEXT           "",IDC_VT_KEY_STATUS,134,96,259,8
+    GROUPBOX        "Scan Ausnahmen",IDC_EXCLUDE_GROUP,9,115,390,111
+    LTEXT           "Regex gegen den vollständigen Dateiweg matched; automatische Scannen nur.",IDC_STATIC,21,126,369,8
+    LISTBOX         IDC_EXCLUDE_LIST,21,138,291,66,LBS_NOINTEGRALHEIGHT | LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Entfernen",IDC_EXCLUDE_REMOVE,320,138,70,14
+    EDITTEXT        IDC_EXCLUDE_TEXT,21,208,291,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Hinzufügen",IDC_EXCLUDE_ADD,320,208,70,14
+END
+
+IDD_OPTIONSKEY DIALOGEX 0, 0, 402, 68
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Update Schlüssel"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "Speichern",IDYES,257,47,65,14
+    PUSHBUTTON      "Abbrechen",IDCANCEL,328,47,65,14
+    EDITTEXT        IDC_KEY_EDIT,9,24,384,14,ES_AUTOHSCROLL
+    LTEXT           "Schlüssel unten einfügen:",IDC_KEYTEXT_L,9,7,224,8
+    CONTROL         "Siehe <a href="""">So erstellen Sie einen Lizenzschlüssel</a>",IDC_HELPLINK,
+                    "SysLink",WS_TABSTOP,7,47,136,14
+END
+
+IDD_PARTNER DIALOGEX 0, 0, 416, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_PARTNER_BANNER,"Static",SS_OWNERDRAW,91,10,234,50
+    LTEXT           "Datei Reputationsanalyse",IDC_PARTNER_TITLE,9,66,398,12,SS_CENTER
+    LTEXT           "System Informer hat sich mit Hybrid-Analysis Automatische Reputationsanalyse für Prozesse, geladene Module und Dienstleistungen.",IDC_STATIC,39,84,338,20
+    GROUPBOX        "Was mit Teilen geteilt wird Hybrid-Analysis",IDC_STATIC,39,110,338,42
+    LTEXT           "•  SHA-256 Hashs von geschkanten Bildern, für Reputation Lookup",IDC_STATIC,49,124,317,9
+    LTEXT           "•  Dateien unbekannt zu Hybrid-Analysis für die volle Analyse hochgeladen",IDC_STATIC,49,138,317,9
+    LTEXT           "Die Ergebnisse erscheinen in der Spalte Hybrid-Analysis. Klicken Sie zum Einblenden mit der rechten Maustaste auf eine Spaltenüberschrift und wählen Sie „Spalten auswählen...“.",IDC_STATIC,39,159,338,18
+    CONTROL         "Hybrid-Analysis",IDC_PARTNER_LINK,"SysLink",WS_TABSTOP,9,187,117,10
+    PUSHBUTTON      "Konfiguration",IDC_PARTNER_CONFIGURE,246,184,75,14
+    DEFPUSHBUTTON   "Halten Sie aktiv",IDOK,326,184,81,14
+END
+
+
+// pt-BR
+LANGUAGE 0x16, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 407, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Opções"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Possibilidade de escaneamento",IDC_ENABLE_SCANNING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,9,7,156,10
+    RTEXT           "Atraso de inicialização (segundos):",IDC_SCAN_DELAY_LABEL,229,8,135,8
+    EDITTEXT        IDC_SCAN_DELAY,367,6,31,12,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Hybrid-Analysis",IDC_HA_GROUP,9,19,390,44
+    CONTROL         "Escaneamento automático",IDC_HA_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,31,130,10
+    CONTROL         "Submissão automática",IDC_HA_SUBMIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,156,31,143,10
+    PUSHBUTTON      "Mudança",IDC_APIKEYIDBTN,21,45,65,14
+    LTEXT           "API chave:",IDC_STATIC,94,48,39,8
+    LTEXT           "",IDC_HA_KEY_STATUS,134,48,259,8
+    GROUPBOX        "VirusTotal",IDC_VT_GROUP,9,67,390,44
+    CONTROL         "Escaneamento automático",IDC_VT_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,79,169,10
+    PUSHBUTTON      "Mudança",IDC_VTKEYIDBTN,21,93,65,14
+    LTEXT           "API chave:",IDC_STATIC,94,96,39,8
+    LTEXT           "",IDC_VT_KEY_STATUS,134,96,259,8
+    GROUPBOX        "Escaneamento de exclusões",IDC_EXCLUDE_GROUP,9,115,390,111
+    LTEXT           "Regex encaixa contra o caminho de arquivo completo; apenas escaneamento automático.",IDC_STATIC,21,126,369,8
+    LISTBOX         IDC_EXCLUDE_LIST,21,138,291,66,LBS_NOINTEGRALHEIGHT | LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Remover",IDC_EXCLUDE_REMOVE,320,138,70,14
+    EDITTEXT        IDC_EXCLUDE_TEXT,21,208,291,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Adicionar",IDC_EXCLUDE_ADD,320,208,70,14
+END
+
+IDD_OPTIONSKEY DIALOGEX 0, 0, 402, 68
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Atualização chave"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "Salvar",IDYES,257,47,65,14
+    PUSHBUTTON      "Cancelar",IDCANCEL,328,47,65,14
+    EDITTEXT        IDC_KEY_EDIT,9,24,384,14,ES_AUTOHSCROLL
+    LTEXT           "Cole a chave abaixo:",IDC_KEYTEXT_L,9,7,224,8
+    CONTROL         "Consulte <a href="""">Como gerar uma chave de licença</a>",IDC_HELPLINK,
+                    "SysLink",WS_TABSTOP,7,47,136,14
+END
+
+IDD_PARTNER DIALOGEX 0, 0, 416, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_PARTNER_BANNER,"Static",SS_OWNERDRAW,91,10,234,50
+    LTEXT           "Análise de Reputação de Arquivos",IDC_PARTNER_TITLE,9,66,398,12,SS_CENTER
+    LTEXT           "System Informer Parceria com Hybrid-Analysis Para fornecer análises de reputação automáticas para processos, módulos carregados e serviços.",IDC_STATIC,39,84,338,20
+    GROUPBOX        "O que é compartilhado com Hybrid-Analysis",IDC_STATIC,39,110,338,42
+    LTEXT           "•  SHA-256 hashes de imagens escaneadas, para a busca da reputação",IDC_STATIC,49,124,317,9
+    LTEXT           "•  Arquivos desconhecidos pelo Hybrid-Analysis são enviados para análise completa",IDC_STATIC,49,138,317,9
+    LTEXT           "Os resultados aparecem na coluna Hybrid-Analysis. Para exibi-la, clique com o botão direito em qualquer cabeçalho de coluna e selecione «Escolher colunas...».",IDC_STATIC,39,159,338,18
+    CONTROL         "Hybrid-Analysis",IDC_PARTNER_LINK,"SysLink",WS_TABSTOP,9,187,117,10
+    PUSHBUTTON      "Configuração",IDC_PARTNER_CONFIGURE,246,184,75,14
+    DEFPUSHBUTTON   "Mantenha ativado",IDOK,326,184,81,14
+END
+
+
+// pt-PT
+LANGUAGE 0x16, 0x02
+IDD_OPTIONS DIALOGEX 0, 0, 407, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Opções"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Possibilidade de escaneamento",IDC_ENABLE_SCANNING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,9,7,156,10
+    RTEXT           "Atraso de arranque (segundos):",IDC_SCAN_DELAY_LABEL,229,8,135,8
+    EDITTEXT        IDC_SCAN_DELAY,367,6,31,12,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Hybrid-Analysis",IDC_HA_GROUP,9,19,390,44
+    CONTROL         "Escaneamento automático",IDC_HA_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,31,130,10
+    CONTROL         "Submissão automática",IDC_HA_SUBMIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,156,31,143,10
+    PUSHBUTTON      "Mudança",IDC_APIKEYIDBTN,21,45,65,14
+    LTEXT           "API chave:",IDC_STATIC,94,48,39,8
+    LTEXT           "",IDC_HA_KEY_STATUS,134,48,259,8
+    GROUPBOX        "VirusTotal",IDC_VT_GROUP,9,67,390,44
+    CONTROL         "Escaneamento automático",IDC_VT_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,79,169,10
+    PUSHBUTTON      "Mudança",IDC_VTKEYIDBTN,21,93,65,14
+    LTEXT           "API chave:",IDC_STATIC,94,96,39,8
+    LTEXT           "",IDC_VT_KEY_STATUS,134,96,259,8
+    GROUPBOX        "Escaneamento de exclusões",IDC_EXCLUDE_GROUP,9,115,390,111
+    LTEXT           "Regex encaixa contra o caminho de ficheiro completo; apenas escaneamento automático.",IDC_STATIC,21,126,369,8
+    LISTBOX         IDC_EXCLUDE_LIST,21,138,291,66,LBS_NOINTEGRALHEIGHT | LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Remover",IDC_EXCLUDE_REMOVE,320,138,70,14
+    EDITTEXT        IDC_EXCLUDE_TEXT,21,208,291,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Adicionar",IDC_EXCLUDE_ADD,320,208,70,14
+END
+
+IDD_OPTIONSKEY DIALOGEX 0, 0, 402, 68
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Atualização chave"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "Guardar",IDYES,257,47,65,14
+    PUSHBUTTON      "Cancelar",IDCANCEL,328,47,65,14
+    EDITTEXT        IDC_KEY_EDIT,9,24,384,14,ES_AUTOHSCROLL
+    LTEXT           "Cole a chave abaixo:",IDC_KEYTEXT_L,9,7,224,8
+    CONTROL         "Consulte <a href="""">Como gerar uma chave de licença</a>",IDC_HELPLINK,
+                    "SysLink",WS_TABSTOP,7,47,136,14
+END
+
+IDD_PARTNER DIALOGEX 0, 0, 416, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_PARTNER_BANNER,"Static",SS_OWNERDRAW,91,10,234,50
+    LTEXT           "Análise de Reputação de Ficheiros",IDC_PARTNER_TITLE,9,66,398,12,SS_CENTER
+    LTEXT           "System Informer Parceria com Hybrid-Analysis Para fornecer análises de reputação automáticas para processos, módulos carregados e serviços.",IDC_STATIC,39,84,338,20
+    GROUPBOX        "O que é compartilhado com Hybrid-Analysis",IDC_STATIC,39,110,338,42
+    LTEXT           "•  SHA-256 hashes de imagens escaneadas, para a busca da reputação",IDC_STATIC,49,124,317,9
+    LTEXT           "•  Ficheiros desconhecidos pelo Hybrid-Analysis são enviados para análise completa",IDC_STATIC,49,138,317,9
+    LTEXT           "Os resultados aparecem na coluna Hybrid-Analysis. Para a mostrar, clique com o botão direito em qualquer cabeçalho de coluna e selecione «Escolher colunas...».",IDC_STATIC,39,159,338,18
+    CONTROL         "Hybrid-Analysis",IDC_PARTNER_LINK,"SysLink",WS_TABSTOP,9,187,117,10
+    PUSHBUTTON      "Configuração",IDC_PARTNER_CONFIGURE,246,184,75,14
+    DEFPUSHBUTTON   "Mantenha ativado",IDOK,326,184,81,14
+END
+
+
+// ru
+LANGUAGE 0x19, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 407, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Параметры"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Включить сканирование",IDC_ENABLE_SCANNING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,9,7,156,10
+    RTEXT           "Задержка стартапа (вторая секунда)):",IDC_SCAN_DELAY_LABEL,229,8,135,8
+    EDITTEXT        IDC_SCAN_DELAY,367,6,31,12,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Hybrid-Analysis",IDC_HA_GROUP,9,19,390,44
+    CONTROL         "Автоматическое сканирование",IDC_HA_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,31,130,10
+    CONTROL         "Автоматическая отправка",IDC_HA_SUBMIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,156,31,143,10
+    PUSHBUTTON      "Изменения",IDC_APIKEYIDBTN,21,45,65,14
+    LTEXT           "API Ключ:",IDC_STATIC,94,48,39,8
+    LTEXT           "",IDC_HA_KEY_STATUS,134,48,259,8
+    GROUPBOX        "VirusTotal",IDC_VT_GROUP,9,67,390,44
+    CONTROL         "Автоматическое сканирование",IDC_VT_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,79,169,10
+    PUSHBUTTON      "Изменения",IDC_VTKEYIDBTN,21,93,65,14
+    LTEXT           "API Ключ:",IDC_STATIC,94,96,39,8
+    LTEXT           "",IDC_VT_KEY_STATUS,134,96,259,8
+    GROUPBOX        "Исключения сканирования",IDC_EXCLUDE_GROUP,9,115,390,111
+    LTEXT           "Regex совпадал с полным файловым маршрутом; автоматическое сканирование только.",IDC_STATIC,21,126,369,8
+    LISTBOX         IDC_EXCLUDE_LIST,21,138,291,66,LBS_NOINTEGRALHEIGHT | LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Убрать",IDC_EXCLUDE_REMOVE,320,138,70,14
+    EDITTEXT        IDC_EXCLUDE_TEXT,21,208,291,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Добавить",IDC_EXCLUDE_ADD,320,208,70,14
+END
+
+IDD_OPTIONSKEY DIALOGEX 0, 0, 402, 68
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Актуализация ключа"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "Сохранить",IDYES,257,47,65,14
+    PUSHBUTTON      "Отмена",IDCANCEL,328,47,65,14
+    EDITTEXT        IDC_KEY_EDIT,9,24,384,14,ES_AUTOHSCROLL
+    LTEXT           "Поставьте ключ ниже:",IDC_KEYTEXT_L,9,7,224,8
+    CONTROL         "Чекаута <a href="""">Как генерировать лицензионный ключ</a>",IDC_HELPLINK,
+                    "SysLink",WS_TABSTOP,7,47,136,14
+END
+
+IDD_PARTNER DIALOGEX 0, 0, 416, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_PARTNER_BANNER,"Static",SS_OWNERDRAW,91,10,234,50
+    LTEXT           "Анализ репутации файла",IDC_PARTNER_TITLE,9,66,398,12,SS_CENTER
+    LTEXT           "System Informer Он партнерствовал с Hybrid-Analysis обеспечение автоматического анализа репутации процессов, загруженных модулей и услуг.",IDC_STATIC,39,84,338,20
+    GROUPBOX        "Что передаётся в Hybrid-Analysis",IDC_STATIC,39,110,338,42
+    LTEXT           "•  Хеши SHA-256 проверяемых образов для поиска репутации",IDC_STATIC,49,124,317,9
+    LTEXT           "•  Файлы, неизвестные Hybrid-Analysis, отправляются для полного анализа",IDC_STATIC,49,138,317,9
+    LTEXT           "Результаты появляются в Hybrid-Analysis Чтобы показать его, правой кнопкой нажмите любую заголовку колонны и выберите ""Выберите колонны..."".",IDC_STATIC,39,159,338,18
+    CONTROL         "Hybrid-Analysis",IDC_PARTNER_LINK,"SysLink",WS_TABSTOP,9,187,117,10
+    PUSHBUTTON      "Настроить",IDC_PARTNER_CONFIGURE,246,184,75,14
+    DEFPUSHBUTTON   "Оставить включённым",IDOK,326,184,81,14
+END
+
+
+// ar
+LANGUAGE 0x01, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 407, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "الخيارات"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "تمكين الفحص",IDC_ENABLE_SCANNING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,9,7,156,10
+    RTEXT           "تأخير بدء التشغيل (ثانية)):",IDC_SCAN_DELAY_LABEL,229,8,135,8
+    EDITTEXT        IDC_SCAN_DELAY,367,6,31,12,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Hybrid-Analysis",IDC_HA_GROUP,9,19,390,44
+    CONTROL         "الفحص التلقائي",IDC_HA_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,31,130,10
+    CONTROL         "الإرسال التلقائي",IDC_HA_SUBMIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,156,31,143,10
+    PUSHBUTTON      "التغيير",IDC_APIKEYIDBTN,21,45,65,14
+    LTEXT           "API المفتاح:",IDC_STATIC,94,48,39,8
+    LTEXT           "",IDC_HA_KEY_STATUS,134,48,259,8
+    GROUPBOX        "VirusTotal",IDC_VT_GROUP,9,67,390,44
+    CONTROL         "الفحص التلقائي",IDC_VT_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,79,169,10
+    PUSHBUTTON      "التغيير",IDC_VTKEYIDBTN,21,93,65,14
+    LTEXT           "API المفتاح:",IDC_STATIC,94,96,39,8
+    LTEXT           "",IDC_VT_KEY_STATUS,134,96,259,8
+    GROUPBOX        "استثناءات الفحص",IDC_EXCLUDE_GROUP,9,115,390,111
+    LTEXT           "Regex مطابقة ضد مسار الملف الكامل؛ الفحص التلقائي فقط.",IDC_STATIC,21,126,369,8
+    LISTBOX         IDC_EXCLUDE_LIST,21,138,291,66,LBS_NOINTEGRALHEIGHT | LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "إزالة",IDC_EXCLUDE_REMOVE,320,138,70,14
+    EDITTEXT        IDC_EXCLUDE_TEXT,21,208,291,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "إضافة",IDC_EXCLUDE_ADD,320,208,70,14
+END
+
+IDD_OPTIONSKEY DIALOGEX 0, 0, 402, 68
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "تحديث المفتاح"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "حفظ",IDYES,257,47,65,14
+    PUSHBUTTON      "إلغاء",IDCANCEL,328,47,65,14
+    EDITTEXT        IDC_KEY_EDIT,9,24,384,14,ES_AUTOHSCROLL
+    LTEXT           "ضع المفتاح أدناه:",IDC_KEYTEXT_L,9,7,224,8
+    CONTROL         "الشيكات <a href="""">كيفية إنتاج مفتاح الترخيص</a>",IDC_HELPLINK,
+                    "SysLink",WS_TABSTOP,7,47,136,14
+END
+
+IDD_PARTNER DIALOGEX 0, 0, 416, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE 0x00400000L | 0x00002000L
+CAPTION "System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_PARTNER_BANNER,"Static",SS_OWNERDRAW,91,10,234,50
+    LTEXT           "تحليل سمعة الملف",IDC_PARTNER_TITLE,9,66,398,12,SS_CENTER
+    LTEXT           "System Informer وقد شارك مع Hybrid-Analysis لتوفير تحليل السمعة التلقائي للعمليات والوحدات المحمولة والخدمات.",IDC_STATIC,39,84,338,20
+    GROUPBOX        "ما تتم مشاركته مع Hybrid-Analysis",IDC_STATIC,39,110,338,42
+    LTEXT           "•  قيم SHA-256 لصور الملفات المفحوصة للاستعلام عن السمعة",IDC_STATIC,49,124,317,9
+    LTEXT           "•  تُرفع الملفات غير المعروفة لدى Hybrid-Analysis لإجراء تحليل كامل",IDC_STATIC,49,138,317,9
+    LTEXT           "وتظهر النتائج في Hybrid-Analysis لعرضها، انقر فوق اليمين على أي عنوان عمود واختر ""اختر عمودا..."".",IDC_STATIC,39,159,338,18
+    CONTROL         "Hybrid-Analysis",IDC_PARTNER_LINK,"SysLink",WS_TABSTOP,9,187,117,10
+    PUSHBUTTON      "تكوين",IDC_PARTNER_CONFIGURE,246,184,75,14
+    DEFPUSHBUTTON   "إبقاؤه ممكّنًا",IDOK,326,184,81,14
+END
+
+
+// id
+LANGUAGE 0x21, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 407, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Opsi"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Memungkinkan scan",IDC_ENABLE_SCANNING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,9,7,156,10
+    RTEXT           "Penundaan mulai (detik):",IDC_SCAN_DELAY_LABEL,229,8,135,8
+    EDITTEXT        IDC_SCAN_DELAY,367,6,31,12,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Hybrid-Analysis",IDC_HA_GROUP,9,19,390,44
+    CONTROL         "Skener otomatis",IDC_HA_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,31,130,10
+    CONTROL         "Pengiriman otomatis",IDC_HA_SUBMIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,156,31,143,10
+    PUSHBUTTON      "Perubahan",IDC_APIKEYIDBTN,21,45,65,14
+    LTEXT           "Kunci API:",IDC_STATIC,94,48,39,8
+    LTEXT           "",IDC_HA_KEY_STATUS,134,48,259,8
+    GROUPBOX        "VirusTotal",IDC_VT_GROUP,9,67,390,44
+    CONTROL         "Skener otomatis",IDC_VT_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,79,169,10
+    PUSHBUTTON      "Perubahan",IDC_VTKEYIDBTN,21,93,65,14
+    LTEXT           "Kunci API:",IDC_STATIC,94,96,39,8
+    LTEXT           "",IDC_VT_KEY_STATUS,134,96,259,8
+    GROUPBOX        "Pengecualian scan",IDC_EXCLUDE_GROUP,9,115,390,111
+    LTEXT           "Regex sesuai dengan jalur file penuh; pemindaian otomatis hanya.",IDC_STATIC,21,126,369,8
+    LISTBOX         IDC_EXCLUDE_LIST,21,138,291,66,LBS_NOINTEGRALHEIGHT | LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Hapus",IDC_EXCLUDE_REMOVE,320,138,70,14
+    EDITTEXT        IDC_EXCLUDE_TEXT,21,208,291,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Tambah",IDC_EXCLUDE_ADD,320,208,70,14
+END
+
+IDD_OPTIONSKEY DIALOGEX 0, 0, 402, 68
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Update Kunci"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "Simpan",IDYES,257,47,65,14
+    PUSHBUTTON      "Batal",IDCANCEL,328,47,65,14
+    EDITTEXT        IDC_KEY_EDIT,9,24,384,14,ES_AUTOHSCROLL
+    LTEXT           "Letakkan kunci di bawah:",IDC_KEYTEXT_L,9,7,224,8
+    CONTROL         "Dari Checkout <a href="""">Cara-membuat-a-license-key</a>",IDC_HELPLINK,
+                    "SysLink",WS_TABSTOP,7,47,136,14
+END
+
+IDD_PARTNER DIALOGEX 0, 0, 416, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_PARTNER_BANNER,"Static",SS_OWNERDRAW,91,10,234,50
+    LTEXT           "Analisis Reputasi File",IDC_PARTNER_TITLE,9,66,398,12,SS_CENTER
+    LTEXT           "System Informer telah berpartisipasi dengan Hybrid-Analysis untuk memberikan analisis reputasi otomatis untuk proses, modul yang diisi, dan layanan.",IDC_STATIC,39,84,338,20
+    GROUPBOX        "Apa yang dibagi dengan Hybrid-Analysis",IDC_STATIC,39,110,338,42
+    LTEXT           "•  SHA-256 hash dari gambar yang dipindai, untuk reputasi lookup",IDC_STATIC,49,124,317,9
+    LTEXT           "•  File yang belum dikenal Hybrid-Analysis diunggah untuk analisis lengkap",IDC_STATIC,49,138,317,9
+    LTEXT           "Hasilnya muncul di Hybrid-Analysis Untuk menunjukkan, klik kanan pada judul kolom dan pilih ""Pilih kolom..."".",IDC_STATIC,39,159,338,18
+    CONTROL         "Hybrid-Analysis",IDC_PARTNER_LINK,"SysLink",WS_TABSTOP,9,187,117,10
+    PUSHBUTTON      "Konfigurasi",IDC_PARTNER_CONFIGURE,246,184,75,14
+    DEFPUSHBUTTON   "Tetap diaktifkan",IDOK,326,184,81,14
+END
+
+
+// ko
+LANGUAGE 0x12, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 351, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "옵션"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "스캔 가능",IDC_ENABLE_SCANNING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,8,7,134,10
+    RTEXT           "시작 지연 (초):",IDC_SCAN_DELAY_LABEL,197,8,116,8
+    EDITTEXT        IDC_SCAN_DELAY,316,6,27,12,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Hybrid-Analysis",IDC_HA_GROUP,8,19,336,44
+    CONTROL         "자동 스캔",IDC_HA_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,31,112,10
+    CONTROL         "자동 제출",IDC_HA_SUBMIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,134,31,123,10
+    PUSHBUTTON      "변화",IDC_APIKEYIDBTN,18,45,56,14
+    LTEXT           "API 키:",IDC_STATIC,81,48,34,8
+    LTEXT           "",IDC_HA_KEY_STATUS,115,48,223,8
+    GROUPBOX        "VirusTotal",IDC_VT_GROUP,8,67,336,44
+    CONTROL         "자동 스캔",IDC_VT_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,18,79,146,10
+    PUSHBUTTON      "변화",IDC_VTKEYIDBTN,18,93,56,14
+    LTEXT           "API 키:",IDC_STATIC,81,96,34,8
+    LTEXT           "",IDC_VT_KEY_STATUS,115,96,223,8
+    GROUPBOX        "스캔 제외 항목",IDC_EXCLUDE_GROUP,8,115,336,111
+    LTEXT           "Regex는 전체 파일 경로와 일치; 자동 스캔만.",IDC_STATIC,18,126,318,8
+    LISTBOX         IDC_EXCLUDE_LIST,18,138,251,66,LBS_NOINTEGRALHEIGHT | LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "제거",IDC_EXCLUDE_REMOVE,276,138,60,14
+    EDITTEXT        IDC_EXCLUDE_TEXT,18,208,251,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "추가",IDC_EXCLUDE_ADD,276,208,60,14
+END
+
+IDD_OPTIONSKEY DIALOGEX 0, 0, 346, 68
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "업데이트 키"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "저장",IDYES,222,47,56,14
+    PUSHBUTTON      "취소",IDCANCEL,282,47,56,14
+    EDITTEXT        IDC_KEY_EDIT,8,24,330,14,ES_AUTOHSCROLL
+    LTEXT           "아래의 열쇠를 붙여주세요:",IDC_KEYTEXT_L,8,7,193,8
+    CONTROL         "체크인 <a href="""">어떻게 생성할 수 있는지 - A-license-key</a>",IDC_HELPLINK,
+                    "SysLink",WS_TABSTOP,7,47,136,14
+END
+
+IDD_PARTNER DIALOGEX 0, 0, 358, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_PARTNER_BANNER,"Static",SS_OWNERDRAW,78,10,202,50
+    LTEXT           "파일 평판 분석",IDC_PARTNER_TITLE,8,66,343,12,SS_CENTER
+    LTEXT           "System Informer 파트너십을 맺은 것과 Hybrid-Analysis 프로세스, 충전 모듈 및 서비스에 대한 자동 평판 분석을 제공하기 위해.",IDC_STATIC,34,84,291,20
+    GROUPBOX        "무엇을 공유하는가 Hybrid-Analysis",IDC_STATIC,34,110,291,42
+    LTEXT           "•  SHA-256 해시 스캔 된 이미지, 명성 검색을 위해",IDC_STATIC,43,124,273,9
+    LTEXT           "•  Hybrid-Analysis에 알려지지 않은 파일은 전체 분석을 위해 업로드됩니다",IDC_STATIC,43,138,273,9
+    LTEXT           "결과가 나타나고 있는 것은 Hybrid-Analysis 그것을 표시하려면, 오른쪽 클릭 각 열 헤드 및 선택 ""열을 선택..."".",IDC_STATIC,34,159,291,18
+    CONTROL         "Hybrid-Analysis",IDC_PARTNER_LINK,"SysLink",WS_TABSTOP,8,187,101,10
+    PUSHBUTTON      "설정",IDC_PARTNER_CONFIGURE,212,184,65,14
+    DEFPUSHBUTTON   "사용 유지",IDOK,281,184,69,14
+END
+
+
+// vi
+LANGUAGE 0x2a, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 407, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Tùy chọn"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Bật quét",IDC_ENABLE_SCANNING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,9,7,156,10
+    RTEXT           "Độ trễ khởi động (giây):",IDC_SCAN_DELAY_LABEL,229,8,135,8
+    EDITTEXT        IDC_SCAN_DELAY,367,6,31,12,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Hybrid-Analysis",IDC_HA_GROUP,9,19,390,44
+    CONTROL         "Tự động quét",IDC_HA_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,31,130,10
+    CONTROL         "tự động gửi",IDC_HA_SUBMIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,156,31,143,10
+    PUSHBUTTON      "Thay đổi",IDC_APIKEYIDBTN,21,45,65,14
+    LTEXT           "Khóa API:",IDC_STATIC,94,48,39,8
+    LTEXT           "",IDC_HA_KEY_STATUS,134,48,259,8
+    GROUPBOX        "VirusTotal",IDC_VT_GROUP,9,67,390,44
+    CONTROL         "Tự động quét",IDC_VT_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,79,169,10
+    PUSHBUTTON      "Thay đổi",IDC_VTKEYIDBTN,21,93,65,14
+    LTEXT           "Khóa API:",IDC_STATIC,94,96,39,8
+    LTEXT           "",IDC_VT_KEY_STATUS,134,96,259,8
+    GROUPBOX        "Scanning ngoại lệ",IDC_EXCLUDE_GROUP,9,115,390,111
+    LTEXT           "Regex phù hợp với con đường tệp đầy đủ; tự động quét chỉ.",IDC_STATIC,21,126,369,8
+    LISTBOX         IDC_EXCLUDE_LIST,21,138,291,66,LBS_NOINTEGRALHEIGHT | LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Gỡ bỏ",IDC_EXCLUDE_REMOVE,320,138,70,14
+    EDITTEXT        IDC_EXCLUDE_TEXT,21,208,291,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Thêm",IDC_EXCLUDE_ADD,320,208,70,14
+END
+
+IDD_OPTIONSKEY DIALOGEX 0, 0, 402, 68
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Cập nhật khóa"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "Lưu",IDYES,257,47,65,14
+    PUSHBUTTON      "Hủy",IDCANCEL,328,47,65,14
+    EDITTEXT        IDC_KEY_EDIT,9,24,384,14,ES_AUTOHSCROLL
+    LTEXT           "Đặt chìa khóa bên dưới:",IDC_KEYTEXT_L,9,7,224,8
+    CONTROL         "Check vào <a href="""">Làm thế nào để tạo-a-license-key</a>",IDC_HELPLINK,
+                    "SysLink",WS_TABSTOP,7,47,136,14
+END
+
+IDD_PARTNER DIALOGEX 0, 0, 416, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_PARTNER_BANNER,"Static",SS_OWNERDRAW,91,10,234,50
+    LTEXT           "Phân tích danh tiếng file",IDC_PARTNER_TITLE,9,66,398,12,SS_CENTER
+    LTEXT           "System Informer đã hợp tác với Hybrid-Analysis để cung cấp phân tích danh tiếng tự động cho các tiến trình, mô-đun tải và dịch vụ.",IDC_STATIC,39,84,338,20
+    GROUPBOX        "Những gì được chia sẻ với Hybrid-Analysis",IDC_STATIC,39,110,338,42
+    LTEXT           "•  SHA-256 hash của hình ảnh được quét, cho danh tiếng tìm kiếm",IDC_STATIC,49,124,317,9
+    LTEXT           "•  Tệp mà Hybrid-Analysis chưa biết sẽ được tải lên để phân tích đầy đủ",IDC_STATIC,49,138,317,9
+    LTEXT           "Kết quả xuất hiện trong Hybrid-Analysis Để hiển thị nó, nhấp chuột phải vào bất kỳ đầu cột nào và chọn ""Chọn cột..."".",IDC_STATIC,39,159,338,18
+    CONTROL         "Hybrid-Analysis",IDC_PARTNER_LINK,"SysLink",WS_TABSTOP,9,187,117,10
+    PUSHBUTTON      "cấu hình",IDC_PARTNER_CONFIGURE,246,184,75,14
+    DEFPUSHBUTTON   "Luôn bật",IDOK,326,184,81,14
+END
+
+
+// tr
+LANGUAGE 0x1f, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 407, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Seçenekler"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "tarama etkinleştir",IDC_ENABLE_SCANNING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,9,7,156,10
+    RTEXT           "Başlangıç gecikmesi ( saniye)):",IDC_SCAN_DELAY_LABEL,229,8,135,8
+    EDITTEXT        IDC_SCAN_DELAY,367,6,31,12,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Hybrid-Analysis",IDC_HA_GROUP,9,19,390,44
+    CONTROL         "otomatik tarama",IDC_HA_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,31,130,10
+    CONTROL         "Otomatik gönderim",IDC_HA_SUBMIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,156,31,143,10
+    PUSHBUTTON      "Değişim",IDC_APIKEYIDBTN,21,45,65,14
+    LTEXT           "API Anahtar:",IDC_STATIC,94,48,39,8
+    LTEXT           "",IDC_HA_KEY_STATUS,134,48,259,8
+    GROUPBOX        "VirusTotal",IDC_VT_GROUP,9,67,390,44
+    CONTROL         "otomatik tarama",IDC_VT_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,79,169,10
+    PUSHBUTTON      "Değişim",IDC_VTKEYIDBTN,21,93,65,14
+    LTEXT           "API Anahtar:",IDC_STATIC,94,96,39,8
+    LTEXT           "",IDC_VT_KEY_STATUS,134,96,259,8
+    GROUPBOX        "Tarama dışlamaları",IDC_EXCLUDE_GROUP,9,115,390,111
+    LTEXT           "Regex tam dosya yolu ile eşleşti; otomatik tarama yalnızca.",IDC_STATIC,21,126,369,8
+    LISTBOX         IDC_EXCLUDE_LIST,21,138,291,66,LBS_NOINTEGRALHEIGHT | LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Kaldır",IDC_EXCLUDE_REMOVE,320,138,70,14
+    EDITTEXT        IDC_EXCLUDE_TEXT,21,208,291,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Ekle",IDC_EXCLUDE_ADD,320,208,70,14
+END
+
+IDD_OPTIONSKEY DIALOGEX 0, 0, 402, 68
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Güncelleştirme Anahtarı"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "Kaydet",IDYES,257,47,65,14
+    PUSHBUTTON      "İptal",IDCANCEL,328,47,65,14
+    EDITTEXT        IDC_KEY_EDIT,9,24,384,14,ES_AUTOHSCROLL
+    LTEXT           "Aşağıdaki anahtarı yerleştirin:",IDC_KEYTEXT_L,9,7,224,8
+    CONTROL         "Checkout için <a href="""">Nasıl-bir lisans anahtarı</a>",IDC_HELPLINK,
+                    "SysLink",WS_TABSTOP,7,47,136,14
+END
+
+IDD_PARTNER DIALOGEX 0, 0, 416, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_PARTNER_BANNER,"Static",SS_OWNERDRAW,91,10,234,50
+    LTEXT           "Dosya itibar analizi",IDC_PARTNER_TITLE,9,66,398,12,SS_CENTER
+    LTEXT           "System Informer ile ortaklık kurdu Hybrid-Analysis İşlemler, yüklü modüller ve hizmetler için otomatik itibar analizi sağlamak.",IDC_STATIC,39,84,338,20
+    GROUPBOX        "Hybrid-Analysis ile paylaşılan bilgiler",IDC_STATIC,39,110,338,42
+    LTEXT           "•  İtibar sorgulamak için taranan imajların SHA-256 karmaları",IDC_STATIC,49,124,317,9
+    LTEXT           "•  Hybrid-Analysis tarafından bilinmeyen dosyalar tam analiz için yüklenir",IDC_STATIC,49,138,317,9
+    LTEXT           "Sonuçlar ortaya çıkıyor Hybrid-Analysis Göstermek için, herhangi bir sütun başlığı sağ tıklayın ve ""Sütunları seçin"" seçin..."".",IDC_STATIC,39,159,338,18
+    CONTROL         "Hybrid-Analysis",IDC_PARTNER_LINK,"SysLink",WS_TABSTOP,9,187,117,10
+    PUSHBUTTON      "Yapılandır",IDC_PARTNER_CONFIGURE,246,184,75,14
+    DEFPUSHBUTTON   "Etkin tut",IDOK,326,184,81,14
+END
+
+
+// it
+LANGUAGE 0x10, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 407, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Opzioni"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Permette la scansione",IDC_ENABLE_SCANNING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,9,7,156,10
+    RTEXT           "Ritardo di avvio (secondi):",IDC_SCAN_DELAY_LABEL,229,8,135,8
+    EDITTEXT        IDC_SCAN_DELAY,367,6,31,12,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Hybrid-Analysis",IDC_HA_GROUP,9,19,390,44
+    CONTROL         "Scansione automatica",IDC_HA_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,31,130,10
+    CONTROL         "Invio automatico",IDC_HA_SUBMIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,156,31,143,10
+    PUSHBUTTON      "Cambiamento",IDC_APIKEYIDBTN,21,45,65,14
+    LTEXT           "API chiave:",IDC_STATIC,94,48,39,8
+    LTEXT           "",IDC_HA_KEY_STATUS,134,48,259,8
+    GROUPBOX        "VirusTotal",IDC_VT_GROUP,9,67,390,44
+    CONTROL         "Scansione automatica",IDC_VT_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,79,169,10
+    PUSHBUTTON      "Cambiamento",IDC_VTKEYIDBTN,21,93,65,14
+    LTEXT           "API chiave:",IDC_STATIC,94,96,39,8
+    LTEXT           "",IDC_VT_KEY_STATUS,134,96,259,8
+    GROUPBOX        "Esclusioni scansione",IDC_EXCLUDE_GROUP,9,115,390,111
+    LTEXT           "Regex corrispondente contro il percorso di file completo; scansione automatica solo.",IDC_STATIC,21,126,369,8
+    LISTBOX         IDC_EXCLUDE_LIST,21,138,291,66,LBS_NOINTEGRALHEIGHT | LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Rimuovi",IDC_EXCLUDE_REMOVE,320,138,70,14
+    EDITTEXT        IDC_EXCLUDE_TEXT,21,208,291,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Aggiungi",IDC_EXCLUDE_ADD,320,208,70,14
+END
+
+IDD_OPTIONSKEY DIALOGEX 0, 0, 402, 68
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Aggiornamento Key"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "Salva",IDYES,257,47,65,14
+    PUSHBUTTON      "Annulla",IDCANCEL,328,47,65,14
+    EDITTEXT        IDC_KEY_EDIT,9,24,384,14,ES_AUTOHSCROLL
+    LTEXT           "Incolla la chiave qui sotto:",IDC_KEYTEXT_L,9,7,224,8
+    CONTROL         "Consulta <a href="""">Come generare una chiave di licenza</a>",IDC_HELPLINK,
+                    "SysLink",WS_TABSTOP,7,47,136,14
+END
+
+IDD_PARTNER DIALOGEX 0, 0, 416, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_PARTNER_BANNER,"Static",SS_OWNERDRAW,91,10,234,50
+    LTEXT           "Analisi della reputazione dei file",IDC_PARTNER_TITLE,9,66,398,12,SS_CENTER
+    LTEXT           "System Informer ha collaborato con Hybrid-Analysis fornire un'analisi automatica della reputazione per processi, moduli caricati e servizi.",IDC_STATIC,39,84,338,20
+    GROUPBOX        "Cosa è condiviso con Hybrid-Analysis",IDC_STATIC,39,110,338,42
+    LTEXT           "•  SHA-256 hash di immagini scansionate, per la reputazione",IDC_STATIC,49,124,317,9
+    LTEXT           "•  I file sconosciuti Hybrid-Analysis sono caricati per analisi completa",IDC_STATIC,49,138,317,9
+    LTEXT           "I risultati compaiono nella colonna Hybrid-Analysis. Per mostrarla, fai clic con il pulsante destro su un’intestazione di colonna e seleziona «Scegli colonne...».",IDC_STATIC,39,159,338,18
+    CONTROL         "Hybrid-Analysis",IDC_PARTNER_LINK,"SysLink",WS_TABSTOP,9,187,117,10
+    PUSHBUTTON      "Configurazione",IDC_PARTNER_CONFIGURE,246,184,75,14
+    DEFPUSHBUTTON   "Mantenere attivato",IDOK,326,184,81,14
+END
+
+
+// pl
+LANGUAGE 0x15, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 407, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Opcje"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Włącz skanowanie",IDC_ENABLE_SCANNING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,9,7,156,10
+    RTEXT           "Opóźnienie w starcie (sekundy)):",IDC_SCAN_DELAY_LABEL,229,8,135,8
+    EDITTEXT        IDC_SCAN_DELAY,367,6,31,12,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Hybrid-Analysis",IDC_HA_GROUP,9,19,390,44
+    CONTROL         "Automatyczne skanowanie",IDC_HA_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,31,130,10
+    CONTROL         "Automatyczne wysyłanie",IDC_HA_SUBMIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,156,31,143,10
+    PUSHBUTTON      "zmiana",IDC_APIKEYIDBTN,21,45,65,14
+    LTEXT           "API Klucz:",IDC_STATIC,94,48,39,8
+    LTEXT           "",IDC_HA_KEY_STATUS,134,48,259,8
+    GROUPBOX        "VirusTotal",IDC_VT_GROUP,9,67,390,44
+    CONTROL         "Automatyczne skanowanie",IDC_VT_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,79,169,10
+    PUSHBUTTON      "zmiana",IDC_VTKEYIDBTN,21,93,65,14
+    LTEXT           "API Klucz:",IDC_STATIC,94,96,39,8
+    LTEXT           "",IDC_VT_KEY_STATUS,134,96,259,8
+    GROUPBOX        "Wykluczenia skanowania",IDC_EXCLUDE_GROUP,9,115,390,111
+    LTEXT           "Regex dopasowany przeciwko pełnej ścieżce pliku; automatyczne skanowanie tylko.",IDC_STATIC,21,126,369,8
+    LISTBOX         IDC_EXCLUDE_LIST,21,138,291,66,LBS_NOINTEGRALHEIGHT | LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Usuń",IDC_EXCLUDE_REMOVE,320,138,70,14
+    EDITTEXT        IDC_EXCLUDE_TEXT,21,208,291,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Dodaj",IDC_EXCLUDE_ADD,320,208,70,14
+END
+
+IDD_OPTIONSKEY DIALOGEX 0, 0, 402, 68
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Aktualizacja klucza"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "Zapisz",IDYES,257,47,65,14
+    PUSHBUTTON      "Anuluj",IDCANCEL,328,47,65,14
+    EDITTEXT        IDC_KEY_EDIT,9,24,384,14,ES_AUTOHSCROLL
+    LTEXT           "Włóż klucz poniżej:",IDC_KEYTEXT_L,9,7,224,8
+    CONTROL         "I czekiem <a href="""">Jak generować klucz licencji</a>",IDC_HELPLINK,
+                    "SysLink",WS_TABSTOP,7,47,136,14
+END
+
+IDD_PARTNER DIALOGEX 0, 0, 416, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_PARTNER_BANNER,"Static",SS_OWNERDRAW,91,10,234,50
+    LTEXT           "Analiza reputacji pliku",IDC_PARTNER_TITLE,9,66,398,12,SS_CENTER
+    LTEXT           "System Informer Współpracował z Hybrid-Analysis zapewnienie automatycznej analizy reputacji procesów, modułów ładowanych i usług.",IDC_STATIC,39,84,338,20
+    GROUPBOX        "Co jest udostępniane Hybrid-Analysis",IDC_STATIC,39,110,338,42
+    LTEXT           "•  Skróty SHA-256 skanowanych obrazów do sprawdzania reputacji",IDC_STATIC,49,124,317,9
+    LTEXT           "•  Pliki nieznane Hybrid-Analysis są wysyłane do pełnej analizy",IDC_STATIC,49,138,317,9
+    LTEXT           "Wyniki pojawiają się w Hybrid-Analysis Aby go wyświetlić, kliknij prawym przyciskiem dowolnego tytułu kolumny i wybierz ""Wybierz kolumny..."".",IDC_STATIC,39,159,338,18
+    CONTROL         "Hybrid-Analysis",IDC_PARTNER_LINK,"SysLink",WS_TABSTOP,9,187,117,10
+    PUSHBUTTON      "Konfiguruj",IDC_PARTNER_CONFIGURE,246,184,75,14
+    DEFPUSHBUTTON   "Pozostaw włączone",IDOK,326,184,81,14
+END
+
+
+// cs
+LANGUAGE 0x05, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 407, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Možnosti"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Povolit skenování",IDC_ENABLE_SCANNING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,9,7,156,10
+    RTEXT           "Startup zpoždění (sekundy)):",IDC_SCAN_DELAY_LABEL,229,8,135,8
+    EDITTEXT        IDC_SCAN_DELAY,367,6,31,12,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Hybrid-Analysis",IDC_HA_GROUP,9,19,390,44
+    CONTROL         "Automatické skenování",IDC_HA_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,31,130,10
+    CONTROL         "Automatické odesílání",IDC_HA_SUBMIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,156,31,143,10
+    PUSHBUTTON      "Změna",IDC_APIKEYIDBTN,21,45,65,14
+    LTEXT           "API Klíč:",IDC_STATIC,94,48,39,8
+    LTEXT           "",IDC_HA_KEY_STATUS,134,48,259,8
+    GROUPBOX        "VirusTotal",IDC_VT_GROUP,9,67,390,44
+    CONTROL         "Automatické skenování",IDC_VT_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,79,169,10
+    PUSHBUTTON      "Změna",IDC_VTKEYIDBTN,21,93,65,14
+    LTEXT           "API Klíč:",IDC_STATIC,94,96,39,8
+    LTEXT           "",IDC_VT_KEY_STATUS,134,96,259,8
+    GROUPBOX        "Výjimky skenování",IDC_EXCLUDE_GROUP,9,115,390,111
+    LTEXT           "Regex se shoduje s plnou cestou souborů; automatické skenování pouze.",IDC_STATIC,21,126,369,8
+    LISTBOX         IDC_EXCLUDE_LIST,21,138,291,66,LBS_NOINTEGRALHEIGHT | LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Odebrat",IDC_EXCLUDE_REMOVE,320,138,70,14
+    EDITTEXT        IDC_EXCLUDE_TEXT,21,208,291,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Přidat",IDC_EXCLUDE_ADD,320,208,70,14
+END
+
+IDD_OPTIONSKEY DIALOGEX 0, 0, 402, 68
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Aktualizace klíče"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "Uložit",IDYES,257,47,65,14
+    PUSHBUTTON      "Zrušit",IDCANCEL,328,47,65,14
+    EDITTEXT        IDC_KEY_EDIT,9,24,384,14,ES_AUTOHSCROLL
+    LTEXT           "Vložte klíč níže:",IDC_KEYTEXT_L,9,7,224,8
+    CONTROL         "Čekání <a href="""">Jak generovat licenční klíč</a>",IDC_HELPLINK,
+                    "SysLink",WS_TABSTOP,7,47,136,14
+END
+
+IDD_PARTNER DIALOGEX 0, 0, 416, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_PARTNER_BANNER,"Static",SS_OWNERDRAW,91,10,234,50
+    LTEXT           "Analýza pověsti souboru",IDC_PARTNER_TITLE,9,66,398,12,SS_CENTER
+    LTEXT           "System Informer Spolupracoval s Hybrid-Analysis poskytovat automatickou analýzu pověsti pro procesy, nabízené moduly a služby.",IDC_STATIC,39,84,338,20
+    GROUPBOX        "Co se sdílí se službou Hybrid-Analysis",IDC_STATIC,39,110,338,42
+    LTEXT           "•  Hashe SHA-256 skenovaných obrazů pro ověření pověsti",IDC_STATIC,49,124,317,9
+    LTEXT           "•  Soubory neznámé službě Hybrid-Analysis jsou odeslány k úplné analýze",IDC_STATIC,49,138,317,9
+    LTEXT           "Výsledky se objevují v Hybrid-Analysis pro zobrazení klikněte pravým kliknutím na titulek kolony a vyberte ""Vybrat kolony..."".",IDC_STATIC,39,159,338,18
+    CONTROL         "Hybrid-Analysis",IDC_PARTNER_LINK,"SysLink",WS_TABSTOP,9,187,117,10
+    PUSHBUTTON      "Nastavit",IDC_PARTNER_CONFIGURE,246,184,75,14
+    DEFPUSHBUTTON   "Ponechat povoleno",IDOK,326,184,81,14
+END
+
+
+// ms
+LANGUAGE 0x3e, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 407, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Pilihan"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Membolehkan pemindaian",IDC_ENABLE_SCANNING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,9,7,156,10
+    RTEXT           "Kelewatan permulaan (saat):",IDC_SCAN_DELAY_LABEL,229,8,135,8
+    EDITTEXT        IDC_SCAN_DELAY,367,6,31,12,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Hybrid-Analysis",IDC_HA_GROUP,9,19,390,44
+    CONTROL         "pemindaian automatik",IDC_HA_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,31,130,10
+    CONTROL         "Penghantaran automatik",IDC_HA_SUBMIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,156,31,143,10
+    PUSHBUTTON      "Perubahan",IDC_APIKEYIDBTN,21,45,65,14
+    LTEXT           "Kunci API:",IDC_STATIC,94,48,39,8
+    LTEXT           "",IDC_HA_KEY_STATUS,134,48,259,8
+    GROUPBOX        "VirusTotal",IDC_VT_GROUP,9,67,390,44
+    CONTROL         "pemindaian automatik",IDC_VT_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,79,169,10
+    PUSHBUTTON      "Perubahan",IDC_VTKEYIDBTN,21,93,65,14
+    LTEXT           "Kunci API:",IDC_STATIC,94,96,39,8
+    LTEXT           "",IDC_VT_KEY_STATUS,134,96,259,8
+    GROUPBOX        "Pengecualian pemindaian",IDC_EXCLUDE_GROUP,9,115,390,111
+    LTEXT           "Regex disesuaikan dengan laluan fail penuh; pemindaian automatik sahaja.",IDC_STATIC,21,126,369,8
+    LISTBOX         IDC_EXCLUDE_LIST,21,138,291,66,LBS_NOINTEGRALHEIGHT | LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Alih keluar",IDC_EXCLUDE_REMOVE,320,138,70,14
+    EDITTEXT        IDC_EXCLUDE_TEXT,21,208,291,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Tambah",IDC_EXCLUDE_ADD,320,208,70,14
+END
+
+IDD_OPTIONSKEY DIALOGEX 0, 0, 402, 68
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Kemas kini kunci"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "Simpan",IDYES,257,47,65,14
+    PUSHBUTTON      "Batal",IDCANCEL,328,47,65,14
+    EDITTEXT        IDC_KEY_EDIT,9,24,384,14,ES_AUTOHSCROLL
+    LTEXT           "Letakkan kunci di bawah:",IDC_KEYTEXT_L,9,7,224,8
+    CONTROL         "Pengeluaran Checkout <a href="""">Bagaimana untuk menghasilkan kunci lesen</a>",IDC_HELPLINK,
+                    "SysLink",WS_TABSTOP,7,47,136,14
+END
+
+IDD_PARTNER DIALOGEX 0, 0, 416, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_PARTNER_BANNER,"Static",SS_OWNERDRAW,91,10,234,50
+    LTEXT           "Analisis reputasi fail",IDC_PARTNER_TITLE,9,66,398,12,SS_CENTER
+    LTEXT           "System Informer telah bersekutu dengan Hybrid-Analysis untuk menyediakan analisis reputasi automatik untuk proses, modul yang diisi, dan perkhidmatan.",IDC_STATIC,39,84,338,20
+    GROUPBOX        "Apa yang dikongsi dengan Hybrid-Analysis",IDC_STATIC,39,110,338,42
+    LTEXT           "•  SHA-256 hashes imej yang disemak, untuk reputasi",IDC_STATIC,49,124,317,9
+    LTEXT           "•  Fail yang belum dikenali Hybrid-Analysis dimuat naik untuk analisis penuh",IDC_STATIC,49,138,317,9
+    LTEXT           "Hasilnya muncul dalam Hybrid-Analysis Untuk menunjukkan ia, klik kanan mana-mana tajuk lajur dan pilih ""Pilih lajur..."".",IDC_STATIC,39,159,338,18
+    CONTROL         "Hybrid-Analysis",IDC_PARTNER_LINK,"SysLink",WS_TABSTOP,9,187,117,10
+    PUSHBUTTON      "Konfigurasi",IDC_PARTNER_CONFIGURE,246,184,75,14
+    DEFPUSHBUTTON   "Kekalkan didayakan",IDOK,326,184,81,14
+END
+
+
+// ro
+LANGUAGE 0x18, 0x01
+IDD_OPTIONS DIALOGEX 0, 0, 407, 229
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Opțiuni"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Permite scanarea",IDC_ENABLE_SCANNING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,9,7,156,10
+    RTEXT           "Întârziere la pornire (secunde):",IDC_SCAN_DELAY_LABEL,229,8,135,8
+    EDITTEXT        IDC_SCAN_DELAY,367,6,31,12,ES_AUTOHSCROLL | ES_NUMBER
+    GROUPBOX        "Hybrid-Analysis",IDC_HA_GROUP,9,19,390,44
+    CONTROL         "Scanare automată",IDC_HA_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,31,130,10
+    CONTROL         "Submiterea automată",IDC_HA_SUBMIT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,156,31,143,10
+    PUSHBUTTON      "Schimbare",IDC_APIKEYIDBTN,21,45,65,14
+    LTEXT           "API cheie:",IDC_STATIC,94,48,39,8
+    LTEXT           "",IDC_HA_KEY_STATUS,134,48,259,8
+    GROUPBOX        "VirusTotal",IDC_VT_GROUP,9,67,390,44
+    CONTROL         "Scanare automată",IDC_VT_LOOKUPS,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,21,79,169,10
+    PUSHBUTTON      "Schimbare",IDC_VTKEYIDBTN,21,93,65,14
+    LTEXT           "API cheie:",IDC_STATIC,94,96,39,8
+    LTEXT           "",IDC_VT_KEY_STATUS,134,96,259,8
+    GROUPBOX        "Excluderea scanului",IDC_EXCLUDE_GROUP,9,115,390,111
+    LTEXT           "Regex se potrivește cu ruta completă a fișierului; scanarea automată numai.",IDC_STATIC,21,126,369,8
+    LISTBOX         IDC_EXCLUDE_LIST,21,138,291,66,LBS_NOINTEGRALHEIGHT | LBS_NOTIFY | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Elimină",IDC_EXCLUDE_REMOVE,320,138,70,14
+    EDITTEXT        IDC_EXCLUDE_TEXT,21,208,291,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Adăugare",IDC_EXCLUDE_ADD,320,208,70,14
+END
+
+IDD_OPTIONSKEY DIALOGEX 0, 0, 402, 68
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CLIPCHILDREN | WS_CAPTION | WS_SYSMENU
+CAPTION "Actualizare Key"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "Salvare",IDYES,257,47,65,14
+    PUSHBUTTON      "Anulează",IDCANCEL,328,47,65,14
+    EDITTEXT        IDC_KEY_EDIT,9,24,384,14,ES_AUTOHSCROLL
+    LTEXT           "Lipiți cheia mai jos:",IDC_KEYTEXT_L,9,7,224,8
+    CONTROL         "Consultați <a href="""">Cum se generează o cheie de licență</a>",IDC_HELPLINK,
+                    "SysLink",WS_TABSTOP,7,47,136,14
+END
+
+IDD_PARTNER DIALOGEX 0, 0, 416, 205
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "System Informer"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "",IDC_PARTNER_BANNER,"Static",SS_OWNERDRAW,91,10,234,50
+    LTEXT           "Analiza reputației fișierelor",IDC_PARTNER_TITLE,9,66,398,12,SS_CENTER
+    LTEXT           "System Informer A fost partener cu Hybrid-Analysis pentru a furniza o analiză automată a reputației pentru procese, module încărcate și servicii.",IDC_STATIC,39,84,338,20
+    GROUPBOX        "Ce este împărtășit cu Hybrid-Analysis",IDC_STATIC,39,110,338,42
+    LTEXT           "•  SHA-256 hashuri de imagini scanate, pentru reputație",IDC_STATIC,49,124,317,9
+    LTEXT           "•  Fișierele necunoscute Hybrid-Analysis sunt încărcate pentru analiză completă",IDC_STATIC,49,138,317,9
+    LTEXT           "Rezultatele apar în coloana Hybrid-Analysis. Pentru a o afișa, faceți clic dreapta pe orice antet de coloană și selectați „Alege coloanele...“.",IDC_STATIC,39,159,338,18
+    CONTROL         "Hybrid-Analysis",IDC_PARTNER_LINK,"SysLink",WS_TABSTOP,9,187,117,10
+    PUSHBUTTON      "Configurare",IDC_PARTNER_CONFIGURE,246,184,75,14
+    DEFPUSHBUTTON   "Păstrați activ",IDOK,326,184,81,14
+END
+
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US

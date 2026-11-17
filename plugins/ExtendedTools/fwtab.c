@@ -193,7 +193,9 @@ BOOLEAN FwTabPageCallback(
                 }
                 else
                 {
-                    TreeNew_SetEmptyText(FwTreeNewHandle, &FwTreeEmptyText, 0);
+                    PH_STRINGREF emptyText;
+                    PhInitializeStringRef(&emptyText, PhTranslate(FwTreeEmptyText.Buffer));
+                    TreeNew_SetEmptyText(FwTreeNewHandle, &emptyText, 0);
                 }
             }
 

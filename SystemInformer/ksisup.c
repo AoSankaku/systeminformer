@@ -1880,11 +1880,11 @@ VOID KsiShowInitializingSplashScreen(
     config.hMainIcon = PhGetApplicationIcon(FALSE, USER_DEFAULT_SCREEN_DPI);
     config.pfCallback = KsiSplashScreenDialogCallbackProc;
     config.pszWindowTitle = PhApplicationName;
-    config.pszMainInstruction = L"Initializing System Informer kernel driver...";
-    config.pszContent = L"0 ms...";
+    config.pszMainInstruction = PhTranslate(L"Initializing System Informer kernel driver...");
+    config.pszContent = PhTranslate(L"0 ms...");
     config.cxWidth = 200;
 
-    TaskDialogIndirect(&config, NULL, NULL, NULL);
+    PhShowTaskDialog(&config, NULL, NULL, NULL);
 }
 
 /**
@@ -2471,7 +2471,7 @@ PPH_STRING KsiCreateUpdateWindowsString(
             {
                 PH_FORMAT format[5];
 
-                PhInitFormatS(&format[0], L"KsiOsBuild: ");
+                PhInitFormatS(&format[0], PhTranslate(L"KsiOsBuild: "));
                 PhInitFormatU(&format[1], HIWORD(rootBlock->dwFileVersionLS));
                 PhInitFormatC(&format[2], '.');
                 PhInitFormatU(&format[3], LOWORD(rootBlock->dwFileVersionLS));
@@ -2596,24 +2596,24 @@ HRESULT CALLBACK KsiKernelSupportCheckDialogCallbackProc(
 
                 if (ReadBooleanAcquire(&context->IsSupported))
                 {
-                    config.pszMainInstruction = L"Platform support pending review.";
-                    config.pszContent = L"Your kernel version is pending review on the development branch. "
-                        L"Your kernel will be supported in the next build!";
+                    config.pszMainInstruction = PhTranslate(L"Platform support pending review.");
+                    config.pszContent = PhTranslate(L"Your kernel version is pending review on the development branch. "
+                        L"Your kernel will be supported in the next build!");
                 }
                 else
                 {
                     if (context->IsCanaryChannel)
                     {
-                        config.pszMainInstruction = L"Kernel version not supported";
-                        config.pszContent = L"This kernel version is not yet supported. "
-                            L"Your kernel version is pending review on the development branch.";
+                        config.pszMainInstruction = PhTranslate(L"Kernel version not supported");
+                        config.pszContent = PhTranslate(L"This kernel version is not yet supported. "
+                            L"Your kernel version is pending review on the development branch.");
                     }
                     else
                     {
-                        config.pszMainInstruction = L"Kernel version not supported";
-                        config.pszContent = L"This kernel version is not yet supported. "
+                        config.pszMainInstruction = PhTranslate(L"Kernel version not supported");
+                        config.pszContent = PhTranslate(L"This kernel version is not yet supported. "
                             L"For the latest kernel support switch to the Canary update channel "
-                            L"(Help > Check for updates > Canary > Check).";
+                            L"(Help > Check for updates > Canary > Check).");
                     }
                 }
 
@@ -2650,7 +2650,7 @@ VOID KsiShowKernelSupportCheckDialog(
     config.dwCommonButtons = TDCBF_CANCEL_BUTTON;
     config.pszWindowTitle = PhApplicationName;
     config.pszMainIcon = TD_SHIELD_WARNING_ICON;
-    config.pszMainInstruction = L"Checking for pending platform update...";
+    config.pszMainInstruction = PhTranslate(L"Checking for pending platform update...");
     config.pszContent = PhGetString(statusMessage);
     config.lpCallbackData = (LONG_PTR)&context;
     config.pfCallback = KsiKernelSupportCheckDialogCallbackProc;

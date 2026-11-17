@@ -141,16 +141,18 @@ VOID ShowErrorPageDialog(
     memset(&config, 0, sizeof(TASKDIALOGCONFIG));
     config.cbSize = sizeof(TASKDIALOGCONFIG);
     config.dwFlags = TDF_USE_HICON_MAIN | TDF_ALLOW_DIALOG_CANCELLATION | TDF_CAN_BE_MINIMIZED;
+    if (SetupIsLanguageRightToLeft())
+        config.dwFlags |= TDF_RTL_LAYOUT;
     config.dwCommonButtons = TDCBF_CLOSE_BUTTON;
     config.hMainIcon = Context->IconLargeHandle;
-    config.pszWindowTitle = PhApplicationName;
-    config.pszMainInstruction = L"Setup failed with an error.";
+    config.pszWindowTitle = PhTranslate(L"System Informer Setup");
+    config.pszMainInstruction = PhTranslate(L"Setup failed with an error.");
     config.cxWidth = 200;
 
     if (string = PhGetStatusMessage(Context->LastStatus, 0))
-        config.pszContent = PhaFormatString(L"%s\r\n\r\nSelect Close to exit setup.", PhGetString(string))->Buffer;
+        config.pszContent = PhaFormatString(PhTranslate(L"%s\r\n\r\nSelect Close to exit setup."), PhGetString(string))->Buffer;
     else
-        config.pszContent = L"Select Close to exit setup.";
+        config.pszContent = PhTranslate(L"Select Close to exit setup.");
 
     PhTaskDialogNavigatePage(Context->DialogHandle, &config);
 }
@@ -269,22 +271,24 @@ VOID ShowWelcomePageDialog(
 {
     TASKDIALOG_BUTTON buttonArray[] =
     {
-        { IDCONTINUE, L"Install" }
+        { IDCONTINUE, PhTranslate(L"Install") }
     };
     TASKDIALOGCONFIG config;
 
     memset(&config, 0, sizeof(TASKDIALOGCONFIG));
     config.cbSize = sizeof(TASKDIALOGCONFIG);
     config.dwFlags = TDF_USE_HICON_MAIN | TDF_ALLOW_DIALOG_CANCELLATION | TDF_CAN_BE_MINIMIZED;
+    if (SetupIsLanguageRightToLeft())
+        config.dwFlags |= TDF_RTL_LAYOUT;
     config.dwCommonButtons = TDCBF_CLOSE_BUTTON;
     config.hMainIcon = Context->IconLargeHandle;
     config.pButtons = buttonArray;
     config.cButtons = ARRAYSIZE(buttonArray);
     config.pfCallback = SetupWelcomePageCallbackProc;
     config.lpCallbackData = (LONG_PTR)Context;
-    config.pszWindowTitle = PhApplicationName;
+    config.pszWindowTitle = PhTranslate(L"System Informer Setup");
     config.pszMainInstruction = PhApplicationName;
-    config.pszContent = L"A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.";
+    config.pszContent = PhTranslate(L"A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.");
     config.cxWidth = 200;
 
     PhTaskDialogNavigatePage(Context->DialogHandle, &config);
@@ -333,14 +337,16 @@ VOID ShowCompletedPageDialog(
     memset(&config, 0, sizeof(TASKDIALOGCONFIG));
     config.cbSize = sizeof(TASKDIALOGCONFIG);
     config.dwFlags = TDF_USE_HICON_MAIN | TDF_ALLOW_DIALOG_CANCELLATION | TDF_CAN_BE_MINIMIZED | TDF_VERIFICATION_FLAG_CHECKED;
+    if (SetupIsLanguageRightToLeft())
+        config.dwFlags |= TDF_RTL_LAYOUT;
     config.dwCommonButtons = TDCBF_CLOSE_BUTTON;
     config.hMainIcon = Context->IconLargeHandle;
     config.pfCallback = SetupCompletePageCallbackProc;
     config.lpCallbackData = (LONG_PTR)Context;
-    config.pszWindowTitle = PhApplicationName;
-    config.pszMainInstruction = PhaConcatStrings2(PhApplicationName, L" complete.")->Buffer;
-    config.pszContent = L"Select Close to exit setup.";
-    config.pszVerificationText = L"Start program when setup exits";
+    config.pszWindowTitle = PhTranslate(L"System Informer Setup");
+    config.pszMainInstruction = PhaFormatString(PhTranslate(L"%s complete."), PhApplicationName)->Buffer;
+    config.pszContent = PhTranslate(L"Select Close to exit setup.");
+    config.pszVerificationText = PhTranslate(L"Start program when setup exits");
     config.cxWidth = 200;
 
 #ifdef FORCE_TEST_UPDATE_LOCAL_INSTALL
@@ -377,7 +383,7 @@ HRESULT CALLBACK SetupConfigPageCallbackProc(
             PPH_STRING status;
 
             status = PhFormatString(
-                L"Installation Folder:\r\n\r\n%s",
+                PhTranslate(L"Installation Folder:\r\n\r\n%s"),
                 PhGetStringOrEmpty(context->SetupInstallPath)
                 );
             SendMessage(hwndDlg, TDM_UPDATE_ELEMENT_TEXT, TDE_CONTENT, (LPARAM)status->Buffer);
@@ -393,7 +399,7 @@ HRESULT CALLBACK SetupConfigPageCallbackProc(
                 SetupShowBrowseDialog(context);
 
                 status = PhFormatString(
-                    L"Installation Folder:\r\n\r\n%s",
+                    PhTranslate(L"Installation Folder:\r\n\r\n%s"),
                     PhGetStringOrEmpty(context->SetupInstallPath)
                     );
                 SendMessage(hwndDlg, TDM_UPDATE_ELEMENT_TEXT, TDE_CONTENT, (LPARAM)status->Buffer);
@@ -437,14 +443,16 @@ VOID ShowConfigPageDialog(
 {
     TASKDIALOG_BUTTON buttonConfig[] =
     {
-        { IDYES, L"Browse" },
-        { IDOK, L"Next" },
+        { IDYES, PhTranslate(L"Browse") },
+        { IDOK, PhTranslate(L"Next") },
     };
     TASKDIALOGCONFIG config;
 
     memset(&config, 0, sizeof(TASKDIALOGCONFIG));
     config.cbSize = sizeof(TASKDIALOGCONFIG);
     config.dwFlags = TDF_USE_HICON_MAIN | TDF_ALLOW_DIALOG_CANCELLATION | TDF_CAN_BE_MINIMIZED;
+    if (SetupIsLanguageRightToLeft())
+        config.dwFlags |= TDF_RTL_LAYOUT;
     config.dwCommonButtons = TDCBF_CLOSE_BUTTON;
     config.hMainIcon = Context->IconLargeHandle;
     config.pButtons = buttonConfig;
@@ -452,9 +460,9 @@ VOID ShowConfigPageDialog(
     config.pfCallback = SetupConfigPageCallbackProc;
     config.lpCallbackData = (LONG_PTR)Context;
     config.cxWidth = 200;
-    config.pszWindowTitle = PhApplicationName;
-    config.pszMainInstruction = L"Setup Options";
-    config.pszContent = L"Installation Folder:\r\n\r\nSelect \"Browse\" to continue.";
+    config.pszWindowTitle = PhTranslate(L"System Informer Setup");
+    config.pszMainInstruction = PhTranslate(L"Setup Options");
+    config.pszContent = PhTranslate(L"Installation Folder:\r\n\r\nSelect \"Browse\" to continue.");
 
     PhTaskDialogNavigatePage(Context->DialogHandle, &config);
 }
@@ -512,14 +520,16 @@ VOID ShowConfigDirectoryNonEmptyDialog(
 {
     TASKDIALOG_BUTTON buttonConfig[] =
     {
-        { IDYES, L"Change directory" },
-        { IDNO, L"Continue" },
+        { IDYES, PhTranslate(L"Change directory") },
+        { IDNO, PhTranslate(L"Continue") },
     };
     TASKDIALOGCONFIG config;
 
     memset(&config, 0, sizeof(TASKDIALOGCONFIG));
     config.cbSize = sizeof(TASKDIALOGCONFIG);
     config.dwFlags = TDF_ALLOW_DIALOG_CANCELLATION | TDF_CAN_BE_MINIMIZED;
+    if (SetupIsLanguageRightToLeft())
+        config.dwFlags |= TDF_RTL_LAYOUT;
     config.dwCommonButtons = TDCBF_CLOSE_BUTTON;
     config.pszMainIcon = TD_WARNING_ICON;
     config.pButtons = buttonConfig;
@@ -527,10 +537,10 @@ VOID ShowConfigDirectoryNonEmptyDialog(
     config.pfCallback = SetupDirectoryNonEmptyTaskDialogCallbackProc;
     config.lpCallbackData = (LONG_PTR)Context;
     config.cxWidth = 200;
-    config.pszWindowTitle = PhApplicationName;
-    config.pszMainInstruction = L"WARNING";
-    config.pszContent = L"The selected installation directory already contains files and data. "
-        L"If you continue this directory and files will be deleted.\r\n\r\nDo you want to change the directory?";
+    config.pszWindowTitle = PhTranslate(L"System Informer Setup");
+    config.pszMainInstruction = PhTranslate(L"WARNING");
+    config.pszContent = PhTranslate(L"The selected installation directory already contains files and data. "
+        L"If you continue this directory and files will be deleted.\r\n\r\nDo you want to change the directory?");
 
     PhTaskDialogNavigatePage(Context->DialogHandle, &config);
 }
@@ -590,13 +600,15 @@ VOID ShowInstallPageDialog(
     memset(&config, 0, sizeof(TASKDIALOGCONFIG));
     config.cbSize = sizeof(TASKDIALOGCONFIG);
     config.dwFlags = TDF_USE_HICON_MAIN | TDF_ALLOW_DIALOG_CANCELLATION | TDF_CAN_BE_MINIMIZED | TDF_SHOW_MARQUEE_PROGRESS_BAR;
+    if (SetupIsLanguageRightToLeft())
+        config.dwFlags |= TDF_RTL_LAYOUT;
     config.dwCommonButtons = TDCBF_CLOSE_BUTTON;
     config.hMainIcon = Context->IconLargeHandle;
     config.pfCallback = SetupInstallPageCallbackProc;
     config.lpCallbackData = (LONG_PTR)Context;
     config.cxWidth = 200;
-    config.pszWindowTitle = PhApplicationName;
-    config.pszMainInstruction = L"Preparing to install...";
+    config.pszWindowTitle = PhTranslate(L"System Informer Setup");
+    config.pszMainInstruction = PhTranslate(L"Preparing to install...");
     config.pszContent = L" ";
 
     PhTaskDialogNavigatePage(Context->DialogHandle, &config);

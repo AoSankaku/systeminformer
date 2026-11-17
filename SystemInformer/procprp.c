@@ -1,4 +1,4 @@
-﻿/*
+/*
  * Copyright (c) 2022 Winsider Seminars & Solutions, Inc.  All rights reserved.
  *
  * This file is part of System Informer.
@@ -1089,7 +1089,7 @@ BOOLEAN PhpInitializePropSheetLayoutStage1(
         if (buttonHandle) ShowWindow(buttonHandle, SW_HIDE);
 
         // Set the Cancel button's text to "Close".
-        PhSetDialogItemText(WindowHandle, IDCANCEL, L"Close");
+        PhSetDialogItemText(WindowHandle, IDCANCEL, PhTranslate(L"Close"));
 
         Context->TabPageItem = tabPageItem;
         Context->LayoutInitialized = TRUE;
@@ -1145,11 +1145,18 @@ PPH_STRING PhpReadDialogTemplateTitle(
     PWSTR cursor;
     PWSTR title;
     BOOLEAN isExtended;
+    HRSRC titleResource;
 
     if (!DllBase)
         DllBase = PhInstanceHandle;
 
-    if (!NT_SUCCESS(PhLoadResource(DllBase, Template, RT_DIALOG, &resourceLength, &resource)))
+    // Page names are persisted identifiers. Translate the tab label, not this key.
+    titleResource = FindResourceEx(DllBase, RT_DIALOG, Template, MAKELANGID(LANG_ENGLISH, SUBLANG_ENGLISH_US));
+    if (!titleResource)
+        return NULL;
+    resourceLength = SizeofResource(DllBase, titleResource);
+    resource = LockResource(LoadResource(DllBase, titleResource));
+    if (!resource)
         return NULL;
     if (resourceLength < sizeof(DLGTEMPLATEEX))
         return NULL;
@@ -1464,7 +1471,7 @@ VOID PhpFlushProcessPropSheetWaitContextData(
             {
                 if ((errorMessage = PhGetStatusMessage(basicInfo.ExitStatus, 0)))
                 {
-                    PhInitFormatS(&format[3], L") exited with ");
+                    PhInitFormatS(&format[3], PhTranslate(L") exited with "));
                     PhInitFormatSR(&format[4], errorMessage->sr);
 
                     statusMessage = PhFormat(format, RTL_NUMBER_OF(format), 0);
@@ -1474,7 +1481,7 @@ VOID PhpFlushProcessPropSheetWaitContextData(
 
             if (PhIsNullOrEmptyString(statusMessage))
             {
-                PhInitFormatS(&format[3], L") exited with 0x");
+                PhInitFormatS(&format[3], PhTranslate(L") exited with 0x"));
                 PhInitFormatX(&format[4], basicInfo.ExitStatus);
                 //format[4].Type |= FormatPadZeros; format[4].Width = 8;
                 statusMessage = PhFormat(format, RTL_NUMBER_OF(format), 0);

@@ -600,11 +600,11 @@ VOID PhMwpOnServiceAdded(
                 PhSwapReference(&PhMwpLastNotificationDetails.ServiceName, ServiceItem->Name);
 
                 // The service %s (%s) has been created.
-                PhInitFormatS(&format[0], L"The service ");
+                PhInitFormatS(&format[0], PhTranslate(L"The service "));
                 PhInitFormatSR(&format[1], ServiceItem->Name->sr);
                 PhInitFormatS(&format[2], L" (");
                 PhInitFormatSR(&format[3], ServiceItem->DisplayName->sr);
-                PhInitFormatS(&format[4], L") was created");
+                PhInitFormatS(&format[4], PhTranslate(L") was created"));
 
                 if (PhFormatToBuffer(format, RTL_NUMBER_OF(format), formatBuffer, sizeof(formatBuffer), NULL))
                 {
@@ -683,11 +683,11 @@ VOID PhMwpOnServiceModified(
                 PhSwapReference(&PhMwpLastNotificationDetails.ServiceName, serviceItem->Name);
 
                 // The service %s (%s) has been started.
-                PhInitFormatS(&format[0], L"The service ");
+                PhInitFormatS(&format[0], PhTranslate(L"The service "));
                 PhInitFormatSR(&format[1], serviceItem->Name->sr);
                 PhInitFormatS(&format[2], L" (");
                 PhInitFormatSR(&format[3], serviceItem->DisplayName->sr);
-                PhInitFormatS(&format[4], L") was started");
+                PhInitFormatS(&format[4], PhTranslate(L") was started"));
 
                 if (PhFormatToBuffer(format, RTL_NUMBER_OF(format), formatBuffer, sizeof(formatBuffer), NULL))
                 {
@@ -712,11 +712,11 @@ VOID PhMwpOnServiceModified(
                 PhSwapReference(&PhMwpLastNotificationDetails.ServiceName, serviceItem->Name);
 
                 // The service %s (%s) has been stopped.
-                PhInitFormatS(&format[0], L"The service ");
+                PhInitFormatS(&format[0], PhTranslate(L"The service "));
                 PhInitFormatSR(&format[1], serviceItem->Name->sr);
                 PhInitFormatS(&format[2], L" (");
                 PhInitFormatSR(&format[3], serviceItem->DisplayName->sr);
-                PhInitFormatS(&format[4], L") was stopped");
+                PhInitFormatS(&format[4], PhTranslate(L") was stopped"));
 
                 if (PhFormatToBuffer(format, RTL_NUMBER_OF(format), formatBuffer, sizeof(formatBuffer), NULL))
                 {
@@ -741,11 +741,11 @@ VOID PhMwpOnServiceModified(
                 PhSwapReference(&PhMwpLastNotificationDetails.ServiceName, serviceItem->Name);
 
                 // The service %s (%s) has been modified.
-                PhInitFormatS(&format[0], L"The service ");
+                PhInitFormatS(&format[0], PhTranslate(L"The service "));
                 PhInitFormatSR(&format[1], serviceItem->Name->sr);
                 PhInitFormatS(&format[2], L" (");
                 PhInitFormatSR(&format[3], serviceItem->DisplayName->sr);
-                PhInitFormatS(&format[4], L") was modified");
+                PhInitFormatS(&format[4], PhTranslate(L") was modified"));
 
                 if (PhFormatToBuffer(format, RTL_NUMBER_OF(format), formatBuffer, sizeof(formatBuffer), NULL))
                 {
@@ -786,11 +786,11 @@ VOID PhMwpOnServiceRemoved(
             PhSwapReference(&PhMwpLastNotificationDetails.ServiceName, ServiceItem->Name);
 
             // The service %s (%s) has been deleted.
-            PhInitFormatS(&format[0], L"The service ");
+            PhInitFormatS(&format[0], PhTranslate(L"The service "));
             PhInitFormatSR(&format[1], ServiceItem->Name->sr);
             PhInitFormatS(&format[2], L" (");
             PhInitFormatSR(&format[3], ServiceItem->DisplayName->sr);
-            PhInitFormatS(&format[4], L") was deleted");
+            PhInitFormatS(&format[4], PhTranslate(L") was deleted"));
 
             if (PhFormatToBuffer(format, RTL_NUMBER_OF(format), formatBuffer, sizeof(formatBuffer), NULL))
             {

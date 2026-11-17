@@ -539,7 +539,7 @@ VOID PhEMenuToHMenu2(
         {
             menuItemInfo.fType = MFT_STRING;
             menuItemInfo.fMask |= MIIM_STRING;
-            menuItemInfo.dwTypeData = item->Text;
+            menuItemInfo.dwTypeData = (PWSTR)PhTranslate(item->Text);
         }
 
         PhMapFlags1(

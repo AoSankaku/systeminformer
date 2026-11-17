@@ -6,6 +6,12 @@
     <BuildAllTarget Condition="'$(BuildAllTarget)' == ''">Build</BuildAllTarget>
   </PropertyGroup>
 
+  <ItemDefinitionGroup>
+    <ResourceCompile>
+      <AdditionalIncludeDirectories>$(SystemInformerRoot);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+
   <ItemGroup>
     <TargetPlatformItem Include="$(BuildTargetPlatforms)" Condition="'$(BuildTargetPlatforms)' != ''" />
     <TargetPlatformItem Include="$(TargetPlatforms)" Condition="'$(BuildTargetPlatforms)' == ''" />

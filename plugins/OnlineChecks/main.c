@@ -700,10 +700,17 @@ PH_STRINGREF GetScanText(
     _In_ SCAN_TYPE Type
     )
 {
-    static PH_STRINGREF scanningDisabled = PH_STRINGREF_INIT(L"Scanning disabled");
+    static PH_INITONCE initOnce = PH_INITONCE_INIT;
+    static PPH_STRING scanningDisabled = NULL;
+
+    if (PhBeginInitOnce(&initOnce))
+    {
+        scanningDisabled = PhCreateString(PhTranslate(L"Scanning disabled"));
+        PhEndInitOnce(&initOnce);
+    }
 
     if (!ScanningInitialized)
-        return scanningDisabled;
+        return scanningDisabled->sr;
 
     UpdateScanExtensionResult(Extension, Type);
     return Extension->ScanResults[Type]->sr;

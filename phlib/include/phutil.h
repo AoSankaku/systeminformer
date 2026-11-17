@@ -418,19 +418,13 @@ typedef struct _TASKDIALOGCONFIG TASKDIALOGCONFIG, *PTASKDIALOGCONFIG;
 
 // TDM_NAVIGATE_PAGE is not thread safe and accelerator keys crash the process
 // after navigating to the page and pressing ctrl, alt, home or insert keys. (dmex)
-FORCEINLINE
+PHLIBAPI
 VOID
+NTAPI
 PhTaskDialogNavigatePage(
     _In_ HWND WindowHandle,
     _In_ PTASKDIALOGCONFIG Config
-    )
-{
-    assert(HandleToUlong(NtCurrentThreadId()) == GetWindowThreadProcessId(WindowHandle, NULL));
-
-    #define WM_TDM_NAVIGATE_PAGE (WM_USER + 101)
-
-    SendMessage(WindowHandle, WM_TDM_NAVIGATE_PAGE, 0, (LPARAM)(Config));
-}
+    );
 
 #define TD_WARN_ICON             MAKEINTRESOURCEW(-1) // Warning icon
 #define TD_ERROR_ICON            MAKEINTRESOURCEW(-2) // Error icon

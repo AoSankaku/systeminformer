@@ -168,7 +168,7 @@ VOID ShowFileUploadProgressDialog(
     config.hMainIcon = PhGetApplicationIcon(FALSE, PhGetWindowDpi(Context->DialogHandle));
     config.pszWindowTitle = PhaFormatString(L"Uploading %s...", PhGetStringOrEmpty(Context->BaseFileName))->Buffer;
     config.pszMainInstruction = PhaFormatString(L"Uploading %s...", PhGetStringOrEmpty(Context->BaseFileName))->Buffer;
-    config.pszContent = L"Uploaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s";
+    config.pszContent = PhTranslate(L"Uploaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s");
 
     config.cxWidth = 200;
     config.lpCallbackData = (LONG_PTR)Context;

@@ -42,11 +42,11 @@ INT_PTR CALLBACK PhpSessionSendMessageDlgProc(
             PhCenterWindow(hwndDlg, GetParent(hwndDlg));
 
             iconComboBox = GetDlgItem(hwndDlg, IDC_TYPE);
-            ComboBox_AddString(iconComboBox, L"None");
-            ComboBox_AddString(iconComboBox, L"Information");
-            ComboBox_AddString(iconComboBox, L"Warning");
-            ComboBox_AddString(iconComboBox, L"Error");
-            ComboBox_AddString(iconComboBox, L"Question");
+            ComboBox_AddString(iconComboBox, PhTranslate(L"None"));
+            ComboBox_AddString(iconComboBox, PhTranslate(L"Information"));
+            ComboBox_AddString(iconComboBox, PhTranslate(L"Warning"));
+            ComboBox_AddString(iconComboBox, PhTranslate(L"Error"));
+            ComboBox_AddString(iconComboBox, PhTranslate(L"Question"));
             PhSelectComboBoxString(iconComboBox, L"None", FALSE);
 
             if (currentUserName = PhGetTokenUserString(PhGetOwnTokenAttributes().TokenHandle, TRUE))

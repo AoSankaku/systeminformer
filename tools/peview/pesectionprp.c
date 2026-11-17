@@ -15,8 +15,6 @@
 #include "../thirdparty/ssdeep/fuzzy.h"
 #include "../thirdparty/tlsh/tlsh_wrapper.h"
 
-static PH_STRINGREF EmptySectionsText = PH_STRINGREF_INIT(L"There are no sections to display.");
-static PH_STRINGREF LoadingSectionsText = PH_STRINGREF_INIT(L"Loading sections from image...");
 
 typedef enum _PV_SECTION_TREE_COLUMN_ITEM
 {
@@ -488,7 +486,9 @@ INT_PTR CALLBACK PvPeSectionsDlgProc(
             PhLoadSettingsSectionList(context);
             PvConfigTreeBorders(context->TreeNewHandle);
 
-            TreeNew_SetEmptyText(context->TreeNewHandle, &LoadingSectionsText, 0);
+            PH_STRINGREF loadingText;
+            PhInitializeStringRef(&loadingText, PhTranslate(L"Loading sections from image..."));
+            TreeNew_SetEmptyText(context->TreeNewHandle, &loadingText, 0);
 
             PhInitializeLayoutManager(&context->LayoutManager, hwndDlg);
             PhAddLayoutItem(&context->LayoutManager, context->SearchHandle, NULL, PH_ANCHOR_TOP | PH_ANCHOR_RIGHT);
@@ -631,7 +631,9 @@ INT_PTR CALLBACK PvPeSectionsDlgProc(
         {
             PvAddPendingSectionNodes(context);
 
-            TreeNew_SetEmptyText(context->TreeNewHandle, &EmptySectionsText, 0);
+            PH_STRINGREF emptyText;
+            PhInitializeStringRef(&emptyText, PhTranslate(L"There are no sections to display."));
+            TreeNew_SetEmptyText(context->TreeNewHandle, &emptyText, 0);
 
             TreeNew_NodesStructured(context->TreeNewHandle);
         }

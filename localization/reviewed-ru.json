@@ -1,0 +1,4739 @@
+{
+  "\n\nRevoke grants on the Agents options page, or disconnecting the agent, undoes it.": {
+    "ru": "\n\nОтмена разрешений на странице параметров агентов или отключение агента отменяет это действие."
+  },
+  "\nBroker: %s (verified)": {
+    "ru": "\nБрокер: %s (проверен)"
+  },
+  "\nInstance: ": {
+    "ru": "\nЭкземпляр: "
+  },
+  "\nSigner: Trusted (": {
+    "ru": "\nПодписант: доверенный ("
+  },
+  "\nSigner: not trusted": {
+    "ru": "\nПодписант: недоверенный"
+  },
+  "\nSigner: not verified": {
+    "ru": "\nПодписант: не проверен"
+  },
+  "\nStart type: %s": {
+    "ru": "\nТип запуска: %s"
+  },
+  "\nState: %s": {
+    "ru": "\nСостояние: %s"
+  },
+  " (Arg0: 0x": {
+    "ru": " (Arg0: 0x"
+  },
+  " (Authenticode)": {
+    "ru": " (Authenticode)"
+  },
+  " (unverified)": {
+    "ru": " (не проверено)"
+  },
+  " (unverified) launched via ": {
+    "ru": " (не проверено), запущено через "
+  },
+  " D1 latency": {
+    "ru": " Задержка D1"
+  },
+  " D2 latency": {
+    "ru": " Задержка D2"
+  },
+  " D3 latency": {
+    "ru": " Задержка D3"
+  },
+  " Referenced handle": {
+    "ru": " Дескриптор ссылки"
+  },
+  " String": {
+    "ru": " Строка"
+  },
+  " bytes)": {
+    "ru": " байт)"
+  },
+  " mA": {
+    "ru": " mA"
+  },
+  " mV": {
+    "ru": " mV"
+  },
+  " mW*s": {
+    "ru": " mW*s"
+  },
+  " mtCO2e": {
+    "ru": " mtCO2e"
+  },
+  " nJ": {
+    "ru": " nJ"
+  },
+  " strings": {
+    "ru": " строк"
+  },
+  " uJ": {
+    "ru": " uJ"
+  },
+  "%\nNode ": {
+    "ru": "%\nУзел "
+  },
+  "% (Node ": {
+    "ru": "% (Узел "
+  },
+  "%lu bytes": {
+    "ru": "%lu байт"
+  },
+  "%lu frames, symbols loaded": {
+    "ru": "Кадров: %lu, символы загружены"
+  },
+  "%s\r\n\r\nSelect Close to exit setup.": {
+    "ru": "%s\r\n\r\nНажмите «Закрыть», чтобы выйти из программы установки."
+  },
+  "%s\r\n\r\nThe folder could not be resolved, or it points to the root of a drive.": {
+    "ru": "%s\r\n\r\nНе удалось определить путь к папке, либо она указывает на корень диска."
+  },
+  "%s\r\n\r\nUninstalling System Informer will delete this folder and everything in it, including files that were not installed by setup. Continue?": {
+    "ru": "%s\r\n\r\nПри удалении System Informer эта папка и всё её содержимое будут удалены, включая файлы, не установленные программой установки. Продолжить?"
+  },
+  "%s\r\n\r\nUninstalling removes the entire install folder. Choose a dedicated folder, for example C:\\Program Files\\SystemInformer.": {
+    "ru": "%s\r\n\r\nПри удалении программы удаляется вся папка установки. Выберите отдельную папку, например C:\\Program Files\\SystemInformer."
+  },
+  "%s\r\n\r\npoints to\r\n\r\n%s\r\n\r\nSystem Informer will be installed into the target folder, and uninstalling will delete the target folder and everything in it. Continue?": {
+    "ru": "%s\r\n\r\nссылается на\r\n\r\n%s\r\n\r\nSystem Informer будет установлен в целевую папку. При удалении программы целевая папка и всё её содержимое будут удалены. Продолжить?"
+  },
+  "%s (%lu entries)": {
+    "ru": "%s (%lu записей)"
+  },
+  "%s (%s) (deterministic)": {
+    "ru": "%s (%s) (детерминированный)"
+  },
+  "%s (0x%lx) (0x%s) (deterministic)": {
+    "ru": "%s (0x%lx) (0x%s) (детерминированный)"
+  },
+  "%s (Forwarded)": {
+    "ru": "%s (перенаправлено)"
+  },
+  "%s (deterministic)": {
+    "ru": "%s (детерминированный)"
+  },
+  "%s (incorrect, %s) (overlay, %s - %s)": {
+    "ru": "%s (неверно, %s) (наложение, %s - %s)"
+  },
+  "%s [Alias: %s]": {
+    "ru": "%s [Псевдоним: %s]"
+  },
+  "%s complete.": {
+    "ru": "%s завершено."
+  },
+  "%s referred the request to %s\n": {
+    "ru": "%s перенаправил запрос к %s\n"
+  },
+  "%s strings found...": {
+    "ru": "Найдено строк: %s..."
+  },
+  "%u bytes": {
+    "ru": "%u байт"
+  },
+  "%u epilogues, %u bytes, %u branches (%u byte elems)": {
+    "ru": "Эпилогов: %u, байт: %u, ветвлений: %u (элементы по %u байт)"
+  },
+  "&Above normal": {
+    "ru": "Выше обычного(&A)"
+  },
+  "&Below normal": {
+    "ru": "Ниже обычного(&B)"
+  },
+  "&Below normal (2s)": {
+    "ru": "Ниже обычного (2s)(&B)"
+  },
+  "&Collapse all": {
+    "ru": "Свернуть все(&C)"
+  },
+  "&Custom...": {
+    "ru": "Другой...(&C)"
+  },
+  "&Decommit": {
+    "ru": "Отменить выделение(&D)"
+  },
+  "&Detach from debugger": {
+    "ru": "Отсоединить от отладчика(&D)"
+  },
+  "&Disable": {
+    "ru": "Отключить(&D)"
+  },
+  "&Disconnect": {
+    "ru": "Отключить соединение(&D)"
+  },
+  "&Empty": {
+    "ru": "Очистить(&E)"
+  },
+  "&Empty working set...": {
+    "ru": "Очистить рабочий набор...(&E)"
+  },
+  "&Enable": {
+    "ru": "Включить(&E)"
+  },
+  "&Enable all": {
+    "ru": "Включить все(&E)"
+  },
+  "&Expand all": {
+    "ru": "Развернуть все(&E)"
+  },
+  "&Fast (0.5s)": {
+    "ru": "Быстро (0.5s)(&F)"
+  },
+  "&Find handles or DLLs...\bCtrl+F": {
+    "ru": "Найти дескрипторы или DLL...(&F)\bCtrl+F"
+  },
+  "&Free": {
+    "ru": "Освободить(&F)"
+  },
+  "&Go to device driver": {
+    "ru": "Перейти к драйверу устройства(&G)"
+  },
+  "&Go to lower device driver": {
+    "ru": "Перейти к нижнему драйверу(&G)"
+  },
+  "&Go to process": {
+    "ru": "Перейти к процессу(&G)"
+  },
+  "&Go to process\bCtrl+Enter": {
+    "ru": "Перейти к процессу(&G)\bCtrl+Enter"
+  },
+  "&Go to process\bEnter": {
+    "ru": "Перейти к процессу(&G)\bEnter"
+  },
+  "&Go to process...": {
+    "ru": "Перейти к процессу...(&G)"
+  },
+  "&Go to thread...": {
+    "ru": "Перейти к потоку...(&G)"
+  },
+  "&Group processes by application": {
+    "ru": "Группировать процессы по приложению(&G)"
+  },
+  "&Group services by": {
+    "ru": "Группировать службы по(&G)"
+  },
+  "&Hibernate": {
+    "ru": "Гибернация(&H)"
+  },
+  "&Hide driver services": {
+    "ru": "Скрыть службы драйверов(&H)"
+  },
+  "&Hide processes from other users": {
+    "ru": "Скрыть процессы других пользователей(&H)"
+  },
+  "&Idle": {
+    "ru": "Простой(&I)"
+  },
+  "&Load order group": {
+    "ru": "Группа порядка загрузки(&L)"
+  },
+  "&Lock": {
+    "ru": "Заблокировать(&L)"
+  },
+  "&Logoff": {
+    "ru": "Выйти из системы(&L)"
+  },
+  "&Miscellaneous": {
+    "ru": "Разное(&M)"
+  },
+  "&None": {
+    "ru": "Нет(&N)"
+  },
+  "&Normal (1s)": {
+    "ru": "Обычный (1s)(&N)"
+  },
+  "&One graph per row": {
+    "ru": "Один график в строке(&O)"
+  },
+  "&Opacity": {
+    "ru": "Непрозрачность(&O)"
+  },
+  "&Opaque": {
+    "ru": "Непрозрачный(&O)"
+  },
+  "&Open file location": {
+    "ru": "Открыть расположение файла(&O)"
+  },
+  "&Pagefiles": {
+    "ru": "Файлы подкачки(&P)"
+  },
+  "&Pause": {
+    "ru": "Приостановить(&P)"
+  },
+  ".NET assemblies": {
+    "ru": "Сборки .NET"
+  },
+  ".NET performance": {
+    "ru": "Производительность .NET"
+  },
+  "ACPI Tables": {
+    "ru": "Таблицы ACPI"
+  },
+  "Above normal": {
+    "ru": "Выше обычного"
+  },
+  "Acquire": {
+    "ru": "Захватить"
+  },
+  "Activation context data": {
+    "ru": "Данные контекста активации"
+  },
+  "Active columns...": {
+    "ru": "Активные столбцы..."
+  },
+  "Active columns:": {
+    "ru": "Активные столбцы:"
+  },
+  "Below normal": {
+    "ru": "Ниже обычного"
+  },
+  "Collapse all": {
+    "ru": "Свернуть все"
+  },
+  "Custom": {
+    "ru": "Другой"
+  },
+  "Custom...": {
+    "ru": "Другой..."
+  },
+  "Disable": {
+    "ru": "Отключить"
+  },
+  "Disconnect": {
+    "ru": "Отключить соединение"
+  },
+  "Enable": {
+    "ru": "Включить"
+  },
+  "Enable all": {
+    "ru": "Включить все"
+  },
+  "Expand all": {
+    "ru": "Развернуть все"
+  },
+  "Find Handles or DLLs": {
+    "ru": "Найти дескрипторы или DLL"
+  },
+  "Free": {
+    "ru": "Свободно"
+  },
+  "Go to &process...": {
+    "ru": "Перейти к процессу...(&p)"
+  },
+  "Go to Process...": {
+    "ru": "Перейти к процессу..."
+  },
+  "Go to Thread...": {
+    "ru": "Перейти к потоку..."
+  },
+  "Go to process...": {
+    "ru": "Перейти к процессу..."
+  },
+  "Go to thread...": {
+    "ru": "Перейти к потоку..."
+  },
+  "Idle": {
+    "ru": "Простой"
+  },
+  "None": {
+    "ru": "Нет"
+  },
+  "Opaque": {
+    "ru": "Непрозрачный"
+  },
+  "Open &file location": {
+    "ru": "Открыть расположение файла(&f)"
+  },
+  "Open &file location\bCtrl+Enter": {
+    "ru": "Открыть расположение файла(&f)\bCtrl+Enter"
+  },
+  "Open &file location\bEnter": {
+    "ru": "Открыть расположение файла(&f)\bEnter"
+  },
+  "Pagefiles": {
+    "ru": "Файлы подкачки"
+  },
+  "Pause": {
+    "ru": "Приостановить"
+  },
+  "disable": {
+    "ru": "Отключить"
+  },
+  "enable": {
+    "ru": "Включить"
+  },
+  "logoff": {
+    "ru": "Выйти из системы"
+  },
+  "&Read/Write memory": {
+    "ru": "Чтение и запись памяти(&R)"
+  },
+  "&Read/Write memory...": {
+    "ru": "Чтение и запись памяти...(&R)"
+  },
+  "&Registers...": {
+    "ru": "Регистры...(&R)"
+  },
+  "&Reset sort": {
+    "ru": "Сбросить сортировку(&R)"
+  },
+  "&Run as...": {
+    "ru": "Запуск от имени...(&R)"
+  },
+  "&Search thread stacks": {
+    "ru": "Поиск в стеках потоков(&S)"
+  },
+  "&Show one graph per CPU": {
+    "ru": "График для каждого ЦП(&S)"
+  },
+  "&Show/Hide System Informer": {
+    "ru": "Показать/скрыть System Informer(&S)"
+  },
+  "&Slow (5s)": {
+    "ru": "Медленно (5s)(&S)"
+  },
+  "&Thaw": {
+    "ru": "Разморозить(&T)"
+  },
+  "&Traceroute": {
+    "ru": "Трассировка маршрута(&T)"
+  },
+  "&Tray icons": {
+    "ru": "Значки в области уведомлений(&T)"
+  },
+  "&Two graphs per row": {
+    "ru": "Два графика в строке(&T)"
+  },
+  "&Unload\bDel": {
+    "ru": "Выгрузить(&U)\bDel"
+  },
+  "&Very slow (10s)": {
+    "ru": "Очень медленно (10s)(&V)"
+  },
+  "&Whois": {
+    "ru": "Whois(&W)"
+  },
+  "Read/Write memory": {
+    "ru": "Чтение и запись памяти"
+  },
+  "Registe&rs": {
+    "ru": "Регистры(&r)"
+  },
+  "Reset sort": {
+    "ru": "Сбросить сортировку"
+  },
+  "Run &as...\bCtrl+Shift+R": {
+    "ru": "Запуск от имени...(&a)\bCtrl+Shift+R"
+  },
+  "Run As": {
+    "ru": "Запуск от имени"
+  },
+  "Thaw": {
+    "ru": "Разморозить"
+  },
+  "Traceroute": {
+    "ru": "Трассировка маршрута"
+  },
+  "Un&load": {
+    "ru": "Выгрузить(&l)"
+  },
+  "Unload": {
+    "ru": "Выгрузить"
+  },
+  "Whois": {
+    "ru": "Whois"
+  },
+  ") (Arg0: 0x": {
+    "ru": ") (Arg0: 0x"
+  },
+  ", ActiveConsoleId: ": {
+    "ru": ", ActiveConsoleId: "
+  },
+  ", HostSilo: Yes": {
+    "ru": ", HostSilo: Да"
+  },
+  ", ServerActiveConsoleId: ": {
+    "ru": ", ServerActiveConsoleId: "
+  },
+  ", ServerContainerId: ": {
+    "ru": ", ServerContainerId: "
+  },
+  ", ServerHostSilo: Yes": {
+    "ru": ", ServerHostSilo: Да"
+  },
+  ", ServerServiceSessionId: ": {
+    "ru": ", ServerServiceSessionId: "
+  },
+  ", ServerSiloIdentifier: ": {
+    "ru": ", ServerSiloIdentifier: "
+  },
+  ", ServerSiloName: ": {
+    "ru": ", ServerSiloName: "
+  },
+  ", ServiceSessionId: ": {
+    "ru": ", ServiceSessionId: "
+  },
+  ", ShareMode: ": {
+    "ru": ", ShareMode: "
+  },
+  ", SiloIdentifier: ": {
+    "ru": ", SiloIdentifier: "
+  },
+  "%u zombie process(es), %u terminated process(es).": {
+    "ru": "Зомби-процессов: %u, завершённых процессов: %u."
+  },
+  "(Octet string of ": {
+    "ru": "(Октетная строка длиной "
+  },
+  "(Repurposed)": {
+    "ru": "(Переназначено)"
+  },
+  ", Dest PID: ": {
+    "ru": ", PID назначения: "
+  },
+  ", Dest: ": {
+    "ru": ", Назначение: "
+  },
+  ", Kernel handle: Yes": {
+    "ru": ", Дескриптор ядра: Да"
+  },
+  ", Node ": {
+    "ru": ", Узел "
+  },
+  ", Socket ": {
+    "ru": ", Сокет "
+  },
+  "0x0 (real 0x%I32x)": {
+    "ru": "0x0 (фактически 0x%I32x)"
+  },
+  "; running as %s at %s integrity": {
+    "ru": "; пользователь: %s, уровень целостности: %s"
+  },
+  "A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.": {
+    "ru": "Бесплатный мощный многофункциональный инструмент для наблюдения за ресурсами системы, отладки программ и обнаружения вредоносного ПО."
+  },
+  "A newer build of System Informer is available.": {
+    "ru": "Доступна новая сборка System Informer."
+  },
+  "A reboot is required to complete the uninstall.": {
+    "ru": "Для завершения удаления требуется перезагрузка."
+  },
+  "Adapter Details": {
+    "ru": "Сведения об адаптере"
+  },
+  "Alertable": {
+    "ru": "Прерываемое ожидание"
+  },
+  "Alias": {
+    "ru": "Псевдоним"
+  },
+  "Allocation base": {
+    "ru": "База выделения"
+  },
+  "Allocations (delta)": {
+    "ru": "Выделений (Δ)"
+  },
+  "Allocations (total)": {
+    "ru": "Выделений (всего)"
+  },
+  "Allocs delta": {
+    "ru": "Выделений Δ"
+  },
+  "Allow only one instance": {
+    "ru": "Разрешать только один экземпляр"
+  },
+  "Attach": {
+    "ru": "Подключиться"
+  },
+  "Attach to Process": {
+    "ru": "Подключиться к процессу"
+  },
+  "Attached PID": {
+    "ru": "PID подключённого процесса"
+  },
+  "Auth rights": {
+    "ru": "Права авторизации"
+  },
+  "Base priority (actual)": {
+    "ru": "Базовый приоритет (фактический)"
+  },
+  "Bitmap": {
+    "ru": "Растровое изображение"
+  },
+  "Boot Configuration Log": {
+    "ru": "Журнал конфигурации загрузки"
+  },
+  "Bring to &front": {
+    "ru": "На передний план(&f)"
+  },
+  "Bring to front": {
+    "ru": "На передний план"
+  },
+  "Brute force": {
+    "ru": "Полный перебор"
+  },
+  "Bytes (delta)": {
+    "ru": "Байт (Δ)"
+  },
+  "Bytes (total)": {
+    "ru": "Байт (всего)"
+  },
+  "Bytes delta": {
+    "ru": "Байт Δ"
+  },
+  "Bytes per cluster": {
+    "ru": "Байт в кластере"
+  },
+  "Bytes per file record segment": {
+    "ru": "Байт в сегменте записи файла"
+  },
+  "Bytes per sector": {
+    "ru": "Байт в секторе"
+  },
+  "Bytes read": {
+    "ru": "Прочитано байт"
+  },
+  "Bytes received": {
+    "ru": "Получено байт"
+  },
+  "Bytes sent": {
+    "ru": "Отправлено байт"
+  },
+  "Bytes total": {
+    "ru": "Всего байт"
+  },
+  "Bytes written": {
+    "ru": "Записано байт"
+  },
+  "CF Guard": {
+    "ru": "CF Guard"
+  },
+  "CFG bitmap": {
+    "ru": "Битовая карта CFG"
+  },
+  "CFG bitmap...": {
+    "ru": "Битовая карта CFG..."
+  },
+  "CLR Imports": {
+    "ru": "Импорт CLR"
+  },
+  "CLR Table": {
+    "ru": "Таблица CLR"
+  },
+  "CLR Tables": {
+    "ru": "Таблицы CLR"
+  },
+  "COM Launch Permissions": {
+    "ru": "Разрешения запуска COM"
+  },
+  "COM apartment": {
+    "ru": "Апартамент COM"
+  },
+  "COM flags": {
+    "ru": "Флаги COM"
+  },
+  "CPU cores": {
+    "ru": "Ядра ЦП"
+  },
+  "Cache Latency": {
+    "ru": "Задержка кэша"
+  },
+  "Cache WS": {
+    "ru": "Рабочий набор кэша"
+  },
+  "Call VA": {
+    "ru": "Виртуальный адрес вызова"
+  },
+  "Calls": {
+    "ru": "Вызовы"
+  },
+  "Cancel Setup?": {
+    "ru": "Отменить установку?"
+  },
+  "Changelog": {
+    "ru": "История изменений"
+  },
+  "Checksum": {
+    "ru": "Контрольная сумма"
+  },
+  "Checksum valid": {
+    "ru": "Контрольная сумма верна"
+  },
+  "Clear": {
+    "ru": "Очистить"
+  },
+  "Clear &list": {
+    "ru": "Очистить список(&l)"
+  },
+  "Collapse": {
+    "ru": "Свернуть"
+  },
+  "Collapse services on start": {
+    "ru": "Сворачивать службы при запуске"
+  },
+  "Commandline": {
+    "ru": "Командная строка"
+  },
+  "Comment": {
+    "ru": "Комментарий"
+  },
+  "Committed": {
+    "ru": "Выделено"
+  },
+  "Compartment ID": {
+    "ru": "ID сетевого отсека"
+  },
+  "Compress memory pages": {
+    "ru": "Сжать страницы памяти"
+  },
+  "Config": {
+    "ru": "Конфигурация"
+  },
+  "Contains (case-insensitive)...": {
+    "ru": "Содержит (без учёта регистра)..."
+  },
+  "Contention count": {
+    "ru": "Число конфликтов"
+  },
+  "Context Switches": {
+    "ru": "Переключения контекста"
+  },
+  "Context switches": {
+    "ru": "Переключения контекста"
+  },
+  "Context switches delta": {
+    "ru": "Переключений контекста Δ"
+  },
+  "Cores": {
+    "ru": "Ядра"
+  },
+  "Count": {
+    "ru": "Количество"
+  },
+  "Count:": {
+    "ru": "Количество:"
+  },
+  "Counter": {
+    "ru": "Счётчик"
+  },
+  "Create desktop shortcut": {
+    "ru": "Создать ярлык на рабочем столе"
+  },
+  "Create suspended": {
+    "ru": "Создать в приостановленном состоянии"
+  },
+  "Creating shortcuts...": {
+    "ru": "Создание ярлыков..."
+  },
+  "Creating uninstall files...": {
+    "ru": "Создание файлов удаления..."
+  },
+  "Current (delta)": {
+    "ru": "Текущее (Δ)"
+  },
+  "Current (total)": {
+    "ru": "Текущее (всего)"
+  },
+  "Current Power Scheme": {
+    "ru": "Текущий план электропитания"
+  },
+  "Current instances": {
+    "ru": "Текущие экземпляры"
+  },
+  "Customize...": {
+    "ru": "Настроить..."
+  },
+  "D3DKMT scheduling priority": {
+    "ru": "Приоритет планирования D3DKMT"
+  },
+  "AddressSection: %lu, Flags: %s%s%s": {
+    "ru": "AddressSection: %lu, Flags: %s%s%s"
+  },
+  "Affinity controls which CPUs threads are allowed to execute on.": {
+    "ru": "Привязка определяет, на каких процессорах могут выполняться потоки."
+  },
+  "AgentTools: connection %u (%s, client %s) %s on %s%s%s: %s": {
+    "ru": "AgentTools: соединение %u (%s, клиент %s), действие %s, цель %s%s%s: %s"
+  },
+  "AgentTools: connection %u (%s, client %s) %s: %s": {
+    "ru": "AgentTools: соединение %u (%s, клиент %s), действие %s: %s"
+  },
+  "Altering the integrity label for a process may produce undesirable results, instability or data corruption.": {
+    "ru": "Изменение метки целостности процесса может привести к нежелательному поведению, нестабильности или повреждению данных."
+  },
+  "AppUserModelId:": {
+    "ru": "AppUserModelId:"
+  },
+  "Append /fail=%1% to pass the fail count to the program.": {
+    "ru": "Добавьте /fail=%1%, чтобы передать программе число сбоев."
+  },
+  "Ask before allowing an agent to connect": {
+    "ru": "Запрашивать подтверждение подключения агента"
+  },
+  "Auto-hide main menu (Alt or F10 key toggle)": {
+    "ru": "Автоматически скрывать главное меню (Alt или F10 для переключения)"
+  },
+  "Automatically denied in %u seconds.": {
+    "ru": "Автоматический отказ через %u с."
+  },
+  "Blob base: 0x%I64x\r\nBlob length: 0x%I64x": {
+    "ru": "Базовый адрес блока данных: 0x%I64x\r\nДлина блока данных: 0x%I64x"
+  },
+  "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)": {
+    "ru": "C/C++ (%lu), GS (%lu), sdl (%lu), guardN (%lu), Pre-VC++ 11.00 (%lu)"
+  },
+  "Capture Hypervisor pages": {
+    "ru": "Захватить страницы гипервизора"
+  },
+  "Check for an updated System Informer release?": {
+    "ru": "Проверить наличие новой версии System Informer?"
+  },
+  "Checking the canary channel...": {
+    "ru": "Проверка канала Canary..."
+  },
+  "Checking the release channel...": {
+    "ru": "Проверка стабильного канала..."
+  },
+  "Click Finish to exit Setup.": {
+    "ru": "Нажмите «Готово», чтобы выйти из программы установки."
+  },
+  "Click Next to continue, or Cancel to exit setup.": {
+    "ru": "Нажмите «Далее», чтобы продолжить. Нажмите «Отмена», чтобы выйти из программы установки."
+  },
+  "Click Retry to try again, or Cancel to exit Setup.": {
+    "ru": "Для повторной попытки нажмите «Повторить». Нажмите «Отмена», чтобы выйти из программы установки."
+  },
+  "Click close to exit setup.": {
+    "ru": "Нажмите «Закрыть», чтобы выйти из программы установки."
+  },
+  "Click retry to try again or close to exit setup.": {
+    "ru": "Для повторной попытки нажмите «Повторить». Нажмите «Закрыть», чтобы выйти из программы установки."
+  },
+  "Closing handles may cause system instability and data corruption.": {
+    "ru": "Закрытие дескрипторов может привести к нестабильности системы и повреждению данных."
+  },
+  "Commit is Private Bytes: privately committed memory. It can include memory that is not currently resident in RAM, so it differs from RAM usage. Group rows show the total for the grouped processes.": {
+    "ru": "Commit — это Private Bytes: выделенная частная память процесса. Она может включать память, которая сейчас не находится в ОЗУ, поэтому отличается от использования ОЗУ. В строках групп показана сумма для процессов группы."
+  },
+  "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx": {
+    "ru": "CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx"
+  },
+  "ContainerId: ": {
+    "ru": "ContainerId: "
+  },
+  "DanS signature present": {
+    "ru": "Присутствует сигнатура DanS"
+  },
+  "De&bug": {
+    "ru": "Отладка(&b)"
+  },
+  "Debu&g console": {
+    "ru": "Консоль отладки(&g)"
+  },
+  "Debug": {
+    "ru": "Отладка"
+  },
+  "Debug Print": {
+    "ru": "Отладочный вывод"
+  },
+  "Debugger": {
+    "ru": "Отладчик"
+  },
+  "Dedicated memory": {
+    "ru": "Выделенная видеопамять"
+  },
+  "Dedicated memory:": {
+    "ru": "Выделенная видеопамять:"
+  },
+  "Default token": {
+    "ru": "Маркер по умолчанию"
+  },
+  "Deferred procedure calls": {
+    "ru": "Отложенные вызовы процедур"
+  },
+  "Delegate to client uses the client's prompt. Not required never asks.": {
+    "ru": "При делегировании клиенту подтверждение запрашивает клиент. В режиме «Не требуется» подтверждение не запрашивается."
+  },
+  "Deltas": {
+    "ru": "Изменения"
+  },
+  "Deselect all": {
+    "ru": "Снять выделение"
+  },
+  "Desktop heap": {
+    "ru": "Куча рабочего стола"
+  },
+  "Detect Unicode": {
+    "ru": "Распознать Unicode"
+  },
+  "Digest": {
+    "ru": "Дайджест"
+  },
+  "Digest value": {
+    "ru": "Значение дайджеста"
+  },
+  "Directories": {
+    "ru": "Каталоги"
+  },
+  "Disabled": {
+    "ru": "Отключено"
+  },
+  "Disabled (modified)": {
+    "ru": "Отключено (изменено)"
+  },
+  "Disabled / Hyper-V": {
+    "ru": "Отключено / Hyper-V"
+  },
+  "Disabled Plugins": {
+    "ru": "Отключённые плагины"
+  },
+  "Disabled plugins (0)": {
+    "ru": "Отключённые плагины (0)"
+  },
+  "Disconnected": {
+    "ru": "Отключено"
+  },
+  "Downloaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s": {
+    "ru": "Скачано: ~ из ~ (0%)\r\nСкорость: ~ KB/s"
+  },
+  "Downloaded: ~ of ~ (~%%)\r\nSpeed: ~/s": {
+    "ru": "Скачано: ~ из ~ (~%%)\r\nСкорость: ~/s"
+  },
+  "Driver": {
+    "ru": "Драйвер"
+  },
+  "Driver Date": {
+    "ru": "Дата драйвера"
+  },
+  "Driver Version": {
+    "ru": "Версия драйвера"
+  },
+  "Driver WS": {
+    "ru": "Драйвер WS"
+  },
+  "ELAM Driver": {
+    "ru": "Драйвер ELAM"
+  },
+  "Elevated:": {
+    "ru": "С повышенными правами:"
+  },
+  "Elevation": {
+    "ru": "Повышение прав"
+  },
+  "Empty &compression cache": {
+    "ru": "Очистить кэш сжатия(&c)"
+  },
+  "Empty &modified file cache": {
+    "ru": "Очистить кэш изменённых файлов(&m)"
+  },
+  "Empty &modified page list": {
+    "ru": "Очистить список изменённых страниц(&m)"
+  },
+  "Empty &priority 0 standby list": {
+    "ru": "Очистить список ожидающих страниц с приоритетом 0(&p)"
+  },
+  "Empty &registry cache": {
+    "ru": "Очистить кэш реестра(&r)"
+  },
+  "Empty &standby list": {
+    "ru": "Очистить список ожидающих страниц(&s)"
+  },
+  "Empty &working sets": {
+    "ru": "Очистить рабочие наборы(&w)"
+  },
+  "Empty system &file cache": {
+    "ru": "Очистить системный файловый кэш(&f)"
+  },
+  "Emptying compression store...": {
+    "ru": "Очистка хранилище сжатия..."
+  },
+  "Emptying modified file cache...": {
+    "ru": "Очистка кэш изменённых файлов..."
+  },
+  "Emptying modified page list...": {
+    "ru": "Очистка список изменённых страниц..."
+  },
+  "Emptying priority 0 standby list...": {
+    "ru": "Очистка список ожидающих страниц с приоритетом 0..."
+  },
+  "Emptying registry cache...": {
+    "ru": "Очистка кэш реестра..."
+  },
+  "Emptying standby list...": {
+    "ru": "Очистка список ожидающих страниц..."
+  },
+  "Emptying working sets...": {
+    "ru": "Очистка рабочие наборы..."
+  },
+  "Enabled": {
+    "ru": "Включено"
+  },
+  "Enabled (modified)": {
+    "ru": "Включено (изменено)"
+  },
+  "Enclave size": {
+    "ru": "Размер анклава"
+  },
+  "Enclave type": {
+    "ru": "Тип анклава"
+  },
+  "Entries": {
+    "ru": "Записи"
+  },
+  "Entries: %u, Size: %s": {
+    "ru": "Записей: %u, размер: %s"
+  },
+  "Entry count": {
+    "ru": "Число записей"
+  },
+  "Enable AVX extensions (experimental)": {
+    "ru": "Включить расширения AVX (экспериментально)"
+  },
+  "Enable FPS monitoring": {
+    "ru": "Включить наблюдение за FPS"
+  },
+  "Enable GPU monitoring": {
+    "ru": "Включить наблюдение за GPU"
+  },
+  "Enable NPU monitoring": {
+    "ru": "Включить наблюдение за NPU"
+  },
+  "Enable column header totals (experimental)": {
+    "ru": "Включить итоги в заголовках столбцов (экспериментально)"
+  },
+  "Enable column remaining space resize": {
+    "ru": "Включить подгонку столбцов под свободное место"
+  },
+  "Enable extended TCP statistics": {
+    "ru": "Включить расширенную статистику TCP"
+  },
+  "Enable initialization delay": {
+    "ru": "Включить задержку инициализации"
+  },
+  "Enable legacy properties window": {
+    "ru": "Включить прежнее окно свойств"
+  },
+  "Enable low-latency mode (experimental)": {
+    "ru": "Включить режим низкой задержки (экспериментально)"
+  },
+  "Enable monospace fonts": {
+    "ru": "Включить моноширинные шрифты"
+  },
+  "Enable new memory strings dialog": {
+    "ru": "Включить новое окно строк памяти"
+  },
+  "Enable per-process GPU adapter statistics": {
+    "ru": "Включить статистику адаптеров GPU по процессам"
+  },
+  "Enable process monitor (experimental)": {
+    "ru": "Включить монитор процессов (экспериментально)"
+  },
+  "Enable streamer mode (disable window capture) (experimental)": {
+    "ru": "Режим трансляции (запрет захвата окна) (экспериментально)"
+  },
+  "Enable tray information window": {
+    "ru": "Включить окно сведений в области уведомлений"
+  },
+  "Enable undecorated symbols": {
+    "ru": "Включить имена символов без декорации"
+  },
+  "Enable view borders": {
+    "ru": "Включить границы областей"
+  },
+  "Examples:\nWdi*\nseclogon": {
+    "ru": "Примеры:\nWdi*\nseclogon"
+  },
+  "Examples:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*": {
+    "ru": "Примеры:\nnote*.exe\nC:\\Windows\\system32\\cmd.exe\nC:\\Windows\\*"
+  },
+  "Exception dispatches": {
+    "ru": "Диспетчеризация исключений"
+  },
+  "Exited": {
+    "ru": "Завершён"
+  },
+  "Expired certificate": {
+    "ru": "Сертификат просрочен"
+  },
+  "Exports": {
+    "ru": "Экспорт"
+  },
+  "Face: %s, Height: %d": {
+    "ru": "Шрифт: %s, высота: %d"
+  },
+  "Fiber": {
+    "ru": "Файбер"
+  },
+  "File read bytes": {
+    "ru": "Байт чтения файлов"
+  },
+  "File trim bytes": {
+    "ru": "Байт TRIM файла"
+  },
+  "File trim time": {
+    "ru": "Время TRIM файла"
+  },
+  "File write bytes": {
+    "ru": "Байт записи файлов"
+  },
+  "Filename": {
+    "ru": "Имя файла"
+  },
+  "Filter non-writable": {
+    "ru": "Фильтровать области без записи"
+  },
+  "Filter write-combined memory": {
+    "ru": "Фильтровать память с объединением записей"
+  },
+  "Firewall": {
+    "ru": "Брандмауэр"
+  },
+  "Firmware Table": {
+    "ru": "Таблица микропрограммы"
+  },
+  "Flags": {
+    "ru": "Флаги"
+  },
+  "Flags:": {
+    "ru": "Флаги:"
+  },
+  "Flags: %s (0x%lx)": {
+    "ru": "Флаги: %s (0x%lx)"
+  },
+  "Form factor": {
+    "ru": "Форм-фактор"
+  },
+  "Frees (delta)": {
+    "ru": "Освобождений (Δ)"
+  },
+  "Frees (total)": {
+    "ru": "Освобождений (всего)"
+  },
+  "Frees delta": {
+    "ru": "Освобождений Δ"
+  },
+  "FsControlCode: 0x": {
+    "ru": "FsControlCode: 0x"
+  },
+  "GDI shared handle table": {
+    "ru": "Общая таблица дескрипторов GDI"
+  },
+  "GPU Adapter Details": {
+    "ru": "Сведения об адаптере GPU"
+  },
+  "GPU Nodes": {
+    "ru": "Узлы GPU"
+  },
+  "GetProcAddress": {
+    "ru": "GetProcAddress"
+  },
+  "Go to &upper device driver": {
+    "ru": "Перейти к верхнему драйверу(&u)"
+  },
+  "Granted access (symbolic)": {
+    "ru": "Предоставленный доступ (символически)"
+  },
+  "Guid": {
+    "ru": "GUID"
+  },
+  "Guid Name": {
+    "ru": "Имя GUID"
+  },
+  "Guid: ": {
+    "ru": "GUID: "
+  },
+  "Handle Create (Desktop)": {
+    "ru": "Создание дескриптора (Рабочий стол)"
+  },
+  "Handle Create (Process)": {
+    "ru": "Создание дескриптора (Процесс)"
+  },
+  "Handle Create (Thread)": {
+    "ru": "Создание дескриптора (Поток)"
+  },
+  "Handle Duplicate (Desktop)": {
+    "ru": "Дублирование дескриптора (Рабочий стол)"
+  },
+  "Handle Duplicate (Process)": {
+    "ru": "Дублирование дескриптора (Процесс)"
+  },
+  "Handle Duplicate (Thread)": {
+    "ru": "Дублирование дескриптора (Поток)"
+  },
+  "Handle Statistics": {
+    "ru": "Статистика дескрипторов"
+  },
+  "Handle count": {
+    "ru": "Число дескрипторов"
+  },
+  "Handle snapshots": {
+    "ru": "Снимки дескрипторов"
+  },
+  "Handler": {
+    "ru": "Обработчик"
+  },
+  "Hashes": {
+    "ru": "Хеши"
+  },
+  "Headers": {
+    "ru": "Заголовки"
+  },
+  "Heap Counters": {
+    "ru": "Счётчики куч"
+  },
+  "Heap Size": {
+    "ru": "Размер кучи"
+  },
+  "Hide &system processes": {
+    "ru": "Скрыть системные процессы(&s)"
+  },
+  "Hide default": {
+    "ru": "Скрыть элементы по умолчанию"
+  },
+  "Hide default namespace": {
+    "ru": "Скрыть пространство имён по умолчанию"
+  },
+  "Hide default services": {
+    "ru": "Скрыть службы по умолчанию"
+  },
+  "Hide dynamic": {
+    "ru": "Скрыть динамические элементы"
+  },
+  "Hide etw handles": {
+    "ru": "Скрыть дескрипторы ETW"
+  },
+  "Hide executable": {
+    "ru": "Скрыть исполняемые элементы"
+  },
+  "Hide exports with invalid RVA": {
+    "ru": "Скрыть экспорты с неверным RVA"
+  },
+  "Hide free pages": {
+    "ru": "Скрыть свободные страницы"
+  },
+  "Hide guard pages": {
+    "ru": "Скрыть защитные страницы"
+  },
+  "Hide gui": {
+    "ru": "Скрыть GUI"
+  },
+  "Hide inherit handles": {
+    "ru": "Скрыть наследуемые дескрипторы"
+  },
+  "Hide inline frames": {
+    "ru": "Скрыть встроенные кадры"
+  },
+  "Hide knowndlls images": {
+    "ru": "Скрыть образы KnownDLLs"
+  },
+  "Hide low image coherency": {
+    "ru": "Скрыть образы с низкой целостностью"
+  },
+  "Hide mapped": {
+    "ru": "Скрыть отображённые элементы"
+  },
+  "Hide modified": {
+    "ru": "Скрыть изменённые элементы"
+  },
+  "Hide native": {
+    "ru": "Скрыть нативные элементы"
+  },
+  "Hide process": {
+    "ru": "Скрыть процессы"
+  },
+  "Hide protected handles": {
+    "ru": "Скрыть защищённые дескрипторы"
+  },
+  "Hide readable": {
+    "ru": "Скрыть доступные для чтения элементы"
+  },
+  "Hide static": {
+    "ru": "Скрыть статические элементы"
+  },
+  "Hide suspended": {
+    "ru": "Скрыть приостановленные элементы"
+  },
+  "Hide system": {
+    "ru": "Скрыть системные элементы"
+  },
+  "Hide system frames": {
+    "ru": "Скрыть системные кадры"
+  },
+  "Hide unnamed handles": {
+    "ru": "Скрыть безымянные дескрипторы"
+  },
+  "Hide user": {
+    "ru": "Скрыть пользовательские элементы"
+  },
+  "Hide user frames": {
+    "ru": "Скрыть пользовательские кадры"
+  },
+  "Hide verified": {
+    "ru": "Скрыть проверенные элементы"
+  },
+  "Hide writable": {
+    "ru": "Скрыть доступные для записи элементы"
+  },
+  "Highlight .NET modules": {
+    "ru": "Выделять модули .NET"
+  },
+  "Highlight CFG pages": {
+    "ru": "Выделять страницы CFG"
+  },
+  "Highlight cmd": {
+    "ru": "Выделять CMD"
+  },
+  "Highlight code": {
+    "ru": "Выделять код"
+  },
+  "Highlight default": {
+    "ru": "Выделять элементы по умолчанию"
+  },
+  "Highlight default IME windows": {
+    "ru": "Выделять окна IME по умолчанию"
+  },
+  "Highlight default namespace": {
+    "ru": "Выделять пространство имён по умолчанию"
+  },
+  "Highlight delay execution": {
+    "ru": "Выделять ожидание задержки выполнения"
+  },
+  "Highlight dynamic": {
+    "ru": "Выделять динамические элементы"
+  },
+  "Highlight executable": {
+    "ru": "Выделять исполняемые элементы"
+  },
+  "Highlight executable pages": {
+    "ru": "Выделять исполняемые страницы"
+  },
+  "Highlight executive": {
+    "ru": "Выделять ожидание Executive"
+  },
+  "Highlight forwarded exports": {
+    "ru": "Выделять перенаправленные экспорты"
+  },
+  "Highlight gui": {
+    "ru": "Выделять GUI"
+  },
+  "Highlight immersive modules": {
+    "ru": "Выделять модули Immersive"
+  },
+  "Highlight inherit handles": {
+    "ru": "Выделять наследуемые дескрипторы"
+  },
+  "Highlight inline frames": {
+    "ru": "Выделять встроенные кадры"
+  },
+  "Highlight knowndlls images": {
+    "ru": "Выделять образы KnownDLLs"
+  },
+  "Highlight low image coherency": {
+    "ru": "Выделять образы с низкой целостностью"
+  },
+  "Highlight mapped modules": {
+    "ru": "Выделять отображённые модули"
+  },
+  "Highlight message-only windows": {
+    "ru": "Выделять окна только для сообщений"
+  },
+  "Highlight modified": {
+    "ru": "Выделять изменённые элементы"
+  },
+  "Highlight modified/COW pages": {
+    "ru": "Выделять изменённые страницы и COW"
+  },
+  "Highlight native": {
+    "ru": "Выделять нативные элементы"
+  },
+  "Highlight native modules": {
+    "ru": "Выделять нативные модули"
+  },
+  "Highlight ordinal exports": {
+    "ru": "Выделять экспорты по номеру"
+  },
+  "Highlight private pages": {
+    "ru": "Выделять частные страницы"
+  },
+  "Highlight process": {
+    "ru": "Выделять процессы"
+  },
+  "Highlight protected handles": {
+    "ru": "Выделять защищённые дескрипторы"
+  },
+  "Highlight queue": {
+    "ru": "Выделять ожидание очереди"
+  },
+  "Highlight readable": {
+    "ru": "Выделять доступные для чтения элементы"
+  },
+  "Highlight relocated modules": {
+    "ru": "Выделять перемещённые модули"
+  },
+  "Highlight suspended": {
+    "ru": "Выделять приостановленные элементы"
+  },
+  "Highlight system": {
+    "ru": "Выделять системные элементы"
+  },
+  "Highlight system frames": {
+    "ru": "Выделять системные кадры"
+  },
+  "Highlight system modules": {
+    "ru": "Выделять системные модули"
+  },
+  "Highlight system pages": {
+    "ru": "Выделять системные страницы"
+  },
+  "Highlight untrusted modules": {
+    "ru": "Выделять недоверенные модули"
+  },
+  "Highlight user": {
+    "ru": "Выделять пользовательские элементы"
+  },
+  "Highlight user frames": {
+    "ru": "Выделять пользовательские кадры"
+  },
+  "Highlight user request": {
+    "ru": "Выделять ожидание запроса пользователя"
+  },
+  "Highlight writable": {
+    "ru": "Выделять доступные для записи элементы"
+  },
+  "Highlight": {
+    "ru": "Выделить"
+  },
+  "Highlighting": {
+    "ru": "Выделение"
+  },
+  "Home directory": {
+    "ru": "Домашний каталог"
+  },
+  "Home directory drive": {
+    "ru": "Диск домашнего каталога"
+  },
+  "Hostname": {
+    "ru": "Имя узла"
+  },
+  "I/O for the selected thread": {
+    "ru": "Ввод-вывод выбранного потока"
+  },
+  "I/O other bytes": {
+    "ru": "Прочие байты I/O"
+  },
+  "I/O read bytes": {
+    "ru": "Байт чтения I/O"
+  },
+  "I/O read+other rate": {
+    "ru": "Скорость чтения и прочих I/O"
+  },
+  "I/O total bytes": {
+    "ru": "Всего байт I/O"
+  },
+  "I/O total rate": {
+    "ru": "Общая скорость I/O"
+  },
+  "I/O write bytes": {
+    "ru": "Байт записи I/O"
+  },
+  "I/O write rate": {
+    "ru": "Скорость записи I/O"
+  },
+  "I/O writes delta": {
+    "ru": "Записей I/O Δ"
+  },
+  "IAT %05x reg x%u%ls%ls": {
+    "ru": "IAT %05x reg x%u%ls%ls"
+  },
+  "IATEntry": {
+    "ru": "IATEntry"
+  },
+  "Id": {
+    "ru": "Id"
+  },
+  "Id: %lu, ChecksumType: %lu": {
+    "ru": "Id: %lu, ChecksumType: %lu"
+  },
+  "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s": {
+    "ru": "Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s"
+  },
+  "Ignore inaccessible memory": {
+    "ru": "Пропускать недоступную память"
+  },
+  "Image Load": {
+    "ru": "Загрузка образа"
+  },
+  "Image Verify": {
+    "ru": "Проверка образа"
+  },
+  "Impersonation": {
+    "ru": "Олицетворение"
+  },
+  "Implicit MTA": {
+    "ru": "Неявный MTA"
+  },
+  "Inactive columns...": {
+    "ru": "Неактивные столбцы..."
+  },
+  "Inactive columns:": {
+    "ru": "Неактивные столбцы:"
+  },
+  "Include usage of collapsed processes": {
+    "ru": "Учитывать использование свёрнутых процессов"
+  },
+  "Initialized": {
+    "ru": "Инициализировано"
+  },
+  "Initializing System Informer kernel driver...": {
+    "ru": "Инициализация драйвера ядра System Informer..."
+  },
+  "Initializing kernelbase symbols...": {
+    "ru": "Инициализация символов kernelbase..."
+  },
+  "Initializing...": {
+    "ru": "Инициализация..."
+  },
+  "Input Prompt": {
+    "ru": "Запрос ввода"
+  },
+  "Internal state directory:": {
+    "ru": "Внутренний каталог состояния:"
+  },
+  "Internal state key:": {
+    "ru": "Внутренний ключ состояния:"
+  },
+  "Interrupts and DPCs": {
+    "ru": "Прерывания и DPC"
+  },
+  "Interrupts delta": {
+    "ru": "Прерываний Δ"
+  },
+  "Invalid": {
+    "ru": "Недопустимо"
+  },
+  "Invalid hash": {
+    "ru": "Неверный хеш"
+  },
+  "Invalid install location.": {
+    "ru": "Недопустимая папка установки."
+  },
+  "IoControlCode: 0x": {
+    "ru": "IoControlCode: 0x"
+  },
+  "Issuer": {
+    "ru": "Издатель сертификата"
+  },
+  "Job Object ID": {
+    "ru": "ID объекта задания"
+  },
+  "Kernel time (period)": {
+    "ru": "Время ядра (период)"
+  },
+  "Key modified time": {
+    "ru": "Время изменения ключа"
+  },
+  "Known Bad": {
+    "ru": "Заведомо плохой"
+  },
+  "Known Bad (Boot Critical)": {
+    "ru": "Заведомо плохой (критичен для загрузки)"
+  },
+  "Known Good": {
+    "ru": "Заведомо хороший"
+  },
+  "KsiOsBuild: ": {
+    "ru": "KsiOsBuild: "
+  },
+  "Large Pool Allocations": {
+    "ru": "Крупные выделения пула"
+  },
+  "Last failed logon": {
+    "ru": "Последний неудачный вход"
+  },
+  "Lazy start": {
+    "ru": "Отложенный запуск"
+  },
+  "Line number": {
+    "ru": "Номер строки"
+  },
+  "Link state": {
+    "ru": "Состояние соединения"
+  },
+  "Linklocal": {
+    "ru": "Канальный адрес"
+  },
+  "Links": {
+    "ru": "Ссылки"
+  },
+  "Live kernel dump": {
+    "ru": "Дамп работающего ядра"
+  },
+  "Load config": {
+    "ru": "Конфигурация загрузки"
+  },
+  "Load count": {
+    "ru": "Счётчик загрузок"
+  },
+  "Load module...": {
+    "ru": "Загрузить модуль..."
+  },
+  "Load reason": {
+    "ru": "Причина загрузки"
+  },
+  "Load time": {
+    "ru": "Время загрузки"
+  },
+  "Loadlibrary": {
+    "ru": "Loadlibrary"
+  },
+  "Local port": {
+    "ru": "Локальный порт"
+  },
+  "Local port service": {
+    "ru": "Служба локального порта"
+  },
+  "Lock the toolbar": {
+    "ru": "Закрепить панель инструментов"
+  },
+  "Locked WS": {
+    "ru": "Заблокированный рабочий набор"
+  },
+  "Log o&ff": {
+    "ru": "Выйти из системы(&f)"
+  },
+  "Logging": {
+    "ru": "Запись журнала"
+  },
+  "Logoff time": {
+    "ru": "Время выхода"
+  },
+  "Logon type": {
+    "ru": "Тип входа"
+  },
+  "LongJump": {
+    "ru": "LongJump"
+  },
+  "Longon script": {
+    "ru": "Сценарий входа"
+  },
+  "Loopback": {
+    "ru": "Обратная петля"
+  },
+  "Make default...": {
+    "ru": "Сделать по умолчанию..."
+  },
+  "Mapped": {
+    "ru": "Отображено"
+  },
+  "Mapped IO": {
+    "ru": "Отображённый I/O"
+  },
+  "Mapped file": {
+    "ru": "Отображённый файл"
+  },
+  "Mapped reads": {
+    "ru": "Отображённые чтения"
+  },
+  "Mapped writes": {
+    "ru": "Отображённые записи"
+  },
+  "Mapped writes delta": {
+    "ru": "Отображённых записей Δ"
+  },
+  "Mappings": {
+    "ru": "Отображения"
+  },
+  "Max instances": {
+    "ru": "Максимум экземпляров"
+  },
+  "Maximum working set": {
+    "ru": "Макс. WS"
+  },
+  "Memory Bandwidth": {
+    "ru": "Пропускная способность памяти"
+  },
+  "Memory Frequency": {
+    "ru": "Частота памяти"
+  },
+  "Metadata disk reads": {
+    "ru": "Чтения метаданных с диска"
+  },
+  "Metadata disk writes": {
+    "ru": "Записи метаданных на диск"
+  },
+  "Metadata read bytes": {
+    "ru": "Байт чтения метаданных"
+  },
+  "Metadata reads": {
+    "ru": "Чтения метаданных"
+  },
+  "Metadata write bytes": {
+    "ru": "Байт записи метаданных"
+  },
+  "Metadata writes": {
+    "ru": "Записи метаданных"
+  },
+  "Mft read bytes": {
+    "ru": "Байт чтения MFT"
+  },
+  "Mft write bytes": {
+    "ru": "Байт записи MFT"
+  },
+  "Minimum working set": {
+    "ru": "Мин. WS"
+  },
+  "Modified pagefile": {
+    "ru": "Изменённые страницы файла подкачки"
+  },
+  "Monospace...": {
+    "ru": "Моноширинный..."
+  },
+  "Multicast": {
+    "ru": "Многоадресный"
+  },
+  "Multicast-Linklocal": {
+    "ru": "Многоадресный канальный"
+  },
+  "NPU Adapter Details": {
+    "ru": "Сведения об адаптере NPU"
+  },
+  "NPU Nodes": {
+    "ru": "Узлы NPU"
+  },
+  "NT Heap (Lookaside)": {
+    "ru": "Куча NT (Lookaside)"
+  },
+  "NTFS Reparse Points": {
+    "ru": "Точки повторной обработки NTFS"
+  },
+  "Named Pipes": {
+    "ru": "Именованные каналы"
+  },
+  "Namespace": {
+    "ru": "Пространство имён"
+  },
+  "Native image path": {
+    "ru": "Путь к нативному образу"
+  },
+  "Log all events to this file (leave blank to disable this feature):": {
+    "ru": "Записывать все события в этот файл (оставьте пустым для отключения):"
+  },
+  "Memory (Node: ": {
+    "ru": "Память (узел: "
+  },
+  "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu": {
+    "ru": "LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu"
+  },
+  "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s": {
+    "ru": "Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s"
+  },
+  "MinorFunction: 0x": {
+    "ru": "MinorFunction: 0x"
+  },
+  "Network Stack": {
+    "ru": "Сетевой стек"
+  },
+  "New credentials": {
+    "ru": "Новые учётные данные"
+  },
+  "No-Execute-Up": {
+    "ru": "No-Execute-Up"
+  },
+  "No-Read-Up": {
+    "ru": "No-Read-Up"
+  },
+  "No-Write-Up": {
+    "ru": "No-Write-Up"
+  },
+  "Nodes": {
+    "ru": "Узлы"
+  },
+  "Non-paged allocations (delta)": {
+    "ru": "Нестр. Выделения (Δ)"
+  },
+  "Non-paged allocations (total)": {
+    "ru": "Нестр. Выделения (всего)"
+  },
+  "Non-paged bytes (delta)": {
+    "ru": "Нестр. Байты (Δ)"
+  },
+  "Non-paged bytes (total)": {
+    "ru": "Нестр. Байты (всего)"
+  },
+  "Non-paged current (delta)": {
+    "ru": "Нестр. Текущее (Δ)"
+  },
+  "Non-paged current (total)": {
+    "ru": "Нестр. Текущее (всего)"
+  },
+  "Non-paged frees (delta)": {
+    "ru": "Нестр. Освобождения (Δ)"
+  },
+  "Non-paged frees (total)": {
+    "ru": "Нестр. Освобождения (всего)"
+  },
+  "Nonpaged size": {
+    "ru": "Невыгружаемый размер"
+  },
+  "Ntdll handles": {
+    "ru": "Дескрипторы Ntdll"
+  },
+  "Offset": {
+    "ru": "Смещение"
+  },
+  "Offset: ": {
+    "ru": "Смещение: "
+  },
+  "Only kernel thread stacks": {
+    "ru": "Только стеки потоков ядра"
+  },
+  "Open &containing folder": {
+    "ru": "Открыть содержащую папку(&c)"
+  },
+  "Open &key": {
+    "ru": "Открыть ключ(&k)"
+  },
+  "Open &source link": {
+    "ru": "Открыть ссылку на исходный код(&s)"
+  },
+  "Open key": {
+    "ru": "Открыть ключ"
+  },
+  "Open native file location": {
+    "ru": "Открыть расположение нативного файла"
+  },
+  "OpenResult: ": {
+    "ru": "OpenResult: "
+  },
+  "Ordinal/Hint": {
+    "ru": "Номер/подсказка"
+  },
+  "Other bytes": {
+    "ru": "Прочие байты"
+  },
+  "Other bytes delta": {
+    "ru": "Прочие байты Δ"
+  },
+  "Other bytes:": {
+    "ru": "Прочие байты:"
+  },
+  "Outbound quota": {
+    "ru": "Квота исходящих данных"
+  },
+  "Overlay": {
+    "ru": "Наложение"
+  },
+  "Overwritten": {
+    "ru": "Перезаписано"
+  },
+  "PCR state": {
+    "ru": "Состояние PCR"
+  },
+  "PE Viewer": {
+    "ru": "Просмотр PE"
+  },
+  "PE viewer:": {
+    "ru": "Просмотр PE:"
+  },
+  "Package": {
+    "ru": "Пакет"
+  },
+  "Package:": {
+    "ru": "Пакет:"
+  },
+  "Package: ": {
+    "ru": "Пакет: "
+  },
+  "Page faults delta": {
+    "ru": "Ошибок страниц Δ"
+  },
+  "Paged allocations (delta)": {
+    "ru": "Стр. Выделения (Δ)"
+  },
+  "Paged allocations (total)": {
+    "ru": "Стр. Выделения (всего)"
+  },
+  "Paged bytes (delta)": {
+    "ru": "Стр. Байты (Δ)"
+  },
+  "Paged bytes (total)": {
+    "ru": "Стр. Байты (всего)"
+  },
+  "Paged current (delta)": {
+    "ru": "Стр. Текущее (Δ)"
+  },
+  "Paged current (total)": {
+    "ru": "Стр. Текущее (всего)"
+  },
+  "Paged frees (delta)": {
+    "ru": "Стр. Освобождения (Δ)"
+  },
+  "Paged frees (total)": {
+    "ru": "Стр. Освобождения (всего)"
+  },
+  "Paged size": {
+    "ru": "Выгружаемый размер"
+  },
+  "Paging": {
+    "ru": "Подкачка"
+  },
+  "Parent": {
+    "ru": "Родительский объект"
+  },
+  "Parent PID": {
+    "ru": "PID родителя"
+  },
+  "Parent base address": {
+    "ru": "Базовый адрес родителя"
+  },
+  "Parent console PID": {
+    "ru": "PID родительской консоли"
+  },
+  "Parent:": {
+    "ru": "Родительский объект:"
+  },
+  "Password last set": {
+    "ru": "Последняя смена пароля"
+  },
+  "Paste": {
+    "ru": "Вставить"
+  },
+  "Peak": {
+    "ru": "Пик"
+  },
+  "Peak non-paged pool": {
+    "ru": "Пик невыгр. пула"
+  },
+  "Peak paged pool": {
+    "ru": "Пик выгр. пула"
+  },
+  "Peak private bytes": {
+    "ru": "Пик частных байт"
+  },
+  "Peak virtual size": {
+    "ru": "Пик виртуального размера"
+  },
+  "Peak working set": {
+    "ru": "Пик WS"
+  },
+  "Pending IRP": {
+    "ru": "Ожидающий IRP"
+  },
+  "Pending...": {
+    "ru": "Ожидание..."
+  },
+  "Per-monitor V2": {
+    "ru": "Для каждого монитора V2"
+  },
+  "Per-monitor aware": {
+    "ru": "С учётом DPI каждого монитора"
+  },
+  "Performance": {
+    "ru": "Производительность"
+  },
+  "Persist tray icon layout": {
+    "ru": "Сохранять расположение значков в области уведомлений"
+  },
+  "Pinging X with X bytes of data:": {
+    "ru": "Проверка X с X байтами данных:"
+  },
+  "Pings lost: 0 (0%)": {
+    "ru": "Потеряно запросов: 0 (0%)"
+  },
+  "Pool Table": {
+    "ru": "Таблица пула"
+  },
+  "Power Policies": {
+    "ru": "Политики электропитания"
+  },
+  "Power throttling": {
+    "ru": "Регулирование энергопотребления"
+  },
+  "Present duration": {
+    "ru": "Длительность Present"
+  },
+  "Present interval": {
+    "ru": "Интервал Present"
+  },
+  "Preview": {
+    "ru": "Предварительный просмотр"
+  },
+  "Principal": {
+    "ru": "Субъект безопасности"
+  },
+  "Priority (symbolic)": {
+    "ru": "Приоритет (символически)"
+  },
+  "Private": {
+    "ru": "Частная"
+  },
+  "Private WS": {
+    "ru": "Частная WS"
+  },
+  "Private bytes delta": {
+    "ru": "Частных байт Δ"
+  },
+  "Process Create": {
+    "ru": "Создание процесса"
+  },
+  "Process Exit": {
+    "ru": "Завершение процесса"
+  },
+  "Process handles": {
+    "ru": "Дескрипторы процесса"
+  },
+  "Processes in job:": {
+    "ru": "Процессы в задании:"
+  },
+  "ProdID": {
+    "ru": "ProdID"
+  },
+  "Property": {
+    "ru": "Свойство"
+  },
+  "Property Editor": {
+    "ru": "Редактор свойств"
+  },
+  "Property Storage": {
+    "ru": "Хранилище свойств"
+  },
+  "PublicKeyToken:": {
+    "ru": "PublicKeyToken:"
+  },
+  "Queue delta": {
+    "ru": "Изменение очереди"
+  },
+  "Read bytes": {
+    "ru": "Прочитано байт"
+  },
+  "Read bytes delta": {
+    "ru": "Байт чтения Δ"
+  },
+  "Read bytes:": {
+    "ru": "Прочитано байт:"
+  },
+  "Read rate": {
+    "ru": "Скорость чтения"
+  },
+  "Read rate average": {
+    "ru": "Средняя скорость чтения"
+  },
+  "Reads delta": {
+    "ru": "Чтений Δ"
+  },
+  "Receive bytes": {
+    "ru": "Получено байт"
+  },
+  "Receive bytes delta": {
+    "ru": "Получено байт Δ"
+  },
+  "Receive bytes:": {
+    "ru": "Получено байт:"
+  },
+  "Receives delta": {
+    "ru": "Приёмов Δ"
+  },
+  "Recursion count": {
+    "ru": "Число рекурсий"
+  },
+  "Reduce working &set": {
+    "ru": "Уменьшить рабочий набор(&s)"
+  },
+  "Refresh a&utomatically\bF6": {
+    "ru": "Обновлять автоматически(&u)\bF6"
+  },
+  "Refresh i&nterval": {
+    "ru": "Интервал обновления(&n)"
+  },
+  "Regex (case-insensitive)...": {
+    "ru": "Регулярное выражение (без учёта регистра)..."
+  },
+  "Regex...": {
+    "ru": "Регулярное выражение..."
+  },
+  "Region base": {
+    "ru": "Базовый адрес области"
+  },
+  "Register": {
+    "ru": "Регистр"
+  },
+  "Registry": {
+    "ru": "Реестр"
+  },
+  "Registry handles": {
+    "ru": "Дескрипторы реестра"
+  },
+  "Relocations": {
+    "ru": "Перемещения"
+  },
+  "Remote clients": {
+    "ru": "Удалённые клиенты"
+  },
+  "Remote hostname": {
+    "ru": "Удалённое имя узла"
+  },
+  "Remote port": {
+    "ru": "Удалённый порт"
+  },
+  "Remote port service": {
+    "ru": "Служба удалённого порта"
+  },
+  "No answer in %u seconds keeps asking each time.": {
+    "ru": "Если не ответить в течение %u с, подтверждение будет запрашиваться каждый раз."
+  },
+  "Private RAM is the private working set: RAM-resident memory that is not shared. It differs from Private Bytes, which measures private committed memory whether or not it is currently in RAM. Group rows show the total for the grouped processes.": {
+    "ru": "Private RAM — это частный рабочий набор: память, находящаяся в ОЗУ и не разделяемая с другими процессами. Он отличается от Private Bytes — объёма выделенной частной памяти независимо от её наличия в ОЗУ. В строках групп показана сумма для процессов группы."
+  },
+  "RAM (WS) is the working set: memory currently resident in RAM, including private and shared pages. It differs from Private Bytes (private commit). Shared pages can appear in multiple processes, so process and group totals overlap and do not represent unique system RAM use. Group rows show the same total whether expanded or collapsed.": {
+    "ru": "RAM (WS) — это рабочий набор: память, находящаяся в ОЗУ, включая частные и общие страницы. Он отличается от Private Bytes (выделенной частной памяти). Общие страницы могут учитываться в нескольких процессах, поэтому суммы процессов и групп пересекаются и не отражают уникальное использование ОЗУ системы. Итог группы одинаков в свёрнутом и развёрнутом виде."
+  },
+  "&Reset": {
+    "ru": "Сбросить(&R)"
+  },
+  "Re&set": {
+    "ru": "Сбросить(&s)"
+  },
+  "Rename": {
+    "ru": "Переименовать"
+  },
+  "Reparse tag": {
+    "ru": "Тег повторной обработки"
+  },
+  "Required State Failure": {
+    "ru": "Несоответствие обязательному состоянию"
+  },
+  "Reserved Memory": {
+    "ru": "Зарезервированная память"
+  },
+  "Reset": {
+    "ru": "Сбросить"
+  },
+  "Reset all to defaults": {
+    "ru": "Сбросить всё по умолчанию"
+  },
+  "Reset persistent layout": {
+    "ru": "Сбросить сохранённое расположение"
+  },
+  "Resolve DNS over HTTPS (DoH)": {
+    "ru": "Разрешать DNS через HTTPS (DoH)"
+  },
+  "Resolve ghost windows to hung windows": {
+    "ru": "Находить зависшие окна по их призрачным окнам"
+  },
+  "Revoke grants": {
+    "ru": "Отозвать разрешения"
+  },
+  "Run as &package...\bCtrl+Shift+P": {
+    "ru": "Запустить как пакет...(&p)\bCtrl+Shift+P"
+  },
+  "Run program": {
+    "ru": "Запустить программу"
+  },
+  "Running": {
+    "ru": "Работает"
+  },
+  "Runtime Debug": {
+    "ru": "Отладка среды выполнения"
+  },
+  "S&hadow stack...": {
+    "ru": "Теневой стек...(&h)"
+  },
+  "SEH Handler": {
+    "ru": "Обработчик SEH"
+  },
+  "Sa&ve column set...": {
+    "ru": "Сохранить набор столбцов...(&v)"
+  },
+  "Save resource...": {
+    "ru": "Сохранить ресурс..."
+  },
+  "Scan memory": {
+    "ru": "Сканировать память"
+  },
+  "Scanning disabled": {
+    "ru": "Сканирование отключено"
+  },
+  "Scroll Down": {
+    "ru": "Прокрутить вниз"
+  },
+  "Scroll Here": {
+    "ru": "Прокрутить сюда"
+  },
+  "Scroll Right": {
+    "ru": "Прокрутить вправо"
+  },
+  "Scroll Up": {
+    "ru": "Прокрутить вверх"
+  },
+  "Search Assemblies (Ctrl+K)": {
+    "ru": "Поиск сборок (Ctrl+K)"
+  },
+  "Search Pool Tags (Ctrl+K)": {
+    "ru": "Поиск тегов пула (Ctrl+K)"
+  },
+  "Search Processes (Ctrl+K)": {
+    "ru": "Поиск процессов (Ctrl+K)"
+  },
+  "Search Windows (Ctrl+K)": {
+    "ru": "Поиск окон (Ctrl+K)"
+  },
+  "Search disabled": {
+    "ru": "Поиск отключён"
+  },
+  "Search driver update": {
+    "ru": "Найти обновление драйвера"
+  },
+  "Searching memory strings...": {
+    "ru": "Поиск строк в памяти..."
+  },
+  "Secure Boot Certificates": {
+    "ru": "Сертификаты безопасной загрузки"
+  },
+  "Segment Heap": {
+    "ru": "Сегментная куча"
+  },
+  "Segment Heap (LFH)": {
+    "ru": "Сегментная куча (LFH)"
+  },
+  "Segment Heap (Lookaside)": {
+    "ru": "Сегментная куча (Lookaside)"
+  },
+  "Select Close to exit setup.": {
+    "ru": "Нажмите «Закрыть», чтобы выйти из программы установки."
+  },
+  "Semaphore": {
+    "ru": "Семафор"
+  },
+  "Send bytes": {
+    "ru": "Отправлено байт"
+  },
+  "Send bytes delta": {
+    "ru": "Отправлено байт Δ"
+  },
+  "Send bytes:": {
+    "ru": "Отправлено байт:"
+  },
+  "Sends delta": {
+    "ru": "Отправок Δ"
+  },
+  "Session": {
+    "ru": "Сеанс"
+  },
+  "Session ID": {
+    "ru": "ID сеанса"
+  },
+  "Session ID:": {
+    "ru": "ID сеанса:"
+  },
+  "Session Properties": {
+    "ru": "Свойства сеанса"
+  },
+  "Session grants": {
+    "ru": "Разрешения сеанса"
+  },
+  "Session:": {
+    "ru": "Сеанс:"
+  },
+  "Setting Editor": {
+    "ru": "Редактор настроек"
+  },
+  "Shadow Stack": {
+    "ru": "Теневой стек"
+  },
+  "Shadow stack": {
+    "ru": "Теневой стек"
+  },
+  "Shadow stack...": {
+    "ru": "Теневой стек..."
+  },
+  "Severity": {
+    "ru": "Важность"
+  },
+  "Shadow stack (thread %lu)": {
+    "ru": "Теневой стек (поток %lu)"
+  },
+  "Shareable WS": {
+    "ru": "Разделяемая WS"
+  },
+  "Shared WS": {
+    "ru": "Общая WS"
+  },
+  "Shared commit": {
+    "ru": "Общая выделенная память"
+  },
+  "Shared state directory:": {
+    "ru": "Общий каталог состояния:"
+  },
+  "Shared state key:": {
+    "ru": "Общий ключ состояния:"
+  },
+  "Show all-valid (no CFG) ranges": {
+    "ru": "Показать полностью допустимые диапазоны (без CFG)"
+  },
+  "Shu&t down": {
+    "ru": "Завершить работу(&t)"
+  },
+  "Shu&t down (Critical)": {
+    "ru": "Завершить работу (критический режим)(&t)"
+  },
+  "Shu&t down (Native)": {
+    "ru": "Завершить работу (нативный режим)(&t)"
+  },
+  "Silo Terminate": {
+    "ru": "Завершение Silo"
+  },
+  "Skip .text section": {
+    "ru": "Пропускать секцию .text"
+  },
+  "Skip high entropy sections": {
+    "ru": "Пропускать секции с высокой энтропией"
+  },
+  "Skip strings with numbers": {
+    "ru": "Пропускать строки с цифрами"
+  },
+  "Skip strings with symbols": {
+    "ru": "Пропускать строки с символами"
+  },
+  "Socket": {
+    "ru": "Сокет"
+  },
+  "Sockets": {
+    "ru": "Сокеты"
+  },
+  "Sort &child processes": {
+    "ru": "Сортировать дочерние процессы(&c)"
+  },
+  "Sort &root processes": {
+    "ru": "Сортировать корневые процессы(&r)"
+  },
+  "Stack address": {
+    "ru": "Адрес стека"
+  },
+  "Stack usage": {
+    "ru": "Использование стека"
+  },
+  "Standby": {
+    "ru": "Ожидание"
+  },
+  "Start program when setup exits": {
+    "ru": "Запустить программу после завершения установки"
+  },
+  "Start t&ype": {
+    "ru": "Тип запуска(&y)"
+  },
+  "Start type": {
+    "ru": "Тип запуска"
+  },
+  "Start type:": {
+    "ru": "Тип запуска:"
+  },
+  "State": {
+    "ru": "Состояние"
+  },
+  "String Search": {
+    "ru": "Поиск строк"
+  },
+  "String/Ordinal": {
+    "ru": "Строка/номер"
+  },
+  "Strings": {
+    "ru": "Строки"
+  },
+  "Strings...": {
+    "ru": "Строки..."
+  },
+  "Superseded": {
+    "ru": "Заменено"
+  },
+  "Symbol path:": {
+    "ru": "Путь к символам:"
+  },
+  "System Informer Setup Wizard failed": {
+    "ru": "Ошибка мастера установки System Informer"
+  },
+  "System Informer has been uninstalled.": {
+    "ru": "System Informer удалён."
+  },
+  "System calls delta": {
+    "ru": "Системных вызовов Δ"
+  },
+  "shut down": {
+    "ru": "Завершить работу"
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nFirst target: %s\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "ru": "System Informer: разрешить подключённому агенту следующее действие до конца этого сеанса: %s?\n\nПервая цель: %s\n\nИнициатор: %s\n\nПодтверждайте только те действия, которые вы намеревались выполнить."
+  },
+  "System Informer: allow the connected agent to %s for the rest of this session?\n\nRequested by: %s\n\nConfirm only if you intended it.": {
+    "ru": "System Informer: разрешить подключённому агенту следующее действие до конца этого сеанса: %s?\n\nИнициатор: %s\n\nПодтверждайте только те действия, которые вы намеревались выполнить."
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\n%s\n\nRequested by: %s\n\nThis request was made by an AI agent through System Informer. Confirm only if you intended it.": {
+    "ru": "System Informer: разрешить подключённому агенту следующее действие: %s%s%s?\n\n%s\n\nИнициатор: %s\n\nЭтот запрос отправлен ИИ-агентом через System Informer. Подтверждайте только те действия, которые вы намеревались выполнить."
+  },
+  "System Informer: allow the connected agent to %s%s%s?\n\nRequested by: %s\n\nThis sends the request off this machine to a service on the internet. Confirm only if you intended it.": {
+    "ru": "System Informer: разрешить подключённому агенту следующее действие: %s%s%s?\n\nИнициатор: %s\n\nЗапрос будет отправлен с этого компьютера в службу в Интернете. Подтверждайте только те действия, которые вы намеревались выполнить."
+  },
+  "Total bytes": {
+    "ru": "Всего байт"
+  },
+  "Total clusters": {
+    "ru": "Всего кластеров"
+  },
+  "Total free": {
+    "ru": "Всего свободно"
+  },
+  "Total rate": {
+    "ru": "Общая скорость"
+  },
+  "Total rate average": {
+    "ru": "Средняя общая скорость"
+  },
+  "Total sectors": {
+    "ru": "Всего секторов"
+  },
+  "UIAccess:": {
+    "ru": "UIAccess:"
+  },
+  "Unable to capture the thread shadow stack.": {
+    "ru": "Не удалось получить теневой стек потока."
+  },
+  "Unable to change service trigger information.": {
+    "ru": "Не удалось изменить сведения о триггерах службы."
+  },
+  "Unable to commit detours transaction.": {
+    "ru": "Не удалось зафиксировать транзакцию Detours."
+  },
+  "Unable to create the search thread": {
+    "ru": "Не удалось создать поток поиска"
+  },
+  "Unable to disconnect the session": {
+    "ru": "Не удалось отключить сеанс"
+  },
+  "Unable to enumerate process handles": {
+    "ru": "Не удалось перечислить дескрипторы процесса"
+  },
+  "Unable to enumerate the CFG bitmap.": {
+    "ru": "Не удалось перечислить битовую карту CFG."
+  },
+  "Unable to hibernate the computer.": {
+    "ru": "Не удалось перевести компьютер в гибернацию."
+  },
+  "Unable to load the archive file": {
+    "ru": "Не удалось загрузить файл архива"
+  },
+  "Unable to load the pdb file": {
+    "ru": "Не удалось загрузить файл PDB"
+  },
+  "Unable to load the settings file.": {
+    "ru": "Не удалось загрузить файл настроек."
+  },
+  "Unable to load the stack.": {
+    "ru": "Не удалось загрузить стек."
+  },
+  "Unable to locate routines.": {
+    "ru": "Не удалось найти процедуры."
+  },
+  "Unable to log off the computer.": {
+    "ru": "Не удалось выйти из системы."
+  },
+  "Unable to logoff the session": {
+    "ru": "Не удалось завершить сеанс"
+  },
+  "Unable to open the semaphore": {
+    "ru": "Не удалось открыть семафор"
+  },
+  "Unable to open the thread": {
+    "ru": "Не удалось открыть поток"
+  },
+  "Unable to open the thread.": {
+    "ru": "Не удалось открыть поток."
+  },
+  "Unable to open the timer": {
+    "ru": "Не удалось открыть таймер"
+  },
+  "Unable to query pagefile information.": {
+    "ru": "Не удалось получить сведения: Сведения о файле подкачки."
+  },
+  "Unable to query process affinity.": {
+    "ru": "Не удалось получить сведения: Привязка процесса к ЦП."
+  },
+  "Unable to query the current affinity.": {
+    "ru": "Не удалось получить сведения: Текущая привязка к ЦП."
+  },
+  "Unable to read memory": {
+    "ru": "Не удалось прочитать память"
+  },
+  "Unable to read the mapped image.": {
+    "ru": "Не удалось прочитать отображённый образ."
+  },
+  "Unable to refresh the stack.": {
+    "ru": "Не удалось обновить стек."
+  },
+  "Unable to remove the reparse point.": {
+    "ru": "Не удалось удалить точку повторной обработки."
+  },
+  "Unable to save resource.": {
+    "ru": "Не удалось сохранить ресурс."
+  },
+  "Unable to save the live kernel dump.": {
+    "ru": "Не удалось сохранить дамп работающего ядра."
+  },
+  "Unable to shutdown WSL instances.": {
+    "ru": "Не удалось завершить работу экземпляров WSL."
+  },
+  "Unable to terminate the job": {
+    "ru": "Не удалось завершить задание"
+  },
+  "Unable to unload the module": {
+    "ru": "Не удалось выгрузить модуль"
+  },
+  "Unable to write memory": {
+    "ru": "Не удалось записать память"
+  },
+  "Undo": {
+    "ru": "Отменить"
+  },
+  "Unicast": {
+    "ru": "Одноадресный"
+  },
+  "Uninstall complete.": {
+    "ru": "Удаление завершено."
+  },
+  "Uninstall failed with an error.": {
+    "ru": "Ошибка при удалении программы."
+  },
+  "Uninstall failed.": {
+    "ru": "Удаление не удалось."
+  },
+  "Uninstalling": {
+    "ru": "Удаление"
+  },
+  "Uninstalling System Informer...": {
+    "ru": "Удаление System Informer..."
+  },
+  "Unloaded Modules": {
+    "ru": "Выгруженные модули"
+  },
+  "Unsigned": {
+    "ru": "Без подписи"
+  },
+  "Untrusted": {
+    "ru": "Недоверенный"
+  },
+  "Unwind": {
+    "ru": "Развёртка стека"
+  },
+  "Update and shut down": {
+    "ru": "Обновить и завершить работу"
+  },
+  "Uptime": {
+    "ru": "Время работы"
+  },
+  "Verified signer": {
+    "ru": "Проверенный подписант"
+  },
+  "Thread Context": {
+    "ru": "Контекст потока"
+  },
+  "Thread Exit": {
+    "ru": "Завершение потока"
+  },
+  "Thread Stack": {
+    "ru": "Стек потока"
+  },
+  "Thread Stack Scan": {
+    "ru": "Сканирование стеков потоков"
+  },
+  "Thread local storage": {
+    "ru": "Локальное хранилище потока"
+  },
+  "Thumbprint": {
+    "ru": "Отпечаток"
+  },
+  "Time Stamp": {
+    "ru": "Метка времени"
+  },
+  "Time stamp": {
+    "ru": "Метка времени"
+  },
+  "Timeout": {
+    "ru": "Время ожидания"
+  },
+  "Timeout (s):": {
+    "ru": "Время ожидания (s):"
+  },
+  "Timer": {
+    "ru": "Таймер"
+  },
+  "Timestamp": {
+    "ru": "Метка времени"
+  },
+  "Toggle elevation": {
+    "ru": "Переключить повышение прав"
+  },
+  "Volume": {
+    "ru": "Том"
+  },
+  "Volume creation time": {
+    "ru": "Время создания тома"
+  },
+  "Volume file system": {
+    "ru": "Файловая система тома"
+  },
+  "Volume partition identifier(s)": {
+    "ru": "Идентификаторы разделов тома"
+  },
+  "Volume serial number": {
+    "ru": "Серийный номер тома"
+  },
+  "Volume trim bytes": {
+    "ru": "Байт TRIM тома"
+  },
+  "Volume trim count": {
+    "ru": "Число TRIM тома"
+  },
+  "Volume trim skipped bytes": {
+    "ru": "Пропущено байт TRIM тома"
+  },
+  "Volume trim skipped count": {
+    "ru": "Пропусков TRIM тома"
+  },
+  "Volume trim time": {
+    "ru": "Время TRIM тома"
+  },
+  "Volume unique identifier": {
+    "ru": "Уникальный ID тома"
+  },
+  "Volume version": {
+    "ru": "Версия тома"
+  },
+  "Volume(s)": {
+    "ru": "Тома"
+  },
+  "WMI Root Namespace": {
+    "ru": "Корневое пространство имён WMI"
+  },
+  "WS Watch": {
+    "ru": "Наблюдение за рабочим набором"
+  },
+  "WS watch is enabled.": {
+    "ru": "Наблюдение за рабочим набором включено."
+  },
+  "Wait Chain Traversal": {
+    "ru": "Обход цепочки ожидания"
+  },
+  "Waiting exclusive count": {
+    "ru": "Ожидающих монопольно"
+  },
+  "Waiting shared count": {
+    "ru": "Ожидающих совместно"
+  },
+  "Welcome to the System Informer Setup Wizard": {
+    "ru": "Вас приветствует мастер установки System Informer"
+  },
+  "Welcome to the System Informer Uninstall Wizard": {
+    "ru": "Вас приветствует мастер удаления System Informer"
+  },
+  "Windows Defender Offline Scan": {
+    "ru": "Автономное сканирование Windows Defender"
+  },
+  "With AVX state context registers": {
+    "ru": "Включить состояние регистров AVX"
+  },
+  "With full auxiliary state": {
+    "ru": "Включить полное вспомогательное состояние"
+  },
+  "With full memory": {
+    "ru": "Включить всю память"
+  },
+  "With handle data": {
+    "ru": "Включить данные дескрипторов"
+  },
+  "With indirectly referenced memory": {
+    "ru": "Включить косвенно указанную память"
+  },
+  "With private read-write memory": {
+    "ru": "Включить частную память для чтения и записи"
+  },
+  "With private write-copy memory": {
+    "ru": "Включить частную память с копированием при записи"
+  },
+  "With process and thread data": {
+    "ru": "Включить данные процессов и потоков"
+  },
+  "With thread info": {
+    "ru": "Включить сведения о потоках"
+  },
+  "With unloaded modules": {
+    "ru": "Включить выгруженные модули"
+  },
+  "Without auxiliary state": {
+    "ru": "Без вспомогательного состояния"
+  },
+  "Worker Factory": {
+    "ru": "Фабрика рабочих потоков"
+  },
+  "Worker thread context: Unknown": {
+    "ru": "Контекст рабочего потока: неизвестен"
+  },
+  "Worker thread start: Unknown": {
+    "ru": "Начало рабочего потока: неизвестно"
+  },
+  "Write bytes": {
+    "ru": "Записано байт"
+  },
+  "Write bytes delta": {
+    "ru": "Байт записи Δ"
+  },
+  "Write bytes:": {
+    "ru": "Записано байт:"
+  },
+  "Write rate": {
+    "ru": "Скорость записи"
+  },
+  "Write rate average": {
+    "ru": "Средняя скорость записи"
+  },
+  "Writes": {
+    "ru": "Операции записи"
+  },
+  "Writes delta": {
+    "ru": "Записей Δ"
+  },
+  "critical handle(s)": {
+    "ru": "критические дескрипторы"
+  },
+  "critical process handle(s)": {
+    "ru": "дескрипторы критического процесса"
+  },
+  "critical status on the thread": {
+    "ru": "критический статус потока"
+  },
+  "milliseconds": {
+    "ru": "Миллисекунды"
+  },
+  "the job": {
+    "ru": "объект задания"
+  },
+  "the repase point": {
+    "ru": "точка повторной обработки"
+  },
+  "the selected handle": {
+    "ru": "выбранный дескриптор"
+  },
+  "the selected handles": {
+    "ru": "выбранные дескрипторы"
+  },
+  "the window property": {
+    "ru": "свойство окна"
+  },
+  ".NET Core %lu.%lu.%lu.%lu": {
+    "ru": ".NET Core %lu.%lu.%lu.%lu"
+  },
+  ".NET Framework %lu.%lu.%lu.%lu": {
+    "ru": ".NET Framework %lu.%lu.%lu.%lu"
+  },
+  "Add privilege": {
+    "ru": "Добавить привилегию"
+  },
+  "CFG export suppression": {
+    "ru": "Подавление экспортов CFG"
+  },
+  "CPU history": {
+    "ru": "История загрузки ЦП"
+  },
+  "Characteristics": {
+    "ru": "Характеристики"
+  },
+  "Column Set Name": {
+    "ru": "Имя набора столбцов"
+  },
+  "Connect to session": {
+    "ru": "Подключиться к сеансу"
+  },
+  "Country": {
+    "ru": "Страна"
+  },
+  "Desktop Windows": {
+    "ru": "Окна рабочего стола"
+  },
+  "Display windows for the following desktop:": {
+    "ru": "Показать окна следующего рабочего стола:"
+  },
+  "Edit entry": {
+    "ru": "Изменить запись"
+  },
+  "Edit the value:": {
+    "ru": "Измените значение:"
+  },
+  "Enter a custom integrity level:": {
+    "ru": "Введите свой уровень целостности:"
+  },
+  "Enter a name for this column set:": {
+    "ru": "Введите имя для этого набора столбцов:"
+  },
+  "Enter an address:": {
+    "ru": "Введите адрес:"
+  },
+  "Enter an offset:": {
+    "ru": "Введите смещение:"
+  },
+  "Enter new Window DPI:": {
+    "ru": "Введите новый DPI окна:"
+  },
+  "Enter the filter pattern:": {
+    "ru": "Введите шаблон фильтра:"
+  },
+  "Enter the new value:": {
+    "ru": "Введите новое значение:"
+  },
+  "Forwarded name": {
+    "ru": "Имя перенаправления"
+  },
+  "Go to Offset": {
+    "ru": "Перейти к смещению"
+  },
+  "Hint": {
+    "ru": "Подсказка"
+  },
+  "I/O history": {
+    "ru": "История ввода-вывода"
+  },
+  "Integrity Level": {
+    "ru": "Уровень целостности"
+  },
+  "New entry": {
+    "ru": "Новая запись"
+  },
+  "Ordinal": {
+    "ru": "Порядковый номер"
+  },
+  "Ordinal name": {
+    "ru": "Имя по порядковому номеру"
+  },
+  "Ping the Hostname or IP Address": {
+    "ru": "Проверить узел или IP-адрес командой Ping"
+  },
+  "Private bytes history": {
+    "ru": "История частных байт"
+  },
+  "RAW (end)": {
+    "ru": "RAW (конец)"
+  },
+  "RAW (size)": {
+    "ru": "RAW (размер)"
+  },
+  "RAW (start)": {
+    "ru": "RAW (начало)"
+  },
+  "RVA (size)": {
+    "ru": "RVA (размер)"
+  },
+  "Read/Write Address": {
+    "ru": "Чтение/запись по адресу"
+  },
+  "Select a privilege to add:": {
+    "ru": "Выберите привилегию для добавления:"
+  },
+  "Slack space": {
+    "ru": "Неиспользуемая область"
+  },
+  "String": {
+    "ru": "Строка"
+  },
+  "Symbol name": {
+    "ru": "Имя символа"
+  },
+  "System Idle Process": {
+    "ru": "Бездействие системы"
+  },
+  "Timeline": {
+    "ru": "Временная шкала"
+  },
+  "Tracert the Hostname or IP Address": {
+    "ru": "Трассировать маршрут к узлу или IP-адресу"
+  },
+  "Undecorated name": {
+    "ru": "Имя без декорации"
+  },
+  "Whois the Hostname or IP Address": {
+    "ru": "Запросить Whois для узла или IP-адреса"
+  },
+  "You can use an IPv4 or IPv6 address as the target or a fully qualified domain name (FQDN) or a website URL as the target.": {
+    "ru": "В качестве цели можно указать адрес IPv4 или IPv6, полное доменное имя (FQDN) или URL веб-сайта."
+  },
+  "Thanks to:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Contributors</a> - thank you for your additions!\n    Donors - thank you for your support!\n\nSystem Informer uses the following components:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> by Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> by Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> by Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> by Michael Clark\n    MD5 code by Jouni Malinen\n    SHA1 code by Filip Navara, based on code by Steve Reid\n": {
+    "ru": "Благодарности:\n    <a href=\"https://github.com/wj32\">wj32</a> - Wen Jia Liu\n    <a href=\"https://github.com/dmex\">dmex</a> - Steven G\n    <a href=\"https://github.com/jxy-s\">jxy-s</a> - Johnny Shaw\n    <a href=\"https://github.com/ionescu007\">ionescu007</a> - Alex Ionescu\n    <a href=\"https://github.com/yardenshafir\">yardenshafir</a> - Yarden Shafir\n    <a href=\"https://github.com/winsiderss/systeminformer/graphs/contributors\">Участники</a> — спасибо за ваши дополнения!\n    Жертвователи — спасибо за поддержку!\n\nSystem Informer использует следующие компоненты:\n    <a href=\"https://github.com/GameTechDev/PresentMon\">PresentMon</a> by Intel Corporation\n    <a href=\"https://github.com/michaelrsweet/mxml\">Mini-XML</a> by Michael Sweet\n    <a href=\"https://github.com/PCRE2Project/pcre2\">PCRE2</a> by Philip Hazel\n    <a href=\"https://github.com/json-c/json-c\">json-c</a> by Michael Clark\n    MD5 code by Jouni Malinen\n    SHA1 code by Filip Navara, based on code by Steve Reid\n"
+  },
+  "Possible values:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nModifiers:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n": {
+    "ru": "Допустимые значения:\r\n\r\n0x01 - PAGE_NOACCESS\r\n0x02 - PAGE_READONLY\r\n0x04 - PAGE_READWRITE\r\n0x08 - PAGE_WRITECOPY\r\n0x10 - PAGE_EXECUTE\r\n0x20 - PAGE_EXECUTE_READ\r\n0x40 - PAGE_EXECUTE_READWRITE\r\n0x80 - PAGE_EXECUTE_WRITECOPY\r\nМодификаторы:\r\n0x100 - PAGE_GUARD\r\n0x200 - PAGE_NOCACHE\r\n0x400 - PAGE_WRITECOMBINE\r\n"
+  },
+  "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s": {
+    "ru": "Type: %d, HWND: 0x%Ix, Tech: %d, Res: %dx%d, BPP: %dx%d, Org: (%ld,%ld), Clip: %d [%ld,%ld,%ld,%ld], Bitmap: 0x%Ix, Size: %s"
+  },
+  "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu": {
+    "ru": "VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu"
+  },
+  "accept: application/json": {
+    "ru": "accept: application/json"
+  },
+  "Winsider Seminars & Solutions Inc.": {
+    "ru": "Winsider Seminars & Solutions Inc."
+  },
+  "Copyright (c) Winsider Seminars && Solutions, Inc.": {
+    "ru": "Copyright (c) Winsider Seminars && Solutions, Inc."
+  },
+  "False": {
+    "ru": "Ложь"
+  },
+  "No.": {
+    "ru": "№"
+  },
+  "Release": {
+    "ru": "Освободить"
+  },
+  "Resuming a process tree will cause the process and its descendants to be resumed.": {
+    "ru": "Возобновление дерева процессов возобновит выполнение процесса и всех его потомков."
+  },
+  "Setup has finished installing System Informer on your computer. The application may be launched by selecting the installed shortcuts.": {
+    "ru": "Установка System Informer завершена. Для запуска приложения используйте созданные ярлыки."
+  },
+  "Setup is currently in progress. Cancelling now may leave System Informer partially installed or updated.\r\n\r\nAre you sure you want to cancel?": {
+    "ru": "Установка ещё выполняется. Отмена сейчас может оставить System Informer установленным или обновлённым лишь частично.\r\n\r\nОтменить установку?"
+  },
+  "Terminating a job will terminate all processes assigned to it.": {
+    "ru": "Завершение задания завершит все назначенные ему процессы."
+  },
+  "The repase point will be permanently deleted.": {
+    "ru": "Точка повторной обработки будет удалена безвозвратно."
+  },
+  "True": {
+    "ru": "Истина"
+  },
+  "Working set watch allows you to monitor page faults that occur in a process. You must enable WS watch for the process to start the monitoring. Once WS watch is enabled, it cannot be disabled.": {
+    "ru": "Наблюдение за рабочим набором позволяет отслеживать ошибки страниц в процессе. Чтобы начать наблюдение, включите WS Watch для этого процесса. После включения отключить его нельзя."
+  },
+  "algorithm %lu, RSA %lu-bit (exponent %lu bytes, modulus %lu bytes)": {
+    "ru": "Алгоритм %lu, RSA %lu бит (экспонента %lu байт, модуль %lu байт)"
+  },
+  "false": {
+    "ru": "Ложь"
+  },
+  "true": {
+    "ru": "Истина"
+  },
+  "•  SHA-256 hashes of scanned images, for reputation lookup": {
+    "ru": "•  Хеши SHA-256 проверяемых образов для поиска репутации"
+  },
+  "🪟 WinDbg (Preview)\n%s": {
+    "ru": "🪟 WinDbg (Preview)\n%s"
+  },
+  "%u h %u m %u s ago": {
+    "ru": "%u ч %u мин %u с назад"
+  },
+  "%u h %u m ago": {
+    "ru": "%u ч %u мин назад"
+  },
+  "%u h %u s ago": {
+    "ru": "%u ч %u с назад"
+  },
+  "%u h ago": {
+    "ru": "%u ч назад"
+  },
+  "%u m %u s ago": {
+    "ru": "%u мин %u с назад"
+  },
+  "%u m ago": {
+    "ru": "%u мин назад"
+  },
+  "%u s ago": {
+    "ru": "%u с назад"
+  },
+  "ProdID SHA-256 (PE Viewer)": {
+    "ru": "ProdID SHA-256 (PE Viewer)"
+  },
+  "ProdID count SHA-256 (PE Viewer)": {
+    "ru": "ProdID count SHA-256 (PE Viewer)"
+  },
+  "ProdID version SHA-256 (PE Viewer)": {
+    "ru": "ProdID version SHA-256 (PE Viewer)"
+  },
+  "ProdID version count SHA-256 (PE Viewer)": {
+    "ru": "ProdID version count SHA-256 (PE Viewer)"
+  },
+  "Rich header MD5 (deobfuscated)": {
+    "ru": "MD5 заголовка Rich (со снятой обфускацией)"
+  },
+  "Rich header MD5 (obfuscated)": {
+    "ru": "MD5 заголовка Rich (с обфускацией)"
+  },
+  "Rich header SHA-1 (deobfuscated)": {
+    "ru": "SHA-1 заголовка Rich (со снятой обфускацией)"
+  },
+  "Rich header SHA-1 (obfuscated)": {
+    "ru": "SHA-1 заголовка Rich (с обфускацией)"
+  },
+  "Sorted ProdID SHA-256 (PE Viewer)": {
+    "ru": "Sorted ProdID SHA-256 (PE Viewer)"
+  },
+  "Sorted ProdID count SHA-256 (PE Viewer)": {
+    "ru": "Sorted ProdID count SHA-256 (PE Viewer)"
+  },
+  "Sorted ProdID version SHA-256 (PE Viewer)": {
+    "ru": "Sorted ProdID version SHA-256 (PE Viewer)"
+  },
+  "Sorted ProdID version count SHA-256 (PE Viewer)": {
+    "ru": "Sorted ProdID version count SHA-256 (PE Viewer)"
+  },
+  "Enable Services submenu for processes": {
+    "ru": "Включить подменю служб для процессов"
+  },
+  "Group processes by application (show group totals)": {
+    "ru": "Группировать процессы по приложению (с итогами групп)"
+  },
+  "Highlight alert by thread ID": {
+    "ru": "Выделять оповещение по ID потока"
+  },
+  "Image base: 0x%I64x\r\nImage length: 0x%I64x\r\nLink-time address: 0x%I64x\r\nDevice path length: %I64u bytes": {
+    "ru": "Базовый адрес образа: 0x%I64x\r\nДлина образа: 0x%I64x\r\nАдрес при компоновке: 0x%I64x\r\nДлина пути устройства: %I64u байт"
+  },
+  "Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "ru": "Примечание: Приоритет реального времени требует привилегии SeIncreaseBasePriorityPrivilege у пользователя либо запуска процесса с правами администратора."
+  },
+  "Processes highlighted red are hidden while those highlighted grey have terminated.": {
+    "ru": "Красным выделены скрытые процессы, серым — завершённые."
+  },
+  "Processing thread ": {
+    "ru": "Обработка потока "
+  },
+  "Removing privileges may reduce the functionality of the process, and is permanent for the lifetime of the process.": {
+    "ru": "Удаление привилегий может ограничить функции процесса. Удалённые привилегии нельзя восстановить в течение жизни этого процесса."
+  },
+  "Select the default process page priority.": {
+    "ru": "Выберите приоритет страниц памяти процессов по умолчанию."
+  },
+  "Select the default process priority.": {
+    "ru": "Выберите приоритет процессов по умолчанию."
+  },
+  "Select the process activity moderation throttling state.": {
+    "ru": "Выберите режим ограничения активности процесса."
+  },
+  "Show commit charge instead of physical memory in summary view": {
+    "ru": "Показывать выделенную память вместо физической в сводке"
+  },
+  "Suspending a process tree will cause the process and its descendants to be suspended.": {
+    "ru": "Приостановление дерева процессов приостановит процесс и всех его потомков."
+  },
+  "Terminating a process tree will cause the process and its descendants to be terminated.": {
+    "ru": "Завершение дерева процессов завершит процесс и всех его потомков."
+  },
+  "The IO priority will be applied by Windows even when System Informer isn't currently running. Note: High IO priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "ru": "Windows будет применять этот приоритет I/O даже тогда, когда System Informer не запущен. Примечание: Высокий приоритет I/O требует привилегии SeIncreaseBasePriorityPrivilege у пользователя либо запуска процесса с правами администратора."
+  },
+  "The process is in a job, but opening one has no user-mode route: it comes from the System Informer driver, which is not available to this instance (access level: %s).": {
+    "ru": "Процесс находится в задании, но открыть его из режима пользователя нельзя. Для этого нужен драйвер System Informer, недоступный этому экземпляру (уровень доступа: %s)."
+  },
+  "The process priority will be applied by Windows even when System Informer isn't currently running. Note: Realtime priority requires the User has the SeIncreaseBasePriorityPrivilege or the process running as Administrator.": {
+    "ru": "Windows будет применять этот приоритет процесса даже тогда, когда System Informer не запущен. Примечание: Приоритет реального времени требует привилегии SeIncreaseBasePriorityPrivilege у пользователя либо запуска процесса с правами администратора."
+  },
+  "The process will be restarted with the same command line, working directory and privileges.": {
+    "ru": "Процесс будет перезапущен с той же командной строкой, рабочим каталогом и привилегиями."
+  },
+  "There are no threads to display.": {
+    "ru": "Нет потоков для отображения."
+  },
+  "Thread Create": {
+    "ru": "Создание потока"
+  },
+  "Thread Execute": {
+    "ru": "Выполнение потока"
+  },
+  "Unable to add the process to the job": {
+    "ru": "Не удалось добавить процесс в задание"
+  },
+  "Unable to change the thread critical status.": {
+    "ru": "Не удалось изменить критический статус потока."
+  },
+  "Unable to empty the memory list.": {
+    "ru": "Не удалось очистить список памяти."
+  },
+  "Unable to open the process": {
+    "ru": "Не удалось открыть процесс"
+  },
+  "Unable to open the process.": {
+    "ru": "Не удалось открыть процесс."
+  },
+  "Unable to query memory information:\n%s": {
+    "ru": "Не удалось получить сведения: Сведения о памяти:\n%s"
+  },
+  "Unable to query process boost.": {
+    "ru": "Не удалось получить сведения: Повышение приоритета процесса."
+  },
+  "Unable to query process efficiency mode.": {
+    "ru": "Не удалось получить сведения: Режим эффективности процесса."
+  },
+  "Unable to query the process.": {
+    "ru": "Не удалось получить сведения: Процесс."
+  },
+  "Unable to query the thread context.": {
+    "ru": "Не удалось получить сведения: Контекст потока."
+  },
+  "With full memory info": {
+    "ru": "Включить полные сведения о памяти"
+  },
+  "critical status on the process": {
+    "ru": "критический статус процесса"
+  },
+  "the selected process(es)": {
+    "ru": "выбранные процессы"
+  },
+  "A license key and account number are required to download GeoLite database updates and either the key or number are not configured.\n\nGeoLite license keys and accounts are free. If you're unsure how to create keys then please review the documentation here: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nOnce you've created the key you can copy/paste the text into the Options window > NetworkTools settings and System Informer can start downloading GeoLite database updates.\n\nSpecial thanks to MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) for continuing free GeoLite services <3": {
+    "ru": "Для загрузки обновлений базы GeoLite необходимы лицензионный ключ и номер аккаунта, но один из этих параметров не задан.\n\nЛицензионные ключи и аккаунты GeoLite бесплатны. Инструкции по созданию ключа: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\nСоздав ключ, скопируйте и вставьте его в окне «Параметры» > настройки NetworkTools. После этого System Informer сможет загружать обновления базы GeoLite.\n\nОсобая благодарность MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) за продолжение бесплатного предоставления GeoLite <3"
+  },
+  "Later requests to %s are confirmed by the connected client instead of by System Informer, which cannot check how the client presents them.": {
+    "ru": "В дальнейшем запросы к %s будет подтверждать подключённый клиент, а не System Informer. System Informer не может проверить, как клиент их показывает."
+  },
+  "Unable to query handle information:\n%s": {
+    "ru": "Не удалось получить сведения: Сведения о дескрипторе:\n%s"
+  },
+  "The selected installation directory already contains files and data. If you continue this directory and files will be deleted.\r\n\r\nDo you want to change the directory?": {
+    "ru": "Выбранный каталог установки уже содержит файлы и данные. При продолжении этот каталог и файлы будут удалены.\r\n\r\nИзменить каталог?"
+  },
+  "This will install System Informer on your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "ru": "System Informer будет установлен на ваш компьютер. System Informer помогает наблюдать за ресурсами системы, отлаживать программы и обнаруживать вредоносное ПО."
+  },
+  "This will uninstall System Informer from your computer. System Informer helps you monitor system resources, debug software, and detect malware.": {
+    "ru": "System Informer будет удалён с вашего компьютера. System Informer помогает наблюдать за ресурсами системы, отлаживать программы и обнаруживать вредоносное ПО."
+  },
+  "Unable to retrieve unload event trace information.": {
+    "ru": "Не удалось получить сведения о трассировке событий выгрузки."
+  },
+  "change the execution required state": {
+    "ru": "изменить состояние запроса выполнения"
+  },
+  "•  Files unknown to Hybrid-Analysis are uploaded for full analysis": {
+    "ru": "•  Файлы, неизвестные Hybrid-Analysis, отправляются для полного анализа"
+  },
+  "an MCP client that did not identify itself": {
+    "ru": "MCP-клиент, не предоставивший сведения о себе"
+  },
+  "an unidentified client": {
+    "ru": "неидентифицированный клиент"
+  },
+  "Activity moderation": {
+    "ru": "Регулирование активности"
+  },
+  "Enable cycle-based CPU usage": {
+    "ru": "Включить расчёт загрузки ЦП по циклам"
+  },
+  "Enable fixed graph scaling (experimental)": {
+    "ru": "Включить фиксированный масштаб графиков (экспериментально)"
+  },
+  "Enable persistent layout": {
+    "ru": "Включить сохранение расположения"
+  },
+  "Enable start as admin (experimental)": {
+    "ru": "Включить запуск от имени администратора (экспериментально)"
+  },
+  "File reads": {
+    "ru": "Чтений файлов"
+  },
+  "File trim count": {
+    "ru": "Число TRIM файла"
+  },
+  "File writes": {
+    "ru": "Записей файлов"
+  },
+  "I/O writes": {
+    "ru": "Записей I/O"
+  },
+  "Signature check failed. Click Retry to download the channel again.": {
+    "ru": "Проверка подписи не пройдена. Нажмите «Повторить», чтобы загрузить канал ещё раз."
+  },
+  "Time &critical": {
+    "ru": "Критический по времени(&c)"
+  },
+  "Time critical": {
+    "ru": "Критический по времени"
+  },
+  "The page priority will be applied by Windows even when System Informer isn't currently running.": {
+    "ru": "Windows будет применять этот приоритет страниц даже тогда, когда System Informer не запущен."
+  },
+  "Disposition: ": {
+    "ru": "Результат открытия: "
+  },
+  "Disposition: Created": {
+    "ru": "Результат открытия: Создан"
+  },
+  "Disposition: Opened": {
+    "ru": "Результат открытия: Открыт"
+  },
+  "Extended character set": {
+    "ru": "Расширенный набор символов"
+  },
+  "Failed logon attempts since": {
+    "ru": "Неудачные входы с"
+  },
+  "Flush heaps": {
+    "ru": "Очистить кучи"
+  },
+  "OpFlags: 0x": {
+    "ru": "OpFlags: 0x"
+  },
+  "Unable to preview CLR table rows because CLR metadata is unavailable.": {
+    "ru": "Не удалось просмотреть строки таблицы CLR: метаданные CLR недоступны."
+  },
+  "- Process Hacker was renamed System Informer.\n- Process Hacker does not support Windows 10 or 11.\n- Process Hacker will not be updated.\n- Process Hacker will not be uninstalled.\n\nThis update will now install System Informer.\n\nPlease remember to uninstall Process Hacker. Thanks <3": {
+    "ru": "- Process Hacker переименован в System Informer.\n- Process Hacker не поддерживает Windows 10 и 11.\n- Process Hacker больше не будет обновляться.\n- Process Hacker не будет удалён автоматически.\n\nЭто обновление установит System Informer.\n\nНе забудьте удалить Process Hacker. Спасибо <3"
+  },
+  "Note: FPS monitoring requires either administrative privileges or the current user a member of the \"Performance Log Users\" group.": {
+    "ru": "Примечание: Для наблюдения за FPS нужны права администратора либо членство текущего пользователя в группе «Performance Log Users»."
+  },
+  "Setting handle attributes requires a connection to the kernel driver.": {
+    "ru": "Для изменения атрибутов дескриптора необходимо подключение к драйверу ядра."
+  },
+  "&Edit columns…": {
+    "ru": "Изменить столбцы…(&E)"
+  },
+  "Choose Columns": {
+    "ru": "Выбрать столбцы"
+  },
+  "Choose columns...": {
+    "ru": "Выбрать столбцы..."
+  },
+  "Hide column": {
+    "ru": "Скрыть столбец"
+  },
+  "Hide parameters": {
+    "ru": "Скрыть параметры"
+  },
+  "Loa&d column set": {
+    "ru": "Загрузить набор столбцов(&d)"
+  },
+  "Allow sandboxed clients (AppContainer or low integrity)": {
+    "ru": "Разрешить клиентов в песочнице (AppContainer или низкая целостность)"
+  },
+  "&Connect": {
+    "ru": "Подключить(&C)"
+  },
+  "&Inherit": {
+    "ru": "Наследовать(&I)"
+  },
+  "&Inspect": {
+    "ru": "Просмотреть(&I)"
+  },
+  "&Inspect\bEnter": {
+    "ru": "Просмотреть(&I)\bEnter"
+  },
+  "&Sleep": {
+    "ru": "Сон(&S)"
+  },
+  "&Window": {
+    "ru": "Окно(&W)"
+  },
+  "Connected": {
+    "ru": "Подключено"
+  },
+  "Inherit": {
+    "ru": "Наследовать"
+  },
+  "Inspect": {
+    "ru": "Просмотреть"
+  },
+  "Window": {
+    "ru": "Окно"
+  },
+  "\nLauncher: %s (self-reported)": {
+    "ru": "\nСредство запуска: %s (со слов клиента)"
+  },
+  "\nObject: ": {
+    "ru": "\nОбъект: "
+  },
+  " (Antimalware)": {
+    "ru": " (Защита от вредоносных программ)"
+  },
+  " bits)": {
+    "ru": " бит)"
+  },
+  " load": {
+    "ru": " нагрузка"
+  },
+  "&Hide waiting connections": {
+    "ru": "Скрыть ожидающие подключения(&H)"
+  },
+  "&Open link\bEnter": {
+    "ru": "Открыть ссылку(&O)\bEnter"
+  },
+  "&Restore": {
+    "ru": "Восстановить(&R)"
+  },
+  "&User variables": {
+    "ru": "Переменные пользователя(&U)"
+  },
+  "Restore": {
+    "ru": "Восстановить"
+  },
+  "(Not responding) ": {
+    "ru": "(Не отвечает) "
+  },
+  "(Terminated) ": {
+    "ru": "(Завершён) "
+  },
+  "(unnamed)": {
+    "ru": "(Без имени)"
+  },
+  ", Core ": {
+    "ru": ", Ядро "
+  },
+  "%s\r\n\r\nThis folder is a link to %s, which is a protected folder.": {
+    "ru": "%s\r\n\r\nЭта папка является ссылкой на защищённую папку %s."
+  },
+  "Are you sure you want to uninstall System Informer?": {
+    "ru": "Удалить System Informer?"
+  },
+  "Attributes": {
+    "ru": "Атрибуты"
+  },
+  "Authorization": {
+    "ru": "Авторизация"
+  },
+  "Binary path": {
+    "ru": "Путь к исполняемому файлу"
+  },
+  "Binary path:": {
+    "ru": "Путь к исполняемому файлу:"
+  },
+  "Binding": {
+    "ru": "Привязка"
+  },
+  "Bits": {
+    "ru": "Биты"
+  },
+  "AppDomain: ": {
+    "ru": "AppDomain: "
+  },
+  "Anon replies: 0": {
+    "ru": "Анонимных ответов: 0"
+  },
+  "Attached start key": {
+    "ru": "Ключ запуска подключённого процесса"
+  },
+  "&Create service...": {
+    "ru": "Создать службу...(&C)"
+  },
+  "C&ontinue": {
+    "ru": "Продолжить(&o)"
+  },
+  "CPU (kernel)": {
+    "ru": "ЦП (ядро)"
+  },
+  "CPU (relative)": {
+    "ru": "ЦП (относительно)"
+  },
+  "Cleared": {
+    "ru": "Очищено"
+  },
+  "CodePage data": {
+    "ru": "Данные кодовой страницы"
+  },
+  "Configure": {
+    "ru": "Настроить"
+  },
+  "Contains...": {
+    "ru": "Содержит..."
+  },
+  "Continue": {
+    "ru": "Продолжить"
+  },
+  "Create Service": {
+    "ru": "Создать службу"
+  },
+  "Create UIAccess": {
+    "ru": "Создать UIAccess"
+  },
+  "Create dump fi&le": {
+    "ru": "Создать файл дампа(&l)"
+  },
+  "Create live kernel dump fi&le": {
+    "ru": "Создать дамп работающего ядра(&l)"
+  },
+  "Crypto": {
+    "ru": "Криптография"
+  },
+  "Current Window Desktop": {
+    "ru": "Рабочий стол текущего окна"
+  },
+  "Capture user pages": {
+    "ru": "Захватить пользовательские страницы"
+  },
+  "Change directory": {
+    "ru": "Изменить каталог"
+  },
+  "Check images for coherency": {
+    "ru": "Проверять целостность образов"
+  },
+  "Check images for digital signatures": {
+    "ru": "Проверять цифровые подписи образов"
+  },
+  "Check services for digital signatures": {
+    "ru": "Проверять цифровые подписи служб"
+  },
+  "Checking for an updated release...": {
+    "ru": "Проверка наличия новой версии..."
+  },
+  "Checking for pending platform update...": {
+    "ru": "Проверка ожидающих обновлений платформы..."
+  },
+  "Create this task with Administrative privileges.": {
+    "ru": "Создать эту задачу с правами администратора."
+  },
+  "Create this task with TrustedInstaller privileges.": {
+    "ru": "Создать эту задачу с правами TrustedInstaller."
+  },
+  "Cut": {
+    "ru": "Вырезать"
+  },
+  "Destroy": {
+    "ru": "Уничтожить"
+  },
+  "Display name": {
+    "ru": "Отображаемое имя"
+  },
+  "Display name:": {
+    "ru": "Отображаемое имя:"
+  },
+  "Duration": {
+    "ru": "Длительность"
+  },
+  "Edit Data": {
+    "ru": "Изменить данные"
+  },
+  "Edit Environment Variable": {
+    "ru": "Изменить переменную окружения"
+  },
+  "Edit Text": {
+    "ru": "Изменить текст"
+  },
+  "Customize Toolbar": {
+    "ru": "Настроить панель инструментов"
+  },
+  "Disk monitoring requires System Informer to be restarted with administrative privileges.": {
+    "ru": "Для наблюдения за дисками перезапустите System Informer с правами администратора."
+  },
+  "Emptying system file cache ...": {
+    "ru": "Очистка системный файловый кэш..."
+  },
+  "Enable Disk and Network graphs": {
+    "ru": "Включить графики диска и сети"
+  },
+  "Enable Disk and Network monitoring": {
+    "ru": "Включить наблюдение за диском и сетью"
+  },
+  "Enable actions for stops with errors": {
+    "ru": "Включить действия при остановке с ошибками"
+  },
+  "Enable auto focus to search box": {
+    "ru": "Включить автофокус поля поиска"
+  },
+  "Enable icons": {
+    "ru": "Включить значки"
+  },
+  "Enable kernel-mode driver": {
+    "ru": "Включить драйвер режима ядра"
+  },
+  "Enable large toolbar icons": {
+    "ru": "Включить крупные значки панели инструментов"
+  },
+  "Enable modern icons": {
+    "ru": "Включить современные значки"
+  },
+  "Enable plugins": {
+    "ru": "Включить плагины"
+  },
+  "Enable scanning": {
+    "ru": "Включить сканирование"
+  },
+  "Enable single click icons": {
+    "ru": "Включить одинарный щелчок по значкам"
+  },
+  "Enable smooth graphs": {
+    "ru": "Включить сглаживание графиков"
+  },
+  "Enable status bar": {
+    "ru": "Включить строку состояния"
+  },
+  "Enable theme support": {
+    "ru": "Включить поддержку тем"
+  },
+  "Enable theme support (experimental)": {
+    "ru": "Включить поддержку тем (экспериментально)"
+  },
+  "Enable toolbar": {
+    "ru": "Включить панель инструментов"
+  },
+  "Enable transparent icons": {
+    "ru": "Включить прозрачные значки"
+  },
+  "Enable warnings": {
+    "ru": "Включить предупреждения"
+  },
+  "Examples:\nUSB*\n*Keyboard*": {
+    "ru": "Примеры:\nUSB*\n*Keyboard*"
+  },
+  "I/O other": {
+    "ru": "Прочие I/O"
+  },
+  "I/O other delta": {
+    "ru": "Прочие I/O Δ"
+  },
+  "File propert&ies": {
+    "ru": "Свойства файла(&i)"
+  },
+  "Filter origin": {
+    "ru": "Источник фильтра"
+  },
+  "Function": {
+    "ru": "Функция"
+  },
+  "Graph layout": {
+    "ru": "Расположение графиков"
+  },
+  "Graphs": {
+    "ru": "Графики"
+  },
+  "Hash": {
+    "ru": "Хеш"
+  },
+  "Firewall monitoring requires System Informer to be restarted with administrative privileges.": {
+    "ru": "Для наблюдения за брандмауэром перезапустите System Informer с правами администратора."
+  },
+  "Freezing does not persist after exiting System Informer.": {
+    "ru": "После выхода из System Informer заморозка снимается."
+  },
+  "Interrupts": {
+    "ru": "Прерывания"
+  },
+  "Kernel CPU time": {
+    "ru": "Время ЦП ядра"
+  },
+  "Kernel WS": {
+    "ru": "Ядро WS"
+  },
+  "Kernel stack usage": {
+    "ru": "Использование стека ядра"
+  },
+  "Kernel time": {
+    "ru": "Время ядра"
+  },
+  "Kickoff time": {
+    "ru": "Время принудительного выхода"
+  },
+  "Last successful logon": {
+    "ru": "Последний успешный вход"
+  },
+  "Last system call": {
+    "ru": "Последний системный вызов"
+  },
+  "Launcher": {
+    "ru": "Средство запуска"
+  },
+  "Left Edge": {
+    "ru": "Левый край"
+  },
+  "Light": {
+    "ru": "Светлая"
+  },
+  "Linked Token": {
+    "ru": "Связанный маркер"
+  },
+  "Linked token": {
+    "ru": "Связанный маркер"
+  },
+  "Lock count": {
+    "ru": "Число блокировок"
+  },
+  "Logon ID": {
+    "ru": "ID входа"
+  },
+  "Logon domain": {
+    "ru": "Домен входа"
+  },
+  "Logon server": {
+    "ru": "Сервер входа"
+  },
+  "Logon time": {
+    "ru": "Время входа"
+  },
+  "M&aximize": {
+    "ru": "Развернуть(&a)"
+  },
+  "M&inimize": {
+    "ru": "Свернуть(&i)"
+  },
+  "Maximize": {
+    "ru": "Развернуть"
+  },
+  "Minimize": {
+    "ru": "Свернуть"
+  },
+  "Mft reads": {
+    "ru": "Чтения MFT"
+  },
+  "Mft writes": {
+    "ru": "Записи MFT"
+  },
+  "Mitigation Policies": {
+    "ru": "Политики снижения рисков"
+  },
+  "Mitigation policies": {
+    "ru": "Политики снижения рисков"
+  },
+  "Mitigation policies:": {
+    "ru": "Политики снижения рисков:"
+  },
+  "Move Down": {
+    "ru": "Переместить вниз"
+  },
+  "Move Up": {
+    "ru": "Переместить вверх"
+  },
+  "Move down": {
+    "ru": "Переместить вниз"
+  },
+  "Move up": {
+    "ru": "Переместить вверх"
+  },
+  "NTFS Object Identifiers": {
+    "ru": "Идентификаторы объектов NTFS"
+  },
+  "NTFS Security Descriptors": {
+    "ru": "Дескрипторы безопасности NTFS"
+  },
+  "NTFS SecurityID": {
+    "ru": "ID безопасности NTFS"
+  },
+  "New Environment Variable": {
+    "ru": "Новая переменная окружения"
+  },
+  "New variable...": {
+    "ru": "Новая переменная..."
+  },
+  "Object": {
+    "ru": "Объект"
+  },
+  "Object address": {
+    "ru": "Адрес объекта"
+  },
+  "Open File...": {
+    "ru": "Открыть файл..."
+  },
+  "Open recent": {
+    "ru": "Открыть недавние"
+  },
+  "Open recent file": {
+    "ru": "Открыть недавний файл"
+  },
+  "Open a portable executable, library, driver, or debug symbol file.": {
+    "ru": "Открыть исполняемый PE-файл, библиотеку, драйвер или файл отладочных символов."
+  },
+  "PE Viewer has crashed :(\r\n\r\n%s": {
+    "ru": "Средство просмотра PE аварийно завершилось :(\r\n\r\n%s"
+  },
+  "Peak job usage": {
+    "ru": "Пик использования задания"
+  },
+  "Peak process usage": {
+    "ru": "Пик использования процесса"
+  },
+  "Peak usage": {
+    "ru": "Пик использования"
+  },
+  "Raw data": {
+    "ru": "Необработанные данные"
+  },
+  "Parked\n": {
+    "ru": "Припаркован\n"
+  },
+  "Password can set": {
+    "ru": "Время разрешённой смены пароля"
+  },
+  "Password must set": {
+    "ru": "Срок обязательной смены пароля"
+  },
+  "Pings sent: 0": {
+    "ru": "Отправлено запросов: 0"
+  },
+  "RECT { left: %.0f, top: %.0f, right: %.0f, bottom: %.0f }": {
+    "ru": "RECT { left: %.0f, top: %.0f, right: %.0f, bottom: %.0f }"
+  },
+  "Read data available": {
+    "ru": "Доступно данных для чтения"
+  },
+  "Read mode": {
+    "ru": "Режим чтения"
+  },
+  "Reference count": {
+    "ru": "Число ссылок"
+  },
+  "Relative start time": {
+    "ru": "Относительное время запуска"
+  },
+  "Remote address": {
+    "ru": "Удалённый адрес"
+  },
+  "Remote address scope": {
+    "ru": "Область удалённого адреса"
+  },
+  "Removed objects": {
+    "ru": "Удалённые объекты"
+  },
+  "Removed objects:": {
+    "ru": "Удалённые объекты:"
+  },
+  "Revert": {
+    "ru": "Откатить"
+  },
+  "Revoked certificate": {
+    "ru": "Отозванный сертификат"
+  },
+  "Right Edge": {
+    "ru": "Правый край"
+  },
+  "Run &as this user...": {
+    "ru": "Запустить от этого пользователя...(&a)"
+  },
+  "Run Container": {
+    "ru": "Запустить контейнер"
+  },
+  "Scan exclusions": {
+    "ru": "Исключения сканирования"
+  },
+  "Scene Assembly": {
+    "ru": "Сборка сцены"
+  },
+  "Scroll Left": {
+    "ru": "Прокрутить влево"
+  },
+  "Search stack frames": {
+    "ru": "Поиск в кадрах стека"
+  },
+  "Service SIDs": {
+    "ru": "SID служб"
+  },
+  "Show tooltips instantly": {
+    "ru": "Показывать подсказки сразу"
+  },
+  "Signature owner": {
+    "ru": "Владелец подписи"
+  },
+  "Select the default process IO priority.": {
+    "ru": "Выберите приоритет I/O процессов по умолчанию."
+  },
+  "Select the graphics scheduling priority.": {
+    "ru": "Выберите приоритет планирования графики."
+  },
+  "Show update notifications instead of update prompts": {
+    "ru": "Показывать уведомления об обновлениях вместо запросов подтверждения."
+  },
+  "Show update prompt before main window": {
+    "ru": "Показывать запрос обновления до главного окна"
+  },
+  "Search Devices": {
+    "ru": "Поиск устройств"
+  },
+  "Search Disk": {
+    "ru": "Поиск дисков"
+  },
+  "Search Network (Ctrl+K)": {
+    "ru": "Поиск сетевых подключений (Ctrl+K)"
+  },
+  "Search Objects (Ctrl+K)": {
+    "ru": "Поиск объектов (Ctrl+K)"
+  },
+  "Search Services (Ctrl+K)": {
+    "ru": "Поиск служб (Ctrl+K)"
+  },
+  "Start hidden": {
+    "ru": "Запускать скрытым"
+  },
+  "Store": {
+    "ru": "Хранилище"
+  },
+  "The window property will be permanently deleted.": {
+    "ru": "Свойство окна будет удалено безвозвратно."
+  },
+  "This connection will be able to %s without being asked again.": {
+    "ru": "Это подключение сможет выполнять следующее действие без повторного подтверждения: %s."
+  },
+  "This connection will be able to %s, against any target, without being asked again.": {
+    "ru": "Это подключение сможет выполнять следующее действие над любой целью без повторного подтверждения: %s."
+  },
+  "Total physical": {
+    "ru": "Всего физической памяти"
+  },
+  "Total processes": {
+    "ru": "Всего процессов"
+  },
+  "Tree": {
+    "ru": "Дерево"
+  },
+  "Unable to access the dump file": {
+    "ru": "Не удалось получить доступ к файлу дампа"
+  },
+  "Unable to cancel synchronous I/O": {
+    "ru": "Не удалось отменить синхронный ввод-вывод"
+  },
+  "Unable to close the TCP connection": {
+    "ru": "Не удалось закрыть соединение TCP"
+  },
+  "Unable to configure IFEO priority for this image.": {
+    "ru": "Не удалось настроить приоритет IFEO для этого образа."
+  },
+  "Unable to create the CLR table preview window.": {
+    "ru": "Не удалось создать окно просмотра таблицы CLR."
+  },
+  "Unable to create the window property.": {
+    "ru": "Не удалось создать свойство окна."
+  },
+  "Unable to determine whether the thread is waiting.": {
+    "ru": "Не удалось определить, находится ли поток в ожидании."
+  },
+  "Unable to display Find dialog.": {
+    "ru": "Не удалось открыть диалог поиска."
+  },
+  "Unable to display the whois window.": {
+    "ru": "Не удалось открыть окно Whois."
+  },
+  "Unable to empty the region working set.": {
+    "ru": "Не удалось очистить рабочий набор области."
+  },
+  "Unable to enable WS watch.": {
+    "ru": "Не удалось включить наблюдение за рабочим набором."
+  },
+  "Unable to enable environment privilege.": {
+    "ru": "Не удалось включить привилегию окружения."
+  },
+  "Unable to execute the setup.": {
+    "ru": "Не удалось запустить программу установки."
+  },
+  "Unable to locate the application directory.": {
+    "ru": "Не удалось найти каталог приложения."
+  },
+  "Unable to locate the target.": {
+    "ru": "Не удалось найти цель."
+  },
+  "Unable to lock the computer.": {
+    "ru": "Не удалось заблокировать компьютер."
+  },
+  "Unable to map a view of the section.": {
+    "ru": "Не удалось отобразить представление секции."
+  },
+  "Unable to monitor the named pipe directory": {
+    "ru": "Не удалось наблюдать за каталогом именованных каналов"
+  },
+  "Unable to open LSA policy": {
+    "ru": "Не удалось открыть политику LSA"
+  },
+  "Unable to query IO priority.": {
+    "ru": "Не удалось получить сведения: Приоритет I/O."
+  },
+  "Unable to query directory object.": {
+    "ru": "Не удалось получить сведения: Объект каталога."
+  },
+  "Unable to query graphics scheduling priority": {
+    "ru": "Не удалось получить сведения: Приоритет планирования графики"
+  },
+  "Unable to query heap information.": {
+    "ru": "Не удалось получить сведения: Сведения о куче."
+  },
+  "Unable to query lock information.": {
+    "ru": "Не удалось получить сведения: Сведения о блокировках."
+  },
+  "Unable to query module information:\n%s": {
+    "ru": "Не удалось получить сведения: Сведения о модуле:\n%s"
+  },
+  "Unable to query module references.": {
+    "ru": "Не удалось получить сведения: Ссылки на модуль."
+  },
+  "Unable to query page priority.": {
+    "ru": "Не удалось получить сведения: Приоритет страниц."
+  },
+  "Unable to query priority.": {
+    "ru": "Не удалось получить сведения: Приоритет."
+  },
+  "Unable to query the EFI variable.": {
+    "ru": "Не удалось получить сведения: Переменная EFI."
+  },
+  "Unable to query the TPM": {
+    "ru": "Не удалось получить сведения: TPM"
+  },
+  "Unable to query the section.": {
+    "ru": "Не удалось получить сведения: Секция."
+  },
+  "Unable to query the service.": {
+    "ru": "Не удалось получить сведения: Служба."
+  },
+  "Unable to open the event pair": {
+    "ru": "Не удалось открыть пару событий"
+  },
+  "Unable to preview CLR table rows": {
+    "ru": "Не удалось просмотреть строки таблицы CLR"
+  },
+  "Unable to read the log file": {
+    "ru": "Не удалось прочитать файл журнала"
+  },
+  "Unable to read the measured boot log": {
+    "ru": "Не удалось прочитать журнал измеренной загрузки"
+  },
+  "Unable to remove attribute.": {
+    "ru": "Не удалось удалить атрибут."
+  },
+  "Unable to remove the window property.": {
+    "ru": "Не удалось удалить свойство окна."
+  },
+  "Unable to set the environment variable.": {
+    "ru": "Не удалось задать переменную окружения."
+  },
+  "Unable to set the integrity label": {
+    "ru": "Не удалось задать метку целостности"
+  },
+  "Unable to set the integrity level": {
+    "ru": "Не удалось задать уровень целостности"
+  },
+  "Unable to sleep the computer.": {
+    "ru": "Не удалось перевести компьютер в спящий режим."
+  },
+  "Unable to update graphics scheduling priority": {
+    "ru": "Не удалось обновить приоритет планирования графики"
+  },
+  "Unable to update the window property.": {
+    "ru": "Не удалось обновить свойство окна."
+  },
+  "Unable to write to the TPM": {
+    "ru": "Не удалось записать данные в TPM"
+  },
+  "Unavailable": {
+    "ru": "Недоступно"
+  },
+  "Unaware": {
+    "ru": "Без учёта DPI"
+  },
+  "Undefined": {
+    "ru": "Не определено"
+  },
+  "Unset - optional": {
+    "ru": "Не задано — необязательно"
+  },
+  "Updater Options": {
+    "ru": "Параметры обновления"
+  },
+  "User principal name": {
+    "ru": "Имя участника-пользователя"
+  },
+  "Variable": {
+    "ru": "Переменная"
+  },
+  "Volatile Metadata": {
+    "ru": "Изменчивые метаданные"
+  },
+  "Wait time": {
+    "ru": "Время ожидания"
+  },
+  "Waiting": {
+    "ru": "Ожидание"
+  },
+  "Unaware (GDI scaled)": {
+    "ru": "Без учёта DPI (масштабируется GDI)"
+  },
+  "Unnamed file: ": {
+    "ru": "Безымянный файл: "
+  },
+  "Uploaded: ~ of ~ (0%)\r\nSpeed: ~ KB/s": {
+    "ru": "Отправлено: ~ из ~ (0%)\r\nСкорость: ~ KB/s"
+  },
+  "Uploading %s...": {
+    "ru": "Отправка %s..."
+  },
+  "Values (one per line):": {
+    "ru": "Значения (по одному в строке):"
+  },
+  "Width: %u, Height: %u, Depth: %u, Size: %s": {
+    "ru": "Ширина: %u, высота: %u, глубина: %u, размер: %s"
+  },
+  "With Intel processor trace data": {
+    "ru": "Включить данные трассировки процессора Intel"
+  },
+  "With code segments": {
+    "ru": "Включить сегменты кода"
+  },
+  "With data segments": {
+    "ru": "Включить сегменты данных"
+  },
+  "With filter triage data": {
+    "ru": "Включить отфильтрованные данные диагностики"
+  },
+  "With module headers": {
+    "ru": "Включить заголовки модулей"
+  },
+  "With token information": {
+    "ru": "Включить сведения о маркере доступа"
+  },
+  "the authorization for %u tools": {
+    "ru": "разрешения для %u инструментов"
+  },
+  "the integrity label": {
+    "ru": "метка целостности"
+  },
+  "the selected environment variable": {
+    "ru": "выбранная переменная окружения"
+  },
+  "the selected privilege(s)": {
+    "ru": "выбранные привилегии"
+  },
+  "&About": {
+    "ru": "О программе(&A)"
+  },
+  "&Always on top": {
+    "ru": "Поверх всех окон(&A)"
+  },
+  "&Create live dump...": {
+    "ru": "Создать живой дамп...(&C)"
+  },
+  "&Real time": {
+    "ru": "Реального времени(&R)"
+  },
+  "About": {
+    "ru": "О программе"
+  },
+  "Always on top": {
+    "ru": "Поверх всех окон"
+  },
+  "Application font:": {
+    "ru": "Шрифт приложения:"
+  },
+  "Auto-scroll": {
+    "ru": "Автопрокрутка"
+  },
+  "Automatic submission": {
+    "ru": "Автоматическая отправка"
+  },
+  "Child": {
+    "ru": "Дочерний"
+  },
+  "Copy &path": {
+    "ru": "Копировать путь(&p)"
+  },
+  "End": {
+    "ru": "Конец"
+  },
+  "Entry point": {
+    "ru": "Точка входа"
+  },
+  "Entry point:": {
+    "ru": "Точка входа:"
+  },
+  "Error Reports": {
+    "ru": "Отчёты об ошибках"
+  },
+  "Error control": {
+    "ru": "Обработка ошибок"
+  },
+  "Error control:": {
+    "ru": "Обработка ошибок:"
+  },
+  "Event": {
+    "ru": "Событие"
+  },
+  "Executive": {
+    "ru": "Executive"
+  },
+  "File modified time": {
+    "ru": "Время изменения файла"
+  },
+  "File reputation analysis": {
+    "ru": "Анализ репутации файла"
+  },
+  "File share access": {
+    "ru": "Общий доступ к файлу"
+  },
+  "Filter module paths": {
+    "ru": "Фильтровать пути модулей"
+  },
+  "Frame address": {
+    "ru": "Адрес кадра"
+  },
+  "Go to service": {
+    "ru": "Перейти к службе"
+  },
+  "Go to service...": {
+    "ru": "Перейти к службе..."
+  },
+  "Image coherency": {
+    "ru": "Целостность образа"
+  },
+  "Inbox": {
+    "ru": "Встроенный"
+  },
+  "Keep enabled": {
+    "ru": "Оставить включённым"
+  },
+  "Line of business": {
+    "ru": "Бизнес-приложение"
+  },
+  "Modified no-write": {
+    "ru": "Изменённые, без записи"
+  },
+  "New value:": {
+    "ru": "Новое значение:"
+  },
+  "PCIE Bandwidth": {
+    "ru": "Пропускная способность PCIe"
+  },
+  "Plugin Properties": {
+    "ru": "Свойства плагина"
+  },
+  "Policy app ID": {
+    "ru": "ID приложения политики"
+  },
+  "Pull": {
+    "ru": "Получить"
+  },
+  "Pure host": {
+    "ru": "Чистый хост"
+  },
+  "Query: ": {
+    "ru": "Запрос: "
+  },
+  "Re-read": {
+    "ru": "Перечитать"
+  },
+  "Repair": {
+    "ru": "Восстановить"
+  },
+  "Resource": {
+    "ru": "Ресурс"
+  },
+  "Resource Viewer": {
+    "ru": "Просмотр ресурсов"
+  },
+  "Resources": {
+    "ru": "Ресурсы"
+  },
+  "Save certificate...": {
+    "ru": "Сохранить сертификат..."
+  },
+  "Show allocations": {
+    "ru": "Показать выделения"
+  },
+  "Start key": {
+    "ru": "Ключ запуска"
+  },
+  "Start time": {
+    "ru": "Время запуска"
+  },
+  "System host": {
+    "ru": "Системный хост"
+  },
+  "Theme mode:": {
+    "ru": "Режим темы:"
+  },
+  "UEFI Variable": {
+    "ru": "Переменная UEFI"
+  },
+  "Unspecified": {
+    "ru": "Не указано"
+  },
+  "Video Decode": {
+    "ru": "Декодирование видео"
+  },
+  "Video Encode": {
+    "ru": "Кодирование видео"
+  },
+  "Zero pad addresses": {
+    "ru": "Дополнять адреса нулями"
+  },
+  "Zeroed": {
+    "ru": "Обнулено"
+  },
+  "end": {
+    "ru": "Завершить"
+  },
+  "logon session": {
+    "ru": "Сеанс входа"
+  },
+  "(keyword any) 0x%I64x": {
+    "ru": "(любое ключевое слово) 0x%I64x"
+  },
+  "IAT index %05x%ls": {
+    "ru": "Индекс IAT %05x%ls"
+  },
+  "LDR flags": {
+    "ru": "Флаги LDR"
+  },
+  "PnP": {
+    "ru": "PnP"
+  },
+  "Update MaxMind License Key": {
+    "ru": "Обновить лицензионный ключ MaxMind"
+  },
+  "Vendor ID": {
+    "ru": "Идентификатор производителя"
+  },
+  "XFG Hash": {
+    "ru": "Хеш XFG"
+  },
+  "Windows list": {
+    "ru": "Список окон"
+  },
+  "Click Check to continue.": {
+    "ru": "Нажмите «Проверить», чтобы продолжить."
+  },
+  "Click Repair to continue, or click Back if you want to review or change any settings.": {
+    "ru": "Нажмите «Восстановить», чтобы продолжить. Для просмотра или изменения параметров нажмите «Назад»."
+  },
+  "Click Uninstall to continue with the uninstallation, or click Back if you want to review or change any settings.": {
+    "ru": "Нажмите «Удалить», чтобы продолжить. Для просмотра или изменения параметров нажмите «Назад»."
+  },
+  "Click Update to continue with the installation, or click Back if you want to review or change any settings.": {
+    "ru": "Нажмите «Обновить», чтобы продолжить. Для просмотра или изменения параметров нажмите «Назад»."
+  },
+  "Click Next to continue, or Cancel to exit uninstallation.": {
+    "ru": "Нажмите «Далее», чтобы продолжить. Нажмите «Отмена», чтобы выйти из программы установки."
+  },
+  "Click Retry to download the channel again.": {
+    "ru": "Нажмите «Повторить», чтобы снова скачать канал."
+  },
+  "Click Retry to download the update again.": {
+    "ru": "Нажмите «Повторить», чтобы снова скачать обновление."
+  },
+  "The channel has been successfully downloaded and verified.\r\n\r\nClick Install to continue.": {
+    "ru": "Канал успешно скачан и проверен.\r\n\r\nНажмите «Установить», чтобы продолжить."
+  },
+  "The update has been successfully downloaded and verified.\r\n\r\nClick Install to continue.": {
+    "ru": "Обновление успешно скачано и проверено.\r\n\r\nНажмите «Установить», чтобы продолжить."
+  },
+  "Installation Folder:\r\n\r\n%s": {
+    "ru": "Папка установки:\r\n\r\n%s"
+  },
+  "Installation Folder:\r\n\r\nSelect \"Browse\" to continue.": {
+    "ru": "Папка установки:\r\n\r\nНажмите «Обзор», чтобы продолжить."
+  },
+  "To continue, click Next. If you would like to select a different folder, click Browse.": {
+    "ru": "Нажмите «Далее», чтобы продолжить. Для выбора другой папки нажмите «Обзор»."
+  },
+  "Unable to delete the environment variable.": {
+    "ru": "Не удалось удалить переменную окружения."
+  },
+  "Unable to disable UIAccess flag.": {
+    "ru": "Не удалось отключить флаг UIAccess."
+  },
+  "System Information": {
+    "ru": "Сведения о системе"
+  },
+  "%s\n\nThis sends the request off this machine to a service on the internet.": {
+    "ru": "%s\n\nЗапрос будет отправлен с этого компьютера в службу в Интернете."
+  },
+  "%s of %s (%I64u%%)": {
+    "ru": "%s из %s (%I64u%%)"
+  },
+  "(shared node %lu)": {
+    "ru": "(общий узел %lu)"
+  },
+  ", Attributes: ": {
+    "ru": ", Атрибуты: "
+  },
+  "Automatically denied in ": {
+    "ru": "Автоматический отказ через "
+  },
+  "Average: 0.00 ms": {
+    "ru": "Среднее: 0.00 ms"
+  },
+  "Clusters per File record segment": {
+    "ru": "Кластеров в сегменте записи файла"
+  },
+  "Confirm Parent Visibility Change": {
+    "ru": "Подтверждение изменения видимости родительских окон"
+  },
+  "Creating Windows integration...": {
+    "ru": "Создание интеграции с Windows..."
+  },
+  "Default IME highlight color...": {
+    "ru": "Цвет выделения IME по умолчанию..."
+  },
+  "Do not create Start Menu shortcuts": {
+    "ru": "Не создавать ярлыки в меню «Пуск»"
+  },
+  "Download the latest GeoLite database?": {
+    "ru": "Скачать последнюю базу GeoLite?"
+  },
+  "Downloading release %s...": {
+    "ru": "Загрузка версии %s..."
+  },
+  "Extracting updated files...": {
+    "ru": "Распаковка обновлённых файлов..."
+  },
+  "Failed to query": {
+    "ru": "Не удалось выполнить запрос"
+  },
+  "Icon click toggles visibility": {
+    "ru": "Щелчок по значку переключает видимость"
+  },
+  "Invalid Start Menu folder": {
+    "ru": "Недопустимая папка меню «Пуск»"
+  },
+  "MFT mirror start": {
+    "ru": "Начало зеркала MFT"
+  },
+  "MFT start": {
+    "ru": "Начало MFT"
+  },
+  "Redirection entry %lu": {
+    "ru": "Запись перенаправления %lu"
+  },
+  "Reset fail count after:": {
+    "ru": "Сброс счётчика сбоев через:"
+  },
+  "Serve agent tools (MCP) for this session": {
+    "ru": "Предоставлять инструменты агента (MCP) в этом сеансе"
+  },
+  "Server running. Pipe: %s%s%u": {
+    "ru": "Сервер запущен. Канал: %s%s%u"
+  },
+  "Skip check for updates and search automatically": {
+    "ru": "Пропускать проверку обновлений и искать автоматически"
+  },
+  "Start when I log on": {
+    "ru": "Запускать при входе в систему"
+  },
+  "String #": {
+    "ru": "Строка #"
+  },
+  "Task Id": {
+    "ru": "ID задачи"
+  },
+  "Terminal Server Listener": {
+    "ru": "Прослушиватель сервера терминалов"
+  },
+  "Time until frame rendered": {
+    "ru": "Время до отрисовки кадра"
+  },
+  "Unsupported ACE type %u": {
+    "ru": "Неподдерживаемый тип ACE %u"
+  },
+  "Valid from": {
+    "ru": "Действителен с"
+  },
+  "Valid to": {
+    "ru": "Действителен до"
+  },
+  "You will need to provide administrator permission. Click Continue to complete this operation.": {
+    "ru": "Необходимо разрешение администратора. Нажмите «Продолжить», чтобы завершить операцию."
+  },
+  "You're running a pre-release build.": {
+    "ru": "Вы используете предварительную сборку."
+  },
+  "⚙ (System Default)\n%s": {
+    "ru": "⚙ (Системные настройки)\n%s"
+  },
+  "in %u h": {
+    "ru": "Через %u ч"
+  },
+  "in %u h %u m": {
+    "ru": "Через %u ч %u мин"
+  },
+  "in %u h %u m %u s": {
+    "ru": "Через %u ч %u мин %u с"
+  },
+  "in %u h %u s": {
+    "ru": "Через %u ч %u с"
+  },
+  "in %u m": {
+    "ru": "Через %u мин"
+  },
+  "in %u m %u s": {
+    "ru": "Через %u мин %u с"
+  },
+  "in %u s": {
+    "ru": "Через %u с"
+  },
+  "What is shared with Hybrid-Analysis": {
+    "ru": "Что передаётся в Hybrid-Analysis"
+  },
+  "Where should System Informer be installed?": {
+    "ru": "Куда установить System Informer?"
+  },
+  "Your kernel version is pending review on the development branch. Your kernel will be supported in the next build!": {
+    "ru": "Версия вашего ядра ожидает проверки в ветке разработки. Поддержка будет добавлена в следующей сборке!"
+  },
+  "There are no capabilities to display.": {
+    "ru": "Нет возможностей безопасности для отображения."
+  },
+  "There are no exports to display.": {
+    "ru": "Нет экспортов для отображения."
+  },
+  "There are no handles to display.": {
+    "ru": "Нет дескрипторов для отображения."
+  },
+  "There are no imports to display.": {
+    "ru": "Нет импортов для отображения."
+  },
+  "There are no memory regions to display.": {
+    "ru": "Нет областей памяти для отображения."
+  },
+  "There are no strings to display.": {
+    "ru": "Нет строк для отображения."
+  },
+  "Organi&ze column sets...": {
+    "ru": "Управление наборами столбцов...(&z)"
+  },
+  "Organize Column Sets": {
+    "ru": "Управление наборами столбцов"
+  },
+  "Reset layout": {
+    "ru": "Сбросить расположение"
+  },
+  "Restart to advanced options": {
+    "ru": "Перезапустить с дополнительными параметрами"
+  },
+  "Restart to boot &options": {
+    "ru": "Перезапустить с параметрами загрузки(&o)"
+  },
+  "Restart to boot options": {
+    "ru": "Перезапустить с параметрами загрузки"
+  },
+  "Restart to firmware options": {
+    "ru": "Перезапустить с параметрами прошивки"
+  },
+  "Restart service after:": {
+    "ru": "Перезапустить службу через:"
+  },
+  "Restart the computer after:": {
+    "ru": "Перезапустить компьютер через:"
+  },
+  "Set high": {
+    "ru": "Задать High"
+  },
+  "Set low": {
+    "ru": "Задать Low"
+  },
+  "Silo Create": {
+    "ru": "Создание Silo"
+  },
+  "Stopping the kernel driver...": {
+    "ru": "Остановка драйвера ядра..."
+  },
+  "System Informer has crashed :(": {
+    "ru": "System Informer аварийно завершился :("
+  },
+  "System Informer has crashed :(\r\n\r\n%s": {
+    "ru": "System Informer аварийно завершился :(\r\n\r\n%s"
+  },
+  "This kernel version is not yet supported. For the latest kernel support switch to the Canary update channel (Help > Check for updates > Canary > Check).": {
+    "ru": "Эта версия ядра пока не поддерживается. Для новейшей поддержки ядра переключитесь на канал Canary (Справка > Проверить обновления > Canary > Проверить)."
+  },
+  "Unable to display window properties.": {
+    "ru": "Не удалось показать свойства окна."
+  },
+  "Unable to download GeoLite database updates.": {
+    "ru": "Не удалось скачать обновления базы GeoLite."
+  },
+  "Unable to enable start as admin.": {
+    "ru": "Не удалось включить запуск от имени администратора."
+  },
+  "Unable to enumerate the image resources.": {
+    "ru": "Не удалось перечислить ресурсы образа."
+  },
+  "Unable to restart the application.": {
+    "ru": "Не удалось перезапустить приложение."
+  },
+  "update and shutdown": {
+    "ru": "обновить и завершить работу"
+  },
+  "%s (%s ago)": {
+    "ru": "%s (%s назад)"
+  },
+  "%s ago (%s)": {
+    "ru": "%s назад (%s)"
+  },
+  "&Normal": {
+    "ru": "Обычный(&N)"
+  },
+  "&Normal...": {
+    "ru": "Обычный...(&N)"
+  },
+  "Bottom": {
+    "ru": "Низ"
+  },
+  "Current count:": {
+    "ru": "Текущее количество:"
+  },
+  "Data Length": {
+    "ru": "Длина данных"
+  },
+  "Data length": {
+    "ru": "Длина данных"
+  },
+  "Disk Drives": {
+    "ru": "Дисковые накопители"
+  },
+  "Normal": {
+    "ru": "Обычный"
+  },
+  "Service Control Manager": {
+    "ru": "Диспетчер управления службами"
+  },
+  "System &information": {
+    "ru": "Сведения о системе(&i)"
+  },
+  "System &information\bCtrl+I": {
+    "ru": "Сведения о системе(&i)\bCtrl+I"
+  },
+  "Thread Stacks": {
+    "ru": "Стеки потоков"
+  },
+  "Total WS": {
+    "ru": "Всего WS"
+  },
+  "Font...": {
+    "ru": "Шрифт..."
+  },
+  "System calls": {
+    "ru": "Системные вызовы"
+  },
+  "Suspended": {
+    "ru": "Приостановлен"
+  },
+  ", Length: ": {
+    "ru": ", Длина: "
+  },
+  "Length": {
+    "ru": "Длина"
+  },
+  "Unknown": {
+    "ru": "Неизвестно"
+  },
+  "unknown": {
+    "ru": "Неизвестно"
+  },
+  "\nLimit: ": {
+    "ru": "\nЛимит: "
+  },
+  "\nSequence: %I64u": {
+    "ru": "\nПоследовательность: %I64u"
+  },
+  " (Sequence number: ": {
+    "ru": " (Порядковый номер: "
+  },
+  "Current Window Station": {
+    "ru": "Текущая оконная станция"
+  },
+  "Desktop": {
+    "ru": "Рабочий стол"
+  },
+  "Desktop:": {
+    "ru": "Рабочий стол:"
+  },
+  "Desktops": {
+    "ru": "Рабочие столы"
+  },
+  "Enable toolbar menu bar": {
+    "ru": "Включить строку меню панели инструментов"
+  },
+  "Hardware": {
+    "ru": "Оборудование"
+  },
+  "Layout": {
+    "ru": "Расположение"
+  },
+  "Limit": {
+    "ru": "Лимит"
+  },
+  "Object Manager": {
+    "ru": "Диспетчер объектов"
+  },
+  "Panel layout": {
+    "ru": "Расположение панелей"
+  },
+  "Process dump": {
+    "ru": "Дамп процесса"
+  },
+  "Rem&ote control": {
+    "ru": "Удалённое управление(&o)"
+  },
+  "Remote Control": {
+    "ru": "Удалённое управление"
+  },
+  "Reserved clusters": {
+    "ru": "Зарезервированные кластеры"
+  },
+  "&Select all": {
+    "ru": "Выделить все(&S)"
+  },
+  "Search box": {
+    "ru": "Поле поиска"
+  },
+  "Search box:": {
+    "ru": "Поле поиска:"
+  },
+  "Select All": {
+    "ru": "Выделить все"
+  },
+  "Select all": {
+    "ru": "Выделить все"
+  },
+  "Signature": {
+    "ru": "Подпись"
+  },
+  "Signature type": {
+    "ru": "Тип подписи"
+  },
+  "Signing level": {
+    "ru": "Уровень подписи"
+  },
+  "&Limited...": {
+    "ru": "Ограниченный...(&L)"
+  },
+  "Command:": {
+    "ru": "Команда:"
+  },
+  "DPI awareness": {
+    "ru": "Учёт DPI"
+  },
+  "Minimum": {
+    "ru": "Минимум"
+  },
+  "Package name": {
+    "ru": "Имя пакета"
+  },
+  "Package name:": {
+    "ru": "Имя пакета:"
+  },
+  "Plugin": {
+    "ru": "Плагин"
+  },
+  "Plugins": {
+    "ru": "Плагины"
+  },
+  "RAPL Drives": {
+    "ru": "Накопители RAPL"
+  },
+  "Recovery": {
+    "ru": "Восстановление"
+  },
+  "Status": {
+    "ru": "Состояние"
+  },
+  "Status:": {
+    "ru": "Состояние:"
+  },
+  "Terminated": {
+    "ru": "Завершён"
+  },
+  "Terminated ": {
+    "ru": "Завершён "
+  },
+  "Terminated:": {
+    "ru": "Завершён:"
+  },
+  "Server": {
+    "ru": "Сервер"
+  },
+  "Current toolbar buttons:": {
+    "ru": "Текущие кнопки панели инструментов:"
+  },
+  "the current user": {
+    "ru": "текущий пользователь"
+  },
+  "A hard restart does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "ru": "Жёсткая перезагрузка не завершает работу Windows в штатном порядке и может привести к повреждению файлов или нестабильной работе системы."
+  },
+  "A critical restart forces Windows to restart immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "ru": "Критическая перезагрузка принудительно перезапускает Windows немедленно, без штатного завершения работы, и может привести к повреждению файлов или нестабильной работе системы."
+  },
+  "A hard shutdown does not shut down Windows in an orderly manner and may cause file corruption or system instability.": {
+    "ru": "Жёсткое выключение не завершает работу Windows в штатном порядке и может привести к повреждению файлов или нестабильной работе системы."
+  },
+  "A critical shutdown forces Windows to shut down immediately without an orderly shutdown and may cause file corruption or system instability.": {
+    "ru": "Критическое выключение принудительно выключает Windows немедленно, без штатного завершения работы, и может привести к повреждению файлов или нестабильной работе системы."
+  },
+  "This operation will affect one or more system processes.": {
+    "ru": "Эта операция затронет один или несколько системных процессов."
+  },
+  "This operation will affect one or more critical processes.": {
+    "ru": "Эта операция затронет один или несколько критических процессов."
+  },
+  "Terminating one or more critical processes will shut down the operating system immediately.": {
+    "ru": "Завершение одного или нескольких критических процессов приведёт к немедленному выключению операционной системы."
+  },
+  "%s (process tree)": {
+    "ru": "%s (дерево процессов)"
+  },
+  "Unable to set the I/O priority of %s": {
+    "ru": "Не удалось задать приоритет ввода-вывода для %s"
+  },
+  "Unable to set the priority class of %s": {
+    "ru": "Не удалось задать класс приоритета для %s"
+  },
+  "Action in progress": {
+    "ru": "Выполнение действия"
+  },
+  "Unable to %s %s.": {
+    "ru": "Не удалось выполнить действие «%s» для объекта «%s»."
+  },
+  "the selected service": {
+    "ru": "выбранная служба"
+  },
+  "the selected services": {
+    "ru": "выбранные службы"
+  },
+  "services": {
+    "ru": "службы"
+  },
+  "the selected process": {
+    "ru": "выбранный процесс"
+  },
+  "the selected processes": {
+    "ru": "выбранные процессы"
+  },
+  "processes": {
+    "ru": "процессы"
+  },
+  "Completed": {
+    "ru": "Завершено"
+  },
+  "One or more selected items could not be processed.": {
+    "ru": "Не удалось обработать один или несколько выбранных элементов."
+  },
+  "Starting a service might prevent the system from functioning properly.": {
+    "ru": "Запуск службы может нарушить нормальную работу системы."
+  },
+  "Continuing a service might prevent the system from functioning properly.": {
+    "ru": "Возобновление работы службы может нарушить нормальную работу системы."
+  },
+  "Pausing a service might prevent the system from functioning properly.": {
+    "ru": "Приостановка службы может нарушить нормальную работу системы."
+  },
+  "Stopping a service might prevent the system from functioning properly.": {
+    "ru": "Остановка службы может нарушить нормальную работу системы."
+  },
+  "Restarting a service might prevent the system from functioning properly.": {
+    "ru": "Перезапуск службы может нарушить нормальную работу системы."
+  },
+  "start": {
+    "ru": "Запустить"
+  },
+  "continue": {
+    "ru": "Продолжить"
+  },
+  "pause": {
+    "ru": "Приостановить"
+  },
+  "stop": {
+    "ru": "Остановить"
+  },
+  "Terminating a process will cause unsaved data to be lost.": {
+    "ru": "Завершение процесса приведёт к потере несохранённых данных."
+  }
+}

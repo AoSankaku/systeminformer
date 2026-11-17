@@ -13,8 +13,6 @@
 #include <peview.h>
 #include "colmgr.h"
 
-static PH_STRINGREF EmptyImportsText = PH_STRINGREF_INIT(L"There are no imports to display.");
-static PH_STRINGREF LoadingImportsText = PH_STRINGREF_INIT(L"Loading imports from image...");
 
 typedef enum _PV_IMPORT_TREE_COLUMN_ITEM
 {
@@ -206,7 +204,7 @@ PPH_STRING PvpQueryModuleOrdinalName(
                                         PhMoveReference(&forwardName, undecoratedName);
                                 }
 
-                                PhMoveReference(&exportName, PhFormatString(L"%s (Forwarded)", forwardName->Buffer));
+                                PhMoveReference(&exportName, PhFormatString(PhTranslate(L"%s (Forwarded)"), forwardName->Buffer));
                                 PhDereferenceObject(forwardName);
                             }
                             else if (exportFunction.Function)
@@ -326,7 +324,7 @@ VOID PvpProcessImports(
                     if (DelayImports)
                     {
                         PhMoveReference(&importNode->DllString, PhFormatString(
-                            L"%s (Delay)",
+                            PhTranslate(L"%s (Delay)"),
                             PhGetString(importNode->DllString))
                             );
                     }
@@ -482,7 +480,9 @@ INT_PTR CALLBACK PvPeImportsDlgProc(
             PhLoadSettingsImportList(context);
             PvConfigTreeBorders(context->TreeNewHandle);
 
-            TreeNew_SetEmptyText(context->TreeNewHandle, &LoadingImportsText, 0);
+            PH_STRINGREF loadingText;
+            PhInitializeStringRef(&loadingText, PhTranslate(L"Loading imports from image..."));
+            TreeNew_SetEmptyText(context->TreeNewHandle, &loadingText, 0);
             TreeNew_SetRowHeight(context->TreeNewHandle, PvpGetTreeNewRowHeight(context->TreeNewHandle));
 
             PhInitializeLayoutManager(&context->LayoutManager, hwndDlg);
@@ -546,7 +546,9 @@ INT_PTR CALLBACK PvPeImportsDlgProc(
         {
             PvAddPendingImportNodes(context);
 
-            TreeNew_SetEmptyText(context->TreeNewHandle, &EmptyImportsText, 0);
+            PH_STRINGREF emptyText;
+            PhInitializeStringRef(&emptyText, PhTranslate(L"There are no imports to display."));
+            TreeNew_SetEmptyText(context->TreeNewHandle, &emptyText, 0);
 
             TreeNew_NodesStructured(context->TreeNewHandle);
         }

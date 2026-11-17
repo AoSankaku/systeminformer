@@ -373,7 +373,7 @@ VOID FindGraphicsDevices(
                     PH_FORMAT format[2];
                     WCHAR formatBuffer[512];
 
-                    PhInitFormatS(&format[0], entry->NpuDevice ? L"NPU " : L"GPU ");
+                    PhInitFormatS(&format[0], entry->NpuDevice ? PhTranslate(L"NPU ") : PhTranslate(L"GPU "));
                     PhInitFormatU(&format[1], deviceIds.PhysicalAdapterIndex);
 
                     if (PhFormatToBuffer(format, RTL_NUMBER_OF(format), formatBuffer, sizeof(formatBuffer), &returnLength))
@@ -418,7 +418,7 @@ VOID FindGraphicsDevices(
                         PH_FORMAT format[2];
                         WCHAR formatBuffer[512];
 
-                        PhInitFormatS(&format[0], entry->NpuDevice ? L"NPU " : L"GPU ");
+                        PhInitFormatS(&format[0], entry->NpuDevice ? PhTranslate(L"NPU ") : PhTranslate(L"GPU "));
                         PhInitFormatU(&format[1], *(PULONG)propertyList[2].Buffer);
 
                         if (PhFormatToBuffer(format, RTL_NUMBER_OF(format), formatBuffer, sizeof(formatBuffer), &returnLength))

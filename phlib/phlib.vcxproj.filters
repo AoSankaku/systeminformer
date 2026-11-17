@@ -140,6 +140,9 @@
     <ClCompile Include="lsasup.c">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="localization.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="util.c">
       <Filter>Source Files</Filter>
     </ClCompile>
@@ -419,6 +422,9 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="include\lsasup.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\localization.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="include\lsamsup.h">

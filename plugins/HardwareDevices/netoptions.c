@@ -425,7 +425,7 @@ VOID FindNetworkAdapters(
                         if (deviceName = NetworkAdapterQueryNameFromDeviceGuid(&deviceGuid))
                         {
                             PhMoveReference(&description, PhFormatString(
-                                L"%s [Alias: %s]",
+                                PhTranslate(L"%s [Alias: %s]"),
                                 PhGetString(description),
                                 PhGetString(deviceName)
                                 ));
@@ -574,7 +574,7 @@ VOID FindNetworkAdapters(
                     if (deviceName = NetworkAdapterQueryNameFromDeviceGuid(&deviceGuid))
                     {
                         PhMoveReference(&adapterEntry->DeviceName, PhFormatString(
-                            L"%s [Alias: %s]",
+                            PhTranslate(L"%s [Alias: %s]"),
                             PhGetString(adapterEntry->DeviceName),
                             PhGetString(deviceName)
                             ));

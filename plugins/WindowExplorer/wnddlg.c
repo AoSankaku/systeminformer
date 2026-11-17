@@ -35,7 +35,6 @@ VOID WepRemoveWindowNode(
 HWND WepWindowsDialogHandle = NULL;
 HANDLE WepWindowsDialogThreadHandle = NULL;
 PH_EVENT WepWindowsInitializedEvent = PH_EVENT_INIT;
-PH_STRINGREF WepEmptyWindowsText = PH_STRINGREF_INIT(L"There are no windows to display.");
 #define WE_WM_FINDWINDOW (WM_APP + 502)
 
 _Function_class_(USER_THREAD_START_ROUTINE)
@@ -1069,7 +1068,9 @@ INT_PTR CALLBACK WepWindowsDlgProc(
             WeInitializeWindowTree(WindowHandle, context->TreeNewHandle, &context->TreeContext);
             context->TreeContext.ColorNew = context->ColorNew;
             context->TreeContext.ColorRemoved = context->ColorRemoved;
-            TreeNew_SetEmptyText(context->TreeNewHandle, &WepEmptyWindowsText, 0);
+            PH_STRINGREF emptyText;
+            PhInitializeStringRef(&emptyText, PhTranslate(L"There are no windows to display."));
+            TreeNew_SetEmptyText(context->TreeNewHandle, &emptyText, 0);
             SetWindowFont(context->TreeNewHandle, context->TreeWindowFont, TRUE);
             WeInitializeWindowTreeImageList(&context->TreeContext, &context->Selector);
 
@@ -1079,7 +1080,7 @@ INT_PTR CALLBACK WepWindowsDlgProc(
             PhCreateSearchControl(
                 WindowHandle,
                 context->SearchBoxHandle,
-                L"Search Windows (Ctrl+K)",
+                PhTranslate(L"Search Windows (Ctrl+K)"),
                 WepWindowsSearchControlCallback,
                 context
                 );
@@ -1765,11 +1766,11 @@ INT_PTR CALLBACK WepWindowsDlgProc(
 
                     if (context->ProviderPaused)
                     {
-                        SetWindowText(context->PauseResumeButtonHandle, L"Resume");
+                        SetWindowText(context->PauseResumeButtonHandle, PhTranslate(L"Resume"));
                     }
                     else
                     {
-                        SetWindowText(context->PauseResumeButtonHandle, L"Pause");
+                        SetWindowText(context->PauseResumeButtonHandle, PhTranslate(L"Pause"));
                     }
                 }
                 break;
@@ -2071,7 +2072,9 @@ INT_PTR CALLBACK WepWindowsPageProc(
             WeInitializeWindowTree(WindowHandle, context->TreeNewHandle, &context->TreeContext);
             context->TreeContext.ColorNew = context->ColorNew;
             context->TreeContext.ColorRemoved = context->ColorRemoved;
-            TreeNew_SetEmptyText(context->TreeNewHandle, &WepEmptyWindowsText, 0);
+            PH_STRINGREF emptyText;
+            PhInitializeStringRef(&emptyText, PhTranslate(L"There are no windows to display."));
+            TreeNew_SetEmptyText(context->TreeNewHandle, &emptyText, 0);
             SetWindowFont(context->TreeNewHandle, context->TreeWindowFont, TRUE);
             WeInitializeWindowTreeImageList(&context->TreeContext, &context->Selector);
 
@@ -2081,7 +2084,7 @@ INT_PTR CALLBACK WepWindowsPageProc(
             PhCreateSearchControl(
                 WindowHandle,
                 context->SearchBoxHandle,
-                L"Search Windows (Ctrl+K)",
+                PhTranslate(L"Search Windows (Ctrl+K)"),
                 WepWindowsSearchControlCallback,
                 context
                 );
@@ -2838,11 +2841,11 @@ INT_PTR CALLBACK WepWindowsPageProc(
 
                     if (context->ProviderPaused)
                     {
-                        SetWindowText(context->PauseResumeButtonHandle, L"Resume");
+                        SetWindowText(context->PauseResumeButtonHandle, PhTranslate(L"Resume"));
                     }
                     else
                     {
-                        SetWindowText(context->PauseResumeButtonHandle, L"Pause");
+                        SetWindowText(context->PauseResumeButtonHandle, PhTranslate(L"Pause"));
                     }
                 }
                 break;

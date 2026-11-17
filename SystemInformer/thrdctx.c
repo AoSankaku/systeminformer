@@ -121,7 +121,7 @@ LONG PhThreadFrameContextAddItem(
 
         // A register may exist only in another architecture's context.
         for (LONG column = 1; column < Context->ValueColumn; column++)
-            PhSetListViewSubItem(Context->ListViewHandle, index, column, L"Unavailable");
+            PhSetListViewSubItem(Context->ListViewHandle, index, column, PhTranslate(L"Unavailable"));
     }
 
     PhSetListViewSubItem(Context->ListViewHandle, index, Context->ValueColumn, Value);
@@ -795,7 +795,7 @@ INT_PTR CALLBACK PhThreadContextDlgProc(
                 frameContext.ValueColumn = i + 2;
 
                 for (LONG row = 0; row < ListView_GetItemCount(context->ListViewHandle); row++)
-                    PhSetListViewSubItem(context->ListViewHandle, row, frameContext.ValueColumn, L"Unavailable");
+                    PhSetListViewSubItem(context->ListViewHandle, row, frameContext.ValueColumn, PhTranslate(L"Unavailable"));
 
                 if (frameContext.FrameContext)
                     PhAddFrameContextItems(&frameContext);

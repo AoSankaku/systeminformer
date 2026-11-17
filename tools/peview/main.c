@@ -15,6 +15,7 @@
 #include <treehdr.h>
 
 PPH_STRING PvFileName = NULL;
+static PPH_STRING PvLanguageOption = NULL;
 
 BOOLEAN PvInitializeExceptionPolicy(
     VOID
@@ -29,6 +30,8 @@ BOOLEAN NTAPI PvpCommandLineCallback(
 {
     if (!Option)
         PhSwapReference(&PvFileName, Value);
+    else if (Option->Id == 1)
+        PhSwapReference(&PvLanguageOption, Value);
 
     return TRUE;
 }
@@ -100,12 +103,41 @@ INT WINAPI wWinMain(
 {
     static PH_COMMAND_LINE_OPTION options[] =
     {
-        { 0, L"h", NoArgumentType }
+        { 0, L"h", NoArgumentType },
+        { 1, L"language", MandatoryArgumentType }
     };
     PH_STRINGREF commandLine;
 
     if (!NT_SUCCESS(PhInitializePhLib(L"PE Viewer")))
         return 1;
+
+    if (!NT_SUCCESS(PhGetProcessCommandLineStringRef(&commandLine)))
+        return 1;
+
+    PhParseCommandLine(
+        &commandLine,
+        options,
+        RTL_NUMBER_OF(options),
+        PH_COMMAND_LINE_IGNORE_FIRST_PART,
+        PvpCommandLineCallback,
+        NULL
+        );
+
+    {
+        PPH_STRING applicationDirectory = PhGetApplicationDirectoryWin32();
+        PCWSTR language = applicationDirectory ? PhGetInstallUILanguage(applicationDirectory->Buffer) : NULL;
+
+        PhSetUILanguage(PhInstanceHandle, language ? language : PhGetDefaultUILanguage());
+
+        if (PvLanguageOption)
+            PhSetUILanguage(PhInstanceHandle, PvLanguageOption->Buffer);
+
+        PhClearReference(&PvLanguageOption);
+
+        if (applicationDirectory)
+            PhDereferenceObject(applicationDirectory);
+    }
+
     if (!PvInitializeExceptionPolicy())
         return 1;
 
@@ -140,18 +172,6 @@ INT WINAPI wWinMain(
     PhTreeNewInitialization();
     PvInitializeSuperclassControls();
     PvpConnectKph();
-
-    if (!NT_SUCCESS(PhGetProcessCommandLineStringRef(&commandLine)))
-        return 1;
-
-    PhParseCommandLine(
-        &commandLine,
-        options,
-        RTL_NUMBER_OF(options),
-        PH_COMMAND_LINE_IGNORE_FIRST_PART,
-        PvpCommandLineCallback,
-        NULL
-        );
 
     if (!PvFileName)
     {

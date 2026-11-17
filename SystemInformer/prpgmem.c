@@ -26,7 +26,6 @@
 #include <procprv.h>
 
 static PPH_OBJECT_TYPE PhMemoryContextType = NULL;
-static PH_STRINGREF EmptyMemoryText = PH_STRINGREF_INIT(L"There are no memory regions to display.");
 
 _Function_class_(USER_THREAD_START_ROUTINE)
 NTSTATUS PhpRefreshProcessMemoryThread(
@@ -429,9 +428,9 @@ VOID PhpProcessMemorySave(
     PPH_PROCESS_ITEM processItem;
 
     processItem = PhReferenceProcessItem(MemoryContext->ProcessId);
-    PhInitFormatS(&format[0], L"System Informer (");
-    PhInitFormatS(&format[1], processItem ? PhGetStringOrDefault(processItem->ProcessName, L"Unknown process") : L"Unknown process");
-    PhInitFormatS(&format[2], L") Memory");
+    PhInitFormatS(&format[0], PhTranslate(L"System Informer ("));
+    PhInitFormatS(&format[1], processItem ? PhGetStringOrDefault(processItem->ProcessName, L"Unknown process") : PhTranslate(L"Unknown process"));
+    PhInitFormatS(&format[2], PhTranslate(L") Memory"));
     PhInitFormatS(&format[3], L".txt");
     if (processItem) PhDereferenceObject(processItem);
 
@@ -1133,13 +1132,17 @@ INT_PTR CALLBACK PhpProcessMemoryDlgProc(
 
             if (memoryContext->MemoryItemListValid)
             {
-                TreeNew_SetEmptyText(memoryContext->ListContext.TreeNewHandle, &EmptyMemoryText, 0);
+                PH_STRINGREF emptyText;
+                PhInitializeStringRef(&emptyText, PhTranslate(L"There are no memory regions to display."));
+                TreeNew_SetEmptyText(memoryContext->ListContext.TreeNewHandle, &emptyText, 0);
 
                 PhReplaceMemoryList(&memoryContext->ListContext, &memoryContext->MemoryItemList);
             }
             else if (memoryContext->LastRunStatus == ULONG_MAX)
             {
-                TreeNew_SetEmptyText(memoryContext->ListContext.TreeNewHandle, &EmptyMemoryText, 0);
+                PH_STRINGREF emptyText;
+                PhInitializeStringRef(&emptyText, PhTranslate(L"There are no memory regions to display."));
+                TreeNew_SetEmptyText(memoryContext->ListContext.TreeNewHandle, &emptyText, 0);
                 TreeNew_NodesStructured(memoryContext->ListContext.TreeNewHandle);
             }
             else
@@ -1147,7 +1150,7 @@ INT_PTR CALLBACK PhpProcessMemoryDlgProc(
                 PPH_STRING message;
 
                 message = PhGetStatusMessage(memoryContext->LastRunStatus, 0);
-                PhMoveReference(&memoryContext->ErrorMessage, PhFormatString(L"Unable to query memory information:\n%s", PhGetStringOrDefault(message, L"Unknown error.")));
+                PhMoveReference(&memoryContext->ErrorMessage, PhFormatString(PhTranslate(L"Unable to query memory information:\n%s"), PhGetStringOrDefault(message, L"Unknown error.")));
                 TreeNew_SetEmptyText(memoryContext->ListContext.TreeNewHandle, &memoryContext->ErrorMessage->sr, 0);
 
                 PhReplaceMemoryList(&memoryContext->ListContext, NULL);

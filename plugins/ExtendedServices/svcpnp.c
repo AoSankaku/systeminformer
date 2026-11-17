@@ -662,7 +662,7 @@ BOOLEAN EspEnumerateDriverPnpDevices(
                 PH_FORMAT format[4];
 
                 PhInitFormatSR(&format[0], deviceName->sr);
-                PhInitFormatS(&format[1], L" (PDO: ");
+                PhInitFormatS(&format[1], PhTranslate(L" (PDO: "));
                 PhInitFormatSR(&format[2], deviceObjectName);
                 PhInitFormatC(&format[3], ')');
 
@@ -767,7 +767,7 @@ INT_PTR CALLBACK EspPnPServiceDlgProc(
 
             if (context->ServiceItem->Type & SERVICE_DRIVER)
             {
-                PhSetDialogItemText(WindowHandle, IDC_MESSAGE, L"This service has registered the following PnP devices:");
+                PhSetDialogItemText(WindowHandle, IDC_MESSAGE, PhTranslate(L"This service has registered the following PnP devices:"));
 
                 if (!EspEnumerateDriverPnpDevices(context))
                 {
@@ -776,7 +776,7 @@ INT_PTR CALLBACK EspPnPServiceDlgProc(
             }
             else
             {
-                PhSetDialogItemText(WindowHandle, IDC_MESSAGE, L"This service type doesn't support PnP devices.");
+                PhSetDialogItemText(WindowHandle, IDC_MESSAGE, PhTranslate(L"This service type doesn't support PnP devices."));
                 ShowWindow(context->ListViewHandle, SW_HIDE);
             }
 

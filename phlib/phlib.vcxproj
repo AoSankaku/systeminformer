@@ -199,6 +199,7 @@
     <ClCompile Include="kphcomms.c" />
     <ClCompile Include="lsamsup.c" />
     <ClCompile Include="lsasup.c" />
+    <ClCompile Include="localization.c" />
     <ClCompile Include="mapexlf.c" />
     <ClCompile Include="mapclr.c" />
     <ClCompile Include="mapimg.c" />
@@ -268,6 +269,7 @@
     <ClInclude Include="include\kphcomms.h" />
     <ClInclude Include="include\lsamsup.h" />
     <ClInclude Include="include\lsasup.h" />
+    <ClInclude Include="include\localization.h" />
     <ClInclude Include="include\mapclr.h" />
     <ClInclude Include="include\mapimg.h" />
     <ClInclude Include="include\mapldr.h" />

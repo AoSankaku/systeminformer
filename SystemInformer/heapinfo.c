@@ -516,13 +516,13 @@ VOID PhpEnumerateProcessHeaps(
                         switch (entry->HeapFrontEndType)
                         {
                         case 1:
-                            PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, L"NT Heap (Lookaside)");
+                            PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, PhTranslate(L"NT Heap (Lookaside)"));
                             break;
                         case 2:
-                            PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, L"NT Heap (LFH)");
+                            PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, PhTranslate(L"NT Heap (LFH)"));
                             break;
                         default:
-                            PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, L"NT Heap");
+                            PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, PhTranslate(L"NT Heap"));
                             break;
                         }
                     }
@@ -532,13 +532,13 @@ VOID PhpEnumerateProcessHeaps(
                         switch (entry->HeapFrontEndType)
                         {
                         case 1:
-                            PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, L"Segment Heap (Lookaside)");
+                            PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, PhTranslate(L"Segment Heap (Lookaside)"));
                             break;
                         case 2:
-                            PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, L"Segment Heap (LFH)");
+                            PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, PhTranslate(L"Segment Heap (LFH)"));
                             break;
                         default:
-                            PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, L"Segment Heap");
+                            PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, PhTranslate(L"Segment Heap"));
                             break;
                         }
                     }
@@ -601,13 +601,13 @@ VOID PhpEnumerateProcessHeaps(
                     switch (entry->HeapFrontEndType)
                     {
                     case 1:
-                        PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, L"NT Heap (Lookaside)");
+                        PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, PhTranslate(L"NT Heap (Lookaside)"));
                         break;
                     case 2:
-                        PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, L"NT Heap (LFH)");
+                        PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, PhTranslate(L"NT Heap (LFH)"));
                         break;
                     default:
-                        PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, L"NT Heap");
+                        PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, PhTranslate(L"NT Heap"));
                         break;
                     }
                 }
@@ -617,13 +617,13 @@ VOID PhpEnumerateProcessHeaps(
                     switch (entry->HeapFrontEndType)
                     {
                     case 1:
-                        PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, L"Segment Heap (Lookaside)");
+                        PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, PhTranslate(L"Segment Heap (Lookaside)"));
                         break;
                     case 2:
-                        PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, L"Segment Heap (LFH)");
+                        PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, PhTranslate(L"Segment Heap (LFH)"));
                         break;
                     default:
-                        PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, L"Segment Heap");
+                        PhSetListViewSubItem(Context->ListViewHandle, lvItemIndex, 7, PhTranslate(L"Segment Heap"));
                         break;
                     }
                 }
@@ -1408,10 +1408,10 @@ NTSTATUS NTAPI PhEnumProcessLocksCallback(
         switch (entry->Type)
         {
         case RTL_CRITSECT_TYPE:
-            PhSetListViewSubItem(context->ListViewHandle, lvItemIndex, 1, L"Critical section");
+            PhSetListViewSubItem(context->ListViewHandle, lvItemIndex, 1, PhTranslate(L"Critical section"));
             break;
         case RTL_RESOURCE_TYPE:
-            PhSetListViewSubItem(context->ListViewHandle, lvItemIndex, 1, L"Resource");
+            PhSetListViewSubItem(context->ListViewHandle, lvItemIndex, 1, PhTranslate(L"Resource"));
             break;
         }
 

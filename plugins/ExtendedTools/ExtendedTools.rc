@@ -1071,3 +1071,5 @@ IDI_WINSTA              ICON                    "resources\\winsta.ico"
 /////////////////////////////////////////////////////////////////////////////
 #endif    // not APSTUDIO_INVOKED
 
+
+#include "../../localization/generated/resources/plugins_ExtendedTools_ExtendedTools.rc"

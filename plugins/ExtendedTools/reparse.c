@@ -999,7 +999,7 @@ INT_PTR CALLBACK EtFindSecurityIdsDlgProc(
         {
             context->ListViewHandle = GetDlgItem(WindowHandle, IDC_REPARSE_LIST);
 
-            PhSetWindowText(WindowHandle, L"NTFS SecurityID");
+            PhSetWindowText(WindowHandle, PhTranslate(L"NTFS SecurityID"));
             PhSetApplicationWindowIcon(WindowHandle);
 
             ShowWindow(GetDlgItem(WindowHandle, IDRETRY), SW_HIDE);
@@ -1179,13 +1179,13 @@ INT_PTR CALLBACK EtReparseDlgProc(
             switch (context->MenuItemIndex)
             {
             case ID_REPARSE_POINTS:
-                PhSetWindowText(WindowHandle, L"NTFS Reparse Points");
+                PhSetWindowText(WindowHandle, PhTranslate(L"NTFS Reparse Points"));
                 break;
             case ID_REPARSE_OBJID:
-                PhSetWindowText(WindowHandle, L"NTFS Object Identifiers");
+                PhSetWindowText(WindowHandle, PhTranslate(L"NTFS Object Identifiers"));
                 break;
             case ID_REPARSE_SDDL:
-                PhSetWindowText(WindowHandle, L"NTFS Security Descriptors");
+                PhSetWindowText(WindowHandle, PhTranslate(L"NTFS Security Descriptors"));
                 break;
             }
 

@@ -434,13 +434,13 @@ BOOLEAN GeoLiteDownloadUpdateToFile(
                 WCHAR string[MAX_PATH];
 
                 // L"Downloaded: %s of %s (%.0f%%)\r\nSpeed: %s/s"
-                PhInitFormatS(&format[0], L"Downloaded: ");
+                PhInitFormatS(&format[0], PhTranslate(L"Downloaded: "));
                 PhInitFormatSize(&format[1], bytesTotalDownloaded);
-                PhInitFormatS(&format[2], L" of ");
+                PhInitFormatS(&format[2], PhTranslate(L" of "));
                 PhInitFormatSize(&format[3], httpContentLength);
                 PhInitFormatS(&format[4], L" (");
                 PhInitFormatU(&format[5], percent);
-                PhInitFormatS(&format[6], L"%)\r\nSpeed: ");
+                PhInitFormatS(&format[6], PhTranslate(L"%)\r\nSpeed: "));
                 PhInitFormatSize(&format[7], timeBitsPerSecond);
                 PhInitFormatS(&format[8], L"/s");
 
@@ -748,7 +748,7 @@ NTSTATUS GeoLiteUpdateTaskDialogThread(
     context->ParentWindowHandle = Parameter;
 
     config.dwFlags = TDF_ALLOW_DIALOG_CANCELLATION | TDF_CAN_BE_MINIMIZED;
-    config.pszContent = L"Initializing...";
+    config.pszContent = PhTranslate(L"Initializing...");
     config.lpCallbackData = (LONG_PTR)context;
     config.pfCallback = GeoLiteDialogBootstrapCallback;
 
@@ -859,13 +859,13 @@ VOID ShowGeoLiteUpdateDialog(
         config.pfCallback = GeoLiteMissingKeyTaskDialogCallbackProc;
         config.cxWidth = 200;
 
-        config.pszWindowTitle = L"Network Tools - GeoLite Updater";
-        config.pszMainInstruction = L"Unable to download GeoLite database updates.";
+        config.pszWindowTitle = PhTranslate(L"Network Tools - GeoLite Updater");
+        config.pszMainInstruction = PhTranslate(L"Unable to download GeoLite database updates.");
         config.pszContent =
-            L"A license key and account number are required to download GeoLite database updates and either the key or number are not configured.\n\n"
+            PhTranslate(L"A license key and account number are required to download GeoLite database updates and either the key or number are not configured.\n\n"
             L"GeoLite license keys and accounts are free. If you're unsure how to create keys then please review the documentation here: <a href=\"https://support.maxmind.com/hc/en-us/articles/4407111582235-Generate-a-License-Key\">Generate-a-License-Key</a>\n\n"
             L"Once you've created the key you can copy/paste the text into the Options window > NetworkTools settings and System Informer can start downloading GeoLite database updates.\n\n"
-            L"Special thanks to MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) for continuing free GeoLite services <3";
+            L"Special thanks to MaxMind (<a href=\"https://www.maxmind.com\">https://www.maxmind.com</a>) for continuing free GeoLite services <3");
 
         PhShowTaskDialog(&config, NULL, NULL, NULL);
     }

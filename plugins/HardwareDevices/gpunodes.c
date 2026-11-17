@@ -578,7 +578,7 @@ BOOLEAN GraphicsDeviceNodesMessageCallback(
 
                     // %.2f%% (Node %lu)
                     PhInitFormatF(&format[0], gpu * 100, 2);
-                    PhInitFormatS(&format[1], L"% (Node ");
+                    PhInitFormatS(&format[1], PhTranslate(L"% (Node "));
                     PhInitFormatU(&format[2], index);
                     PhInitFormatC(&format[3], L')');
 
@@ -652,11 +652,11 @@ BOOLEAN GraphicsDeviceNodesMessageCallback(
 
                         // %.2f%%\nNode %lu (%s) on %s\n%s
                         PhInitFormatF(&format[0], gpu * 100, 2);
-                        PhInitFormatS(&format[1], L"%\nNode ");
+                        PhInitFormatS(&format[1], PhTranslate(L"%\nNode "));
                         PhInitFormatU(&format[2], index);
                         PhInitFormatS(&format[3], L" (");
                         PhInitFormatSR(&format[4], engineName->sr);
-                        PhInitFormatS(&format[5], L") on ");
+                        PhInitFormatS(&format[5], PhTranslate(L") on "));
                         PhInitFormatSR(&format[6], context->Description->sr);
                         PhInitFormatC(&format[7], L'\n');
                         PhInitFormatSR(&format[8], PH_AUTO_T(PH_STRING, PhGetStatisticsTimeString(NULL, getTooltipText->Index))->sr);
@@ -669,9 +669,9 @@ BOOLEAN GraphicsDeviceNodesMessageCallback(
 
                         // %.2f%%\nNode %lu on %s\n%s
                         PhInitFormatF(&format[0], gpu * 100, 2);
-                        PhInitFormatS(&format[1], L"%\nNode ");
+                        PhInitFormatS(&format[1], PhTranslate(L"%\nNode "));
                         PhInitFormatU(&format[2], index);
-                        PhInitFormatS(&format[3], L" on ");
+                        PhInitFormatS(&format[3], PhTranslate(L" on "));
                         PhInitFormatSR(&format[4], context->Description->sr);
                         PhInitFormatC(&format[5], L'\n');
                         PhInitFormatSR(&format[6], PH_AUTO_T(PH_STRING, PhGetStatisticsTimeString(NULL, getTooltipText->Index))->sr);
@@ -684,7 +684,7 @@ BOOLEAN GraphicsDeviceNodesMessageCallback(
 
                         // %.2f%%\nNode %lu\n%s
                         PhInitFormatF(&format[0], gpu * 100, 2);
-                        PhInitFormatS(&format[1], L"%\nNode ");
+                        PhInitFormatS(&format[1], PhTranslate(L"%\nNode "));
                         PhInitFormatU(&format[2], index);
                         PhInitFormatC(&format[3], L'\n');
                         PhInitFormatSR(&format[4], PH_AUTO_T(PH_STRING, PhGetStatisticsTimeString(NULL, getTooltipText->Index))->sr);

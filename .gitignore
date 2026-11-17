@@ -157,6 +157,7 @@ plugins-extra/
 sdk/
 target/
 tools/thirdparty/vcpkg_installed/*
+tools/CustomSetupTool/x64/
 
 bin-cmake/
 build-*/

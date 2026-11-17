@@ -169,7 +169,9 @@ BOOLEAN EtpDiskPageCallback(
                 {
                     if (!PhGetOwnTokenAttributes().Elevated)
                     {
-                        TreeNew_SetEmptyText(WindowHandle, &DiskTreeEmptyText, 0);
+                        PH_STRINGREF emptyText;
+                        PhInitializeStringRef(&emptyText, PhTranslate(DiskTreeEmptyText.Buffer));
+                        TreeNew_SetEmptyText(WindowHandle, &emptyText, 0);
                     }
                 }
             }
@@ -1126,11 +1128,11 @@ PPH_STRING EtpGetDiskItemProcessName(
         if (DiskItem->ProcessName)
             PhInitFormatSR(&format[0], DiskItem->ProcessName->sr);
         else
-            PhInitFormatS(&format[0], L"Unknown process");
+            PhInitFormatS(&format[0], PhTranslate(L"Unknown process"));
     }
     else
     {
-        PhInitFormatS(&format[0], L"No process");
+        PhInitFormatS(&format[0], PhTranslate(L"No process"));
     }
 
     return PhFormat(format, RTL_NUMBER_OF(format), 0);

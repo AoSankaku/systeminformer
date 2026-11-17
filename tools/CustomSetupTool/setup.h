@@ -20,6 +20,7 @@
 #include <guisup.h>
 #include <prsht.h>
 #include <settings.h>
+#include <localization.h>
 #include <svcsup.h>
 #include <json.h>
 #include <mapldr.h>
@@ -53,7 +54,7 @@
 #define SETUP_SHOWUPDATEERROR (WM_APP + 10)
 #define SETUP_MAX_DOWNLOAD_SIZE (2ULL * 1024 * 1024 * 1024)
 
-#ifdef DEBUG
+#if defined(DEBUG) && !defined(PH_SETUP_FULL_INSTALL)
 #define FORCE_TEST_UPDATE_LOCAL_INSTALL 1
 #endif
 
@@ -92,7 +93,10 @@ typedef struct _PH_SETUP_CONTEXT
             ULONG SetupCreateDesktopShortcut : 1;
             ULONG SetupShortcutOptionsInitialized : 1;
             ULONG SetupDeferFinalize : 1; // keep the staged files' .bak backups until the caller finalizes/rolls back
-            ULONG Spare : 20;
+            ULONG SetupLanguageExplicit : 1;
+            ULONG SetupRestartWizard : 1;
+            ULONG SetupOperationSpecified : 1;
+            ULONG Spare : 17;
         };
     };
 
@@ -101,6 +105,8 @@ typedef struct _PH_SETUP_CONTEXT
     PPH_STRING SetupServiceName;
     PPH_STRING SetupStartMenuFolderName;
     PPH_STRING SetupPreviousStartMenuFolderName;
+    PCWSTR SetupLanguage; // canonical immutable locale identifier from PhGetUILanguages
+    PCWSTR SetupValidationLanguage; // non-NULL selects exit-only resource validation
 
     NTSTATUS LastStatus;
 
@@ -117,6 +123,25 @@ typedef struct _PH_SETUP_CONTEXT
 
 VOID SetupParseCommandLine(
     _In_ PPH_SETUP_CONTEXT Context
+    );
+
+BOOLEAN SetupSetLanguage(
+    _Inout_ PPH_SETUP_CONTEXT Context,
+    _In_ PCWSTR Locale,
+    _In_ BOOLEAN Explicit
+    );
+
+VOID SetupInitializeLanguage(
+    _Inout_ PPH_SETUP_CONTEXT Context
+    );
+
+PPH_STRING SetupGetLanguageCommandLine(
+    _In_ PPH_SETUP_CONTEXT Context,
+    _In_ PPH_STRINGREF CommandLine
+    );
+
+BOOLEAN SetupIsLanguageRightToLeft(
+    VOID
     );
 
 VOID SetupApplyDarkModeToPage(

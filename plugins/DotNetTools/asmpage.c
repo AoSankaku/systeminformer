@@ -1443,7 +1443,7 @@ static VOID DotNetUserDataCallback(
             break;
         case AppDomainDCStart_V1:
             {
-                static CONST PH_STRINGREF appDomainString = PH_STRINGREF_INIT(L"AppDomain: ");
+                PH_STRINGREF appDomainString;
                 PAppDomainLoadUnloadRundown_V1 data = UserData;
                 UNALIGNED PVOID offset;
                 PPH_STRING appDomainNameString;
@@ -1452,6 +1452,7 @@ static VOID DotNetUserDataCallback(
                 PDNA_NODE parentNode;
                 PDNA_NODE node;
 
+                PhInitializeStringRef(&appDomainString, PhTranslate(L"AppDomain: "));
                 offset = PTR_ADD_OFFSET(UserData, RTL_SIZEOF_THROUGH_FIELD(AppDomainLoadUnloadRundown_V1, AppDomainFlags));
                 appDomainNameString = DnCreateStringSafe(offset);
                 displayNameString = PhConcatStringRef2(&appDomainString, &appDomainNameString->sr);
@@ -1999,7 +2000,6 @@ NTSTATUS DotNetSosTraceQueryThreadStart(
 
     for (ULONG i = 0; i < appdomainlist->Count; i++)
     {
-        static CONST PH_STRINGREF string = PH_STRINGREF_INIT(L"AppDomain: ");
         PDN_PROCESS_APPDOMAIN_ENTRY entry = PhItemList(appdomainlist, i);
         PDNA_NODE parentNode;
 
@@ -2011,9 +2011,9 @@ NTSTATUS DotNetSosTraceQueryThreadStart(
         parentNode->u.AppDomain.AppDomainID = entry->AppDomainID;
         parentNode->u.AppDomain.AppDomainType = entry->AppDomainType;
         parentNode->u.AppDomain.DisplayName = PhFormatString(L"%s%s [%s]",
-            string.Buffer,
+            PhTranslate(L"AppDomain: "),
             PhGetStringOrDefault(entry->AppDomainName, L""),
-            PhGetStringOrDefault(entry->AppDomainStage, L"Unknown")
+            PhTranslate(PhGetStringOrDefault(entry->AppDomainStage, PhTranslate(L"Unknown")))
             );
         parentNode->StructureText = parentNode->u.AppDomain.DisplayName->sr;
         parentNode->IdText = FormatToHexString(entry->AppDomainID);
@@ -2378,7 +2378,7 @@ INT_PTR CALLBACK DotNetAsmPageDlgProc(
             PhCreateSearchControl(
                 hwndDlg,
                 context->SearchBoxHandle,
-                L"Search Assemblies (Ctrl+K)",
+                PhTranslate(L"Search Assemblies (Ctrl+K)"),
                 DotNetAsmSearchControlCallback,
                 context
                 );

@@ -214,7 +214,7 @@ INT_PTR CALLBACK EtPoolMonDlgProc(
             PhCreateSearchControl(
                 WindowHandle,
                 context->SearchboxHandle,
-                L"Search Pool Tags (Ctrl+K)",
+                PhTranslate(L"Search Pool Tags (Ctrl+K)"),
                 EtPoolMonSearchControlCallback,
                 context
                 );

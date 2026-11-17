@@ -1661,7 +1661,7 @@ VOID PePdbDumpDiaSourceFiles(
             Context,
             categoryNode,
             fileName ? fileName : L"SourceFile",
-            PhFormatString(L"Id: %lu, ChecksumType: %lu", uniqueId, checksumType)
+            PhFormatString(PhTranslate(L"Id: %lu, ChecksumType: %lu"), uniqueId, checksumType)
             );
 
         if (fileName)
@@ -1722,14 +1722,14 @@ VOID PePdbDumpDiaLineNumbers(
         if (fileName)
             name = PhFormatString(L"%s:%lu", fileName, line);
         else
-            name = PhFormatString(L"Line %lu", line);
+            name = PhFormatString(PhTranslate(L"Line %lu"), line);
 
         node = PePdbCreateSyntheticSymbolNode2(
             Context,
             categoryNode,
             name->Buffer,
             PhFormatString(
-                L"LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu",
+                PhTranslate(L"LineEnd: %lu, Column: %lu-%lu, Length: %lu, SourceFileId: %lu, CompilandId: %lu"),
                 lineEnd,
                 column,
                 columnEnd,
@@ -1791,7 +1791,7 @@ VOID PePdbDumpDiaInputAssemblyFiles(
             categoryNode,
             fileName ? fileName : L"InputAssemblyFile",
             PhFormatString(
-                L"Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s",
+                PhTranslate(L"Id: %lu, Index: %lu, TimeStamp: 0x%08lx, PdbAvailableAtILMerge: %s"),
                 uniqueId,
                 index,
                 timestamp,
@@ -1846,7 +1846,7 @@ VOID PePdbDumpDiaInjectedSource(
             categoryNode,
             fileName ? fileName : L"InjectedSource",
             PhFormatString(
-                L"VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu",
+                PhTranslate(L"VirtualFile: %s, ObjectFile: %s, Crc: 0x%08lx, Compression: %lu"),
                 virtualFileName ? virtualFileName : L"",
                 objectFileName ? objectFileName : L"",
                 crc,
@@ -1920,7 +1920,7 @@ VOID PePdbDumpDiaSectionContribs(
             categoryNode,
             name->Buffer,
             PhFormatString(
-                L"CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx",
+                PhTranslate(L"CompilandId: %lu, Flags: %s%s%s%s%s%s, DataCrc: 0x%08lx, RelocationsCrc: 0x%08lx"),
                 compilandId,
                 code ? L"Code " : L"",
                 initializedData ? L"InitializedData " : L"",
@@ -1979,13 +1979,13 @@ VOID PePdbDumpDiaSegments(
         IDiaSegment_get_write(segment, &write);
         IDiaSegment_get_execute(segment, &execute);
 
-        name = PhFormatString(L"Frame %lu", frame);
+        name = PhFormatString(PhTranslate(L"Frame %lu"), frame);
         node = PePdbCreateSyntheticSymbolNode2(
             Context,
             categoryNode,
             name->Buffer,
             PhFormatString(
-                L"AddressSection: %lu, Flags: %s%s%s",
+                PhTranslate(L"AddressSection: %lu, Flags: %s%s%s"),
                 addressSection,
                 read ? L"Read " : L"",
                 write ? L"Write " : L"",
@@ -2053,7 +2053,7 @@ VOID PePdbDumpDiaFrameData(
             categoryNode,
             name->Buffer,
             PhFormatString(
-                L"Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s",
+                PhTranslate(L"Locals: %lu, Params: %lu, MaxStack: %lu, Prolog: %lu, Type: %lu, FunctionStart: %s, AllocatesBasePointer: %s, Program: %s"),
                 lengthLocals,
                 lengthParams,
                 maxStack,

@@ -9,6 +9,7 @@ cmake_minimum_required(VERSION 3.30.0 FATAL_ERROR)
 project(SystemInformer)
 
 set(SI_ROOT ${CMAKE_CURRENT_SOURCE_DIR})
+include_directories("${SI_ROOT}")
 list(APPEND CMAKE_MODULE_PATH ${CMAKE_CURRENT_SOURCE_DIR}/cmake)
 include(commands)
 

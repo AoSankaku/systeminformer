@@ -495,11 +495,11 @@ VOID PvRefreshRecentFileList(
 
     if (Context->RecentFileList->Count == 0)
     {
-        PhSetWindowText(GetDlgItem(Context->WindowHandle, IDC_START_TITLE), L"No recent files");
+        PhSetWindowText(GetDlgItem(Context->WindowHandle, IDC_START_TITLE), PhTranslate(L"No recent files"));
     }
     else
     {
-        PhSetWindowText(GetDlgItem(Context->WindowHandle, IDC_START_TITLE), L"Open recent");
+        PhSetWindowText(GetDlgItem(Context->WindowHandle, IDC_START_TITLE), PhTranslate(L"Open recent"));
     }
 }
 

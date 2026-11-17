@@ -57,7 +57,7 @@ VOID DiskDeviceUpdatePanel(
         PhSetWindowText(Context->DiskDevicePanelActiveLabel, PhaFormatString(L"%.0f%%", Context->DiskEntry->ActiveTime)->Buffer);
 
     PhInitFormatF(&format[0], Context->DiskEntry->ResponseTime / PH_TICKS_PER_MS, 1);
-    PhInitFormatS(&format[1], L" ms");
+    PhInitFormatS(&format[1], PhTranslate(L" ms"));
 
     if (PhFormatToBuffer(format, 2, formatBuffer, sizeof(formatBuffer), NULL))
         PhSetWindowText(Context->DiskDevicePanelTimeLabel, formatBuffer);
@@ -96,9 +96,9 @@ VOID DiskDeviceUpdateTitle(
     if (Context->DiskEntry->PendingQuery)
     {
         if (Context->DiskPathLabel)
-            PhSetWindowText(Context->DiskPathLabel, L"Pending...");
+            PhSetWindowText(Context->DiskPathLabel, PhTranslate(L"Pending..."));
         if (Context->DiskNameLabel)
-            PhSetWindowText(Context->DiskNameLabel, L"Pending...");
+            PhSetWindowText(Context->DiskNameLabel, PhTranslate(L"Pending..."));
     }
     else
     {
@@ -125,7 +125,7 @@ VOID DiskDeviceUpdateDeviceMountPoints(
             PH_FORMAT format[5];
 
             // Disk %lu (%s)
-            PhInitFormatS(&format[0], L"Disk ");
+            PhInitFormatS(&format[0], PhTranslate(L"Disk "));
             PhInitFormatU(&format[1], DiskEntry->DiskIndex);
             PhInitFormatS(&format[2], L" (");
             PhInitFormatSR(&format[3], diskMountPoints->sr);
@@ -138,7 +138,7 @@ VOID DiskDeviceUpdateDeviceMountPoints(
             PH_FORMAT format[2];
 
             // Disk %lu
-            PhInitFormatS(&format[0], L"Disk ");
+            PhInitFormatS(&format[0], PhTranslate(L"Disk "));
             PhInitFormatU(&format[1], DiskEntry->DiskIndex);
 
             PhMoveReference(&DiskEntry->DiskIndexName, PhFormat(format, RTL_NUMBER_OF(format), 0));

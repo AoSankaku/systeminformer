@@ -967,3 +967,5 @@ IDI_APPICON             ICON                    "resources\\application.ico"
 /////////////////////////////////////////////////////////////////////////////
 
 
+
+#include "../../localization/generated/resources/tools_peview_peview.rc"
