@@ -67,7 +67,7 @@ typedef struct { BOOLEAN Expanded, Selected; ULONG Index, Level; BOOLEAN Visible
 typedef struct {
     PPH_STRING FileName, ProcessName;
     FLOAT CpuUsage;
-    struct { ULONG_PTR PagefileUsage; } VmCounters;
+    struct { ULONG_PTR PagefileUsage, WorkingSetSize; } VmCounters;
 } PH_PROCESS_ITEM, *PPH_PROCESS_ITEM;
 typedef struct _NODE {
     PH_TREENEW_NODE Node;
@@ -115,7 +115,7 @@ def harness():
         "PhpInitializeProcessNodeGrouping", "PhpIsProcessTreeHierarchical",
         "PhpShouldAggregateProcessNode", "PhpDeselectHiddenProcessNodes",
         "PhpIsProcessNodeCoveredBySelection", "PhpAddAndPropagateProcessItems", "PhGetSelectedAndPropagateProcessItems",
-        "PhpAccumulateField", "PhpAggregateField", "PhAggregateProcessFieldIfNeeded",
+        "PhpAccumulateField", "PhpAggregateField", "PhAggregateProcessFieldIfNeeded", "PhpAggregateFieldTotal",
     )]
     helpers = "\n".join(body[:body.index("{")] + ";" for body in bodies)
     helpers += "\n" + "\n".join(bodies)
@@ -152,12 +152,21 @@ static uintptr_t memory(PPH_PROCESS_NODE node) {
         node->ProcessItem, offsetof(PH_PROCESS_ITEM, VmCounters.PagefileUsage), &result);
     return result;
 }
+static uintptr_t resident(PPH_PROCESS_NODE node) {
+    uintptr_t result = 0;
+    PhAggregateProcessFieldIfNeeded(node, AggregateTypeIntPtr, AggregateProcessItem,
+        node->ProcessItem, offsetof(PH_PROCESS_ITEM, VmCounters.WorkingSetSize), &result);
+    return result;
+}
 int main(void) {
     PH_PROCESS_ITEM a = {L"C:\\Apps\\app.exe", L"app.exe", .01f, {100}};
     PH_PROCESS_ITEM b = {L"C:\\Apps\\APP.exe", L"app.exe", .50f, {1000}};
     PH_PROCESS_ITEM c = {L"C:\\Apps\\app.exe", L"app.exe", .10f, {200}};
     PH_PROCESS_ITEM d = {L"C:\\Other\\app.exe", L"app.exe", .20f, {500}};
     PH_PROCESS_ITEM e = {L"C:\\Windows\\explorer.exe", L"explorer.exe", .005f, {40}};
+    a.VmCounters.WorkingSetSize = 11; b.VmCounters.WorkingSetSize = 17;
+    c.VmCounters.WorkingSetSize = 3; d.VmCounters.WorkingSetSize = 200;
+    e.VmCounters.WorkingSetSize = 2;
     PH_LIST empty = {0, NULL};
     PVOID groupStorage[6][8] = {0}, groupRootItems[8] = {0};
     PH_LIST groupChildren[6] = {{0, groupStorage[0]}, {0, groupStorage[1]},
@@ -196,16 +205,29 @@ int main(void) {
     assert(root.Node.Expanded); /* Respect manual expansion as more children arrive. */
     root.Node.Expanded = FALSE;
     assert(fabsf(cpu(&root) - .61f) < .0001f && memory(&root) == 1300);
+    assert(resident(&root) == 31 && resident(&root) < resident(&other));
+    assert(memory(&root) > memory(&other)); /* Resident RAM and private commit rank differently. */
     explorer.Node.Expanded = FALSE;
     assert(fabsf(cpu(&explorer) - .005f) < .0001f && memory(&explorer) == 40);
     explorer.Node.Expanded = TRUE;
     assert(cpu(&root) > cpu(&other) && memory(&root) > memory(&other));
     root.Node.Expanded = TRUE;
     assert(fabsf(cpu(&root) - .61f) < .0001f && memory(&root) == 1300);
+    assert(resident(&root) == 31 && resident(&root) < resident(&other));
     assert(cpu(&root) > cpu(&other) && memory(&root) > memory(&other));
     child.Node.Expanded = TRUE;
     assert(fabsf(cpu(&root) - .61f) < .0001f && memory(&root) == 1300);
     assert(fabsf(cpu(&child) - .60f) < .0001f && memory(&child) == 1200);
+    assert(resident(&child) == 20 && resident(&root) == 31);
+    {
+        ULONG_PTR headerTotal = 0;
+        for (ULONG i = 0; i < all.Count; ++i) {
+            PPH_PROCESS_NODE item = all.Items[i];
+            PhpAggregateFieldTotal(item, AggregateTypeIntPtr, item->ProcessItem,
+                offsetof(PH_PROCESS_ITEM, VmCounters.WorkingSetSize), &headerTotal);
+        }
+        assert(headerTotal == 233); /* Count each process once, not parent aggregate + children. */
+    }
     child.Node.Expanded = FALSE;
     /* Expanded group selection includes its total without counting selected children twice. */
     {
@@ -216,9 +238,12 @@ int main(void) {
         other.Node.Selected = FALSE;
         PhGetSelectedAndPropagateProcessItems(&selected, &count);
         assert(count == 3);
-        ULONG_PTR bytes = 0;
-        for (ULONG i = 0; i < count; ++i) bytes += selected[i]->VmCounters.PagefileUsage;
-        assert(bytes == 1300);
+        ULONG_PTR bytes = 0, ram = 0;
+        for (ULONG i = 0; i < count; ++i) {
+            bytes += selected[i]->VmCounters.PagefileUsage;
+            ram += selected[i]->VmCounters.WorkingSetSize;
+        }
+        assert(bytes == 1300 && ram == 31);
         free(selected);
         explorer.Node.Selected = TRUE;
         PhGetSelectedAndPropagateProcessItems(&selected, &count);
@@ -240,6 +265,7 @@ int main(void) {
 
     PhCsGroupProcesses = FALSE; PhCsPropagateCpuUsage = TRUE;
     assert(!PhpIsProcessTreeHierarchical() && memory(&root) == 100);
+    assert(resident(&root) == 11);
     PhpDeselectHiddenProcessNodes();
     assert(child.Node.Selected && grand.Node.Selected);
     query.Node = NULL;
@@ -303,7 +329,7 @@ int main(void) {
     assert(ProcessNodeGroupsDirty);
     PhCsGroupProcesses = TRUE; PhpRebuildProcessNodeGroups();
     assert(root.GroupChildren->Count == 2 && memory(&root) == 1500);
-    puts("PASS: expansion keeps group totals/order, selected groups counted once, Explorer isolation, flat fallback, legacy settings, identity, selection, middle-click, removal, late parent, disabled adds");
+    puts("PASS: working set differs from commit, RAM header/selection count each process once, expansion keeps totals/order, Explorer isolation, flat fallback, legacy settings, identity, selection, removal, late parent, disabled adds");
     return 0;
 }
 """

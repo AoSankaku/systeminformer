@@ -81,6 +81,18 @@ The existing **Sort child processes** option can also preserve the tree, so leav
 it off if you want a fully flat sorted list. The advanced setting is
 `GroupProcesses` (default: `1`).
 
+Right-click a process-list column heading and choose **Edit columns…** to show,
+hide, or reorder columns. **RAM usage (working set)** counts pages currently
+resident in RAM, including private and shared pages. Shared pages can be counted
+in multiple processes, so process and group totals overlap and do not represent
+unique system RAM use. **Private commit (Private Bytes)** measures privately
+committed memory, including memory that is not currently in RAM. **Private RAM
+(private WS)** counts RAM-resident memory that is not shared. Group rows show
+their combined value for each metric.
+New layouts show RAM alongside private commit; existing saved layouts are kept.
+If RAM is hidden, enable it through **Edit columns…**. Hover over a memory value
+for a short explanation of the metric.
+
 同じ実行ファイルの子プロセスだけをまとめ、初期状態で折りたたみます。
 Explorer が起動した Code や Zoom など、別のアプリはそれぞれ独立した行に表示します。
 グループの親行には、展開・折りたたみに関係なくグループ内の合計使用量を表示します。
@@ -88,6 +100,14 @@ Explorer が起動した Code や Zoom など、別のアプリはそれぞれ�
 個別表示に戻すには、**View > Processes** または **Advanced** の設定一覧で
 **同じアプリのプロセスをまとめる**をオフにしてください。既存の
 **Sort child processes** もオフにすると、並べ替え時に完全な個別表示になります。
+
+プロセス一覧の列見出しを右クリックして **列の編集…** を選ぶと、列の表示・非表示や順序を変更できます。
+**RAM使用量（ワーキングセット）** は、現在RAMに常駐しているプライベートページと共有ページの量です。
+共有ページは複数のプロセスに重複して計上されるため、プロセスやグループの合計はシステムRAMの固有使用量とは一致しません。
+**コミット量（Private Bytes）** はプライベートなコミット量で、現在RAMに常駐していない領域も含みます。
+**専用RAM使用量（プライベートWS）** は共有ページを除くRAM常駐量です。グループ行には各指標の合計を表示します。
+既存の列構成は保持します。RAM列が表示されていない場合は **列の編集…** で追加してください。
+メモリの数値にマウスを重ねると、指標の説明を確認できます。
 
 If you are running System Informer from a USB drive, you may want to
 save System Informer's settings there as well. To do this, create a

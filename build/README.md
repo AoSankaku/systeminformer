@@ -31,8 +31,16 @@ companion DLLs; do not copy its EXE there by itself.
 Focused grouping regressions can be run from an x64 developer shell with
 `python tools/tests/process-tree/test_grouping.py`. The `verify_live.c` test in
 that directory additionally checks CPU and memory sorting in a task-owned hidden
-instance, including a same-executable parent/child fixture. Use an isolated
-settings file when running this live test.
+instance, including a same-executable parent/child fixture. Use
+`verify_live.exe --launch-hidden <EXE> <fixture-settings> --memory` to run it on a
+private Windows desktop that is never displayed. The `--columns-set` and
+`--columns-check` modes use the column editor's existing control APIs to check
+visibility/order persistence across two launches with the same isolated settings
+file. Neither the desktop nor any dialogs are switched to the input desktop.
+Use a fresh copy of the EXE/plugins and name the settings file exactly
+`<EXE-full-filename>.settings.xml` or `.settings.json` beside it. This enables
+portable mode so UserNotes uses an empty fixture database rather than roaming
+process policies. Do not copy user settings or plugin databases into the fixture.
 
 This section contains common errors, problems, and gotchas when building System Informer.
 If you're having trouble building then the information here is likely to resolve your problem.

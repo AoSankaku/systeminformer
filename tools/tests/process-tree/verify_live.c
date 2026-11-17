@@ -1,13 +1,19 @@
-/* Headless check of a task-owned System Informer instance. Compile with the core
- * headers, then run: verify_live.exe <SystemInformer PID> [--tabs]. No process actions are
- * invoked: only the instance's view sorting, expansion, and update pause change.
+/* Non-visible checks of a task-owned System Informer instance. Preferred usage:
+ * verify_live.exe --launch-hidden <EXE> <fixture-settings> <mode>
+ * Modes: --memory, --columns-set, --columns-check, --tabs. The launcher creates
+ * a private desktop, never displays it, and terminates only its own instance.
+ * Direct <PID> [mode] attachment is also available for controlled test instances.
+ * No service/process controls or working-set limits are changed.
  */
 #include <phapp.h>
 #include <proctree.h>
 #include <procprv.h>
 #include <mainwnd.h>
+#include <psapi.h>
 #include "../../../SystemInformer/resource.h"
 #include <stdio.h>
+
+#pragma comment(lib, "psapi.lib")
 
 static DWORD TargetPid;
 static HWND MainWindow;
@@ -51,6 +57,99 @@ static BOOL ReadRemote(PVOID address, PVOID buffer, SIZE_T size)
 {
     SIZE_T length;
     return ReadProcessMemory(Target, address, buffer, size, &length) && length == size;
+}
+
+static BOOL ReadColumn(ULONG id, PPH_TREENEW_COLUMN column)
+{
+    PVOID remote = VirtualAllocEx(Target, NULL, sizeof(*column), MEM_RESERVE | MEM_COMMIT, PAGE_READWRITE);
+    BOOL result;
+
+    if (!remote)
+        return FALSE;
+    result = SendMessageW(ProcessTree, TNM_GETCOLUMN, id, (LPARAM)remote) &&
+        ReadRemote(remote, column, sizeof(*column));
+    VirtualFreeEx(Target, remote, 0, MEM_RELEASE);
+    return result;
+}
+
+static BOOL SetColumnVisible(ULONG id, BOOLEAN visible)
+{
+    PH_TREENEW_COLUMN column = {0};
+    PVOID remote = VirtualAllocEx(Target, NULL, sizeof(column), MEM_RESERVE | MEM_COMMIT, PAGE_READWRITE);
+    BOOL result;
+    SIZE_T written;
+
+    if (!remote)
+        return FALSE;
+    column.Id = id;
+    column.Visible = visible;
+    result = WriteProcessMemory(Target, remote, &column, sizeof(column), &written) &&
+        written == sizeof(column) &&
+        SendMessageW(ProcessTree, TNM_SETCOLUMN, TN_COLUMN_FLAG_VISIBLE, (LPARAM)remote);
+    VirtualFreeEx(Target, remote, 0, MEM_RELEASE);
+    return result;
+}
+
+static BOOL CheckColumns(BOOL apply)
+{
+    // Same visibility/order APIs used by the existing column editor. Fixture only.
+    const ULONG order[] = {PHPRTLC_WORKINGSET, PHPRTLC_PRIVATEWS, PHPRTLC_PRIVATEBYTES,
+        PHPRTLC_CPU, PHPRTLC_PID, PHPRTLC_IOTOTALRATE, PHPRTLC_DESCRIPTION};
+    PH_TREENEW_COLUMN column;
+
+    if (apply)
+    {
+        PVOID remote;
+        SIZE_T written;
+        DWORD_PTR reply;
+
+        if (!ReadColumn(PHPRTLC_WORKINGSET, &column) || !column.Visible)
+        {
+            fputs("Fresh layout did not show the RAM working-set column\n", stderr);
+            return FALSE;
+        }
+        if (!SetColumnVisible(PHPRTLC_WORKINGSET, TRUE) ||
+            !SetColumnVisible(PHPRTLC_PRIVATEWS, TRUE) ||
+            !SetColumnVisible(PHPRTLC_USERNAME, FALSE))
+            return FALSE;
+        remote = VirtualAllocEx(Target, NULL, sizeof(order), MEM_RESERVE | MEM_COMMIT, PAGE_READWRITE);
+        if (!remote)
+            return FALSE;
+        BOOL result = WriteProcessMemory(Target, remote, order, sizeof(order), &written) &&
+            written == sizeof(order) &&
+            SendMessageW(ProcessTree, TNM_SETCOLUMNORDERARRAY, RTL_NUMBER_OF(order), (LPARAM)remote);
+        VirtualFreeEx(Target, remote, 0, MEM_RELEASE);
+        if (!result || !SendMessageTimeoutW(MainWindow, WM_PH_SAVE_ALL_SETTINGS, 0, 0,
+            SMTO_ABORTIFHUNG, 10000, &reply))
+            return FALSE;
+    }
+
+    for (ULONG i = 0; i < RTL_NUMBER_OF(order); i++)
+    {
+        if (!ReadColumn(order[i], &column) || !column.Visible || column.DisplayIndex != i)
+        {
+            fprintf(stderr, "Column %lu visibility/order mismatch at %lu\n", order[i], i);
+            return FALSE;
+        }
+    }
+    if (!ReadColumn(PHPRTLC_USERNAME, &column) || column.Visible)
+        return FALSE;
+    if (!ReadColumn(PHPRTLC_WORKINGSET, &column))
+        return FALSE;
+    WCHAR title[128] = {0};
+    for (SIZE_T i = 0; i < RTL_NUMBER_OF(title) - 1; i++)
+    {
+        if (!ReadRemote((PVOID)(column.Text + i), &title[i], sizeof(WCHAR)))
+            return FALSE;
+        if (!title[i])
+            break;
+    }
+    if (!wcsstr(title, L"RAM") ||
+        (!wcsstr(title, L"ワーキングセット") && !wcsstr(title, L"working set")))
+        return FALSE;
+    puts(apply ? "PASS: RAM/private-RAM columns shown, reordered and saved" :
+        "PASS: column visibility/order and RAM label survived application restart");
+    return TRUE;
 }
 
 static BOOL ReadText(PPH_STRING address, PWSTR buffer, SIZE_T capacity)
@@ -164,6 +263,60 @@ static BOOL CheckExpansionOrder(ULONG column, PH_SORT_ORDER sortOrder)
     return TRUE;
 }
 
+static BOOL ReadGroupWorkingSet(PVOID remote, SIZE_T *bytes, ULONG depth)
+{
+    PH_PROCESS_NODE node;
+    PH_LIST children;
+
+    if (depth > 64 || !ReadRemote(remote, &node, sizeof(node)) ||
+        !ReadRemote((PBYTE)node.ProcessItem + FIELD_OFFSET(PH_PROCESS_ITEM, VmCounters.WorkingSetSize), bytes, sizeof(*bytes)) ||
+        !ReadRemote(node.GroupChildren, &children, sizeof(children)) || children.Count > 8192)
+        return FALSE;
+    for (ULONG i = 0; i < children.Count; i++)
+    {
+        PVOID child;
+        SIZE_T childBytes;
+
+        if (!ReadRemote(children.Items + i, &child, sizeof(child)) ||
+            !ReadGroupWorkingSet(child, &childBytes, depth + 1))
+            return FALSE;
+        *bytes += childBytes;
+    }
+    return TRUE;
+}
+
+static BOOL CheckWorkingSetSort(PH_SORT_ORDER order)
+{
+    ULONG rows;
+    SIZE_T previous = 0;
+    BOOL first = TRUE;
+
+    SendMessageW(ProcessTree, TNM_SETSORT, PHPRTLC_WORKINGSET, order);
+    rows = (ULONG)SendMessageW(ProcessTree, TNM_GETFLATNODECOUNT, 0, 0);
+    for (ULONG i = 0; i < rows; i++)
+    {
+        PH_PROCESS_NODE node;
+        SIZE_T bytes;
+        PVOID remote = (PVOID)SendMessageW(ProcessTree, TNM_GETFLATNODE, i, 0);
+
+        if (!ReadRemote(remote, &node, FIELD_OFFSET(PH_PROCESS_NODE, TextCache)))
+            return FALSE;
+        if (node.Node.Level)
+            continue;
+        if (!ReadGroupWorkingSet(remote, &bytes, 0))
+            return FALSE;
+        if (!first && ((order == AscendingSortOrder && previous > bytes) ||
+            (order == DescendingSortOrder && previous < bytes)))
+        {
+            fputs("RAM group order does not match resident working-set totals\n", stderr);
+            return FALSE;
+        }
+        previous = bytes;
+        first = FALSE;
+    }
+    return !first;
+}
+
 static BOOL CheckCoreTabs(VOID)
 {
     const ULONG tabs[] = {1, 2, 0, 1, 0}; // Services, Network, Processes, repeat.
@@ -194,6 +347,100 @@ static BOOL CheckCoreTabs(VOID)
     return TRUE;
 }
 
+static BOOL CheckDefaultPlugins(HANDLE process)
+{
+    const PCWSTR expected[] = {L"AgentTools.dll", L"DotNetTools.dll", L"ExtendedNotifications.dll",
+        L"ExtendedServices.dll", L"ExtendedTools.dll", L"HardwareDevices.dll", L"NetworkTools.dll",
+        L"OnlineChecks.dll", L"ToolStatus.dll", L"Updater.dll", L"UserNotes.dll", L"WindowExplorer.dll"};
+    HMODULE modules[512];
+    DWORD bytes;
+
+    if (!EnumProcessModules(process, modules, sizeof(modules), &bytes) || bytes > sizeof(modules))
+        return FALSE;
+    for (ULONG i = 0; i < RTL_NUMBER_OF(expected); i++)
+    {
+        BOOL found = FALSE;
+        for (ULONG j = 0; j < bytes / sizeof(HMODULE); j++)
+        {
+            WCHAR name[MAX_PATH];
+            if (GetModuleBaseNameW(process, modules[j], name, RTL_NUMBER_OF(name)) &&
+                _wcsicmp(name, expected[i]) == 0)
+            {
+                found = TRUE;
+                break;
+            }
+        }
+        if (!found)
+        {
+            fwprintf(stderr, L"Missing plugin: %s\n", expected[i]);
+            return FALSE;
+        }
+    }
+    puts("PASS: all 12 default plugins loaded");
+    return TRUE;
+}
+
+int wmain(int argc, wchar_t **argv);
+
+static int LaunchOnPrivateDesktop(PWSTR executable, PWSTR settings, PWSTR mode)
+{
+    WCHAR desktopName[100], command[2048], pid[20], portableXml[2048], portableJson[2048];
+    STARTUPINFOW startup = {sizeof(startup)};
+    PROCESS_INFORMATION process = {0};
+    HDESK original = GetThreadDesktop(GetCurrentThreadId());
+    HDESK desktop;
+    int result = 1;
+
+    // Portable settings keep plugin databases beside this isolated fixture EXE.
+    // An arbitrary -settings path would still let UserNotes load roaming policies.
+    swprintf_s(portableXml, RTL_NUMBER_OF(portableXml), L"%s.settings.xml", executable);
+    swprintf_s(portableJson, RTL_NUMBER_OF(portableJson), L"%s.settings.json", executable);
+    if ((_wcsicmp(settings, portableXml) != 0 && _wcsicmp(settings, portableJson) != 0) ||
+        GetFileAttributesW(settings) == INVALID_FILE_ATTRIBUTES)
+    {
+        fputs("Use a fresh fixture EXE directory and an existing <EXE>.settings.xml/json portable file\n", stderr);
+        return 1;
+    }
+
+    swprintf_s(desktopName, RTL_NUMBER_OF(desktopName), L"CodexSI-verify-%lu-%llu", GetCurrentProcessId(), GetTickCount64());
+    desktop = CreateDesktopW(desktopName, NULL, NULL, 0,
+        DESKTOP_CREATEWINDOW | DESKTOP_ENUMERATE | DESKTOP_READOBJECTS | DESKTOP_WRITEOBJECTS, NULL);
+    if (!desktop || !SetThreadDesktop(desktop))
+    {
+        fputs("Could not create an isolated verification desktop\n", stderr);
+        if (desktop) CloseDesktop(desktop);
+        return 1;
+    }
+
+    // Never call SwitchDesktop: dialogs, menus and focus stay off the input desktop.
+    startup.lpDesktop = desktopName;
+    startup.dwFlags = STARTF_USESHOWWINDOW;
+    startup.wShowWindow = SW_HIDE;
+    swprintf_s(command, RTL_NUMBER_OF(command), L"\"%s\" -newinstance -nokph -hide -settings \"%s\"", executable, settings);
+    if (!CreateProcessW(executable, command, NULL, NULL, FALSE, CREATE_NO_WINDOW, NULL, NULL, &startup, &process))
+        goto CleanupDesktop;
+    if (WaitForInputIdle(process.hProcess, 15000) != 0)
+        goto CleanupProcess;
+    Sleep(2000);
+    if (!CheckDefaultPlugins(process.hProcess))
+        goto CleanupProcess;
+    puts("PASS: verification runs on a private desktop that is never displayed");
+    swprintf_s(pid, RTL_NUMBER_OF(pid), L"%lu", process.dwProcessId);
+    PWSTR arguments[] = {L"verify_live.exe", pid, mode};
+    result = wmain(3, arguments);
+
+CleanupProcess:
+    // Only the instance created above is terminated. User instances are untouched.
+    TerminateProcess(process.hProcess, 0);
+    WaitForSingleObject(process.hProcess, 5000);
+    CloseHandle(process.hThread);
+    CloseHandle(process.hProcess);
+CleanupDesktop:
+    SetThreadDesktop(original);
+    CloseDesktop(desktop);
+    return result;
+}
+
 int wmain(int argc, wchar_t **argv)
 {
     WCHAR executable[MAX_PATH], command[MAX_PATH + 32];
@@ -201,6 +448,9 @@ int wmain(int argc, wchar_t **argv)
     PROCESS_INFORMATION child = {0};
     ULONG cpuRows = 0, memoryRows = 0;
     int result = 1;
+
+    if (argc == 5 && wcscmp(argv[1], L"--launch-hidden") == 0)
+        return LaunchOnPrivateDesktop(argv[2], argv[3], argv[4]);
 
     if (argc == 2 && wcscmp(argv[1], L"--child") == 0)
     {
@@ -219,16 +469,22 @@ int wmain(int argc, wchar_t **argv)
         VirtualFree((PVOID)memory, 0, MEM_RELEASE);
         return 0;
     }
-    if (argc != 2 && !(argc == 3 && wcscmp(argv[2], L"--tabs") == 0))
+    if (argc != 2 && !(argc == 3 && (wcscmp(argv[2], L"--tabs") == 0 ||
+        wcscmp(argv[2], L"--columns-set") == 0 || wcscmp(argv[2], L"--columns-check") == 0 ||
+        wcscmp(argv[2], L"--memory") == 0)))
         return 2;
     TargetPid = wcstoul(argv[1], NULL, 10);
-    Target = OpenProcess(PROCESS_VM_READ | PROCESS_QUERY_LIMITED_INFORMATION, FALSE, TargetPid);
+    ULONG access = PROCESS_VM_READ | PROCESS_QUERY_INFORMATION;
+    if (argc == 3 && wcsncmp(argv[2], L"--columns-", 10) == 0)
+        access |= PROCESS_VM_WRITE | PROCESS_VM_OPERATION;
+    Target = OpenProcess(access, FALSE, TargetPid);
     if (!Target)
         return 3;
-    if (argc == 3)
+    if (argc == 3 && wcscmp(argv[2], L"--memory") != 0)
     {
         EnumWindows(FindMain, 0);
-        result = MainWindow && CheckCoreTabs() ? 0 : 1;
+        result = MainWindow && (wcscmp(argv[2], L"--tabs") == 0 ? CheckCoreTabs() :
+            CheckColumns(wcscmp(argv[2], L"--columns-set") == 0)) ? 0 : 1;
         CloseHandle(Target);
         return result;
     }
@@ -250,9 +506,12 @@ int wmain(int argc, wchar_t **argv)
     if (!CheckExpansionOrder(PHPRTLC_CPU, DescendingSortOrder) ||
         !CheckExpansionOrder(PHPRTLC_CPU, AscendingSortOrder) ||
         !CheckExpansionOrder(PHPRTLC_PRIVATEBYTES, DescendingSortOrder) ||
-        !CheckExpansionOrder(PHPRTLC_PRIVATEBYTES, AscendingSortOrder))
+        !CheckExpansionOrder(PHPRTLC_PRIVATEBYTES, AscendingSortOrder) ||
+        !CheckExpansionOrder(PHPRTLC_WORKINGSET, DescendingSortOrder) ||
+        !CheckExpansionOrder(PHPRTLC_WORKINGSET, AscendingSortOrder) ||
+        !CheckWorkingSetSort(AscendingSortOrder) || !CheckWorkingSetSort(DescendingSortOrder))
         goto Cleanup;
-    puts("PASS: expanding/collapsing preserves CPU/memory group order in both directions");
+    puts("PASS: RAM ordering matches resident totals; CPU/commit/RAM group order survives expansion in both directions");
     SendMessageW(MainWindow, WM_COMMAND, ID_VIEW_EXPANDALL, 0);
     SendMessageW(ProcessTree, TNM_SETSORT, PHPRTLC_CPU, DescendingSortOrder);
     if (!CheckRows(child.dwProcessId, &cpuRows))
