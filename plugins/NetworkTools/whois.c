@@ -1364,7 +1364,7 @@ VOID ShowWhoisWindow(
     PhCreateThread2(NetworkWhoisDialogThreadStart, context);
 }
 
-VOID ShowWhoisWindowFromAddress(
+VOID NTAPI ShowWhoisWindowFromAddress(
     _In_ HWND ParentWindowHandle,
     _In_ PPH_IP_ENDPOINT RemoteEndpoint
     )
@@ -1377,8 +1377,8 @@ VOID ShowWhoisWindowFromAddress(
     memcpy_s(
         &context->RemoteEndpoint,
         sizeof(context->RemoteEndpoint),
-        &RemoteEndpoint,
-        sizeof(RemoteEndpoint)
+        RemoteEndpoint,
+        sizeof(*RemoteEndpoint)
         );
 
     PhCreateThread2(NetworkWhoisDialogThreadStart, context);

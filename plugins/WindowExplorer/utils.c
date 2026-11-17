@@ -366,6 +366,39 @@ VOID WeSetWindowToDpiForTesting(
         NtUserForceWindowToDpiForTest_I(WindowHandle, WindowDPI);
 }
 
+VOID WeShowWindowDpiDialog(
+    _In_ HWND ParentWindowHandle,
+    _In_ HWND TargetWindowHandle
+    )
+{
+    PPH_STRING selectedChoice = NULL;
+
+    while (PhaChoiceDialog(
+        ParentWindowHandle,
+        L"Enter new Window DPI:",
+        L"Enter new Window DPI:",
+        NULL,
+        0,
+        NULL,
+        PH_CHOICE_DIALOG_USER_CHOICE,
+        &selectedChoice,
+        NULL,
+        NULL
+        ))
+    {
+        LONG64 value;
+
+        if (selectedChoice->Length == 0)
+            continue;
+
+        if (PhStringToInteger64(&selectedChoice->sr, 0, &value) && value > 0 && value <= MAXLONG)
+        {
+            WeSetWindowToDpiForTesting(TargetWindowHandle, (LONG)value);
+            break;
+        }
+    }
+}
+
 NTSTATUS WeDestroyRemoteWindow(
     _In_ HWND TargetWindow,
     _In_ HANDLE ProcessId

@@ -143,9 +143,9 @@ VOID ShowPingWindow(
     _In_ PPH_NETWORK_ITEM NetworkItem
     );
 
-VOID ShowPingWindowFromAddress(
+VOID NTAPI ShowPingWindowFromAddress(
     _In_ HWND ParentWindowHandle,
-    _In_ PH_IP_ENDPOINT RemoteEndpoint
+    _In_ PPH_IP_ENDPOINT RemoteEndpoint
     );
 
 // whois.c
@@ -194,7 +194,7 @@ VOID ShowWhoisWindow(
     _In_ PPH_NETWORK_ITEM NetworkItem
     );
 
-VOID ShowWhoisWindowFromAddress(
+VOID NTAPI ShowWhoisWindowFromAddress(
     _In_ HWND ParentWindowHandle,
     _In_ PPH_IP_ENDPOINT RemoteEndpoint
     );
@@ -266,7 +266,7 @@ VOID ShowTracertWindow(
     _In_ PPH_NETWORK_ITEM NetworkItem
     );
 
-VOID ShowTracertWindowFromAddress(
+VOID NTAPI ShowTracertWindowFromAddress(
     _In_ HWND ParentWindowHandle,
     _In_ PPH_IP_ENDPOINT RemoteEndpoint
     );
