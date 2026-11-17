@@ -2726,6 +2726,19 @@
         }
       ]
     },
+    "ProcessTreeListRamColumnVersion": {
+      "description": "Nonnegative integer migration version.\n\nSetting: Records whether the process tree list RAM working-set column migration has been applied.",
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^\\d+$"
+        },
+        {
+          "type": "integer",
+          "minimum": 0
+        }
+      ]
+    },
     "ProcessTreeListNameDefault": {
       "description": "Boolean-like flag stored as '0' or '1'.\n\nSetting: Sets the default name column for the process tree list.",
       "anyOf": [

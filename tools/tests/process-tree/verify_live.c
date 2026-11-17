@@ -1,6 +1,7 @@
 /* Non-visible checks of a task-owned System Informer instance. Preferred usage:
  * verify_live.exe --launch-hidden <EXE> <fixture-settings> <mode>
- * Modes: --memory, --columns-set, --columns-check, --tabs. The launcher creates
+ * Modes: --memory, --columns-set/check, --migrate-seed/check/hide/hidden-check,
+ * and --tabs. The launcher creates
  * a private desktop, never displays it, and terminates only its own instance.
  * Direct <PID> [mode] attachment is also available for controlled test instances.
  * No service/process controls or working-set limits are changed.
@@ -88,6 +89,117 @@ static BOOL SetColumnVisible(ULONG id, BOOLEAN visible)
         SendMessageW(ProcessTree, TNM_SETCOLUMN, TN_COLUMN_FLAG_VISIBLE, (LPARAM)remote);
     VirtualFreeEx(Target, remote, 0, MEM_RELEASE);
     return result;
+}
+
+static BOOL SetColumnWidth(ULONG id, LONG width)
+{
+    PH_TREENEW_COLUMN column = {0};
+    SIZE_T written;
+    PVOID remote = VirtualAllocEx(Target, NULL, sizeof(column), MEM_RESERVE | MEM_COMMIT, PAGE_READWRITE);
+    BOOL result;
+
+    if (!remote)
+        return FALSE;
+    column.Id = id;
+    column.Width = width;
+    result = WriteProcessMemory(Target, remote, &column, sizeof(column), &written) &&
+        written == sizeof(column) && SendMessageW(ProcessTree, TNM_SETCOLUMN, TN_COLUMN_WIDTH, (LPARAM)remote);
+    VirtualFreeEx(Target, remote, 0, MEM_RELEASE);
+    return result;
+}
+
+static BOOL SetColumnOrder(const ULONG *order, ULONG count)
+{
+    SIZE_T bytes = count * sizeof(ULONG), written;
+    PVOID remote = VirtualAllocEx(Target, NULL, bytes, MEM_RESERVE | MEM_COMMIT, PAGE_READWRITE);
+    BOOL result;
+
+    if (!remote)
+        return FALSE;
+    result = WriteProcessMemory(Target, remote, order, bytes, &written) && written == bytes &&
+        SendMessageW(ProcessTree, TNM_SETCOLUMNORDERARRAY, count, (LPARAM)remote);
+    VirtualFreeEx(Target, remote, 0, MEM_RELEASE);
+    return result;
+}
+
+static BOOL CheckMigration(PCWSTR mode)
+{
+    BOOL seed = wcscmp(mode, L"--migrate-seed") == 0;
+    BOOL hide = wcscmp(mode, L"--migrate-hide") == 0;
+    BOOL hidden = seed || hide || wcscmp(mode, L"--migrate-hidden-check") == 0;
+    ULONG plugin = ULONG_MAX, count = 0, order[10];
+    ULONG maxId = (ULONG)SendMessageW(ProcessTree, TNM_GETMAXID, 0, 0);
+    PH_TREENEW_COLUMN column;
+    DWORD_PTR reply;
+    BOOL fixedName;
+
+    for (ULONG id = PHPRTLC_MAXIMUM; id <= min(maxId, PHPRTLC_MAXIMUM + 512); id++)
+    {
+        if (ReadColumn(id, &column))
+        {
+            plugin = id;
+            break;
+        }
+    }
+    if (plugin == ULONG_MAX || !ReadColumn(PHPRTLC_NAME, &column))
+        return FALSE;
+    fixedName = column.Fixed && column.Visible;
+    if (!column.Fixed && column.Visible)
+        order[count++] = PHPRTLC_NAME;
+    order[count++] = PHPRTLC_CPU;
+    order[count++] = PHPRTLC_DESCRIPTION;
+    order[count++] = plugin;
+    if (!hidden)
+        order[count++] = PHPRTLC_WORKINGSET;
+    order[count++] = PHPRTLC_PRIVATEBYTES;
+    order[count++] = PHPRTLC_PID;
+    order[count++] = PHPRTLC_IOTOTALRATE;
+
+    if (seed || hide)
+    {
+        if (!SetColumnVisible(PHPRTLC_WORKINGSET, FALSE) ||
+            !SetColumnVisible(PHPRTLC_PRIVATEBYTES, TRUE) ||
+            !SetColumnVisible(PHPRTLC_USERNAME, FALSE) || !SetColumnVisible(PHPRTLC_PRIVATEWS, FALSE) ||
+            !SetColumnVisible(plugin, TRUE) || !SetColumnWidth(PHPRTLC_PID, 93) ||
+            !SetColumnWidth(PHPRTLC_PRIVATEBYTES, 137) || !SetColumnOrder(order, count))
+            return FALSE;
+        SendMessageW(ProcessTree, TNM_SETSORT, PHPRTLC_PRIVATEBYTES, DescendingSortOrder);
+        if (!SendMessageTimeoutW(MainWindow, WM_PH_SAVE_ALL_SETTINGS, 0, 0,
+            SMTO_ABORTIFHUNG, 10000, &reply))
+            return FALSE;
+    }
+
+    for (ULONG i = 0; i < count; i++)
+    {
+        if (!ReadColumn(order[i], &column) || !column.Visible || column.DisplayIndex != i)
+        {
+            fprintf(stderr, "Migration changed column %lu order/visibility at %lu\n", order[i], i);
+            return FALSE;
+        }
+    }
+    if (!ReadColumn(PHPRTLC_WORKINGSET, &column) || column.Visible == hidden ||
+        !ReadColumn(PHPRTLC_USERNAME, &column) || column.Visible ||
+        !ReadColumn(PHPRTLC_PRIVATEWS, &column) || column.Visible ||
+        !ReadColumn(PHPRTLC_PID, &column) || column.Width != 93 ||
+        !ReadColumn(PHPRTLC_PRIVATEBYTES, &column) || column.Width != 137)
+        return FALSE;
+    if ((ULONG)SendMessageW(ProcessTree, TNM_GETVISIBLECOLUMNCOUNT, 0, 0) != count + (fixedName ? 1 : 0))
+        return FALSE;
+
+    ULONG sort[2];
+    PVOID remote = VirtualAllocEx(Target, NULL, sizeof(sort), MEM_RESERVE | MEM_COMMIT, PAGE_READWRITE);
+    if (!remote)
+        return FALSE;
+    BOOL result = SendMessageW(ProcessTree, TNM_GETSORT, (WPARAM)remote, (LPARAM)((PULONG)remote + 1)) &&
+        ReadRemote(remote, sort, sizeof(sort));
+    VirtualFreeEx(Target, remote, 0, MEM_RELEASE);
+    if (!result || sort[0] != PHPRTLC_PRIVATEBYTES || sort[1] != DescendingSortOrder)
+        return FALSE;
+    puts(seed ? "PASS: legacy fixture saved with hidden RAM and custom/plugin columns" :
+        hide ? "PASS: user can hide RAM after migration" :
+        hidden ? "PASS: hidden RAM preference survived restart without reapplying migration" :
+        "PASS: RAM migrated beside commit; other column order/widths/plugin/sort preserved");
+    return TRUE;
 }
 
 static BOOL CheckColumns(BOOL apply)
@@ -471,11 +583,11 @@ int wmain(int argc, wchar_t **argv)
     }
     if (argc != 2 && !(argc == 3 && (wcscmp(argv[2], L"--tabs") == 0 ||
         wcscmp(argv[2], L"--columns-set") == 0 || wcscmp(argv[2], L"--columns-check") == 0 ||
-        wcscmp(argv[2], L"--memory") == 0)))
+        wcscmp(argv[2], L"--memory") == 0 || wcsncmp(argv[2], L"--migrate-", 10) == 0)))
         return 2;
     TargetPid = wcstoul(argv[1], NULL, 10);
     ULONG access = PROCESS_VM_READ | PROCESS_QUERY_INFORMATION;
-    if (argc == 3 && wcsncmp(argv[2], L"--columns-", 10) == 0)
+    if (argc == 3 && (wcsncmp(argv[2], L"--columns-", 10) == 0 || wcsncmp(argv[2], L"--migrate-", 10) == 0))
         access |= PROCESS_VM_WRITE | PROCESS_VM_OPERATION;
     Target = OpenProcess(access, FALSE, TargetPid);
     if (!Target)
@@ -484,6 +596,7 @@ int wmain(int argc, wchar_t **argv)
     {
         EnumWindows(FindMain, 0);
         result = MainWindow && (wcscmp(argv[2], L"--tabs") == 0 ? CheckCoreTabs() :
+            wcsncmp(argv[2], L"--migrate-", 10) == 0 ? CheckMigration(argv[2]) :
             CheckColumns(wcscmp(argv[2], L"--columns-set") == 0)) ? 0 : 1;
         CloseHandle(Target);
         return result;

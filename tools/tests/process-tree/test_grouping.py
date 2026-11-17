@@ -18,7 +18,7 @@ SOURCE = (ROOT / "SystemInformer/proctree.c").read_text(encoding="utf-8")
 
 def function(name):
     match = re.search(
-        rf"\n(?:static |FORCEINLINE )?(?:VOID|BOOLEAN|PPH_LIST|PPH_PROCESS_NODE) {name}\([^;]*?\n    \)\n\{{",
+        rf"\n(?:static |FORCEINLINE )?(?:VOID|BOOLEAN|ULONG|PPH_LIST|PPH_PROCESS_NODE) {name}\([^;]*?\n    \)\n\{{",
         SOURCE,
     )
     if not match:
@@ -54,6 +54,7 @@ PREAMBLE = r"""
 #define DEFAULT_UNREACHABLE default: abort()
 #define STATUS_INVALID_PARAMETER 1
 #define PTR_ADD_OFFSET(p, n) ((char *)(p) + (n))
+#define RTL_NUMBER_OF(array) (sizeof(array) / sizeof((array)[0]))
 typedef void VOID, *PVOID;
 typedef int BOOLEAN;
 typedef unsigned long ULONG, *PULONG;
@@ -91,7 +92,8 @@ static ULONG ProcessTreeListSortColumn;
 static PPH_LIST ProcessNodeList, ProcessNodeRootList, ProcessNodeGroupRootList;
 static BOOLEAN ProcessNodeGroupsDirty;
 static PVOID ProcessTreeListHandle;
-enum { PHPRTLC_PID = 1, TreeNewSelectionChanged };
+enum { PHPRTLC_NAME = 0, PHPRTLC_PID = 1, PHPRTLC_CPU = 2,
+    PHPRTLC_PRIVATEBYTES = 4, PHPRTLC_WORKINGSET = 12, TreeNewSelectionChanged = 999 };
 static BOOLEAN PhIsNullOrEmptyString(PPH_STRING s) { return !s || !*s; }
 static BOOLEAN PhEqualString(PPH_STRING a, PPH_STRING b, BOOLEAN ignoreCase) { (void)ignoreCase; return _wcsicmp(a, b) == 0; }
 static VOID PhRaiseStatus(int status) { (void)status; abort(); }
@@ -116,6 +118,7 @@ def harness():
         "PhpShouldAggregateProcessNode", "PhpDeselectHiddenProcessNodes",
         "PhpIsProcessNodeCoveredBySelection", "PhpAddAndPropagateProcessItems", "PhGetSelectedAndPropagateProcessItems",
         "PhpAccumulateField", "PhpAggregateField", "PhAggregateProcessFieldIfNeeded", "PhpAggregateFieldTotal",
+        "PhpBuildRamColumnOrder",
     )]
     helpers = "\n".join(body[:body.index("{")] + ";" for body in bodies)
     helpers += "\n" + "\n".join(bodies)
@@ -140,6 +143,36 @@ static ULONG middle_click_end(PPH_PROCESS_NODE node) {
 
 
 TESTS = r"""
+static void expect_ram_order(const ULONG *input, ULONG count, const ULONG *expected, ULONG expectedCount) {
+    ULONG original[20] = {0}, result[22] = {0};
+    assert(count <= 20);
+    if (count) memcpy(original, input, count * sizeof(ULONG));
+    assert(PhpBuildRamColumnOrder(original, count, result) == expectedCount);
+    assert(memcmp(result, expected, expectedCount * sizeof(ULONG)) == 0);
+    if (count) assert(memcmp(original, input, count * sizeof(ULONG)) == 0);
+}
+static void test_ram_migration_order(void) {
+    ULONG old1[] = {1,2,3,4,5,6}, want1[] = {1,2,3,12,4,5,6};
+    ULONG old2[] = {1,12,4,2}, want2[] = {1,12,4,2};
+    ULONG old3[] = {12,2,9001,4,1}, want3[] = {2,9001,12,4,1};
+    ULONG old4[] = {1,12,9001,2}, want4[] = {1,12,4,9001,2};
+    ULONG old5[] = {0,2,9001,1,6}, want5[] = {0,2,12,4,9001,1,6};
+    ULONG old6[] = {0,9001,1,6}, want6[] = {0,9001,1,12,4,6};
+    ULONG old7[] = {0,9001,6}, want7[] = {0,12,4,9001,6};
+    ULONG old8[] = {9001,6}, want8[] = {12,4,9001,6};
+    ULONG old9[] = {1,12,12,4,4,9001}, want9[] = {1,12,4,9001};
+    ULONG empty[] = {12,4};
+    expect_ram_order(old1, 6, want1, 7);
+    expect_ram_order(old2, 4, want2, 4);
+    expect_ram_order(old3, 5, want3, 5);
+    expect_ram_order(old4, 4, want4, 5);
+    expect_ram_order(old5, 5, want5, 7);
+    expect_ram_order(old6, 4, want6, 6);
+    expect_ram_order(old7, 3, want7, 5);
+    expect_ram_order(old8, 2, want8, 4);
+    expect_ram_order(old9, 6, want9, 4);
+    expect_ram_order(NULL, 0, empty, 2);
+}
 static float cpu(PPH_PROCESS_NODE node) {
     float result = 0;
     PhAggregateProcessFieldIfNeeded(node, AggregateTypeFloat, AggregateProcessItem,
@@ -159,6 +192,7 @@ static uintptr_t resident(PPH_PROCESS_NODE node) {
     return result;
 }
 int main(void) {
+    test_ram_migration_order();
     PH_PROCESS_ITEM a = {L"C:\\Apps\\app.exe", L"app.exe", .01f, {100}};
     PH_PROCESS_ITEM b = {L"C:\\Apps\\APP.exe", L"app.exe", .50f, {1000}};
     PH_PROCESS_ITEM c = {L"C:\\Apps\\app.exe", L"app.exe", .10f, {200}};
@@ -329,7 +363,7 @@ int main(void) {
     assert(ProcessNodeGroupsDirty);
     PhCsGroupProcesses = TRUE; PhpRebuildProcessNodeGroups();
     assert(root.GroupChildren->Count == 2 && memory(&root) == 1500);
-    puts("PASS: working set differs from commit, RAM header/selection count each process once, expansion keeps totals/order, Explorer isolation, flat fallback, legacy settings, identity, selection, removal, late parent, disabled adds");
+    puts("PASS: RAM layout migration preserves anchors/plugin order without duplicates; working set/commit, group totals/order, selection, identity and process lifecycle regressions");
     return 0;
 }
 """

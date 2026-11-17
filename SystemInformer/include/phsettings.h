@@ -464,6 +464,7 @@ EXT ULONG PhCsProcessMonitorCacheLimit;
 #define SETTING_PROCESS_TREE_COLUMN_SET_CONFIG                      L"ProcessTreeColumnSetConfig"
 #define SETTING_PROCESS_TREE_LIST_COLUMNS                           L"ProcessTreeListColumns"
 #define SETTING_PROCESS_TREE_LIST_SORT                              L"ProcessTreeListSort"
+#define SETTING_PROCESS_TREE_LIST_RAM_COLUMN_VERSION                L"ProcessTreeListRamColumnVersion"
 #define SETTING_PROCESS_TREE_LIST_NAME_DEFAULT                      L"ProcessTreeListNameDefault"
 #define SETTING_PROCESS_TREE_LIST_HEATMAP                           L"ProcessTreeListHeatmap"
 #define SETTING_PROC_PROP_PAGE                                      L"ProcPropPage"

@@ -41,6 +41,11 @@ Use a fresh copy of the EXE/plugins and name the settings file exactly
 `<EXE-full-filename>.settings.xml` or `.settings.json` beside it. This enables
 portable mode so UserNotes uses an empty fixture database rather than roaming
 process policies. Do not copy user settings or plugin databases into the fixture.
+The `--migrate-seed` mode saves a legacy-style layout with RAM hidden, plugin
+columns and custom widths/sort. In the stopped fixture, reset
+`ProcessTreeListRamColumnVersion` to `0`, then launch with `--migrate-check` to
+verify the one-time insertion. `--migrate-hide` followed by `--migrate-hidden-check`
+checks that later user choices are retained on restart.
 
 This section contains common errors, problems, and gotchas when building System Informer.
 If you're having trouble building then the information here is likely to resolve your problem.

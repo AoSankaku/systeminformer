@@ -89,7 +89,9 @@ unique system RAM use. **Private commit (Private Bytes)** measures privately
 committed memory, including memory that is not currently in RAM. **Private RAM
 (private WS)** counts RAM-resident memory that is not shared. Group rows show
 their combined value for each metric.
-New layouts show RAM alongside private commit; existing saved layouts are kept.
+New layouts show RAM alongside private commit. After upgrading, the first launch
+adds both columns side by side to existing layouts once, preserving the order and
+widths of the other saved columns. You can hide either column afterward.
 If RAM is hidden, enable it through **Edit columns…**. Hover over a memory value
 for a short explanation of the metric.
 
@@ -106,7 +108,9 @@ Explorer が起動した Code や Zoom など、別のアプリはそれぞれ�
 共有ページは複数のプロセスに重複して計上されるため、プロセスやグループの合計はシステムRAMの固有使用量とは一致しません。
 **コミット量（Private Bytes）** はプライベートなコミット量で、現在RAMに常駐していない領域も含みます。
 **専用RAM使用量（プライベートWS）** は共有ページを除くRAM常駐量です。グループ行には各指標の合計を表示します。
-既存の列構成は保持します。RAM列が表示されていない場合は **列の編集…** で追加してください。
+新しいレイアウトではRAM使用量をコミット量の隣に表示します。アップグレード後の初回起動時にも、
+既存レイアウトへこの2列を一度だけ隣り合わせに追加し、他の列の順序と幅は保持します。
+追加後はどちらの列も非表示にできます。RAM列が表示されていない場合は **列の編集…** で追加してください。
 メモリの数値にマウスを重ねると、指標の説明を確認できます。
 
 If you are running System Informer from a USB drive, you may want to

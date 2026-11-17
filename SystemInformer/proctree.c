@@ -417,6 +417,163 @@ VOID PhLoadSettingsProcessTreeUpdateMask(
     PhInitializeProcessTreeColumnHeaderCache();
 }
 
+static ULONG PhpBuildRamColumnOrder(
+    _In_reads_(Count) PULONG OldOrder,
+    _In_ ULONG Count,
+    _Out_writes_(Count + 2) PULONG NewOrder
+    )
+{
+    ULONG anchorIndex = ULONG_MAX;
+    BOOLEAN anchorAfter = FALSE;
+    ULONG insertIndex = 0;
+    ULONG filteredCount = 0;
+    ULONG i;
+
+    // Prefer the old commit position, then the old working-set position.
+    for (i = 0; i < Count; i++)
+    {
+        if (OldOrder[i] == PHPRTLC_PRIVATEBYTES)
+        {
+            anchorIndex = i;
+            break;
+        }
+    }
+
+    if (anchorIndex == ULONG_MAX)
+    {
+        for (i = 0; i < Count; i++)
+        {
+            if (OldOrder[i] == PHPRTLC_WORKINGSET)
+            {
+                anchorIndex = i;
+                break;
+            }
+        }
+    }
+
+    if (anchorIndex == ULONG_MAX)
+    {
+        // If neither memory column was visible, use CPU, then PID, then Name
+        // as the fallback anchor. A fixed Name column is not present in
+        // OldOrder, so index zero is already immediately after it.
+        static const ULONG fallbackColumns[] =
+        {
+            PHPRTLC_CPU,
+            PHPRTLC_PID,
+            PHPRTLC_NAME
+        };
+
+        ULONG j;
+
+        for (j = 0; j < RTL_NUMBER_OF(fallbackColumns); j++)
+        {
+            for (i = 0; i < Count; i++)
+            {
+                if (OldOrder[i] == fallbackColumns[j])
+                {
+                    anchorIndex = i;
+                    anchorAfter = TRUE;
+                    break;
+                }
+            }
+
+            if (anchorIndex != ULONG_MAX)
+                break;
+        }
+    }
+
+    for (i = 0; i < Count; i++)
+    {
+        BOOLEAN ramColumn;
+
+        ramColumn = OldOrder[i] == PHPRTLC_WORKINGSET || OldOrder[i] == PHPRTLC_PRIVATEBYTES;
+
+        if (anchorIndex != ULONG_MAX &&
+            (i < anchorIndex || (anchorAfter && i == anchorIndex)) &&
+            !ramColumn)
+        {
+            insertIndex++;
+        }
+
+        if (!ramColumn)
+            NewOrder[filteredCount++] = OldOrder[i];
+    }
+
+    for (i = filteredCount; i > insertIndex; i--)
+        NewOrder[i + 1] = NewOrder[i - 1];
+
+    NewOrder[insertIndex] = PHPRTLC_WORKINGSET;
+    NewOrder[insertIndex + 1] = PHPRTLC_PRIVATEBYTES;
+
+    return filteredCount + 2;
+}
+
+static BOOLEAN PhpMigrateProcessTreeListRamColumns(
+    VOID
+    )
+{
+    ULONG visibleColumnCount;
+    ULONG normalColumnCount;
+    ULONG migratedColumnCount;
+    PULONG oldOrder;
+    PULONG newOrder;
+    PH_TREENEW_COLUMN workingSetColumn;
+    PH_TREENEW_COLUMN privateBytesColumn;
+    PPH_TREENEW_COLUMN fixedColumn;
+    BOOLEAN hasFixedColumn;
+    BOOLEAN success;
+
+    if (!TreeNew_GetColumn(ProcessTreeListHandle, PHPRTLC_WORKINGSET, &workingSetColumn) ||
+        !TreeNew_GetColumn(ProcessTreeListHandle, PHPRTLC_PRIVATEBYTES, &privateBytesColumn))
+    {
+        return FALSE;
+    }
+
+    visibleColumnCount = TreeNew_GetVisibleColumnCount(ProcessTreeListHandle);
+    fixedColumn = TreeNew_GetFixedColumn(ProcessTreeListHandle);
+    hasFixedColumn = fixedColumn && fixedColumn->Visible;
+
+    if (hasFixedColumn && visibleColumnCount == 0)
+        return FALSE;
+
+    normalColumnCount = visibleColumnCount - (hasFixedColumn ? 1 : 0);
+    oldOrder = PhAllocate((normalColumnCount ? normalColumnCount : 1) * sizeof(ULONG));
+    newOrder = PhAllocate((normalColumnCount + 2) * sizeof(ULONG));
+    success = FALSE;
+
+    if (!TreeNew_GetColumnOrderArray(ProcessTreeListHandle, normalColumnCount, oldOrder))
+        goto CleanupExit;
+
+    migratedColumnCount = PhpBuildRamColumnOrder(oldOrder, normalColumnCount, newOrder);
+
+    if (!workingSetColumn.Visible)
+    {
+        workingSetColumn.Visible = TRUE;
+
+        if (!TreeNew_SetColumn(ProcessTreeListHandle, TN_COLUMN_FLAG_VISIBLE, &workingSetColumn))
+            goto CleanupExit;
+    }
+
+    if (!privateBytesColumn.Visible)
+    {
+        privateBytesColumn.Visible = TRUE;
+
+        if (!TreeNew_SetColumn(ProcessTreeListHandle, TN_COLUMN_FLAG_VISIBLE, &privateBytesColumn))
+            goto CleanupExit;
+    }
+
+    if (!TreeNew_SetColumnOrderArray(ProcessTreeListHandle, migratedColumnCount, newOrder))
+        goto CleanupExit;
+
+    success = TRUE;
+
+CleanupExit:
+    PhFree(oldOrder);
+    PhFree(newOrder);
+
+    return success;
+}
+
 VOID PhLoadSettingsProcessTreeList(
     VOID
     )
@@ -429,6 +586,20 @@ VOID PhLoadSettingsProcessTreeList(
     PhCmLoadSettingsEx(ProcessTreeListHandle, &ProcessTreeListCm, 0, &settings->sr, &sortSettings->sr);
     PhDereferenceObject(settings);
     PhDereferenceObject(sortSettings);
+
+    if (PhGetIntegerSetting(SETTING_PROCESS_TREE_LIST_RAM_COLUMN_VERSION) < 1 &&
+        PhpMigrateProcessTreeListRamColumns())
+    {
+        PhSaveSettingsProcessTreeList();
+        PhSetIntegerSetting(SETTING_PROCESS_TREE_LIST_RAM_COLUMN_VERSION, 1);
+
+        if (!PhStartupParameters.NoSettings &&
+            !PhIsNullOrEmptyString(PhSettingsFileName) &&
+            PhDoesFileExist(&PhSettingsFileName->sr))
+        {
+            PhSaveSettings(&PhSettingsFileName->sr);
+        }
+    }
 
     if (PhGetIntegerSetting(SETTING_ENABLE_INSTANT_TOOLTIPS))
         SendMessage(TreeNew_GetTooltips(ProcessTreeListHandle), TTM_SETDELAYTIME, TTDT_INITIAL, 0);
