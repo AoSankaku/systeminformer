@@ -31,6 +31,7 @@ RTL_ATOM PhHexEditInitialization(
     wcex.cbWndExtra = sizeof(PVOID);
     wcex.hInstance = NtCurrentImageBase();
     wcex.hCursor = PhLoadCursor(NULL, IDC_ARROW);
+    wcex.hbrBackground = PhGetThemeWindowBackgroundBrush();
     wcex.lpszClassName = PH_HEXEDIT_CLASSNAME;
 
     return RegisterClassEx(&wcex);
@@ -1085,7 +1086,7 @@ VOID PhpHexEditOnPaint(
     PWCHAR buffer;
 
     SetDCBrushColor(hdc, GetSysColor(COLOR_WINDOW));
-    FillRect(hdc, clientRect, PhGetStockBrush(DC_BRUSH));
+    FillRect(hdc, clientRect, PhStockDcBrush);
     SelectFont(hdc, Context->Font);
     SetBoundsRect(hdc, clientRect, DCB_DISABLE);
 

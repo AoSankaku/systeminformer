@@ -610,6 +610,7 @@ INT_PTR CALLBACK PvpResourceViewerDlgProc(
             {
                 ShowWindow(context->ImageHandle, SW_HIDE);
                 ShowWindow(context->TextHandle, SW_SHOW);
+                UpdateWindow(context->TextHandle);
 
                 SendMessage(context->TextHandle, EM_SETLIMITTEXT, ULONG_MAX, 0);
 
@@ -703,7 +704,7 @@ INT_PTR CALLBACK PvpResourceViewerDlgProc(
             SetBkMode((HDC)wParam, TRANSPARENT);
             SetTextColor((HDC)wParam, RGB(0, 0, 0));
             SetDCBrushColor((HDC)wParam, RGB(255, 255, 255));
-            return (INT_PTR)PhGetStockBrush(DC_BRUSH);
+            return (INT_PTR)PhStockDcBrush;
         }
         break;
     }
@@ -829,4 +830,5 @@ VOID PvShowResourceViewerDialog(
     }
 
     ShowWindow(dialogHandle, SW_SHOW);
+    UpdateWindow(dialogHandle);
 }

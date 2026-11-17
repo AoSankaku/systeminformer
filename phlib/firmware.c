@@ -12,7 +12,6 @@
 #include <ph.h>
 
 #include <phfirmware.h>
-#include <ntintsafe.h>
 
 // https://learn.microsoft.com/en-us/virtualization/hyper-v-on-windows/tlfs/feature-discovery
 // private
@@ -947,7 +946,7 @@ NTSTATUS PhEnumSMBIOS(
     _In_opt_ PVOID Context
     )
 {
-    static volatile ULONG cachedLength = sizeof(SYSTEM_FIRMWARE_TABLE_INFORMATION) + 64;
+    static ULONG cachedLength = sizeof(SYSTEM_FIRMWARE_TABLE_INFORMATION) + 64;
     NTSTATUS status;
     ULONG length;
     PSYSTEM_FIRMWARE_TABLE_INFORMATION info;

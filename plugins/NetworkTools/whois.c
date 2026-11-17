@@ -106,15 +106,8 @@ VOID RichEditSetText(
         cf.cbSize = sizeof(CHARFORMAT);
         cf.dwMask = CFM_COLOR;
 
-        switch (PhGetIntegerSetting(SETTING_GRAPH_COLOR_MODE))
-        {
-        case 0: // New colors
-            cf.crTextColor = RGB(0x0, 0x0, 0x0);
-            break;
-        case 1: // Old colors
-            cf.crTextColor = RGB(0xff, 0xff, 0xff);
-            break;
-        }
+        cf.crTextColor = RGB(0xff, 0xff, 0xff);
+
 
         SendMessage(RichEditHandle, EM_SETCHARFORMAT, SCF_DEFAULT, (LPARAM)&cf);
     }
@@ -1302,6 +1295,7 @@ NTSTATUS NetworkWhoisDialogThreadStart(
         );
 
     ShowWindow(windowHandle, SW_SHOW);
+    UpdateWindow(windowHandle);
     SetForegroundWindow(windowHandle);
 
     while (result = GetMessage(&message, NULL, 0, 0))
@@ -1372,7 +1366,7 @@ VOID ShowWhoisWindow(
 
 VOID ShowWhoisWindowFromAddress(
     _In_ HWND ParentWindowHandle,
-    _In_ PH_IP_ENDPOINT RemoteEndpoint
+    _In_ PPH_IP_ENDPOINT RemoteEndpoint
     )
 {
     PNETWORK_WHOIS_CONTEXT context;

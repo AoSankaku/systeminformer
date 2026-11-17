@@ -137,28 +137,6 @@ static int __cdecl PhpInactiveColumnsCompareNameTn(
 }
 
 /**
- * Finds the index of a string in a list.
- *
- * \param List The list to search.
- * \param String The string to find.
- * \return The index of the string, or ULONG_MAX if not found.
- */
-_Success_(return != ULONG_MAX)
-static ULONG IndexOfStringInList(
-    _In_ PPH_LIST List,
-    _In_ PCWSTR String
-    )
-{
-    for (ULONG i = 0; i < List->Count; i++)
-    {
-        if (PhEqualStringZ(List->Items[i], String, FALSE))
-            return i;
-    }
-
-    return ULONG_MAX;
-}
-
-/**
  * Updates the hot (mouse-over) item, invalidating the previous and new items.
  *
  * \param Context The columns dialog context.
@@ -539,7 +517,7 @@ static VOID PhpColumnsDrawDragInsert(
         DrawInfo->hDC,
         PhEnableThemeSupport ? PhThemeWindowHighlightColor : GetSysColor(COLOR_HIGHLIGHT)
         );
-    FillRect(DrawInfo->hDC, &lineRect, PhGetStockBrush(DC_BRUSH));
+    FillRect(DrawInfo->hDC, &lineRect, PhStockDcBrush);
     SetDCBrushColor(DrawInfo->hDC, oldColor);
 }
 
@@ -634,7 +612,7 @@ static VOID PhpColumnsMoveActiveItem(
         return;
     }
 
-    arrayFrom = IndexOfStringInList(Context->ActiveListArray, string->Buffer);
+    arrayFrom = PhIndexOfStringInList(Context->ActiveListArray, string->Buffer);
 
     if (arrayFrom != ULONG_MAX)
     {
@@ -648,7 +626,7 @@ static VOID PhpColumnsMoveActiveItem(
         {
             PPH_STRING targetString = PhGetListBoxString(Context->ActiveWindowHandle, ToIndex);
 
-            arrayTo = targetString ? IndexOfStringInList(Context->ActiveListArray, targetString->Buffer) : ULONG_MAX;
+            arrayTo = targetString ? PhIndexOfStringInList(Context->ActiveListArray, targetString->Buffer) : ULONG_MAX;
             PhClearReference(&targetString);
 
             if (arrayTo == ULONG_MAX)
@@ -708,7 +686,7 @@ static VOID PhpColumnsShowItem(
 
     if (!PhIsNullOrEmptyString(string))
     {
-        ULONG index = IndexOfStringInList(Context->InactiveListArray, string->Buffer);
+        ULONG index = PhIndexOfStringInList(Context->InactiveListArray, string->Buffer);
 
         if (index != ULONG_MAX)
         {
@@ -727,7 +705,7 @@ static VOID PhpColumnsShowItem(
             {
                 PPH_STRING targetString = PhGetListBoxString(Context->ActiveWindowHandle, ActiveInsertIndex);
 
-                arrayTo = targetString ? IndexOfStringInList(Context->ActiveListArray, targetString->Buffer) : ULONG_MAX;
+                arrayTo = targetString ? PhIndexOfStringInList(Context->ActiveListArray, targetString->Buffer) : ULONG_MAX;
                 PhClearReference(&targetString);
 
                 if (arrayTo == ULONG_MAX)
@@ -780,7 +758,7 @@ static VOID PhpColumnsHideItem(
 
     if (!PhIsNullOrEmptyString(string))
     {
-        ULONG index = IndexOfStringInList(Context->ActiveListArray, string->Buffer);
+        ULONG index = PhIndexOfStringInList(Context->ActiveListArray, string->Buffer);
 
         if (index != ULONG_MAX)
         {
@@ -835,8 +813,10 @@ static LONG PhpColumnsDragTargetIndex(
     {
         GetWindowRect(ListBoxHandle, &rect);
 
-        if (PtInRect(&rect, Point))
+        if (PhPtInRect(&rect, &Point))
+        {
             index = ListBox_GetCount(ListBoxHandle);
+        }
     }
 
     return index;
@@ -1210,7 +1190,7 @@ INT_PTR CALLBACK PhpColumnsDlgProc(
                             PPH_TREENEW_COLUMN column = context->Columns->Items[i];
                             ULONG index;
 
-                            index = IndexOfStringInList(context->ActiveListArray, column->Text);
+                            index = PhIndexOfStringInList(context->ActiveListArray, column->Text);
                             column->Visible = index != ULONG_MAX;
 
                             TreeNew_SetColumn(context->ControlHandle, TN_COLUMN_FLAG_VISIBLE, column);
